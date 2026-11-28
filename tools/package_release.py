@@ -5,7 +5,7 @@ ROOT=Path(__file__).resolve().parents[1];MODULE=ROOT/'module'
 def load(p):return json.loads(p.read_text('utf-8-sig'))
 def validate():
  m=load(MODULE/'module.json');assert m['id']=='wfrp4e-ru-overlay';assert m['url']=='https://github.com/chiliroglik/wfrp4e-ru-localization'
- assert m['manifest']==m['url']+'/releases/download/v'+m['version']+'/module.json'
+ assert m['manifest']==m['url']+'/releases/latest/download/module.json'
  assert m['download']==m['url']+'/releases/download/v'+m['version']+'/wfrp4e-ru-overlay-'+m['version']+'.zip'
  assert m['compatibility']['minimum']=='14';assert m['compatibility']['verified']=='14.368'
  for relative in m['esmodules']+m.get('styles',[])+[v['path']for v in m.get('languages',[])]:assert(MODULE/relative).is_file(),relative

@@ -1,6 +1,6 @@
 # WFRP4e — Русская локализация
 
-Отдельный модуль русификации **WFRP4e** для Foundry VTT 14. Проверено: Foundry 14.368, система WFRP4e 10.0.3, официальные дополнения 7.2.0. Текущий локальный кандидат: **0.3.0-dev.46**. Последний опубликованный prerelease: **0.3.0-dev.39**.
+Отдельный модуль русификации **WFRP4e** для Foundry VTT 14. Проверено: Foundry 14.368, система WFRP4e 10.0.3, официальные дополнения 7.2.0. Текущая сборка: **0.3.0-dev.47**. Канал обновления: последний опубликованный GitHub Release.
 
 Переводы: Core Rulebook, Archives of the Empire I–III, Winds of Magic и High Elf Bundle. Совместимость русских навыков/талантов, выбор школы через Колесо Паранота. Это самостоятельный проект локализации; прежний генератор персонажей и его история сюда не входят. Технический ID `wfrp4e-ru-overlay` сохранён для совместимости.
 
@@ -10,7 +10,7 @@
 
 Setup → Add-on Modules → Install Module → Manifest URL:
 
-`https://github.com/chiliroglik/wfrp4e-ru-localization/releases/download/v0.3.0-dev.39/module.json`
+`https://github.com/chiliroglik/wfrp4e-ru-localization/releases/latest/download/module.json`
 
 Prerelease уже опубликован с отдельными `module.json`, ZIP, контрольными суммами и описанием релиза. Включите модуль в мире, выберите русский язык, установите overlay последним в приоритетах переводов и обновите страницу Ctrl+F5. Ранее импортированные мировые документы могут сохранять прежний текст.
 
