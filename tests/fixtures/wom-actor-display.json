@@ -1,0 +1,948 @@
+{
+  "provenance": "Read-only Foundry 14.368 / WFRP4e 10.0.3 audit, 2026-11-15; native WOM 7.2.0. IDs fixed, actual English names observed, effect scripts retained from source snapshot.",
+  "collection": "wfrp4e-wom.actors",
+  "cases": [
+    {
+      "actorId": "06edHNTIJFOTKH9w",
+      "actorName": "Рафаэль Юлевно",
+      "item": {
+        "_id": "4qiy8benXbYzEYT3",
+        "name": "Language (Battle)",
+        "type": "skill",
+        "system": {
+          "description": {
+            "value": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Language}"
+          }
+        }
+      },
+      "expectedName": "Язык (боевой арго)"
+    },
+    {
+      "actorId": "06edHNTIJFOTKH9w",
+      "actorName": "Рафаэль Юлевно",
+      "item": {
+        "_id": "VAuzTkPOqBPvNQ2p",
+        "name": "Language (Magick)",
+        "type": "skill",
+        "system": {
+          "description": {
+            "value": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Language}"
+          }
+        }
+      },
+      "expectedName": "Язык (магический)"
+    },
+    {
+      "actorId": "1Fw8roY9zezj0jAn",
+      "actorName": "Иммануэль-Ферран Хольсвиг-Шлиштайн",
+      "item": {
+        "_id": "oQv3VkWYXM4EVUB9",
+        "name": "Language (Battle)",
+        "type": "skill",
+        "system": {
+          "description": {
+            "value": "<p>@Embed[Compendium.wfrp4e-core.journals.JournalEntry.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Language}"
+          }
+        }
+      },
+      "expectedName": "Язык (боевой арго)"
+    },
+    {
+      "actorId": "1Fw8roY9zezj0jAn",
+      "actorName": "Иммануэль-Ферран Хольсвиг-Шлиштайн",
+      "item": {
+        "_id": "SCdfaPgRkP796UKE",
+        "name": "Language (Magick)",
+        "type": "skill",
+        "system": {
+          "description": {
+            "value": "<p>@Embed[Compendium.wfrp4e-core.journals.JournalEntry.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Language}"
+          }
+        }
+      },
+      "expectedName": "Язык (магический)"
+    },
+    {
+      "actorId": "2ODxoEtEl6ZMzE0j",
+      "actorName": "Воплощённый элементаль Смерти",
+      "item": {
+        "_id": "cYiplNOcbd7bXw8i",
+        "name": "Ward",
+        "type": "trait",
+        "system": {
+          "description": {
+            "value": "<p>Perhaps because they are magical, wear a special talisman, or are just plain lucky, some blows just seem to miss. Roll [[/r 1d10]] after any blow is received, if the creature rolls Rating or higher, the blow is ignored, even if it is a critical.</p>"
+          },
+          "specification": {
+            "value": "8"
+          }
+        },
+        "effects": [
+          {
+            "name": "Ward",
+            "_id": "tIImpgQfm7FirmhR",
+            "disabled": false,
+            "duration": {
+              "value": null,
+              "units": "seconds",
+              "expiry": null,
+              "expired": false
+            },
+            "description": "",
+            "origin": null,
+            "transfer": true,
+            "statuses": [],
+            "flags": {
+              "wfrp4e": {
+                "applicationData": {},
+                "scriptData": [],
+                "_legacyData": {}
+              }
+            },
+            "tint": "#ffffff",
+            "_stats": {
+              "coreVersion": "14.368",
+              "systemId": null,
+              "systemVersion": null,
+              "createdTime": null,
+              "modifiedTime": null,
+              "lastModifiedBy": null,
+              "compendiumSource": null,
+              "duplicateSource": null,
+              "exportSource": null
+            },
+            "img": "modules/wfrp4e-core/icons/traits/trait.png",
+            "type": "base",
+            "system": {
+              "transferData": {
+                "type": "document",
+                "documentType": "Actor",
+                "avoidTest": {
+                  "value": "none",
+                  "opposed": false,
+                  "prevention": true,
+                  "reversed": false
+                },
+                "testIndependent": false,
+                "equipTransfer": false,
+                "prompt": false,
+                "area": {
+                  "aura": {
+                    "transferred": false,
+                    "render": false,
+                    "visibility": 0
+                  },
+                  "shape": {
+                    "color": null,
+                    "type": "circle",
+                    "angle": 60,
+                    "curvature": "round",
+                    "base": {
+                      "width": 1,
+                      "height": 1,
+                      "hole": false,
+                      "shape": 4,
+                      "type": "token"
+                    }
+                  },
+                  "keep": false,
+                  "duration": "sustained"
+                },
+                "originalType": "document",
+                "selfOnly": false,
+                "zone": {
+                  "type": "zone",
+                  "transferred": false,
+                  "traits": {},
+                  "skipImmediateOnPlacement": false,
+                  "keep": false
+                }
+              },
+              "scriptData": [
+                {
+                  "label": "Ward",
+                  "trigger": "prepareData",
+                  "options": {
+                    "hideScript": "",
+                    "activateScript": "",
+                    "submissionScript": "",
+                    "targeter": false,
+                    "deleteEffect": false,
+                    "defending": false,
+                    "runIfDisabled": false,
+                    "showDuplicates": false
+                  },
+                  "script": "[Script.DpdSEHM6NMN1ey6h]",
+                  "async": false
+                },
+                {
+                  "label": "Set Rating",
+                  "trigger": "immediate",
+                  "options": {
+                    "hideScript": "",
+                    "activateScript": "",
+                    "submissionScript": "",
+                    "targeter": false,
+                    "deleteEffect": false,
+                    "defending": false,
+                    "runIfDisabled": false,
+                    "showDuplicates": false
+                  },
+                  "script": "[Script.cJFDnq1HI4gXWcJo]",
+                  "async": false
+                }
+              ],
+              "zone": {
+                "type": "zone",
+                "traits": {},
+                "skipImmediateOnPlacement": false
+              },
+              "sourceData": {
+                "test": {}
+              },
+              "changes": [],
+              "itemTargetData": {
+                "ids": [],
+                "allItems": false
+              },
+              "condition": {
+                "numbered": false
+              }
+            },
+            "sort": 0,
+            "start": {
+              "combat": null,
+              "round": null,
+              "time": 0,
+              "turn": null,
+              "combatant": null,
+              "initiative": null
+            },
+            "showIcon": 1,
+            "folder": null
+          }
+        ]
+      },
+      "expectedName": "Оберег"
+    },
+    {
+      "actorId": "47AVLmEhgioAt7O3",
+      "actorName": "Тохтер Грюнфельд",
+      "item": {
+        "_id": "PiWLbRwt2VG73zis",
+        "name": "Language (Battle)",
+        "type": "skill",
+        "system": {
+          "description": {
+            "value": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Language}"
+          }
+        }
+      },
+      "expectedName": "Язык (боевой арго)"
+    },
+    {
+      "actorId": "47AVLmEhgioAt7O3",
+      "actorName": "Тохтер Грюнфельд",
+      "item": {
+        "_id": "W03KcKn3dtEb0Niy",
+        "name": "Language (Magick)",
+        "type": "skill",
+        "system": {
+          "description": {
+            "value": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Language}"
+          }
+        }
+      },
+      "expectedName": "Язык (магический)"
+    },
+    {
+      "actorId": "8Ct3OotoGRqV4nkd",
+      "actorName": "Воплощённый элементаль Огня",
+      "item": {
+        "_id": "GyqTKfWi4HHIsmiB",
+        "name": "Ward",
+        "type": "trait",
+        "system": {
+          "description": {
+            "value": "<p>Perhaps because they are magical, wear a special talisman, or are just plain lucky, some blows just seem to miss. Roll [[/r 1d10]] after any blow is received, if the creature rolls Rating or higher, the blow is ignored, even if it is a critical.</p>"
+          },
+          "specification": {
+            "value": "8"
+          }
+        },
+        "effects": [
+          {
+            "name": "Ward",
+            "_id": "tIImpgQfm7FirmhR",
+            "disabled": false,
+            "duration": {
+              "value": null,
+              "units": "seconds",
+              "expiry": null,
+              "expired": false
+            },
+            "description": "",
+            "origin": null,
+            "transfer": true,
+            "statuses": [],
+            "flags": {
+              "wfrp4e": {
+                "applicationData": {},
+                "scriptData": [],
+                "_legacyData": {}
+              }
+            },
+            "tint": "#ffffff",
+            "_stats": {
+              "coreVersion": "14.368",
+              "systemId": null,
+              "systemVersion": null,
+              "createdTime": null,
+              "modifiedTime": null,
+              "lastModifiedBy": null,
+              "compendiumSource": null,
+              "duplicateSource": null,
+              "exportSource": null
+            },
+            "img": "modules/wfrp4e-core/icons/traits/trait.png",
+            "type": "base",
+            "system": {
+              "transferData": {
+                "type": "document",
+                "documentType": "Actor",
+                "avoidTest": {
+                  "value": "none",
+                  "opposed": false,
+                  "prevention": true,
+                  "reversed": false
+                },
+                "testIndependent": false,
+                "equipTransfer": false,
+                "prompt": false,
+                "area": {
+                  "aura": {
+                    "transferred": false,
+                    "render": false,
+                    "visibility": 0
+                  },
+                  "shape": {
+                    "color": null,
+                    "type": "circle",
+                    "angle": 60,
+                    "curvature": "round",
+                    "base": {
+                      "width": 1,
+                      "height": 1,
+                      "hole": false,
+                      "shape": 4,
+                      "type": "token"
+                    }
+                  },
+                  "keep": false,
+                  "duration": "sustained"
+                },
+                "originalType": "document",
+                "selfOnly": false,
+                "zone": {
+                  "type": "zone",
+                  "transferred": false,
+                  "traits": {},
+                  "skipImmediateOnPlacement": false,
+                  "keep": false
+                }
+              },
+              "scriptData": [
+                {
+                  "label": "Ward",
+                  "trigger": "prepareData",
+                  "options": {
+                    "hideScript": "",
+                    "activateScript": "",
+                    "submissionScript": "",
+                    "targeter": false,
+                    "deleteEffect": false,
+                    "defending": false,
+                    "runIfDisabled": false,
+                    "showDuplicates": false
+                  },
+                  "script": "[Script.DpdSEHM6NMN1ey6h]",
+                  "async": false
+                },
+                {
+                  "label": "Set Rating",
+                  "trigger": "immediate",
+                  "options": {
+                    "hideScript": "",
+                    "activateScript": "",
+                    "submissionScript": "",
+                    "targeter": false,
+                    "deleteEffect": false,
+                    "defending": false,
+                    "runIfDisabled": false,
+                    "showDuplicates": false
+                  },
+                  "script": "[Script.cJFDnq1HI4gXWcJo]",
+                  "async": false
+                }
+              ],
+              "zone": {
+                "type": "zone",
+                "traits": {},
+                "skipImmediateOnPlacement": false
+              },
+              "sourceData": {
+                "test": {}
+              },
+              "changes": [],
+              "itemTargetData": {
+                "ids": [],
+                "allItems": false
+              },
+              "condition": {
+                "numbered": false
+              }
+            },
+            "sort": 0,
+            "start": {
+              "combat": null,
+              "round": null,
+              "time": 0,
+              "turn": null,
+              "combatant": null,
+              "initiative": null
+            },
+            "showIcon": 1,
+            "folder": null
+          }
+        ]
+      },
+      "expectedName": "Оберег"
+    },
+    {
+      "actorId": "9u5V79gIzWHDLWqH",
+      "actorName": "Бальтазар Гельт",
+      "item": {
+        "_id": "0hJGX90i80YmaKFr",
+        "name": "Language (Guilder)",
+        "type": "skill",
+        "system": {
+          "description": {
+            "value": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Language}"
+          }
+        }
+      },
+      "expectedName": "Язык (гильдейский арго)"
+    },
+    {
+      "actorId": "9u5V79gIzWHDLWqH",
+      "actorName": "Бальтазар Гельт",
+      "item": {
+        "_id": "PXcMjiymD22E7l8G",
+        "name": "Language (Magick)",
+        "type": "skill",
+        "system": {
+          "description": {
+            "value": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Language}"
+          }
+        }
+      },
+      "expectedName": "Язык (магический)"
+    },
+    {
+      "actorId": "9u5V79gIzWHDLWqH",
+      "actorName": "Бальтазар Гельт",
+      "item": {
+        "_id": "KrBMzV9N9ED4GHnJ",
+        "name": "Trade (Engineer)",
+        "type": "skill",
+        "system": {
+          "description": {
+            "value": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.jmFSm7UvmHEq52iu caption=false]{Trade}"
+          }
+        }
+      },
+      "expectedName": "Ремесло (инженер)"
+    },
+    {
+      "actorId": "JrH67vCaUXSF7YQq",
+      "actorName": "Ашамира Диб",
+      "item": {
+        "_id": "rwKejpcEbCZ8vY3A",
+        "name": "Language (Magick)",
+        "type": "skill",
+        "system": {
+          "description": {
+            "value": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Language}"
+          }
+        }
+      },
+      "expectedName": "Язык (магический)"
+    },
+    {
+      "actorId": "OtBqhr035Qdf3XNo",
+      "actorName": "Эгрим ван Хорстман",
+      "item": {
+        "_id": "GfaJvrZiVCa39Jm6",
+        "name": "Language (Magick)",
+        "type": "skill",
+        "system": {
+          "description": {
+            "value": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Language}"
+          }
+        }
+      },
+      "expectedName": "Язык (магический)"
+    },
+    {
+      "actorId": "OtBqhr035Qdf3XNo",
+      "actorName": "Эгрим ван Хорстман",
+      "item": {
+        "_id": "PZy6JSMhAqPg1x3C",
+        "name": "Ward",
+        "type": "trait",
+        "system": {
+          "description": {
+            "value": "<p>Perhaps because they are magical, wear a special talisman, or are just plain lucky, some blows just seem to miss. Roll [[/r 1d10]] after any blow is received, if the creature rolls Rating or higher, the blow is ignored, even if it is a critical.</p>"
+          },
+          "specification": {
+            "value": "9+"
+          }
+        },
+        "effects": [
+          {
+            "name": "Ward",
+            "_id": "tIImpgQfm7FirmhR",
+            "disabled": false,
+            "duration": {
+              "value": null,
+              "units": "seconds",
+              "expiry": null,
+              "expired": false
+            },
+            "description": "",
+            "origin": null,
+            "transfer": true,
+            "statuses": [],
+            "flags": {
+              "wfrp4e": {
+                "applicationData": {},
+                "scriptData": [],
+                "_legacyData": {}
+              }
+            },
+            "tint": "#ffffff",
+            "_stats": {
+              "coreVersion": "14.368",
+              "systemId": null,
+              "systemVersion": null,
+              "createdTime": null,
+              "modifiedTime": null,
+              "lastModifiedBy": null,
+              "compendiumSource": null,
+              "duplicateSource": null,
+              "exportSource": null
+            },
+            "img": "modules/wfrp4e-core/icons/traits/trait.png",
+            "type": "base",
+            "system": {
+              "transferData": {
+                "type": "document",
+                "documentType": "Actor",
+                "avoidTest": {
+                  "value": "none",
+                  "opposed": false,
+                  "prevention": true,
+                  "reversed": false
+                },
+                "testIndependent": false,
+                "equipTransfer": false,
+                "prompt": false,
+                "area": {
+                  "aura": {
+                    "transferred": false,
+                    "render": false,
+                    "visibility": 0
+                  },
+                  "shape": {
+                    "color": null,
+                    "type": "circle",
+                    "angle": 60,
+                    "curvature": "round",
+                    "base": {
+                      "width": 1,
+                      "height": 1,
+                      "hole": false,
+                      "shape": 4,
+                      "type": "token"
+                    }
+                  },
+                  "keep": false,
+                  "duration": "sustained"
+                },
+                "originalType": "document",
+                "selfOnly": false,
+                "zone": {
+                  "type": "zone",
+                  "transferred": false,
+                  "traits": {},
+                  "skipImmediateOnPlacement": false,
+                  "keep": false
+                }
+              },
+              "scriptData": [
+                {
+                  "label": "Ward",
+                  "trigger": "prepareData",
+                  "options": {
+                    "hideScript": "",
+                    "activateScript": "",
+                    "submissionScript": "",
+                    "targeter": false,
+                    "deleteEffect": false,
+                    "defending": false,
+                    "runIfDisabled": false,
+                    "showDuplicates": false
+                  },
+                  "script": "[Script.DpdSEHM6NMN1ey6h]",
+                  "async": false
+                },
+                {
+                  "label": "Set Rating",
+                  "trigger": "immediate",
+                  "options": {
+                    "hideScript": "",
+                    "activateScript": "",
+                    "submissionScript": "",
+                    "targeter": false,
+                    "deleteEffect": false,
+                    "defending": false,
+                    "runIfDisabled": false,
+                    "showDuplicates": false
+                  },
+                  "script": "[Script.cJFDnq1HI4gXWcJo]",
+                  "async": false
+                }
+              ],
+              "zone": {
+                "type": "zone",
+                "traits": {},
+                "skipImmediateOnPlacement": false
+              },
+              "sourceData": {
+                "test": {}
+              },
+              "changes": [],
+              "itemTargetData": {
+                "ids": [],
+                "allItems": false
+              },
+              "condition": {
+                "numbered": false
+              }
+            },
+            "sort": 0,
+            "start": {
+              "combat": null,
+              "round": null,
+              "time": 0,
+              "turn": null,
+              "combatant": null,
+              "initiative": null
+            },
+            "showIcon": 1,
+            "folder": null
+          }
+        ]
+      },
+      "expectedName": "Оберег"
+    },
+    {
+      "actorId": "SljLp1V7fW2QR7PW",
+      "actorName": "Фамильяр-заклинатель",
+      "item": {
+        "_id": "coGEXLinpUOc7eON",
+        "name": "Language (Magick)",
+        "type": "skill",
+        "system": {
+          "description": {
+            "value": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Language}"
+          }
+        }
+      },
+      "expectedName": "Язык (магический)"
+    },
+    {
+      "actorId": "kjfBuKJKt3u3sQQz",
+      "actorName": "Мона Мимн",
+      "item": {
+        "_id": "vtRwHGv9buHJzBxX",
+        "name": "Language (Magick)",
+        "type": "skill",
+        "system": {
+          "description": {
+            "value": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Language}"
+          }
+        }
+      },
+      "expectedName": "Язык (магический)"
+    },
+    {
+      "actorId": "oldtgeL8W8JqlmMA",
+      "actorName": "Эльспет фон Дракен",
+      "item": {
+        "_id": "11ozp4Vhgm4BVln1",
+        "name": "Language (Battle)",
+        "type": "skill",
+        "system": {
+          "description": {
+            "value": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Language}"
+          }
+        }
+      },
+      "expectedName": "Язык (боевой арго)"
+    },
+    {
+      "actorId": "oldtgeL8W8JqlmMA",
+      "actorName": "Эльспет фон Дракен",
+      "item": {
+        "_id": "sZN2Vw5oIc2Ni6S2",
+        "name": "Language (Magick)",
+        "type": "skill",
+        "system": {
+          "description": {
+            "value": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Language}"
+          }
+        }
+      },
+      "expectedName": "Язык (магический)"
+    },
+    {
+      "actorId": "u2tiVh3bjxz8pBxb",
+      "actorName": "Сергов Пфайффер",
+      "item": {
+        "_id": "pRX8aFsfdCAL6zq8",
+        "name": "Language (Battle)",
+        "type": "skill",
+        "system": {
+          "description": {
+            "value": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Language}"
+          }
+        }
+      },
+      "expectedName": "Язык (боевой арго)"
+    },
+    {
+      "actorId": "u2tiVh3bjxz8pBxb",
+      "actorName": "Сергов Пфайффер",
+      "item": {
+        "_id": "wRO4CDxcv6Hfvy1h",
+        "name": "Language (Magick)",
+        "type": "skill",
+        "system": {
+          "description": {
+            "value": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Language}"
+          }
+        }
+      },
+      "expectedName": "Язык (магический)"
+    },
+    {
+      "actorId": "vAIvEmLRcPjg5GOv",
+      "actorName": "Воплощённый элементаль Зверей",
+      "item": {
+        "_id": "PUetIIltZVw706kK",
+        "name": "Ward",
+        "type": "trait",
+        "system": {
+          "description": {
+            "value": "<p>Perhaps because they are magical, wear a special talisman, or are just plain lucky, some blows just seem to miss. Roll [[/r 1d10]] after any blow is received, if the creature rolls Rating or higher, the blow is ignored, even if it is a critical.</p>"
+          },
+          "specification": {
+            "value": "8"
+          }
+        },
+        "effects": [
+          {
+            "name": "Ward",
+            "_id": "tIImpgQfm7FirmhR",
+            "disabled": false,
+            "duration": {
+              "value": null,
+              "units": "seconds",
+              "expiry": null,
+              "expired": false
+            },
+            "description": "",
+            "origin": null,
+            "transfer": true,
+            "statuses": [],
+            "flags": {
+              "wfrp4e": {
+                "applicationData": {},
+                "scriptData": [],
+                "_legacyData": {}
+              }
+            },
+            "tint": "#ffffff",
+            "_stats": {
+              "coreVersion": "14.368",
+              "systemId": null,
+              "systemVersion": null,
+              "createdTime": null,
+              "modifiedTime": null,
+              "lastModifiedBy": null,
+              "compendiumSource": null,
+              "duplicateSource": null,
+              "exportSource": null
+            },
+            "img": "modules/wfrp4e-core/icons/traits/trait.png",
+            "type": "base",
+            "system": {
+              "transferData": {
+                "type": "document",
+                "documentType": "Actor",
+                "avoidTest": {
+                  "value": "none",
+                  "opposed": false,
+                  "prevention": true,
+                  "reversed": false
+                },
+                "testIndependent": false,
+                "equipTransfer": false,
+                "prompt": false,
+                "area": {
+                  "aura": {
+                    "transferred": false,
+                    "render": false,
+                    "visibility": 0
+                  },
+                  "shape": {
+                    "color": null,
+                    "type": "circle",
+                    "angle": 60,
+                    "curvature": "round",
+                    "base": {
+                      "width": 1,
+                      "height": 1,
+                      "hole": false,
+                      "shape": 4,
+                      "type": "token"
+                    }
+                  },
+                  "keep": false,
+                  "duration": "sustained"
+                },
+                "originalType": "document",
+                "selfOnly": false,
+                "zone": {
+                  "type": "zone",
+                  "transferred": false,
+                  "traits": {},
+                  "skipImmediateOnPlacement": false,
+                  "keep": false
+                }
+              },
+              "scriptData": [
+                {
+                  "label": "Ward",
+                  "trigger": "prepareData",
+                  "options": {
+                    "hideScript": "",
+                    "activateScript": "",
+                    "submissionScript": "",
+                    "targeter": false,
+                    "deleteEffect": false,
+                    "defending": false,
+                    "runIfDisabled": false,
+                    "showDuplicates": false
+                  },
+                  "script": "[Script.DpdSEHM6NMN1ey6h]",
+                  "async": false
+                },
+                {
+                  "label": "Set Rating",
+                  "trigger": "immediate",
+                  "options": {
+                    "hideScript": "",
+                    "activateScript": "",
+                    "submissionScript": "",
+                    "targeter": false,
+                    "deleteEffect": false,
+                    "defending": false,
+                    "runIfDisabled": false,
+                    "showDuplicates": false
+                  },
+                  "script": "[Script.cJFDnq1HI4gXWcJo]",
+                  "async": false
+                }
+              ],
+              "zone": {
+                "type": "zone",
+                "traits": {},
+                "skipImmediateOnPlacement": false
+              },
+              "sourceData": {
+                "test": {}
+              },
+              "changes": [],
+              "itemTargetData": {
+                "ids": [],
+                "allItems": false
+              },
+              "condition": {
+                "numbered": false
+              }
+            },
+            "sort": 0,
+            "start": {
+              "combat": null,
+              "round": null,
+              "time": 0,
+              "turn": null,
+              "combatant": null,
+              "initiative": null
+            },
+            "showIcon": 1,
+            "folder": null
+          }
+        ]
+      },
+      "expectedName": "Оберег"
+    },
+    {
+      "actorId": "vErRQ0QEVapPSdkM",
+      "actorName": "Грегор Мартак",
+      "item": {
+        "_id": "7CN9HfHPqluo6NcK",
+        "name": "Language (Magick)",
+        "type": "skill",
+        "system": {
+          "description": {
+            "value": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Language}"
+          }
+        }
+      },
+      "expectedName": "Язык (магический)"
+    },
+    {
+      "actorId": "xtMKRZwrbINYGph2",
+      "actorName": "Ксират’п — Тот, кто читает",
+      "item": {
+        "_id": "ByKAy4sBVqzt1EA9",
+        "name": "Language (Magick)",
+        "type": "skill",
+        "system": {
+          "description": {
+            "value": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Language}"
+          }
+        }
+      },
+      "expectedName": "Язык (магический)"
+    }
+  ],
+  "expectedChecks": {
+    "names": 23,
+    "effects": 4,
+    "scriptLabels": 8
+  }
+}

@@ -304,6 +304,63 @@
           ]
         }
       }
+    },
+    "wfrp4e-eis": {
+      "sourceTitle": "WFRP4e - Enemy in Shadows",
+      "title": "WFRP4e — Враг в тени",
+      "folderName": "Враг в тени",
+      "folderSourceNames": [
+        "Enemy in Shadows",
+        "Enemy In Shadows",
+        "Враг в тени"
+      ],
+      "packs": {
+        "wfrp4e-eis.actors": {
+          "sourceLabel": "Actors (Enemy In Shadows)",
+          "label": "Бестиарий (Враг в тени)",
+          "sourceLabels": [
+            "Actors (Enemy In Shadows)",
+            "Actors (Enemy in Shadows)",
+            "Бестиарий (Враг в тени)"
+          ]
+        },
+        "wfrp4e-eis.items": {
+          "sourceLabel": "Items (Enemy In Shadows)",
+          "label": "Предметы (Враг в тени)",
+          "sourceLabels": [
+            "Items (Enemy In Shadows)",
+            "Items (Enemy in Shadows)",
+            "Предметы (Враг в тени)"
+          ]
+        },
+        "wfrp4e-eis.journals": {
+          "sourceLabel": "Journals (Enemy In Shadows)",
+          "label": "Журналы (Враг в тени)",
+          "sourceLabels": [
+            "Journals (Enemy In Shadows)",
+            "Journals (Enemy in Shadows)",
+            "Журналы (Враг в тени)"
+          ]
+        },
+        "wfrp4e-eis.tables": {
+          "sourceLabel": "Tables (Enemy In Shadows)",
+          "label": "Таблицы (Враг в тени)",
+          "sourceLabels": [
+            "Tables (Enemy In Shadows)",
+            "Tables (Enemy in Shadows)",
+            "Таблицы (Враг в тени)"
+          ]
+        },
+        "wfrp4e-eis.scenes": {
+          "sourceLabel": "Scenes (Enemy In Shadows)",
+          "label": "Сцены (Враг в тени)",
+          "sourceLabels": [
+            "Scenes (Enemy In Shadows)",
+            "Scenes (Enemy in Shadows)",
+            "Сцены (Враг в тени)"
+          ]
+        }
+      }
     }
   }
 }

@@ -24,12 +24,54 @@
     "wfrp4e-helf.journals.json": "09b134cc04565b2a1304c2065268080f3438802e00573cbb195deb5ac62371b0",
     "wfrp4e-helf.scenes.json": "0e6dcbd9c5d56899498a063ab3817caeec93e6eefa06379324e025aa5a788b0d",
     "wfrp4e-helf.tables.json": "9121dc92a10a49705943046ed8b0e52ad6020131694717e85992da1593cbda13",
-    "wfrp4e-wom.actors.json": "b4609f019177d58ac971e01e7d8cdad09dbaa99b5575b32f73b61f81223c5ed5",
+    "wfrp4e-wom.actors.json": "0f301a261905f96bcdff95c267202c629f1fc5d3011d931bd01b1238310c7964",
     "wfrp4e-wom.items.json": "9d0d9b2e683cc70d78a1421935df4b87eb37ac93b2e28e89820106fa7123bb70",
     "wfrp4e-wom.journals.json": "de061dbc9ff6e1ee4c18527eba5938c937d5ba87337ce4c97279cb3049afd28d",
     "wfrp4e-wom.macros.json": "7aaa4263f65a0fdd0f59e56aae6d572e3423f508751138588a53040ef76739a3",
-    "wfrp4e-wom.tables.json": "7acdd457b0e124d45c5fa8ad21248b09f13b780f0737c6c43f2badf1b9972888"
+    "wfrp4e-wom.tables.json": "7acdd457b0e124d45c5fa8ad21248b09f13b780f0737c6c43f2badf1b9972888",
+    "wfrp4e-eis.journals.json": "20e8f94a40c073fd7966fece40cbeeebabfde396447ebec29c12f4a19dc559cc",
+    "wfrp4e-eis.items.json": "c5db2947c8471d5c895853afcaa1957252f102effdc8818fd040f5a2093d89fc",
+    "wfrp4e-eis.actors.json": "545234dcd27bdda437cff2b09511f092567ff5bdc1ed65f835f1534d0be81971",
+    "wfrp4e-eis.tables.json": "fc6c6ce39fa307eda824abdd65e39756d668f9ad2e0a9f1ae23bde0c32365c89",
+    "wfrp4e-eis.scenes.json": "dc7920e0472aa4ee5aae21fd04c6c183d7a16c2b69bdd7760b63f3a7280e2dc0"
   },
-  "copiedRuntimeFiles": 54,
-  "originalWorldsOrOfficialModulesIncluded": false
+  "copiedRuntimeFiles": 61,
+  "originalWorldsOrOfficialModulesIncluded": false,
+  "approvedChanges": [
+    {
+      "version": "0.3.0-dev.40",
+      "file": "wfrp4e-wom.actors.json",
+      "before": "b4609f019177d58ac971e01e7d8cdad09dbaa99b5575b32f73b61f81223c5ed5",
+      "after": "0f301a261905f96bcdff95c267202c629f1fc5d3011d931bd01b1238310c7964",
+      "scope": "23 Actor/Item ID-bound observed source-name aliases; no approved translations or mechanics changed"
+    },
+    {
+      "version": "0.3.0-dev.42",
+      "file": "wfrp4e-eis.journals.json",
+      "after": "d3d6d13c04559769ca1fcdb08b20e17baa6806a6d8f72bbc046144995013ccc5",
+      "scope": "Owner requested installation for acceptance testing: 37 completed journal pages and ID-bound Item display; remaining EIS content remains original."
+    },
+    {
+      "version": "0.3.0-dev.42",
+      "file": "wfrp4e-eis.items.json",
+      "after": "c8498afc3b3801ef34e69e1ee3be8c381c4288d5a5be7df328be38aa83f4e83b",
+      "scope": "Owner requested installation for acceptance testing: 37 completed journal pages and ID-bound Item display; remaining EIS content remains original."
+    },
+    {
+      "version": "0.3.0-dev.44",
+      "file": "wfrp4e-eis.items.json",
+      "before": "c8498afc3b3801ef34e69e1ee3be8c381c4288d5a5be7df328be38aa83f4e83b",
+      "after": "c5db2947c8471d5c895853afcaa1957252f102effdc8818fd040f5a2093d89fc",
+      "scope": "Requested fix for disease Details: 3 exact Item IDs, 12 text/unit bindings; preserve dice/scripts; restore missing pneumonia paragraph and existing symptom/Item targets."
+    },
+    {
+      "version": "0.3.0-dev.45",
+      "file": "data/eis-folders.json",
+      "after": "d2c4c3d7da231f7517ddf87f6b1490734c51b80051798d10b2a204b8c93d1217",
+      "scope": "Owner reported English folders after EIS import: 9 Folder ID labels with 154 native Item UUID/folder guards; memory-only localization."
+    }
+  ],
+  "displayBindingHashes": {
+    "data/eis-folders.json": "b108e4f89e6e80455edf66dd9e84b05373fc5e60fae9747021d2eedb1593cf69"
+  }
 }

@@ -11,3 +11,18 @@ export function translateHighElfFolders(pack,bindings) {
  }
  return count;
 }
+
+// A cached index can be opened without calling getIndex again. Localize before
+// V14 prepares the directory tree, including reopened windows and new folders.
+const RENDER_STAMP=Symbol.for('wfrp4e-ru-overlay.highElfFolderRendering.v1');
+export function installHighElfFolderRendering(Compendium,localizeFolders) {
+ const proto=Compendium?.prototype;
+ if(!proto||proto[RENDER_STAMP]||typeof proto._prepareContext!=='function')return false;
+ const prepare=proto._prepareContext;
+ proto._prepareContext=async function(...args){
+  if(this.collection?.collection?.startsWith('wfrp4e-helf.'))await localizeFolders(this.collection);
+  return prepare.apply(this,args);
+ };
+ Object.defineProperty(proto,RENDER_STAMP,{value:true});
+ return true;
+}

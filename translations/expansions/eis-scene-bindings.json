@@ -1,0 +1,568 @@
+{
+  "collection": "wfrp4e-eis.scenes",
+  "sourceVersion": "7.2.0",
+  "sourceSha256": "6aaa88133590b7da1a8cbbdeea43ad79bb6028c34cddeae46a96aa7e0d584495",
+  "status": "integrated-dev46-awaiting-offline-acceptance",
+  "entries": {
+    "3c6zrSdav47pSYaK": {
+      "sourceName": "Altdorf to Bögenhafen",
+      "name": "Из Альтдорфа в Богенхафен",
+      "levels": {
+        "defaultLevel0000": {
+          "sourceName": "Altdorf to Bögenhafen",
+          "name": "Из Альтдорфа в Богенхафен"
+        }
+      },
+      "drawings": {},
+      "notes": {}
+    },
+    "8F5geqClPFtsqyaA": {
+      "sourceName": "Pandemonium Carnival",
+      "name": "Карнавал Пандемониум",
+      "levels": {
+        "defaultLevel0000": {
+          "sourceName": "Pandemonium Carnival",
+          "name": "Карнавал Пандемониум"
+        }
+      },
+      "drawings": {
+        "NK6f0LRS1LgXQLPD": {
+          "sourceText": "Urzo's Cage",
+          "text": "Клетка Урцо"
+        },
+        "RxGMBbFoqEzTSuQE": {
+          "sourceText": "Rassarak's Cage",
+          "text": "Клетка Рассарака"
+        },
+        "Aih6gXCEOON6Eb5P": {
+          "sourceText": "Khornate Beastmen",
+          "text": "Зверолюди Кхорна"
+        },
+        "cDKxuvQFznuj4bGf": {
+          "sourceText": "The Twins & Imperial Beast",
+          "text": "Близнецы и имперский зверь"
+        },
+        "xYjRzQ90JCNYbz0C": {
+          "sourceText": "Farmyard Beasts",
+          "text": "Домашние животные"
+        },
+        "Ps1JNoomPfX7cC48": {
+          "sourceText": "Baggage Cart",
+          "text": "Багажная повозка"
+        },
+        "pUdkFrSnmcrTb2Py": {
+          "sourceText": "Wolfgang's Cart",
+          "text": "Повозка Вольфганга"
+        },
+        "i6GmckjrX8U2Yt6P": {
+          "sourceText": "Sleeping Caravan",
+          "text": "Жилая повозка"
+        },
+        "OPDgl65c5LxSEReV": {
+          "sourceText": "Farmyard Beasts",
+          "text": "Домашние животные"
+        },
+        "EUnATfVFU1rCdAS3": {
+          "sourceText": "The Twins & Imperial Beast",
+          "text": "Близнецы и имперский зверь"
+        },
+        "EVfIuf1ODaCRdXP1": {
+          "sourceText": "Baggage Cart",
+          "text": "Багажная повозка"
+        },
+        "dBEFbDbvZRe6k7kk": {
+          "sourceText": "Wolfgang's Cart",
+          "text": "Повозка Вольфганга"
+        },
+        "cCaIHeojd06n9HXE": {
+          "sourceText": "Khornate Beastmen",
+          "text": "Зверолюди Кхорна"
+        },
+        "p0YYNdIDQDth0tVL": {
+          "sourceText": "Sleeping Caravan",
+          "text": "Жилая повозка"
+        },
+        "JiSZu6ZC3GTfMf4z": {
+          "sourceText": "Rassarak's Cage",
+          "text": "Клетка Рассарака"
+        },
+        "GQa9YhJPN3rtyXxu": {
+          "sourceText": "Urzo's Cage",
+          "text": "Клетка Урцо"
+        }
+      },
+      "notes": {}
+    },
+    "PjdjWCf0haIiXEW6": {
+      "sourceName": "Bögenhafen",
+      "name": "Богенхафен",
+      "levels": {
+        "defaultLevel0000": {
+          "sourceName": "Bögenhafen",
+          "name": "Богенхафен"
+        }
+      },
+      "drawings": {},
+      "notes": {}
+    },
+    "XgFi5CGDXXTnftf7": {
+      "sourceName": "Black Arrow Keep",
+      "name": "Крепость Чёрной Стрелы",
+      "levels": {
+        "defaultLevel0000": {
+          "sourceName": "Black Arrow Keep",
+          "name": "Крепость Чёрной Стрелы"
+        }
+      },
+      "drawings": {
+        "jCAfyNeZyM4oDRll": {
+          "sourceText": "Upper Tower Exterior",
+          "text": "Верхняя башня: снаружи"
+        },
+        "5kpyVP8CwR3jiltg": {
+          "sourceText": "Upper Tower Interior",
+          "text": "Верхняя башня: внутри"
+        },
+        "QVE5CreVKZADyvTp": {
+          "sourceText": "Fourth Floor",
+          "text": "Пятый этаж"
+        },
+        "e8ynhYU5ZD0AHE7Z": {
+          "sourceText": "Third Floor",
+          "text": "Четвёртый этаж"
+        },
+        "fLsX6CMvYnXG3wzu": {
+          "sourceText": "First Floor",
+          "text": "Второй этаж"
+        },
+        "MgEboeSwZLRNDJ7o": {
+          "sourceText": "Second Floor",
+          "text": "Третий этаж"
+        },
+        "HAEtQDXgTpCeYsvF": {
+          "sourceText": "Ground Floor",
+          "text": "Первый этаж"
+        }
+      },
+      "notes": {
+        "Zt2G00t0Art4YITE": {
+          "sourceText": "10. The Battlement Patrols",
+          "text": "10. Патрули на стенах"
+        }
+      }
+    },
+    "aQ5GINBrubaDGQw4": {
+      "sourceName": "Altdorf",
+      "name": "Альтдорф",
+      "levels": {
+        "defaultLevel0000": {
+          "sourceName": "Altdorf",
+          "name": "Альтдорф"
+        }
+      },
+      "drawings": {
+        "EG0SzNtGRW9u46Lz": {
+          "sourceText": "1. Königsplatz",
+          "text": "1. Кёнигсплац"
+        },
+        "Fxnp8IoADe5v1d3Y": {
+          "sourceText": "2. Emperor's Palace",
+          "text": "2. Императорский дворец"
+        },
+        "swOMkWua1OdV4QGA": {
+          "sourceText": "3. Holy Temple of Sigmar",
+          "text": "3. Священный храм Сигмара"
+        },
+        "EqKWW3RsOnN1y9Dz": {
+          "sourceText": "4. Lower Class Area",
+          "text": "4. Бедный квартал"
+        },
+        "S3cTon3v7VFrPmRU": {
+          "sourceText": "5. Mercantile Area",
+          "text": "5. Торговый квартал"
+        },
+        "PUqaWTizI7ioXQxm": {
+          "sourceText": "6. Docks",
+          "text": "6. Пристани"
+        },
+        "E6ur1kvrrVQg9RMf": {
+          "sourceText": "7. University of Altdorf & The Colleges of Magic",
+          "text": "7. Альтдорфский университет и Коллегии магии"
+        }
+      },
+      "notes": {}
+    },
+    "bhj3sBk67Z3wD2eY": {
+      "sourceName": "The Coach and Horses",
+      "name": "«Карета и лошади»",
+      "levels": {
+        "defaultLevel0000": {
+          "sourceName": "The Coach and Horses",
+          "name": "«Карета и лошади»"
+        }
+      },
+      "drawings": {},
+      "notes": {
+        "IN36rtIP3GLGUS9B": {
+          "sourceText": "5. Coach House",
+          "text": "5. Каретный сарай"
+        },
+        "j7HWMhRfx8kq7ajw": {
+          "sourceText": "5. Stables",
+          "text": "5. Конюшни"
+        }
+      }
+    },
+    "cQcGoCuumi6JJvpp": {
+      "sourceName": "Steinhäger Offices",
+      "name": "Контора Штайнхегеров",
+      "levels": {
+        "defaultLevel0000": {
+          "sourceName": "Steinhäger Offices",
+          "name": "Контора Штайнхегеров"
+        }
+      },
+      "drawings": {
+        "CnWiMsEZHSosfgul": {
+          "sourceText": "Kaufmannstrasse",
+          "text": "Кауфманштрассе"
+        },
+        "tpgiF55hMAg0fppM": {
+          "sourceText": "Kurz Strasse",
+          "text": "Курцштрассе"
+        },
+        "AUlW0KUFeOXtZl4Y": {
+          "sourceText": "Trefferstrasse",
+          "text": "Трефферштрассе"
+        },
+        "oBelqqn4hNZaz9kg": {
+          "sourceText": "Courtyard",
+          "text": "Внутренний двор"
+        },
+        "wQTa1I2yAlTnMVb3": {
+          "sourceText": "Heinrich's Room",
+          "text": "Комната Генриха"
+        },
+        "Rq7oKnmMjIM9VYGA": {
+          "sourceText": "Albrecht's Room",
+          "text": "Комната Альбрехта"
+        },
+        "fUAuWMbwYcLAweOu": {
+          "sourceText": "Safe",
+          "text": "Сейф"
+        },
+        "kwY07l0C5lgQ6Yjv": {
+          "sourceText": "Franz's Room",
+          "text": "Комната Франца"
+        },
+        "MniqxhdVuTwSzGCY": {
+          "sourceText": "Doorkeeper",
+          "text": "Привратник"
+        },
+        "f9gEK51qSXTAVXJW": {
+          "sourceText": "Reception 1",
+          "text": "Приёмная 1"
+        },
+        "DDXIhct7SMBvHdnN": {
+          "sourceText": "Reception 2",
+          "text": "Приёмная 2"
+        },
+        "UG2BQlf5nYgZfPZR": {
+          "sourceText": "Clerks Rooms",
+          "text": "Комнаты конторщиков"
+        },
+        "WzVshSkeCmH07CCd": {
+          "sourceText": "Chief Clerk's Room",
+          "text": "Комната старшего конторщика"
+        },
+        "F6LlTE3Nd405p35H": {
+          "sourceText": "Store",
+          "text": "Кладовая"
+        }
+      },
+      "notes": {}
+    },
+    "cegPRLxZ4iEUqo3u": {
+      "sourceName": "The Crossed Lances",
+      "name": "«Скрещённые копья»",
+      "levels": {
+        "defaultLevel0000": {
+          "sourceName": "The Crossed Lances",
+          "name": "«Скрещённые копья»"
+        }
+      },
+      "drawings": {
+        "pLs6CBtKsbR7jge5": {
+          "sourceText": "1. Bar Room",
+          "text": "1. Общий зал"
+        },
+        "K07AasFInj1TQglT": {
+          "sourceText": "2. Snug",
+          "text": "2. Уютная комнатка"
+        },
+        "1IreWQPRX75g7Q03": {
+          "sourceText": "3. Kellermann's Office",
+          "text": "3. Кабинет Келлермана"
+        },
+        "shbF23q4LAPO5Oho": {
+          "sourceText": "4. Cellar Access",
+          "text": "4. Вход в подвал"
+        },
+        "ZPP7oSjgRoprka43": {
+          "sourceText": "5. Stables",
+          "text": "5. Конюшни"
+        },
+        "bvucICaSuBcA4Nuo": {
+          "sourceText": "6. Smithy",
+          "text": "6. Кузница"
+        },
+        "sZQ1LAHDAL77QiE6": {
+          "sourceText": "7. Brew House",
+          "text": "7. Пивоварня"
+        },
+        "VZdxfjC2t7K4MN4M": {
+          "sourceText": "8. Courtyard",
+          "text": "8. Внутренний двор"
+        },
+        "OeAUBOBsBahvD3m8": {
+          "sourceText": "9. Coach House",
+          "text": "9. Каретный сарай"
+        },
+        "G3cUiGLwySGSYhAk": {
+          "sourceText": "10. Entrance Hall",
+          "text": "10. Вестибюль"
+        },
+        "kGrGlYy4xQTWdoGZ": {
+          "sourceText": "11. Kitchen",
+          "text": "11. Кухня"
+        },
+        "kuMALzjIu8WCxJSf": {
+          "sourceText": "12. Count's Room",
+          "text": "12. Комната графа"
+        },
+        "cWfdHedXoaNX46AL": {
+          "sourceText": "13. Men at Arms",
+          "text": "13. Вооружённые слуги"
+        },
+        "bE2oifF89V4J4u31": {
+          "sourceText": "14. Dormitory",
+          "text": "14. Общая спальня"
+        },
+        "XasszLrtjUFpTu20": {
+          "sourceText": "15. Character's Room",
+          "text": "15. Комната персонажа"
+        },
+        "g54oHKJvFQJrNex8": {
+          "sourceText": "16. Hay Loft",
+          "text": "16. Сеновал"
+        },
+        "qMYshTMFy98T3rzr": {
+          "sourceText": "17. Servants Quarters",
+          "text": "17. Комнаты прислуги"
+        }
+      },
+      "notes": {}
+    },
+    "clYfG9LmEw1J5Kmo": {
+      "sourceName": "Warehouse 13",
+      "name": "Склад 13",
+      "levels": {
+        "defaultLevel0000": {
+          "sourceName": "Warehouse 13",
+          "name": "Склад 13"
+        }
+      },
+      "drawings": {
+        "c4KfOr4JzRvHpAgn": {
+          "sourceText": "Loading Area",
+          "text": "Погрузочная площадка"
+        },
+        "8vbbEO7bAd2VjmUI": {
+          "sourceText": "Store Rooms",
+          "text": "Складские помещения"
+        }
+      },
+      "notes": {}
+    },
+    "fjSU58G83rHfvIDn": {
+      "sourceName": "The Berebeli",
+      "name": "«Беребели»",
+      "levels": {
+        "defaultLevel0000": {
+          "sourceName": "The Berebeli",
+          "name": "«Беребели»"
+        }
+      },
+      "drawings": {},
+      "notes": {}
+    },
+    "g4sVCuNlfW92UNXT": {
+      "sourceName": "The Crossed Pikes",
+      "name": "«Скрещённые пики»",
+      "levels": {
+        "defaultLevel0000": {
+          "sourceName": "The Crossed Pikes",
+          "name": "«Скрещённые пики»"
+        }
+      },
+      "drawings": {},
+      "notes": {}
+    },
+    "o2rtweOR2Yq5q797": {
+      "sourceName": "Bögenhafen Sewers",
+      "name": "Канализация Богенхафена",
+      "levels": {
+        "defaultLevel0000": {
+          "sourceName": "Bögenhafen Sewers",
+          "name": "Канализация Богенхафена"
+        }
+      },
+      "drawings": {},
+      "notes": {
+        "Gaf9aQ00QZ9xkovk": {
+          "sourceText": "Goblin Entry Point",
+          "text": "Место проникновения гоблина"
+        },
+        "khkTAWGe1SWaaMzE": {
+          "sourceText": "Door to the Crossed Pikes",
+          "text": "Дверь в «Скрещённые пики»"
+        },
+        "SCIZPiujRqm4X8cz": {
+          "sourceText": "Entry Manhole",
+          "text": "Входной люк"
+        },
+        "U3iN4r2hWNTWmt64": {
+          "sourceText": "Gottri's Corpse",
+          "text": "Труп Готтри"
+        },
+        "wzPMPj0QaYMfB61j": {
+          "sourceText": "Discharge Pipes",
+          "text": "Сточные трубы"
+        },
+        "VFHcKE9USeh55m5a": {
+          "sourceText": "Discharge Pipes",
+          "text": "Сточные трубы"
+        },
+        "ZoOGsDszbzKNgaYD": {
+          "sourceText": "Open System",
+          "text": "Открытая канализация"
+        },
+        "XJXMS2qjPOI1uRBw": {
+          "sourceText": "Hidden Temple",
+          "text": "Тайный храм"
+        }
+      }
+    },
+    "odhoRqwACv5OfWqm": {
+      "sourceName": "The Golden Trout",
+      "name": "«Золотая форель»",
+      "levels": {
+        "defaultLevel0000": {
+          "sourceName": "The Golden Trout",
+          "name": "«Золотая форель»"
+        }
+      },
+      "drawings": {},
+      "notes": {}
+    },
+    "rSXZkhuKuD3MK2ux": {
+      "sourceName": "Teugen Houshold",
+      "name": "Особняк Тойгена",
+      "levels": {
+        "defaultLevel0000": {
+          "sourceName": "Teugen Houshold",
+          "name": "Особняк Тойгена"
+        }
+      },
+      "drawings": {
+        "qcJqxH7bBvmO1srv": {
+          "sourceText": "Hedge",
+          "text": "Живая изгородь"
+        },
+        "1hENKHmnEVWV8GVw": {
+          "sourceText": "Hedge",
+          "text": "Живая изгородь"
+        },
+        "8S9vxjIL2LeJhvtU": {
+          "sourceText": "Pond",
+          "text": "Пруд"
+        },
+        "LIrKqRdwT1b7ufzZ": {
+          "sourceText": "Gazebo",
+          "text": "Беседка"
+        },
+        "vqNmJstxqi1TStjx": {
+          "sourceText": "Garden",
+          "text": "Сад"
+        }
+      },
+      "notes": {}
+    },
+    "tvGHowUko2x39RSn": {
+      "sourceName": "Weissbruck",
+      "name": "Вайсбрук",
+      "levels": {
+        "defaultLevel0000": {
+          "sourceName": "Weissbruck",
+          "name": "Вайсбрук"
+        }
+      },
+      "drawings": {
+        "hHrJ98ttuBf7LV4G": {
+          "sourceText": "The Berebelli",
+          "text": "«Беребели»"
+        },
+        "v8REewPlBHA90sZS": {
+          "sourceText": "Black Gold Inn",
+          "text": "Постоялый двор «Чёрное золото»"
+        },
+        "Gl6JA0A7IYfYYwsC": {
+          "sourceText": "The Happy Man",
+          "text": "«Счастливец»"
+        },
+        "eBmQB6NYoTWOHHpf": {
+          "sourceText": "Trumpet Inn",
+          "text": "Постоялый двор «Труба»"
+        }
+      },
+      "notes": {}
+    },
+    "vWIwHxWF29dBcGJh": {
+      "sourceName": "Hidden Temple",
+      "name": "Тайный храм",
+      "levels": {
+        "defaultLevel0000": {
+          "sourceName": "Hidden Temple",
+          "name": "Тайный храм"
+        }
+      },
+      "drawings": {
+        "C5UCCSlkmTgS7V8j": {
+          "sourceText": "Temple",
+          "text": "Храм"
+        },
+        "IIg7NNNattekFvRq": {
+          "sourceText": "Walkway",
+          "text": "Проход"
+        },
+        "MHmCdijmZf0ZyJWo": {
+          "sourceText": "Channel",
+          "text": "Канал"
+        }
+      },
+      "notes": {}
+    },
+    "wCv7C3xQbpK5mEIw": {
+      "sourceName": "Duchy of Saponatheim",
+      "name": "Герцогство Сапонатхайм",
+      "levels": {
+        "defaultLevel0000": {
+          "sourceName": "Duchy of Saponatheim",
+          "name": "Герцогство Сапонатхайм"
+        }
+      },
+      "drawings": {},
+      "notes": {}
+    }
+  }
+}

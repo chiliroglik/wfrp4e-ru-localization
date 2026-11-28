@@ -1,6 +1,7 @@
-import {effectDisplayConverter, translateActorDisplay, translateCareerArrayDisplay, translateEnterpriseDisplay, translateHighElfSceneNotes} from './effect-display-translation.mjs';
+import {translateEisDiseaseField} from './eis-disease-field-display.mjs';
+import {effectDisplayConverter, translateActorDisplay, translateCareerArrayDisplay, translateEnterpriseDisplay, translateHighElfSceneNotes, translateEisSceneChildren} from './effect-display-translation.mjs';
 Hooks.once('init', () => {
-  game.babele.registerConverters({ruOverlayHighElfSceneNotes:{translate:translateHighElfSceneNotes},ruOverlayEnterpriseField:{translate:translateEnterpriseDisplay}, ruOverlayCareerArray:{translate:translateCareerArrayDisplay, translateEnterpriseDisplay}, ruOverlayActorItems: {translate:translateActorDisplay}, ruOverlayEffects: effectDisplayConverter(() => game.babele.converterRegistry.named('convertEffects'))});
+  game.babele.registerConverters({ruOverlayEisSceneChildren:{translate:translateEisSceneChildren},ruOverlayEisDiseaseField:{translate:translateEisDiseaseField},ruOverlayHighElfSceneNotes:{translate:translateHighElfSceneNotes, translateEisSceneChildren},ruOverlayEnterpriseField:{translate:translateEnterpriseDisplay}, ruOverlayCareerArray:{translate:translateCareerArrayDisplay, translateEnterpriseDisplay}, ruOverlayActorItems: {translate:translateActorDisplay}, ruOverlayEffects: effectDisplayConverter(() => game.babele.converterRegistry.named('convertEffects'))});
 });
 
 // Existing world copies retain their stored scripts; only sheet labels are localized.

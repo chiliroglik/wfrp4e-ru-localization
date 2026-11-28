@@ -7,6 +7,6 @@
 - Не добавлять миры, базы, официальные модули, PDF/OCR, резервные копии, токены и ключи.
 - module/ — готовая устанавливаемая структура; translations/ — редактируемые исходные блоки. Упаковка не выполняет перевод и не переписывает одобренный контент.
 - Любое изменение словарей требует согласованного обновления контрольных сумм и проверки привязок.
-- Перед релизом: python tools/package_release.py; python tools/validate_helf_inputs.py; node --test tests/helf-translation.test.mjs tests/runtime/native-specialisation.test.mjs tests/runtime/paranoth-wheel.test.mjs.
+- Перед релизом: python tools/package_release.py; python tools/validate_helf_inputs.py; node --test tests/helf-translation.test.mjs tests/runtime/native-specialisation.test.mjs tests/runtime/paranoth-wheel.test.mjs tests/runtime/wom-display.test.mjs.
 - Не объявлять runtime-проверку пройденной без фактического запуска Foundry. Рабочий мир владельца не менять; GM-слот не занимать.
 - При авторизованном переводе завершать текущий модуль/книгу целиком перед одной сборкой и установкой; не останавливаться на каждой главе. Исключение: меньше 5% контекстного бюджета — сохранить точный прогресс и незавершённый объём; если процент недоступен, не заявлять его.

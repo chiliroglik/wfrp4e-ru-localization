@@ -1,0 +1,146 @@
+{
+  "collection": "wfrp4e-eis.items",
+  "sourceVersion": "7.2.0",
+  "entries": {
+    "K74AhzejwTdzTc1w": {
+      "sourceName": "Pneumonia",
+      "fields": {
+        "contraction": {
+          "collection": "wfrp4e-eis.items",
+          "item": "K74AhzejwTdzTc1w",
+          "type": "disease",
+          "field": "contraction",
+          "sourceValues": [
+            "See Common Cold"
+          ],
+          "translation": "См. «Простуда»."
+        },
+        "symptoms": {
+          "collection": "wfrp4e-eis.items",
+          "item": "K74AhzejwTdzTc1w",
+          "type": "disease",
+          "field": "symptoms",
+          "sourceValues": [
+            "Coughs and Sneezes, Fever, Malaise"
+          ],
+          "translation": "Чихание и кашель, Жар, Слабость"
+        },
+        "incubationValue": {
+          "collection": "wfrp4e-eis.items",
+          "item": "K74AhzejwTdzTc1w",
+          "type": "disease",
+          "field": "incubationValue",
+          "sourceValues": [
+            "Instantaneous"
+          ],
+          "translation": "Мгновенно"
+        },
+        "durationUnit": {
+          "collection": "wfrp4e-eis.items",
+          "item": "K74AhzejwTdzTc1w",
+          "type": "disease",
+          "field": "durationUnit",
+          "sourceValues": [
+            "дней",
+            "days"
+          ],
+          "translation": "days"
+        }
+      }
+    },
+    "R4qQc4fnxQzuNg9l": {
+      "sourceName": "Common Cold",
+      "fields": {
+        "contraction": {
+          "collection": "wfrp4e-eis.items",
+          "item": "R4qQc4fnxQzuNg9l",
+          "type": "disease",
+          "field": "contraction",
+          "sourceValues": [
+            "If you fail a Challenging (+0) Endurance Test when exposed to the elements, or when an infected person sneezes or coughs in your immediate vicinity."
+          ],
+          "translation": "При провале серьёзной (+0) проверки стойкости при воздействии непогоды либо когда заражённый кашляет или чихает поблизости."
+        },
+        "symptoms": {
+          "collection": "wfrp4e-eis.items",
+          "item": "R4qQc4fnxQzuNg9l",
+          "type": "disease",
+          "field": "symptoms",
+          "sourceValues": [
+            "Coughs and Sneezes, Malaise"
+          ],
+          "translation": "Чихание и кашель, Слабость"
+        },
+        "incubationUnit": {
+          "collection": "wfrp4e-eis.items",
+          "item": "R4qQc4fnxQzuNg9l",
+          "type": "disease",
+          "field": "incubationUnit",
+          "sourceValues": [
+            "часов",
+            "hours"
+          ],
+          "translation": "hours"
+        },
+        "durationUnit": {
+          "collection": "wfrp4e-eis.items",
+          "item": "R4qQc4fnxQzuNg9l",
+          "type": "disease",
+          "field": "durationUnit",
+          "sourceValues": [
+            "дней",
+            "days"
+          ],
+          "translation": "days"
+        }
+      }
+    },
+    "dDILARjlekBnsR0j": {
+      "sourceName": "Purple Brain Fever",
+      "fields": {
+        "contraction": {
+          "collection": "wfrp4e-eis.items",
+          "item": "dDILARjlekBnsR0j",
+          "type": "disease",
+          "field": "contraction",
+          "sourceValues": [
+            "If you fail an <b>Average (+20) Endurance</b> Test when physical contact is made with an infected individual (at a rate of 1 Test per hour of exposure)."
+          ],
+          "translation": "При провале заурядной (+20) проверки стойкости после физического контакта с заражённым: одна проверка за каждый час контакта."
+        },
+        "symptoms": {
+          "collection": "wfrp4e-eis.items",
+          "item": "dDILARjlekBnsR0j",
+          "type": "disease",
+          "field": "symptoms",
+          "sourceValues": [
+            "Blight, Convulsions, Delirium, Fever (Severe), Lingering (Challenging), Swelling (face and head)."
+          ],
+          "translation": "Летальный исход, Судороги, Делирий, Жар (тяжёлое воздействие), Осложнения (обычная проверка), Отёк (лицо и голова)."
+        },
+        "incubationUnit": {
+          "collection": "wfrp4e-eis.items",
+          "item": "dDILARjlekBnsR0j",
+          "type": "disease",
+          "field": "incubationUnit",
+          "sourceValues": [
+            "часов",
+            "hours"
+          ],
+          "translation": "hours"
+        },
+        "durationUnit": {
+          "collection": "wfrp4e-eis.items",
+          "item": "dDILARjlekBnsR0j",
+          "type": "disease",
+          "field": "durationUnit",
+          "sourceValues": [
+            "дней",
+            "days"
+          ],
+          "translation": "days"
+        }
+      }
+    }
+  }
+}

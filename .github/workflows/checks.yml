@@ -1,4 +1,4 @@
-﻿name: Localization checks
+name: Localization checks
 on: [push, pull_request]
 permissions:
   contents: read
@@ -15,7 +15,8 @@ jobs:
           node-version: '24'
       - run: python tools/package_release.py
       - run: python tools/validate_helf_inputs.py
-      - run: node --test tests/helf-translation.test.mjs tests/runtime/native-specialisation.test.mjs tests/runtime/paranoth-wheel.test.mjs
+      - run: node --test tests/helf-translation.test.mjs tests/runtime/*.test.mjs
+      - run: python -m unittest discover -s tests -v
       - uses: actions/upload-artifact@v4
         with:
           name: wfrp4e-ru-overlay

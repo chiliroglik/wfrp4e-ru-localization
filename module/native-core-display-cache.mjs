@@ -1,4 +1,4 @@
-import {translateHighElfFolders} from './high-elf-folder-display.mjs';
+import {translateHighElfFolders,installHighElfFolderRendering} from './high-elf-folder-display.mjs';
 // Core collections may be replaced after ready; patch their shared public methods.
 const ID='wfrp4e-ru-overlay',STAMP=Symbol.for(ID+'.coreDisplayCache.v2');
 export async function installCoreDisplayCache(){
@@ -6,7 +6,7 @@ export async function installCoreDisplayCache(){
  if(game.i18n.lang!=='ru'||!game.babele)return;
  const pack=game.packs.get('wfrp4e-core.items');if(!pack)return;
  const proto=Object.getPrototypeOf(pack);if(proto[STAMP])return;Object.defineProperty(proto,STAMP,{value:true});
- const collections=new Set(['wfrp4e-helf.items','wfrp4e-helf.actors','wfrp4e-helf.tables','wfrp4e-helf.journals','wfrp4e-helf.scenes','wfrp4e-wom.items','wfrp4e-wom.actors','wfrp4e-wom.tables','wfrp4e-wom.journals','wfrp4e-wom.macros','wfrp4e-core.items','wfrp4e-core.actors','wfrp4e-archives1.actors','wfrp4e-archives2.items','wfrp4e-archives2.tables','wfrp4e-archives2.actors','wfrp4e-archives1.journals','wfrp4e-archives2.journals','wfrp4e-archives3.journals','wfrp4e-archives3.items','wfrp4e-archives3.tables','wfrp4e-archives3.actors']);let refreshing,repaired=0;
+ const collections=new Set(['wfrp4e-eis.items','wfrp4e-eis.journals','wfrp4e-helf.items','wfrp4e-helf.actors','wfrp4e-helf.tables','wfrp4e-helf.journals','wfrp4e-helf.scenes','wfrp4e-wom.items','wfrp4e-wom.actors','wfrp4e-wom.tables','wfrp4e-wom.journals','wfrp4e-wom.macros','wfrp4e-core.items','wfrp4e-core.actors','wfrp4e-archives1.actors','wfrp4e-archives2.items','wfrp4e-archives2.tables','wfrp4e-archives2.actors','wfrp4e-archives1.journals','wfrp4e-archives2.journals','wfrp4e-archives3.journals','wfrp4e-archives3.items','wfrp4e-archives3.tables','wfrp4e-archives3.actors']);let refreshing,repaired=0;
  let highElfFolders;
  async function localizeFolders(pack){
   if(game.i18n.lang!=='ru'||!pack.collection.startsWith('wfrp4e-helf.'))return;
@@ -31,6 +31,8 @@ export async function installCoreDisplayCache(){
  proto.getDocument=async function(...args){await ensure(this.collection);await localizeFolders(this);return localize(await one.apply(this,args),this.collection);};
  proto.getDocuments=async function(...args){await ensure(this.collection);await localizeFolders(this);return(await many.apply(this,args)).map(d=>localize(d,this.collection));};
  game.modules.get(ID).coreDisplayCacheReport={active:true,repaired,memoryOnly:true};
+ installHighElfFolderRendering(globalThis.foundry?.applications?.sidebar?.apps?.Compendium,localizeFolders);
  await ensure('wfrp4e-core.items');
+ await Promise.all(Array.from(game.packs.values()).filter(p=>p.collection.startsWith('wfrp4e-helf.')).map(localizeFolders));
 }
 Hooks.once('ready',installCoreDisplayCache);

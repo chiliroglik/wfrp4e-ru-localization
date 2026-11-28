@@ -17,8 +17,9 @@ def validate():
   if p.suffix in ['.js','.mjs']:
    subprocess.run([node,'--check',str(p)],check=True)
    for relative in re.findall(r"(?:from\s*|import\s*)['\"](\./[^'\"]+)['\"]",p.read_text('utf-8-sig')):assert(p.parent/relative).is_file(),(rel,relative)
- baseline=load(ROOT/'docs/EXTRACTION.json')['translationHashes'];assert len(baseline)==25
+ baseline=load(ROOT/'docs/EXTRACTION.json')['translationHashes'];assert len(baseline)==30
  for name,h in baseline.items():assert hashlib.sha256((MODULE/'translations'/name).read_bytes()).hexdigest()==h,name
+ for name,h in load(ROOT/'docs/EXTRACTION.json').get('displayBindingHashes',{}).items():assert hashlib.sha256((MODULE/name).read_bytes()).hexdigest()==h,name
  return m
 
 def package():
@@ -30,5 +31,5 @@ def package():
   assert z.testzip()is None;assert json.loads(z.read(m['id']+'/module.json'))==m
  shutil.copyfile(MODULE/'module.json',out/'module.json');shutil.copyfile(ROOT/'docs/RELEASE_NOTES.md',out/'RELEASE_NOTES.md')
  assets=[archive,out/'module.json',out/'RELEASE_NOTES.md'];(out/'SHA256SUMS.txt').write_text(''.join(hashlib.sha256(p.read_bytes()).hexdigest()+'  '+p.name+'\n'for p in assets),encoding='utf8')
- report={'version':m['version'],'archiveBytes':archive.stat().st_size,'sha256':hashlib.sha256(archive.read_bytes()).hexdigest(),'repository':m['url'],'manifest':m['manifest'],'translationsPreserved':25};(out/'VALIDATION.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf8');print(json.dumps(report))
+ report={'version':m['version'],'archiveBytes':archive.stat().st_size,'sha256':hashlib.sha256(archive.read_bytes()).hexdigest(),'repository':m['url'],'manifest':m['manifest'],'translationsPreserved':len(load(ROOT/'docs/EXTRACTION.json')['translationHashes'])};(out/'VALIDATION.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf8');print(json.dumps(report))
 if __name__=='__main__':package()

@@ -1,8 +1,8 @@
 {
   "id": "wfrp4e-ru-overlay",
   "title": "WFRP4e — Русская локализация",
-  "description": "Русская локализация WFRP4e, Core Rulebook, Archives I–III, Winds of Magic и High Elf Bundle.",
-  "version": "0.3.0-dev.39",
+  "description": "Русская локализация WFRP4e, Core Rulebook, Archives I–III, Winds of Magic, High Elf Bundle и Enemy in Shadows.",
+  "version": "0.3.0-dev.46",
   "compatibility": {
     "minimum": "14",
     "verified": "14.368",
@@ -45,6 +45,9 @@
     }
   ],
   "url": "https://github.com/chiliroglik/wfrp4e-ru-localization",
-  "manifest": "https://github.com/chiliroglik/wfrp4e-ru-localization/releases/download/v0.3.0-dev.39/module.json",
-  "download": "https://github.com/chiliroglik/wfrp4e-ru-localization/releases/download/v0.3.0-dev.39/wfrp4e-ru-overlay-0.3.0-dev.39.zip"
+  "manifest": "https://github.com/chiliroglik/wfrp4e-ru-localization/releases/download/v0.3.0-dev.46/module.json",
+  "download": "https://github.com/chiliroglik/wfrp4e-ru-localization/releases/download/v0.3.0-dev.46/wfrp4e-ru-overlay-0.3.0-dev.46.zip",
+  "styles": [
+    "eis-handouts.css"
+  ]
 }

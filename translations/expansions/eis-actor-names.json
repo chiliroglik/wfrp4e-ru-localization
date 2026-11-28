@@ -1,0 +1,629 @@
+{
+  "collection": "wfrp4e-eis.actors",
+  "sourceVersion": "7.2.0",
+  "sourceSha256": "6aaa88133590b7da1a8cbbdeea43ad79bb6028c34cddeae46a96aa7e0d584495",
+  "status": "integrated-dev46-awaiting-offline-acceptance",
+  "entries": {
+    "12ARFrc7Dokxc72q": {
+      "sourceName": "Pony",
+      "name": "Пони"
+    },
+    "1KyqwFkCeyOkJ3l7": {
+      "sourceName": "Anida Pflaster",
+      "name": "Анида Пфластер"
+    },
+    "1NjOXvY20AhKd326": {
+      "sourceName": "The Farmyard Beasts",
+      "name": "Животные скотного двора"
+    },
+    "1gfSvtfgnizGaXWB": {
+      "sourceName": "Schaffenfest Rogue",
+      "name": "Шельма Шаффенфеста"
+    },
+    "1h2eSRt6aRo25Eu3": {
+      "sourceName": "Delberz Trötte",
+      "name": "Дельберц Трётте"
+    },
+    "2Et5azUrUpUxP1p0": {
+      "sourceName": "Pompai Ricolma",
+      "name": "Помпай Рикольма"
+    },
+    "2vtOixDMZLdjBsfl": {
+      "sourceName": "Alette Zimmermann",
+      "name": "Алетт Циммерманн"
+    },
+    "3dtBLDdYDaC7Z4ty": {
+      "sourceName": "Annalisa Kessler",
+      "name": "Аннализа Кесслер"
+    },
+    "43DTVruW8MPuRui4": {
+      "sourceName": "Boar (Vorbergland Hog)",
+      "name": "Кабан (форбергландский боров)"
+    },
+    "4DTXl9hXbWlfLa5J": {
+      "sourceName": "Riding Horse",
+      "name": "Верховая лошадь"
+    },
+    "4JYaYJqgsJMnTDe3": {
+      "sourceName": "Georg Handelsson",
+      "name": "Георг Хандельссон"
+    },
+    "4RZRWe2dSK8hA9OZ": {
+      "sourceName": "Bögenhafen Watch Recruits",
+      "name": "Новобранцы стражи Богенхафена"
+    },
+    "50xLTGTs9Cq2VrGF": {
+      "sourceName": "Erik (Mutant Brigand)",
+      "name": "Эрик (разбойник-мутант)"
+    },
+    "5JjJndDJKAReikJL": {
+      "sourceName": "Wanda Weltschmertz",
+      "name": "Ванда Вельтшмерц"
+    },
+    "6F6euwneMWcrhTM9": {
+      "sourceName": "Medium Wagon",
+      "name": "Средний фургон"
+    },
+    "7Hlpq3H2v9TBcWEx": {
+      "sourceName": "Bertoldo",
+      "name": "Бертольдо"
+    },
+    "7mUvNXJrBedMDmrg": {
+      "sourceName": "Knud Cratinx",
+      "name": "Кнуд Кратинкс"
+    },
+    "7rE1jYAeMNKfrgcQ": {
+      "sourceName": "Friedrich Magirius",
+      "name": "Фридрих Магириус"
+    },
+    "8DRfC5Nmp4Wi7m1T": {
+      "sourceName": "Ulthar the Unstable",
+      "name": "Ультар Нестабильный"
+    },
+    "8OyCmwhJL4YQFI0N": {
+      "sourceName": "Great Cat",
+      "name": "Большая кошка"
+    },
+    "A2Ad7OopHjYODX67": {
+      "sourceName": "'Granny' Haller",
+      "name": "«Бабушка» Халлер"
+    },
+    "Akw4KEOxJei6b0Hf": {
+      "sourceName": "Wolmar Rotte",
+      "name": "Вольмар Ротте"
+    },
+    "BLrqbYcSiVvWnmws": {
+      "sourceName": "Willie",
+      "name": "Вилли"
+    },
+    "BcIxWkR7esu5IMLm": {
+      "sourceName": "Maria Braund",
+      "name": "Мария Браунд"
+    },
+    "CC24r6wLC9Gce4GL": {
+      "sourceName": "Johann (Mutant Brigand)",
+      "name": "Иоганн (разбойник-мутант)"
+    },
+    "CTE9Gs7ZibYYv2f0": {
+      "sourceName": "Goat (Booted Rottgeist)",
+      "name": "Коза (сапожковый роттгайст)"
+    },
+    "ChApB7ffcJyqNbC6": {
+      "sourceName": "Arwin (Guard)",
+      "name": "Арвин (охранник)"
+    },
+    "Coxv92EfL6VmlpCS": {
+      "sourceName": "Franz Steinhäger",
+      "name": "Франц Штайнхагер"
+    },
+    "CwJLyqjh8U2DUEuG": {
+      "sourceName": "Baldwin (Road Warden)",
+      "name": "Болдуин (дорожный стражник)"
+    },
+    "DdUPpamfa9HF0Vek": {
+      "sourceName": "Rassarak",
+      "name": "Рассарак"
+    },
+    "EFX8iIi0LTkzcASP": {
+      "sourceName": "Herpin Stiggerwurt",
+      "name": "Герпин Стиггервурт"
+    },
+    "EP7GHK1fc9vWDaBQ": {
+      "sourceName": "Johann Hindersson",
+      "name": "Йохан Хиндарссон"
+    },
+    "EXsFo4di4egzwvEi": {
+      "sourceName": "Heavy Wagon",
+      "name": "Тяжёлый фургон"
+    },
+    "FF4U0ls9YObaK0q5": {
+      "sourceName": "Gerhard Schutz",
+      "name": "Герхард Шутц"
+    },
+    "FwWDYWJYYwTcv607": {
+      "sourceName": "Sunna (Road Warden)",
+      "name": "Сунна (дорожная стражница)"
+    },
+    "G7YJHGe4JkHvcNja": {
+      "sourceName": "Jacob von Katzenreik",
+      "name": "Якоб фон Катценрейк"
+    },
+    "GOkATzhToAOw28wy": {
+      "sourceName": "Pandora Lostpocket",
+      "name": "Пандора Потерянный Карман"
+    },
+    "GobEXAohbxX9cK3o": {
+      "sourceName": "Khornate Beastmen",
+      "name": "Зверолюды Кхорна"
+    },
+    "H3rzVELoF3iDj3Dd": {
+      "sourceName": "Amadeus von Drakensberg",
+      "name": "Амадеус фон Дракенсберг"
+    },
+    "HL4OH7owREPpGyA0": {
+      "sourceName": "Max Ernst",
+      "name": "Макс Эрнст"
+    },
+    "IdVTzDu27riIsWKq": {
+      "sourceName": "Terenz (Mutant Brigand)",
+      "name": "Теренц (разбойник-мутант)"
+    },
+    "IvvkdVTJzutEsrlX": {
+      "sourceName": "Sheru-tar Gee'taru",
+      "name": "Шеру-тар Ги’тару"
+    },
+    "J8Ku7meoLiJmsnm6": {
+      "sourceName": "Sleeves",
+      "name": "Рукава"
+    },
+    "JJ0JRl5cYTTf5qjf": {
+      "sourceName": "Kaden",
+      "name": "Каден"
+    },
+    "JOvvyUSDLR5XkN9R": {
+      "sourceName": "Thug",
+      "name": "Громила"
+    },
+    "JgpPJNpa4cIhWkZP": {
+      "sourceName": "Harbull Furfoot",
+      "name": "Харбулл Мохноног"
+    },
+    "KCOIIpZKbFIFW340": {
+      "sourceName": "Elvyra Kleinestun",
+      "name": "Эльвира Кляйнештун"
+    },
+    "KxYyRAicno7YtmVR": {
+      "sourceName": "Sheep (Hugeltal Longwool)",
+      "name": "Овца (хюгельтальская длинношёрстная)"
+    },
+    "L32Ici3nIMpN2cdF": {
+      "sourceName": "Helga Langstrasse",
+      "name": "Хельга Лангштрассе"
+    },
+    "LBc3rDFHm6j2rI6C": {
+      "sourceName": "Marie Schutz",
+      "name": "Мари Шутц"
+    },
+    "LEKJvbtCrgsEDQsD": {
+      "sourceName": "Brokur Zindrisson",
+      "name": "Брокур Зиндриссон"
+    },
+    "LG5qATEIFPE9bezB": {
+      "sourceName": "Johannes Teugen",
+      "name": "Йоханнес Тойген"
+    },
+    "LGoyGwZf9TJHQdVk": {
+      "sourceName": "Johann 'Rowlocks' Dassbüt",
+      "name": "Йоханн «Уключины» Дассбют"
+    },
+    "Ledkqyjj6lMaLlZB": {
+      "sourceName": "Kasper Lauengram",
+      "name": "Каспер Лауэнграм"
+    },
+    "M9s8M0kUmb9XPtlA": {
+      "sourceName": "Carnivorous Snapper",
+      "name": "Плотоядный щелкун"
+    },
+    "MgzflR4dFym9BdET": {
+      "sourceName": "Bodyguards Aplenty",
+      "name": "Многочисленная охрана"
+    },
+    "ND2uvL1HRLr0ggfw": {
+      "sourceName": "Gustav Fondleburger",
+      "name": "Густав Фондлебургер"
+    },
+    "ND9BHKtUxtQqty7w": {
+      "sourceName": "Gunnar",
+      "name": "Гуннар"
+    },
+    "NJxgxApkhZixXYEj": {
+      "sourceName": "Heavy Warhorse",
+      "name": "Дестриэ"
+    },
+    "NTvkBP3VP4dtBqM0": {
+      "sourceName": "Ernst Heidlemann",
+      "name": "Эрнст Хайдлеманн"
+    },
+    "NbkDoJojm9wZ9xiv": {
+      "sourceName": "Malmir Giluviel",
+      "name": "Мальмир Гилувиэль"
+    },
+    "Nt3MGuqHZ6TSBsXL": {
+      "sourceName": "Large Litter",
+      "name": "Большой паланкин"
+    },
+    "OoI7OPMt3l182v5d": {
+      "sourceName": "Cart",
+      "name": "Повозка"
+    },
+    "P3HlNMK6rubzDoxM": {
+      "sourceName": "Heinz Richter",
+      "name": "Хайнц Рихтер"
+    },
+    "P5AOetcGkogVwKy3": {
+      "sourceName": "Sonny Rags",
+      "name": "Сонни Лохмотья"
+    },
+    "PZiW5RRL0sqmGjaL": {
+      "sourceName": "Heavy Draught Horse",
+      "name": "Тяжёлая упряжная лошадь"
+    },
+    "QhEFgUrPzF2NNWoS": {
+      "sourceName": "Light Warhorse",
+      "name": "Лёгкая боевая лошадь"
+    },
+    "RKexthkvSxJbgehT": {
+      "sourceName": "Bruno",
+      "name": "Бруно"
+    },
+    "RXY98JwsYTfmOfGa": {
+      "sourceName": "Phillipe Descartes",
+      "name": "Филипп Декарт"
+    },
+    "SuKys3pgnrbLwwYc": {
+      "sourceName": "Urzo",
+      "name": "Урцо"
+    },
+    "THyBXZJeWrMWsOjJ": {
+      "sourceName": "Rembrandt Haube",
+      "name": "Рембрандт Хаубе"
+    },
+    "U19UPgmCmwEub4pj": {
+      "sourceName": "Fang",
+      "name": "Клык"
+    },
+    "U7Y0XEF8Cnat4Y7Q": {
+      "sourceName": "Reinholdt",
+      "name": "Райнхольдт"
+    },
+    "UH2gt20wqUGGNAyU": {
+      "sourceName": "'Crusher' Braugen",
+      "name": "«Крушитель» Брауген"
+    },
+    "URUKE96IWJonCwms": {
+      "sourceName": "Schaffenfest Burgher",
+      "name": "Горожанин Шаффенфеста"
+    },
+    "UzVMeOsdKntX2JMd": {
+      "sourceName": "Aleanora ‘Al’ Shortbottom",
+      "name": "Алеанора «Ал» Шортботтом"
+    },
+    "V6dEzlg1P6ONi0hN": {
+      "sourceName": "Albert Pförtner",
+      "name": "Альберт Пфёртнер"
+    },
+    "VWwIusi36aToq80o": {
+      "sourceName": "Handcart",
+      "name": "Ручная тележка"
+    },
+    "W0qIBRusYSrbM3pS": {
+      "sourceName": "Volker Drauchen",
+      "name": "Фолькер Драухен"
+    },
+    "Y4kEHKKeQa5SgjcR": {
+      "sourceName": "Benbow",
+      "name": "Бенбоу"
+    },
+    "Y8rPjEHnWmPLyo0I": {
+      "sourceName": "Cow (Stimmigen Dairy Cattle)",
+      "name": "Корова (штиммигенская молочная)"
+    },
+    "YC9vtXx83lFp3MBF": {
+      "sourceName": "Big Anders",
+      "name": "Большой Андерс"
+    },
+    "YTdkvlDr6bU2mbmt": {
+      "sourceName": "Thug Boss",
+      "name": "Главарь громил"
+    },
+    "YWmr1W2O1TOmDBXM": {
+      "sourceName": "Werner Murrmann",
+      "name": "Вернер Муррманн"
+    },
+    "ZCz8gnEBrIrMw2B3": {
+      "sourceName": "Wolfgang Hollseher",
+      "name": "Вольфганг Холлзеер"
+    },
+    "aHqdMzS8E405Tc2j": {
+      "sourceName": "Kirsten Krank",
+      "name": "Кирстен Кранк"
+    },
+    "akfYzVvdVRvSjl6q": {
+      "sourceName": "Klaus Schattiger",
+      "name": "Клаус Шаттигер"
+    },
+    "bemI8rGjEeeIrKvI": {
+      "sourceName": "Wilhelm Kind",
+      "name": "Вильгельм Кинд"
+    },
+    "bjsLDOCdgYsyWYro": {
+      "sourceName": "The Twins",
+      "name": "Близнецы"
+    },
+    "bur6uaXdENjetLwT": {
+      "sourceName": "Georg von Ostbrun",
+      "name": "Георг фон Остбрун"
+    },
+    "c1cOIarsrRIv93Ny": {
+      "sourceName": "Miltrud (Guard)",
+      "name": "Мильтруд (охранница)"
+    },
+    "cKp4JV3XNZ5l67eM": {
+      "sourceName": "Mikael (Mutant Brigand)",
+      "name": "Микаэль (разбойник-мутант)"
+    },
+    "cLOGeMqUty61nYB9": {
+      "sourceName": "Blue Horror of Tzeentch",
+      "name": "Синий ужас Тзинча"
+    },
+    "cNfiKH3ZIrlkWptP": {
+      "sourceName": "Coach",
+      "name": "Дилижанс"
+    },
+    "cmLwczXnX2dsUWj0": {
+      "sourceName": "Anke Dorflinger",
+      "name": "Анке Дорфлингер"
+    },
+    "dmmVkC0VqXRKmwrG": {
+      "sourceName": "Megret See",
+      "name": "Магрет Си"
+    },
+    "dzHu9jN6HBFOTR2b": {
+      "sourceName": "Guardian Daemon",
+      "name": "Демон-страж"
+    },
+    "eR95rwLF0gZUgRQs": {
+      "sourceName": "Schaffenfest Warrior",
+      "name": "Воин Шаффенфеста"
+    },
+    "echM0Sjy5xpt5KAQ": {
+      "sourceName": "Adolphus Kuftsos",
+      "name": "Адольфус Куфтцос"
+    },
+    "eiV1ZJa609c5w3Z3": {
+      "sourceName": "Schaffenfest Peasant",
+      "name": "Крестьянин Шаффенфеста"
+    },
+    "fPNb4zcIyMULXPcv": {
+      "sourceName": "Ivan",
+      "name": "Иван"
+    },
+    "fuSC9ZpTC5GfxZJT": {
+      "sourceName": "Blackie",
+      "name": "Черныш"
+    },
+    "goVesadmHWsl5E98": {
+      "sourceName": "Isolde von Strudeldorf",
+      "name": "Изольда фон Штрудельдорф"
+    },
+    "guaFC5d5WK8ExDhk": {
+      "sourceName": "Draught Horse",
+      "name": "Упряжная лошадь"
+    },
+    "hbVvPCmCGOAshxs9": {
+      "sourceName": "Grunni",
+      "name": "Грунни"
+    },
+    "iDy8SDTwJSlCzZMl": {
+      "sourceName": "Pink Horror of Tzeentch",
+      "name": "Розовый ужас Тзинча"
+    },
+    "iKdTkeS0wG8C5ghJ": {
+      "sourceName": "Magda",
+      "name": "Магда"
+    },
+    "iaVpUaCKx1qEYkq1": {
+      "sourceName": "Dog",
+      "name": "Собака"
+    },
+    "jd77heDEL6v768Nd": {
+      "sourceName": "Mule",
+      "name": "Мул"
+    },
+    "jg9Gn1YPgPxWGUOj": {
+      "sourceName": "Black Arrow",
+      "name": "Чёрная Стрела"
+    },
+    "kQyaJB0lSLQ2NLu8": {
+      "sourceName": "Hans Pfliefer",
+      "name": "Ханс Пфлифер"
+    },
+    "kVkoiqgcitT2zkNS": {
+      "sourceName": "Little Anders",
+      "name": "Малый Андерс"
+    },
+    "kcWh61fvE7EppOox": {
+      "sourceName": "Gorrof (Guard)",
+      "name": "Горроф (охранник)"
+    },
+    "l7G0hmzl6VMnAXtL": {
+      "sourceName": "Ox",
+      "name": "Вол"
+    },
+    "lOO8BfzQfP7omFe0": {
+      "sourceName": "Donkey",
+      "name": "Осёл"
+    },
+    "lg4isfAW6NPfovIS": {
+      "sourceName": "Chair",
+      "name": "Портшез"
+    },
+    "m6IHp5qzHqPW7QAm": {
+      "sourceName": "Light Wagon",
+      "name": "Лёгкий фургон"
+    },
+    "mzEIIBv3XAuas4R6": {
+      "sourceName": "Willirun (Road Warden)",
+      "name": "Виллирун (дорожный стражник)"
+    },
+    "nCzNGuS22drsDAIe": {
+      "sourceName": "Bögenhafen Watchman",
+      "name": "Стражник Богенхафена"
+    },
+    "nQ9SiPe6AX2a2mHg": {
+      "sourceName": "Frank (Guard)",
+      "name": "Франк (охранник)"
+    },
+    "nU4A6C8LCx5SKf1O": {
+      "sourceName": "Emmaretta",
+      "name": "Эммаретта"
+    },
+    "nxLsH2WvU6xmjzfg": {
+      "sourceName": "Josef Quartjin",
+      "name": "Йозеф Квартйин"
+    },
+    "ofriuk4J7tV25DRG": {
+      "sourceName": "Mutant Goblin",
+      "name": "Гоблин-мутант"
+    },
+    "okTRplvSsVqjWaJa": {
+      "sourceName": "Wrench",
+      "name": "Ренч"
+    },
+    "opX8C6mLOuvFvV0B": {
+      "sourceName": "Bögenhafen Watch Sergeant",
+      "name": "Сержант стражи Богенхафена"
+    },
+    "owPpfFkBmg5Pgnes": {
+      "sourceName": "Reynald Verstand",
+      "name": "Рейнальд Ферштанд"
+    },
+    "oyhVNP71N7JhdYLp": {
+      "sourceName": "Heinrich Steele",
+      "name": "Генрих Стил"
+    },
+    "pWkIMUHUq1B28AK8": {
+      "sourceName": "Keiti Ouala",
+      "name": "Кейти Уала"
+    },
+    "pbIsaw55LoYqQaCo": {
+      "sourceName": "Wolfgang Kellermann",
+      "name": "Вольфганг Келлерманн"
+    },
+    "piVHq2Y1a9PhHlZJ": {
+      "sourceName": "Chaos Fury",
+      "name": "Фурия Хаоса"
+    },
+    "pkwa4XnIzZnvj7UV": {
+      "sourceName": "Leopold (Road Warden)",
+      "name": "Леопольд (дорожный стражник)"
+    },
+    "prlR1ebuM1fURSFj": {
+      "sourceName": "Mikhail",
+      "name": "Михаил"
+    },
+    "pzFQiFUKm7yWhrsL": {
+      "sourceName": "Reiner Goertrin",
+      "name": "Райнер Гёртрин"
+    },
+    "qULdvMqcLZgULyCX": {
+      "sourceName": "Rolf Hurtsis",
+      "name": "Рольф Хурцис"
+    },
+    "qV5dluDJYZGoMpl1": {
+      "sourceName": "Magnus Pflaster",
+      "name": "Магнус Пфластер"
+    },
+    "qgX6quFe4KUCZDW3": {
+      "sourceName": "Dockland Drinkers",
+      "name": "Доковые выпивохи"
+    },
+    "r5NgPWpDHpjRkGQM": {
+      "sourceName": "Gurt",
+      "name": "Гурт"
+    },
+    "rFWwSMf1f1pMYVPm": {
+      "sourceName": "Small Litter",
+      "name": "Малый паланкин"
+    },
+    "rKQ6GURYq0iWHf7s": {
+      "sourceName": "Johann The Ghost",
+      "name": "Иоганн-призрак"
+    },
+    "rYlDGJx20M72PydJ": {
+      "sourceName": "Bengt",
+      "name": "Бенгт"
+    },
+    "s3C4siPuECgh14Vl": {
+      "sourceName": "Janna Elleiner",
+      "name": "Жанна Аляйнер"
+    },
+    "sElqSPHULTbnUjf2": {
+      "sourceName": "Franz Baumann",
+      "name": "Франц Бауманн"
+    },
+    "tOjdqfkoygvWnDey": {
+      "sourceName": "Magnus Bugman",
+      "name": "Магнус Багман"
+    },
+    "tkPSxxoJo9JM2i8T": {
+      "sourceName": "Eberhart von Durbheim",
+      "name": "Эберхарт фон Дурбхейм"
+    },
+    "upw302o9B92ZLVfq": {
+      "sourceName": "The Imperial Beast",
+      "name": "Имперский зверь"
+    },
+    "utm6xYRTBpHI8Zzr": {
+      "sourceName": "Fhluger'dagh",
+      "name": "Флюгер’даг"
+    },
+    "uzWAvJDoBl0osDnW": {
+      "sourceName": "Hultz",
+      "name": "Хульц"
+    },
+    "v1hWfoqq7pozMhz4": {
+      "sourceName": "Konrad Brecht",
+      "name": "Конрад Брехт"
+    },
+    "x782doqfhFIEgP8V": {
+      "sourceName": "Reinhardt",
+      "name": "Райнхардт"
+    },
+    "x7MElaaMHCu8Jfzc": {
+      "sourceName": "Gottri Gurnisson",
+      "name": "Готтри Гурниссон"
+    },
+    "xVlO02kFFeIkQYCP": {
+      "sourceName": "Amoeba",
+      "name": "Амёба"
+    },
+    "xtI7Yjr7qZmNKh3c": {
+      "sourceName": "Una Mühlmauer",
+      "name": "Уна Мюльмауэр"
+    },
+    "zUdDzylJB5OJF4NC": {
+      "sourceName": "Charlotte-Samantha Maiers",
+      "name": "Шарлотта-Саманта Майерс"
+    },
+    "zcxwSeGtRGFus2MA": {
+      "sourceName": "Heinrich Marken",
+      "name": "Генрих Маркен"
+    }
+  },
+  "pending": [
+    "Editorial comparison of proper names with journal/OCR",
+    "Actor biographies and GM notes",
+    "Embedded Items and Effects; script labels only; preserve script code"
+  ]
+}

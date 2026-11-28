@@ -1,0 +1,1074 @@
+{
+  "collection": "wfrp4e-eis.journals",
+  "sourceVersion": "7.2.0",
+  "sourceSha256": "6aaa88133590b7da1a8cbbdeea43ad79bb6028c34cddeae46a96aa7e0d584495",
+  "status": "draft-titles-not-integrated",
+  "entries": {
+    "1tdhntCNqK83TS94": {
+      "sourceName": "Travel",
+      "name": "Путешествия",
+      "pages": {
+        "mcrUfZwUxzc23IA2": {
+          "sourceName": "Arriving In... Style?",
+          "name": "Прибыть… с шиком?"
+        },
+        "uh8APUZK8qd74nUN": {
+          "sourceName": "Travel Endeavours",
+          "name": "Путевые затеи"
+        },
+        "c59D1TVcNi2Ycj4X": {
+          "sourceName": "Destinations And Directions",
+          "name": "Пункты назначения и направления"
+        },
+        "bEWagjEVOOEvKKmi": {
+          "sourceName": "Travel Stages",
+          "name": "Этапы путешествия"
+        },
+        "WHkF67bhn4ZHktqe": {
+          "sourceName": "On The Road Again",
+          "name": "Снова в путь"
+        },
+        "jdxAPcL5T8JUoRyW": {
+          "sourceName": "Encounters",
+          "name": "Сцены"
+        },
+        "40nNftV1QsQNBEaq": {
+          "sourceName": "Travel",
+          "name": "Путешествия"
+        },
+        "DWosXgF1vKBGbD2f": {
+          "sourceName": "Forage",
+          "name": "Фуражировка"
+        },
+        "nXifHPVTBGJZromE": {
+          "sourceName": "Gather Information",
+          "name": "Сбор слухов"
+        },
+        "LCBEcwYXKzb7s597": {
+          "sourceName": "Keep Watch",
+          "name": "Сохранение бдительности"
+        },
+        "ZeMXDXfUIGAwan7q": {
+          "sourceName": "Make Camp",
+          "name": "Обустройство лагеря"
+        },
+        "LOleIH3lgT1EDh4k": {
+          "sourceName": "Map the Route",
+          "name": "Составление карты"
+        },
+        "VUsiceojepLtPwjw": {
+          "sourceName": "Practice a Skill",
+          "name": "Отработка навыков"
+        },
+        "pYRQj2dgsIrRmgH1": {
+          "sourceName": "Recuperate",
+          "name": "Восстановление сил"
+        },
+        "3gV92XdlsnWo7CMS": {
+          "sourceName": "Woodcraft",
+          "name": "Борьба с непогодой"
+        }
+      }
+    },
+    "2JX9k58tn9lJfkqS": {
+      "sourceName": "Chapter 2 - Mistaken Identity",
+      "name": "Глава 2 — Ошибочное опознание",
+      "pages": {
+        "HyWTknxgez9hbWJq": {
+          "sourceName": "Mistaken Identity",
+          "name": "Ошибочное опознание"
+        },
+        "X9ISuDA0vlbCKL0W": {
+          "sourceName": "The Inn of the Seven Spokes",
+          "name": "Каретный двор «Семь спиц»"
+        },
+        "h4HX1XNPYObkirzv": {
+          "sourceName": "Resolution",
+          "name": "Итоги"
+        },
+        "CfHPEuCzlIow7PAV": {
+          "sourceName": "The Mayhem Mystery Tour",
+          "name": "Таинственный путь Хаоса"
+        },
+        "iV2A0YyyAhhNvq4M": {
+          "sourceName": "Howls on the Wind",
+          "name": "Завывания ветра"
+        }
+      }
+    },
+    "8nRRXBpv18FDsG8d": {
+      "sourceName": "On The Road",
+      "name": "На дороге",
+      "pages": {
+        "itIjEiNtkkGBZRql": {
+          "sourceName": "A Friend In Need",
+          "name": "Друг в беде"
+        },
+        "Fg0aOxVwqkFWsBKv": {
+          "sourceName": "Emmaretta",
+          "name": "Эммаретта"
+        },
+        "SxHKoajp5qh61Xs1": {
+          "sourceName": "On the Road",
+          "name": "На дороге"
+        }
+      }
+    },
+    "GHueUtHKzlhvsd8L": {
+      "sourceName": "Mounts And Vehicles",
+      "name": "Животные и транспортные средства",
+      "pages": {
+        "hypkj7MNgpyfnZMJ": {
+          "sourceName": "Mounted Combat",
+          "name": "Сражение верхом"
+        },
+        "lLe63oYqpVSctopI": {
+          "sourceName": "Driving And Riding",
+          "name": "Верховая езда и вождение"
+        },
+        "8GLdbAcRWwY522rP": {
+          "sourceName": "Mounts and Vehicles",
+          "name": "Упряжные и верховые животные"
+        }
+      }
+    },
+    "IZVgB7zmTm4rK2yJ": {
+      "sourceName": "The Purple Hand: A GM's Guide",
+      "name": "Пурпурная длань: руководство ведущего",
+      "pages": {
+        "co8i0stztNYLEfYr": {
+          "sourceName": "Tzeentch, The Changer Of The Ways",
+          "name": "Тзинч, Изменяющий Пути"
+        },
+        "wO8HzYsLZMqmXThh": {
+          "sourceName": "Organisation",
+          "name": "Устройство культа"
+        },
+        "6aHizetwTRbkMZ7W": {
+          "sourceName": "Chaos Sorcerers of Tzeentch",
+          "name": "Чародеи Хаоса Тзинча"
+        },
+        "f3Bwsago4tWE1n6Z": {
+          "sourceName": "The Purple Hand",
+          "name": "Пурпурная длань"
+        },
+        "DGKCv2c8ORbEiDJQ": {
+          "sourceName": "Purple Hand Cultists",
+          "name": "Культисты Пурпурной Руки"
+        },
+        "okL3l1pH269uRycI": {
+          "sourceName": "Cult Magus of Tzeentch",
+          "name": "Магистр культа Тзинча"
+        }
+      }
+    },
+    "IjGUv51IPhj79Wxt": {
+      "sourceName": "Chapter 3 - Heart of the Empire",
+      "name": "Глава 3 — Сердце Империи",
+      "pages": {
+        "jE8vDVyAAdz3rSDd": {
+          "sourceName": "An Old Friend",
+          "name": "Старый друг"
+        },
+        "6L06u7cqknvQEys4": {
+          "sourceName": "Arriving In Altdorf",
+          "name": "Прибытие в Альтдорф"
+        },
+        "em0Njm9iXEj2Ikrn": {
+          "sourceName": "Resolution",
+          "name": "Итоги"
+        },
+        "wX5IMaLeqiDVU8NR": {
+          "sourceName": "Heart of the Empire",
+          "name": "Сердце Империи"
+        },
+        "MN27O2tN0lSOkvgm": {
+          "sourceName": "Manic Street Preacher",
+          "name": "Уличный проповедник"
+        },
+        "E8nLFVw3Mmc024dc": {
+          "sourceName": "The Boatman Inn",
+          "name": "Трактир «Лодочник»"
+        },
+        "oXCZWwwu3detWiBE": {
+          "sourceName": "Welcome To Altdorf, Herr Lieberung",
+          "name": "Добро пожаловать в Альтдорф, герр Либерунг"
+        },
+        "cZhKLPTfEEkC5Wou": {
+          "sourceName": "Options: A Different Adolphus",
+          "name": "Варианты: другой Адольфус"
+        }
+      }
+    },
+    "MB5a0zBGJcZhEYUI": {
+      "sourceName": "Chapter 6 - The Schaffenfest",
+      "name": "Глава 6 — Шаффенфест",
+      "pages": {
+        "z462USxz71yObCna": {
+          "sourceName": "Resolution",
+          "name": "Итоги"
+        },
+        "BYIYCOy1Yvf8irO8": {
+          "sourceName": "Rumours",
+          "name": "Слухи"
+        },
+        "KrRntV6J4kytBcjR": {
+          "sourceName": "Optional Encounters",
+          "name": "Необязательные сцены"
+        },
+        "bJXsdQq1rSN5tfqd": {
+          "sourceName": "Primary Locations",
+          "name": "Важные места"
+        },
+        "ZAQXRrI07W7YqIba": {
+          "sourceName": "The Schaffenfest",
+          "name": "Шаффенфест"
+        }
+      }
+    },
+    "UvLra86Mr3grVstE": {
+      "sourceName": "All Roads Lead To Bögenhafen",
+      "name": "Все дороги ведут в Богенхафен",
+      "pages": {
+        "G9MK38M69rVeXrtu": {
+          "sourceName": "Town Troublemakers",
+          "name": "Городские смутьяны"
+        },
+        "8eMPRBUz4h1zSbQw": {
+          "sourceName": "All Roads Lead To Bögenhafen",
+          "name": "Все дороги ведут в Богенхафен"
+        },
+        "yeJPsx2kYucqODzN": {
+          "sourceName": "Road Riffraff",
+          "name": "Дорожный сброд"
+        }
+      }
+    },
+    "XGUpnYfS67guNIWJ": {
+      "sourceName": "The Empire's Roads and Highways",
+      "name": "Дороги и тракты Империи",
+      "pages": {
+        "yFV2NbrxGBK9n768": {
+          "sourceName": "The Highways",
+          "name": "Тракты"
+        },
+        "R2BCxi4CJH4hUrru": {
+          "sourceName": "Coaching Houses",
+          "name": "Каретные дома"
+        }
+      }
+    },
+    "Zt9cBtaoKEL2kjPF": {
+      "sourceName": "The Empire",
+      "name": "Империя",
+      "pages": {
+        "Epef0dqTOuXpTAZ6": {
+          "sourceName": "Sigmar's Realm",
+          "name": "Владения Сигмара"
+        },
+        "kKYqw1YqiRe1UafZ": {
+          "sourceName": "Ruling The Empire",
+          "name": "Правительство"
+        },
+        "toQw1khs1tw3tmGK": {
+          "sourceName": "Taxes And Revenue",
+          "name": "Налоги и доходы"
+        },
+        "3P8zPUpg3HqowmDZ": {
+          "sourceName": "Imperial Plenipotentiaries",
+          "name": "Личные представители императора"
+        },
+        "QHzQFJyD3S2Ll7hL": {
+          "sourceName": "Towns",
+          "name": "Города"
+        },
+        "ZVsbRxIlS7Gn5jpp": {
+          "sourceName": "The Guilds",
+          "name": "Гильдии"
+        },
+        "GyST6lYVPg6yDNpb": {
+          "sourceName": "People",
+          "name": "Народ"
+        },
+        "3ML0ix7Jtpa5Ce3F": {
+          "sourceName": "Law In The Empire",
+          "name": "Имперские законы"
+        },
+        "PGvYfl05kudlH5ym": {
+          "sourceName": "The Electors",
+          "name": "Курфюрсты и выборщики"
+        },
+        "MjVt8mAazK7TCAbt": {
+          "sourceName": "The Empire",
+          "name": "Империя"
+        }
+      }
+    },
+    "aI05RCFli7s2SPP2": {
+      "sourceName": "Chapter 9 - The Darkest Hour",
+      "name": "Глава 9 — Самый тёмный час",
+      "pages": {
+        "ilNeDxj1F7is009i": {
+          "sourceName": "Murder Most Foul",
+          "name": "Самое подлое убийство"
+        },
+        "CK3uMwtbAMyj1rTq": {
+          "sourceName": "The Darkest Hour",
+          "name": "Самый тёмный час"
+        },
+        "vnk6qGVHNMKnwwh8": {
+          "sourceName": "Flaming Nuisance",
+          "name": "Пылающая помеха"
+        },
+        "uWlg0JgRwaUQNInI": {
+          "sourceName": "The Ostendamm",
+          "name": "Остендамм"
+        },
+        "tq1YmGTvWpf5Ne66": {
+          "sourceName": "Resolution",
+          "name": "Итоги"
+        },
+        "pEZiCU09RN0Xxjzh": {
+          "sourceName": "One Thing After Another",
+          "name": "Одно за другим"
+        },
+        "K4HzqMtWXVHZjzUy": {
+          "sourceName": "The Appointed Time",
+          "name": "Назначенный срок"
+        }
+      }
+    },
+    "abUCs0O1oBGNonyi": {
+      "sourceName": "Chapter 8 - Chasing Shadows",
+      "name": "Глава 8 — Погоня за тенями",
+      "pages": {
+        "ikDoVczQDL0KUXQa": {
+          "sourceName": "Chasing Shadows",
+          "name": "Погоня за тенями"
+        },
+        "qekbEPjyKirEPlD7": {
+          "sourceName": "Events",
+          "name": "События"
+        },
+        "DiVj3o5EkDkj5oQ3": {
+          "sourceName": "Bad Moon Rising",
+          "name": "Восход зловещей луны"
+        },
+        "HaK7Gq17QhSEFX8j": {
+          "sourceName": "Resolution",
+          "name": "Итоги"
+        },
+        "3Wcv6v2pP8Id0wTb": {
+          "sourceName": "The Ritual Draws Closer",
+          "name": "Близится ритуал"
+        },
+        "huFbG8Hb20WVmuIu": {
+          "sourceName": "Primary Locations",
+          "name": "Важные места"
+        },
+        "UuOZBFl2npJq5jfb": {
+          "sourceName": "Town Gossip",
+          "name": "Городские сплетни"
+        },
+        "hrhI8KH1G877iK0N": {
+          "sourceName": "The Golden Trout",
+          "name": "«Золотая форель»"
+        },
+        "ojsOLsZWgcl5ZJHG": {
+          "sourceName": "The Festival Court",
+          "name": "Праздничный суд"
+        },
+        "T2OV0jq7LXZiIL4I": {
+          "sourceName": "The Sewers Revisited",
+          "name": "Снова в канализации"
+        },
+        "rMGvWWbCDZvvTkFQ": {
+          "sourceName": "The Town Hall",
+          "name": "Ратуша"
+        },
+        "NrHc49gFam7YvhSK": {
+          "sourceName": "The Crossed Pikes",
+          "name": "Трактир «Скрещённые пики»"
+        },
+        "67GdZ4epIhCwPcOT": {
+          "sourceName": "The Steinhäger Offices",
+          "name": "Контора Штайнхагеров"
+        },
+        "2BZgchXB7mwQdML0": {
+          "sourceName": "The Adel Ring",
+          "name": "Кольцо Адель"
+        },
+        "KIpXzZrvlZmErkjY": {
+          "sourceName": "The Steinhäger Warehouse",
+          "name": "Склад Штайнхагеров"
+        },
+        "NnrUdRN31AizA5ZQ": {
+          "sourceName": "The Schaffenfest",
+          "name": "Шаффенфест"
+        },
+        "Z3QGbxxJlrP3lm7q": {
+          "sourceName": "The Watch Barracks",
+          "name": "Казармы стражи"
+        },
+        "Kq2pJL1K7SDKe9OF": {
+          "sourceName": "The Temples",
+          "name": "Храмы"
+        },
+        "FL6bncA84xulG5Gb": {
+          "sourceName": "The Guilds",
+          "name": "Гильдии"
+        },
+        "NKMXLAYUKuss3UpP": {
+          "sourceName": "Richter's Chambers",
+          "name": "Контора Рихтера"
+        }
+      }
+    },
+    "bmJLqIQGcb0sIinQ": {
+      "sourceName": "Introduction",
+      "name": "Введение",
+      "pages": {
+        "LY9TiT5yA97EsK1M": {
+          "sourceName": "Campaign Themes",
+          "name": "Темы кампании"
+        },
+        "aawH7wAMaFsy17L8": {
+          "sourceName": "Introduction",
+          "name": "Введение"
+        },
+        "fvO6R4ZxOMUXmF9q": {
+          "sourceName": "Running A Campaign",
+          "name": "Проведение кампании"
+        },
+        "nZ9xwrYnGjteYuLn": {
+          "sourceName": "Running The Adventure",
+          "name": "Проведение приключения"
+        }
+      }
+    },
+    "fCNnElQzxwEOeJWJ": {
+      "sourceName": "Appendices",
+      "name": "Приложения",
+      "pages": {
+        "AjknZNGhx7Z9R9KW": {
+          "sourceName": "Doors And Locks",
+          "name": "Двери и замки"
+        },
+        "IAdhQkpLrfGbXAwi": {
+          "sourceName": "The Imperial Calendar",
+          "name": "Имперский календарь"
+        },
+        "8FQU5qZNjvPxUVbO": {
+          "sourceName": "NPCs",
+          "name": "Персонажи ведущего"
+        },
+        "HygFZYfIcEfvWFjc": {
+          "sourceName": "Disease and Infection",
+          "name": "Болезни и инфекции"
+        },
+        "6h30hMoewtibNM1R": {
+          "sourceName": "Handout 1: Wanted! Bold Adventurers!",
+          "name": "Раздаточный материал 1: Разыскиваются отважные искатели приключений!"
+        },
+        "5HgA2hCdXI8XfK4C": {
+          "sourceName": "Handout 2: Rolf Hurtsis",
+          "name": "Раздаточный материал 2: Рольф Хёртсис"
+        },
+        "sO0kei2vK7KHcU49": {
+          "sourceName": "Handout 3: The Inheritance",
+          "name": "Раздаточный материал 3: Наследство"
+        },
+        "QdZKTqUjJWh18MIH": {
+          "sourceName": "Handout 4: The Affidavit",
+          "name": "Раздаточный материал 4: Заверение"
+        },
+        "e0P9FbTdcPKT1MrY": {
+          "sourceName": "Handout 5: Josef Quartjin",
+          "name": "Раздаточный материал 5: Йозеф Квартьин"
+        },
+        "aIILO95LdN8I0ox6": {
+          "sourceName": "Handout 6: The Schaffenfest",
+          "name": "Раздаточный материал 6: Шаффенфест"
+        },
+        "A0cwtyzO9lz4SMgU": {
+          "sourceName": "Handout 7: The Letter",
+          "name": "Раздаточный материал 7: Письмо"
+        },
+        "FVhvsedazZGXVDwu": {
+          "sourceName": "Handout 8: Hour After Sunset",
+          "name": "Раздаточный материал 8: Час после заката"
+        },
+        "Vxt7dYVTXvic65DK": {
+          "sourceName": "Handout 9: 'All Goes Well'",
+          "name": "Раздаточный материал 9: Всё идёт хорошо"
+        },
+        "JW2bfqeUqXouuD8S": {
+          "sourceName": "Handout 10: Herzen's Letter",
+          "name": "Раздаточный материал 10: Письмо Герцена"
+        },
+        "Idp1fbq6XbFcHRL4": {
+          "sourceName": "Handout 11: Magirius's Note",
+          "name": "Раздаточный материал 11: Записка Магириуса"
+        }
+      }
+    },
+    "fLREtWAYHixfuvg3": {
+      "sourceName": "The Affair of the Hidden Jewel",
+      "name": "Сказ о спрятанном самоцвете",
+      "pages": {
+        "aHcI5mlgBbfyMPqn": {
+          "sourceName": "At The Sign of the Crossed Lances",
+          "name": "Под вывеской «Скрещённые копья»"
+        },
+        "ILA3gLeBvfyh1Cv9": {
+          "sourceName": "At The Castle",
+          "name": "В замке"
+        },
+        "QBZ09VF9PYi5Gjqv": {
+          "sourceName": "Heroes Wanted",
+          "name": "Требуются герои"
+        },
+        "8Ftk06cAQxKGn8TH": {
+          "sourceName": "The Affair of the Hidden Jewel",
+          "name": "Сказ о спрятанном самоцвете"
+        },
+        "2cctXZDx8YdmHYZE": {
+          "sourceName": "Things That Go Boom! In The Night",
+          "name": "Ночной переполох"
+        },
+        "SRnTj8IgqsXLq720": {
+          "sourceName": "Rewards",
+          "name": "Награды"
+        },
+        "fwJmHlbQzjcIoQpe": {
+          "sourceName": "1. The Gatehouse",
+          "name": "1. Надвратная башня"
+        },
+        "keaLs3GTrggD4sgt": {
+          "sourceName": "2. The Stables",
+          "name": "2. Конюшни"
+        },
+        "kSgaxWVL7EpIjb3Y": {
+          "sourceName": "3. The Kitchen Area",
+          "name": "3. Кухонные помещения"
+        },
+        "32bDNS8jRG1id9bO": {
+          "sourceName": "4. The Dungeons",
+          "name": "4. Подземелья"
+        },
+        "7r0Db86UBgWFoHMy": {
+          "sourceName": "5. The Staircases",
+          "name": "5. Лестницы"
+        },
+        "jargFEobPplHWFa3": {
+          "sourceName": "6. Dormitories",
+          "name": "6. Спальни"
+        },
+        "dGDVLwDGN2oQDqf2": {
+          "sourceName": "7. The Great Hall",
+          "name": "7. Большой зал"
+        },
+        "ky7LG03e2EnnhRZc": {
+          "sourceName": "8. Watch Turrets",
+          "name": "8. Сторожевые башенки"
+        },
+        "ECXGHFd6exnPgZ2M": {
+          "sourceName": "9. The Arrows' Tower",
+          "name": "9. Стрелковая башня"
+        },
+        "TjkpTmUlfBB8X2EQ": {
+          "sourceName": "10. The Battlement Patrols",
+          "name": "10. Дозоры на стенах"
+        }
+      }
+    },
+    "h1vp28l6i4HHBezG": {
+      "sourceName": "Chapter 5 - The False Inheritance",
+      "name": "Глава 5 — Ложное наследство",
+      "pages": {
+        "SUNSrTmnNokNhO4g": {
+          "sourceName": "The False Inheritance",
+          "name": "Ложное наследство"
+        },
+        "jvpDpTuaAE9UKUUO": {
+          "sourceName": "Visiting The Lawyers",
+          "name": "Посещение законников"
+        },
+        "QDahRyfKyRw2qMQ2": {
+          "sourceName": "Resolution",
+          "name": "Итоги"
+        },
+        "0KA8oLCBHRcUCSKS": {
+          "sourceName": "What's Going on in Bögenhafen",
+          "name": "Что происходит в Богенхафене"
+        }
+      }
+    },
+    "hB1BlDxTLm6Ns2HO": {
+      "sourceName": "The Pandemonium Carnival",
+      "name": "Карнавал Пандемониума",
+      "pages": {
+        "aLqSIrQIbz4XvbxU": {
+          "sourceName": "Wolfgang And His Troupe",
+          "name": "Вольфганг и его труппа"
+        },
+        "DFnZC5YCpJ15xDnz": {
+          "sourceName": "Adventure Hooks",
+          "name": "Зацепки для приключений"
+        },
+        "wg4ie1EtgoAOZSZN": {
+          "sourceName": "The Collection",
+          "name": "Коллекция"
+        },
+        "mN3ZJQojkb5kkdJq": {
+          "sourceName": "The Pandemonium Carnival",
+          "name": "Карнавал Пандемониума"
+        },
+        "Mw56cB1K6QV1EWjy": {
+          "sourceName": "The Carts",
+          "name": "Повозки"
+        }
+      }
+    },
+    "mbXVJGCGSm8m7ANd": {
+      "sourceName": "Chapter 1 - Wanted: Bold Adventurers",
+      "name": "Глава 1 — Разыскиваются отважные искатели приключений",
+      "pages": {
+        "LwuezrkCidrmlovt": {
+          "sourceName": "Rumours",
+          "name": "Слухи"
+        },
+        "7rA5Koj7kOMuwTH1": {
+          "sourceName": "Approaching The Inn",
+          "name": "Подходя к двору"
+        },
+        "H3xh4kkPbJYEBHKS": {
+          "sourceName": "Wanted: Bold Adventurers",
+          "name": "Разыскиваются отважные искатели приключений"
+        },
+        "xkjG2Q1fo3ox5tth": {
+          "sourceName": "Resolution",
+          "name": "Итоги"
+        },
+        "qJSJGNt5slPgv6Hs": {
+          "sourceName": "The Journey",
+          "name": "Путешествие"
+        },
+        "U1AyyYhJ5Oqyb6VP": {
+          "sourceName": "The Coach and Horses Inn",
+          "name": "Каретный двор «Карета и лошади»"
+        },
+        "0jHVJMlaaDBs67jJ": {
+          "sourceName": "1. Outer Wall",
+          "name": "1. Внешняя стена"
+        },
+        "4rjyYEqJx2nbcfec": {
+          "sourceName": "10. Bedrooms",
+          "name": "10. Спальни"
+        },
+        "NmkXYGwhL68HWyvA": {
+          "sourceName": "2. Porter",
+          "name": "2. Каморка привратника"
+        },
+        "DHR7STnC0dqgK0vW": {
+          "sourceName": "11. Servants' Quarters",
+          "name": "11. Комнаты работников"
+        },
+        "pnSJbXiDIMcBFfSr": {
+          "sourceName": "3. Courtyard",
+          "name": "3. Двор"
+        },
+        "1ZyrscGw4PUH3asE": {
+          "sourceName": "4. Barroom",
+          "name": "4. Бар"
+        },
+        "VCJNYFYqYSvYY3X1": {
+          "sourceName": "5. Stables and Coach House",
+          "name": "5. Конюшни и каретный сарай"
+        },
+        "Ezx06cZo9HW6OBlK": {
+          "sourceName": "6. Smithy",
+          "name": "6. Кузница"
+        },
+        "hPCtfx7ebfrvIwvC": {
+          "sourceName": "7. Stores",
+          "name": "7. Кладовые"
+        },
+        "NCbM4ufTEWFM7GlO": {
+          "sourceName": "8. Brewhouse",
+          "name": "8. Пивоварня"
+        },
+        "3KUyAbRUrvIqsNPA": {
+          "sourceName": "9. Common Room",
+          "name": "9. Общая комната"
+        },
+        "kCNfolLSWoZX6cPi": {
+          "sourceName": "12. Road Wardens",
+          "name": "12. Казармы дорожной стражи"
+        }
+      }
+    },
+    "qbz73hDx13TY4Q5N": {
+      "sourceName": "Mutants In The Empire",
+      "name": "Мутанты Империи",
+      "pages": {
+        "08H0W6pTTprYP1JG": {
+          "sourceName": "Mutant Society",
+          "name": "Общество мутантов"
+        },
+        "pEGtKmRrgf5Y4PkC": {
+          "sourceName": "Creating Mutants",
+          "name": "Создание мутантов"
+        },
+        "wtUzrWUDpJISz1Hd": {
+          "sourceName": "Mutants of the Empire",
+          "name": "Мутанты Империи"
+        }
+      }
+    },
+    "qxnXlkXKtBuIHNfu": {
+      "sourceName": "Chapter 7 - Into The Darkness",
+      "name": "Глава 7 — Во тьму",
+      "pages": {
+        "HT7DjzPOPFuzWrpw": {
+          "sourceName": "Optional Encounters",
+          "name": "Необязательные сцены"
+        },
+        "DFhCdOakhD1K2Xpr": {
+          "sourceName": "Out of the Sewers",
+          "name": "Из канализации"
+        },
+        "JoxNO2QEHjNTSVZm": {
+          "sourceName": "Resolution",
+          "name": "Итоги"
+        },
+        "BbpMSAUL7pxXLH0d": {
+          "sourceName": "Into the Darkness",
+          "name": "Во тьму"
+        },
+        "M6t1Oueye1xvKYXU": {
+          "sourceName": "Adventuring In The Sewers",
+          "name": "Приключения в канализации"
+        },
+        "0ZrNDqAfjPTAPgN1": {
+          "sourceName": "Primary Locations",
+          "name": "Важные места"
+        }
+      }
+    },
+    "ro7SIltM899Ogrk8": {
+      "sourceName": "Bögenhafen",
+      "name": "Богенхафен",
+      "pages": {
+        "WcyNfmyzEzGJr3F6": {
+          "sourceName": "A Guide to Bögenhafen",
+          "name": "Путеводитель по Богенхафену"
+        },
+        "OdEX5XtSGTNTjdLe": {
+          "sourceName": "Bögenhafen Today",
+          "name": "Богенхафен сегодня"
+        },
+        "MumhV0cvijjcPL6O": {
+          "sourceName": "Town Rulers",
+          "name": "Правители города"
+        },
+        "AsoM2CEVlCPgV81O": {
+          "sourceName": "A Visitor's Guide",
+          "name": "Памятка для гостей"
+        },
+        "j7OnQ1MMQRA8MYRG": {
+          "sourceName": "The Adel Ring",
+          "name": "Кольцо Адель"
+        },
+        "QY4cDcL7L23tVPjV": {
+          "sourceName": "Haagen Herenhuis",
+          "name": "Особняк Хаагенов"
+        },
+        "PLZXtu1ZbrahSeld": {
+          "sourceName": "Kleinwald Manor",
+          "name": "Поместье Кляйнвальдов"
+        },
+        "cWjJmWZCPdvvyHKg": {
+          "sourceName": "Magirius's Townhouse",
+          "name": "Городской дом Магириусов"
+        },
+        "zSIDgKjd91ejpkWj": {
+          "sourceName": "Ruggbroder House",
+          "name": "Дом Руггбродеров"
+        },
+        "Jj1YKlCDLefLfV1G": {
+          "sourceName": "Saponatheim Gardens",
+          "name": "Сады Запонатхаймов"
+        },
+        "m53y30TYPUPQrlIu": {
+          "sourceName": "Saponatheim Castle",
+          "name": "Замок Запонатхайм"
+        },
+        "Lc6Ade8z8H1XLmVi": {
+          "sourceName": "The Steinhäger Mansion",
+          "name": "Особняк Штайнхагеров"
+        },
+        "gouFIzN8RGRjelGe": {
+          "sourceName": "Teugen House",
+          "name": "Дом Тойгенов"
+        },
+        "Xry550ZzWeRY4S0O": {
+          "sourceName": "Altstadt",
+          "name": "Альтштадт"
+        },
+        "13Cf84YZtQ2aYTYc": {
+          "sourceName": "Cartwrights' Guild",
+          "name": "Гильдия колесников"
+        },
+        "8vxbXHGPEkkvKC8Q": {
+          "sourceName": "Stevedores' Guild",
+          "name": "Гильдия грузчиков"
+        },
+        "baPGzG6XF2i26X89": {
+          "sourceName": "The Half Measure Tavern",
+          "name": "Таверна «Полумера»"
+        },
+        "BW0Sta1Faky6JaoT": {
+          "sourceName": "Teamsters' Guild",
+          "name": "Гильдия возчиков"
+        },
+        "IAGz3hdLhFQyVRrJ": {
+          "sourceName": "The Artisan Quarter",
+          "name": "Квартал ремесленников"
+        },
+        "sJnETwUOi2pTP1AZ": {
+          "sourceName": "Carpenters' Guild",
+          "name": "Гильдия плотников"
+        },
+        "8Tj1ZqKLiGpPaJyS": {
+          "sourceName": "Metalworkers' Guild",
+          "name": "Гильдия кузнецов"
+        },
+        "W8ju8zephzQTxJOt": {
+          "sourceName": "Masons' Guild",
+          "name": "Гильдия каменщиков"
+        },
+        "tUd5QkGaTCtwUN2w": {
+          "sourceName": "Bögenseite",
+          "name": "Бёгензайте"
+        },
+        "gFoH3drwPzLrSPtQ": {
+          "sourceName": "Haagen's Wharf",
+          "name": "Причал Хаагенов"
+        },
+        "63vL007lJpHVlFpB": {
+          "sourceName": "Kringler’s Ferry",
+          "name": "Паром Кринглера"
+        },
+        "Lg0JIRE2SbIXzELU": {
+          "sourceName": "The Dreieckeplatz",
+          "name": "Драйэкеплац"
+        },
+        "gQrFB3GGVEPfLSpt": {
+          "sourceName": "Town Hall",
+          "name": "Ратуша"
+        },
+        "wKds2HOgc1T9V0mR": {
+          "sourceName": "Town Courts",
+          "name": "Городской суд"
+        },
+        "yiwNUUSytqop53jb": {
+          "sourceName": "Golden Trout Club",
+          "name": "Клуб «Золотая форель»"
+        },
+        "fZdKRk3o4e6rELi0": {
+          "sourceName": "Merchants' Guild",
+          "name": "Гильдия купцов"
+        },
+        "DzjqJ9LidpR53u1d": {
+          "sourceName": "Mourners' Guild",
+          "name": "Гильдия плакальщиков"
+        },
+        "hbMNPQNlo3AqXfkU": {
+          "sourceName": "The Göttenplatz",
+          "name": "Гёттенплац"
+        },
+        "xQ3m1lMjKHmAdIpf": {
+          "sourceName": "High Temple of Sigmar",
+          "name": "Великий храм Сигмара"
+        },
+        "tljcJvtTJ5v9fxDZ": {
+          "sourceName": "Temple of Bögenauer",
+          "name": "Храм Бёгенауэра"
+        },
+        "N1j7XFd9h3JF6eTO": {
+          "sourceName": "Temple of Handrich",
+          "name": "Храм Хандриха"
+        },
+        "P3Bv1TBRoC390K5L": {
+          "sourceName": "Temple of Myrmidia",
+          "name": "Храм Мирмидии"
+        },
+        "cKjEK2iwprYOhiT3": {
+          "sourceName": "Temple of Shallya",
+          "name": "Храм Шаллии"
+        },
+        "sfItDkzElmbFOlkR": {
+          "sourceName": "Temple of Ulric",
+          "name": "Храм Ульрика"
+        },
+        "D7KSvLHIYm6SiXhg": {
+          "sourceName": "Temple of Verena",
+          "name": "Храм Верены"
+        },
+        "NmhaWZTD7644IfbX": {
+          "sourceName": "The Pit",
+          "name": "Яма"
+        },
+        "zQcLPj6onzxmYQRX": {
+          "sourceName": "North Barracks",
+          "name": "Северные казармы"
+        },
+        "tQ9j7bm6xKGIntrS": {
+          "sourceName": "Shallyan Mercyhouse",
+          "name": "Приют милосердия Шаллии"
+        },
+        "6gJmM2j3LfUCo3sJ": {
+          "sourceName": "Chapel of Blessed Sigmar",
+          "name": "Часовня благословенного Сигмара"
+        },
+        "yjaVZfcKKnhhTK7u": {
+          "sourceName": "Teuerberg",
+          "name": "Тойерберг"
+        },
+        "4ReRtWDuzv5oEq3L": {
+          "sourceName": "The Crossed Pikes",
+          "name": "Трактир «Скрещённые пики»"
+        },
+        "toO7rVzs22NeNDxK": {
+          "sourceName": "Main Guard Barracks",
+          "name": "Главные казармы стражи"
+        },
+        "gMqTyOKhYkq270QG": {
+          "sourceName": "Jewellers' Guild",
+          "name": "Гильдия ювелиров"
+        },
+        "F90QVpybJBI8at4x": {
+          "sourceName": "Journey's End Inn",
+          "name": "Трактир «Конец пути»"
+        },
+        "2mN1OxAEvRu8mxh3": {
+          "sourceName": "Physicians' Guild",
+          "name": "Гильдия врачей"
+        },
+        "ea7UVl5zceXm9Y3Z": {
+          "sourceName": "Tailors' and Weavers' Guild",
+          "name": "Гильдия портных и ткачей"
+        },
+        "MN5zru2lpRIlPkTK": {
+          "sourceName": "The Wolf's Tail",
+          "name": "«Волчий хвост»"
+        },
+        "AkCbLrYFpQvDmNmD": {
+          "sourceName": "The Walls and Beyond",
+          "name": "Стены и окрестности"
+        },
+        "vcD2eLPVVayM5AFg": {
+          "sourceName": "East and West Gates",
+          "name": "Восточные и Западные ворота"
+        },
+        "MMywW5wnDZ5fPiR0": {
+          "sourceName": "Gardens and Chapel of Morr",
+          "name": "Сады и часовня Морра"
+        },
+        "HXZL8dv0SnJSVZDb": {
+          "sourceName": "Hetztford",
+          "name": "Хетцфорд"
+        },
+        "QrcDjogmxHXfAcsQ": {
+          "sourceName": "Postern Gate",
+          "name": "Потайные ворота"
+        },
+        "HlvtyG6davRZ3Xlk": {
+          "sourceName": "The Schaffenfest",
+          "name": "Шаффенфест"
+        },
+        "Vx0Ip8GLszSXJTxR": {
+          "sourceName": "Shrine to Taal",
+          "name": "Святилище Таала"
+        },
+        "otHrhw493IFv7zAY": {
+          "sourceName": "Water Gate",
+          "name": "Водяные ворота"
+        },
+        "T8GAVCAjpM6PTmUS": {
+          "sourceName": "The Duchy of Saponatheim",
+          "name": "Герцогство Запонатхайм"
+        },
+        "ZVxhE9KeMGRHZ9xi": {
+          "sourceName": "The County of Kleinwald",
+          "name": "Графство Кляйнвальд"
+        },
+        "YYPNmc1fF0JpQ1zz": {
+          "sourceName": "The Barony of Stürmdunkel",
+          "name": "Баронство Штурмдункель"
+        },
+        "cJUcYvmyZ8bT9gF1": {
+          "sourceName": "Dark Cults and Seedy Gangs",
+          "name": "Тёмные культы и грязные банды"
+        },
+        "4WTjKs1h4QLj5G90": {
+          "sourceName": "The Bloody Nose",
+          "name": "«Разбитый нос»"
+        },
+        "DwTvNIYiISXrS0aq": {
+          "sourceName": "The Blackpikes",
+          "name": "«Чёрные пики»"
+        },
+        "6pjg22hcwtaCERBb": {
+          "sourceName": "The Vigilant Eye",
+          "name": "«Бдительное око»"
+        },
+        "eqwNKEIMYRi9quTb": {
+          "sourceName": "Timeline of Bögenhafen",
+          "name": "Летопись Богенхафена"
+        }
+      }
+    },
+    "t3btEsGyiZjofqZ8": {
+      "sourceName": "Road Wardens",
+      "name": "Дорожные стражники",
+      "pages": {
+        "Rk1hXBHuKmJnM6fS": {
+          "sourceName": "Road Wardens",
+          "name": "Дорожная стража"
+        }
+      }
+    },
+    "tT80gcSmeK5oO5C2": {
+      "sourceName": "Chapter 4 - On To Bögenhafen",
+      "name": "Глава 4 — В Богенхафен",
+      "pages": {
+        "l2kZtajL8d3RlPqO": {
+          "sourceName": "Weissbruck",
+          "name": "Вайсбрюк"
+        },
+        "kbSU1Jly0JW8zbFt": {
+          "sourceName": "Resolution",
+          "name": "Итоги"
+        },
+        "UjP1QeCJYk9OiCGz": {
+          "sourceName": "On To Bögenhafen...",
+          "name": "В Богенхафен…"
+        },
+        "YJz9JyOKgPERXyU5": {
+          "sourceName": "The Journey To Weissbruck",
+          "name": "Путешествие в Вайсбрюк"
+        },
+        "u1LYv9582p9Z4Qr9": {
+          "sourceName": "Journey To Bögenhafen",
+          "name": "В Богенхафен"
+        },
+        "UgxvqjEmm9P7TQVy": {
+          "sourceName": "What's It All About?",
+          "name": "К чему это всё?"
+        }
+      }
+    }
+  }
+}

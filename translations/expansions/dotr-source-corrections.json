@@ -1,0 +1,16 @@
+{
+  "status": "owner-approved",
+  "authorization": "2026-11-28: Да, исправить команду и отметить обрывы",
+  "pages": {
+    "0wbxfMWPYQp5il2A": {
+      "sourceBodySha256": "24286cd3cda32682a365498b200819fb8164f0dc45788e1b3dc490fc4fee503b",
+      "replacements": [
+        {
+          "old": "[[/br 1D10] cannibals for every five minutes of game time spent underground in the crypts, mausoleum, or tunnels. At night, this chance increases to ",
+          "new": ""
+        }
+      ],
+      "reason": "Remove a malformed duplicate before the intact night encounter roll; preserve the existing intact command and 40% label."
+    }
+  }
+}

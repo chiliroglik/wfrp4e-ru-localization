@@ -1,0 +1,398 @@
+{
+  "collection": "wfrp4e-eis.tables",
+  "sourceVersion": "7.2.0",
+  "sourceSha256": "6aaa88133590b7da1a8cbbdeea43ad79bb6028c34cddeae46a96aa7e0d584495",
+  "status": "integrated-dev46-awaiting-offline-acceptance",
+  "entries": {
+    "2FMjitsYqRS8rtxK": {
+      "sourceName": "Fixations",
+      "name": "Навязчивые идеи",
+      "results": {
+        "NB4VCiPlSXbshEl8": {
+          "sourceDescriptionSha256": "75139d738303b493b48d4178940bb59e4cc782b7fff4bfeeca513896d3a73605",
+          "description": "Неодушевлённые предметы"
+        },
+        "WnINw2LagChSKowE": {
+          "sourceDescriptionSha256": "7a25174140f58dab3e00de5a7e9a3fb0328acc62c3cd295a484feeb0532e0abc",
+          "description": "Бедность"
+        },
+        "k8P6uU9GOo5SB1q7": {
+          "sourceDescriptionSha256": "c141faa80e43a11909f5736d1e767f12e1468aa06dadd446081746934e875fc3",
+          "description": "Огонь"
+        },
+        "k1woMRjXoTuxqiQa": {
+          "sourceDescriptionSha256": "b03f16c7ee2224264c8420fe7b6e207f4814b9cb38da983ae52b7607c561b9d3",
+          "description": "Военные деятели и символы войны"
+        },
+        "Hi9fBZPyaCStlEo5": {
+          "sourceDescriptionSha256": "376abe85773418dc789265d91ebb39a76f239e368ef0a8313011e28fce539af9",
+          "description": "Представители и символы власти"
+        },
+        "aZ5i0D1CcXmCrVTy": {
+          "sourceDescriptionSha256": "30e6c784f6e0e56148158ce866326725fff39c40f2a4524f9acdfe698feeb561",
+          "description": "Религиозные деятели и символы веры"
+        },
+        "il0lb2E3DqsX8Rdj": {
+          "sourceDescriptionSha256": "31e590820f062bde9bc31e8e5615956b8c2de19a6a1b684224ffce68d582a2ca",
+          "description": "Чудовища"
+        },
+        "sJ37ThJkeVhrH8DH": {
+          "sourceDescriptionSha256": "39a30eca48f0d4476cff7d157fe6d03507664f1771000a66ef8fe46b28b30fd6",
+          "description": "Мутанты"
+        },
+        "ufCD94dRgENa4bg1": {
+          "sourceDescriptionSha256": "4f535113faca29adc9d9a4cb157262f8efe4a97ab3320626452a040205c26a91",
+          "description": "Полурослики"
+        },
+        "9glgPgWkcXUmRHHP": {
+          "sourceDescriptionSha256": "b370fddfc712a78b684f9ef5b615cc7f5004356b5d1efda045a1546344726809",
+          "description": "Люди"
+        },
+        "oDzBefR1Z1PI04sj": {
+          "sourceDescriptionSha256": "3bde5f9472969ac0ed8781d263e20eba1f04d331ea714007f2ed11ec30d03002",
+          "description": "Гномы"
+        },
+        "v6geD7Z7k9urTwsW": {
+          "sourceDescriptionSha256": "5a542fec40174a5ccee068e449292591a63a76094df9f02cc8f8d6fd5ca88377",
+          "description": "Эльфы"
+        },
+        "HmasZwCeOHTwAtII": {
+          "sourceDescriptionSha256": "a89c546c640f68c595ad52bfd160208bc1a1008adb83c8594e9345884dd57d1c",
+          "description": "Дикие животные"
+        },
+        "CWJFUpAm7F2H7PIq": {
+          "sourceDescriptionSha256": "cefaafbb034393378b761ed142d91e8c641ccc04131191e9f1ea9b5d536bd99c",
+          "description": "Домашние животные"
+        },
+        "E3s6DlALvgj0p4Qn": {
+          "sourceDescriptionSha256": "ed1a5a81b8121ad13a8796e7a7eb113f25d5b18b0a3831bae13d697ba5dae38b",
+          "description": "Магия"
+        },
+        "V4KH7IdoHGoamr6V": {
+          "sourceDescriptionSha256": "373a598974cd99bda2510a1ffe5cd3903e148547a896ae7f79ea6b36df577193",
+          "description": "Болезни"
+        },
+        "yenyl6rhu6XyWz57": {
+          "sourceDescriptionSha256": "7ca7dea906800f87091b819132ecf2aa2b7ea14c9841fa18b9db121d3bbe82dc",
+          "description": "Вода"
+        },
+        "9aeVAJBihU62jRVr": {
+          "sourceDescriptionSha256": "8673823fbc708fbda6b0fca3b8e9f7d53baf095957acf528b330867f48b6c52d",
+          "description": "Богатство"
+        },
+        "3XLfRvEmx4m79Ilw": {
+          "sourceDescriptionSha256": "a908cbd5564b2bf149cdc53c4bda0dee4f1a247fc4807da7443da6017e56bb06",
+          "description": "Счастье"
+        }
+      }
+    },
+    "8s1L1v6RzXks3NBY": {
+      "sourceName": "Optional Encounters (Minor Sewer)",
+      "name": "Дополнительные встречи (малые коллекторы)",
+      "results": {
+        "atcLEQHFJ7aEecvf": {
+          "sourceDescriptionSha256": "2db66412b43853822f02ef58f36665d6bb4f0ff79a39e57056364f024acede7c",
+          "description": "@UUID[JournalEntry.qxnXlkXKtBuIHNfu.JournalEntryPage.HT7DjzPOPFuzWrpw#amoeba]{Амёба}"
+        },
+        "kWnUUPKUW0dSlOiX": {
+          "sourceDescriptionSha256": "f43c4f48b316417889e0a036f2962d9c568586daad63549121d893e3d23abe28",
+          "description": "@UUID[JournalEntry.qxnXlkXKtBuIHNfu.JournalEntryPage.HT7DjzPOPFuzWrpw#bats]{Летучие мыши}"
+        },
+        "i1Pa3jIClHKkXaS1": {
+          "sourceDescriptionSha256": "6bdf5f5515b3bda58352b8d15f9bde86a9a86f7030e62a38bc3c97b571d99ccd",
+          "description": "@UUID[JournalEntry.qxnXlkXKtBuIHNfu.JournalEntryPage.HT7DjzPOPFuzWrpw#deadly-mould]{Смертоносная плесень}"
+        },
+        "rhy3INZTMeUNDfXY": {
+          "sourceDescriptionSha256": "695f8e2599d09e1392bcc7a2c19dab2dc5a95e82cd5849678a94ae388ec4678e",
+          "description": "@UUID[JournalEntry.qxnXlkXKtBuIHNfu.JournalEntryPage.HT7DjzPOPFuzWrpw#methane-pocket]{Скопление метана}"
+        },
+        "4UBcu8UrReRpIreS": {
+          "sourceDescriptionSha256": "a8567ca28a4179fdb531bcbc0c96b46c47a5fbc0a2a2d2483f8374bf58a665bc",
+          "description": "@UUID[JournalEntry.qxnXlkXKtBuIHNfu.JournalEntryPage.HT7DjzPOPFuzWrpw#unseen-obstacle]{Незаметное препятствие}"
+        },
+        "Z0M0pdHS4k1RIO5D": {
+          "sourceDescriptionSha256": "c33cc9b55d333b91ca930eb8830bd1f8f680a3cadd4486702b8cd56962a28f2b",
+          "description": "@UUID[JournalEntry.qxnXlkXKtBuIHNfu.JournalEntryPage.HT7DjzPOPFuzWrpw#hole]{Яма}"
+        }
+      }
+    },
+    "Oi3bKabrrjoEiVRQ": {
+      "sourceName": "Optional Encounters (Major Sewer)",
+      "name": "Дополнительные встречи (главные коллекторы)",
+      "results": {
+        "atcLEQHFJ7aEecvf": {
+          "sourceDescriptionSha256": "2db66412b43853822f02ef58f36665d6bb4f0ff79a39e57056364f024acede7c",
+          "description": "@UUID[JournalEntry.qxnXlkXKtBuIHNfu.JournalEntryPage.HT7DjzPOPFuzWrpw#amoeba]{Амёба}"
+        },
+        "kWnUUPKUW0dSlOiX": {
+          "sourceDescriptionSha256": "f43c4f48b316417889e0a036f2962d9c568586daad63549121d893e3d23abe28",
+          "description": "@UUID[JournalEntry.qxnXlkXKtBuIHNfu.JournalEntryPage.HT7DjzPOPFuzWrpw#bats]{Летучие мыши}"
+        },
+        "i1Pa3jIClHKkXaS1": {
+          "sourceDescriptionSha256": "6bdf5f5515b3bda58352b8d15f9bde86a9a86f7030e62a38bc3c97b571d99ccd",
+          "description": "@UUID[JournalEntry.qxnXlkXKtBuIHNfu.JournalEntryPage.HT7DjzPOPFuzWrpw#deadly-mould]{Смертоносная плесень}"
+        },
+        "rhy3INZTMeUNDfXY": {
+          "sourceDescriptionSha256": "52fb123ebc91368726f23cec09766dc1256fa051aa7284df3289568284a7f4da",
+          "description": "@UUID[JournalEntry.qxnXlkXKtBuIHNfu.JournalEntryPage.HT7DjzPOPFuzWrpw#rats]{Крысы}"
+        },
+        "4UBcu8UrReRpIreS": {
+          "sourceDescriptionSha256": "2738f897850e8d53d68a8a160c60b2da21be6b6f4d1f7fce20b5df7296659d1b",
+          "description": "@UUID[JournalEntry.qxnXlkXKtBuIHNfu.JournalEntryPage.HT7DjzPOPFuzWrpw#thief]{Вор}"
+        },
+        "42cKXHdVG5JkSl8h": {
+          "sourceDescriptionSha256": "695f8e2599d09e1392bcc7a2c19dab2dc5a95e82cd5849678a94ae388ec4678e",
+          "description": "@UUID[JournalEntry.qxnXlkXKtBuIHNfu.JournalEntryPage.HT7DjzPOPFuzWrpw#methane-pocket]{Скопление метана}"
+        },
+        "8f6InfWEwjYoJSZG": {
+          "sourceDescriptionSha256": "19e6c768d39749cb3e86a5db39a3886d4438eb9542f2ed41541710d50c9bbace",
+          "description": "@UUID[JournalEntry.qxnXlkXKtBuIHNfu.JournalEntryPage.HT7DjzPOPFuzWrpw#dangerous-walkway]{Опасный проход}"
+        },
+        "Z0M0pdHS4k1RIO5D": {
+          "sourceDescriptionSha256": "a8567ca28a4179fdb531bcbc0c96b46c47a5fbc0a2a2d2483f8374bf58a665bc",
+          "description": "@UUID[JournalEntry.qxnXlkXKtBuIHNfu.JournalEntryPage.HT7DjzPOPFuzWrpw#unseen-obstacle]{Незаметное препятствие}"
+        }
+      }
+    },
+    "mt2SIbr47G5S7YlZ": {
+      "sourceName": "Positive Encounters",
+      "name": "Благоприятные встречи",
+      "results": {
+        "GfQdWcS4MW96h7yC": {
+          "sourceDescriptionSha256": "56a8927da699841d99c9c27c72d5e6ec993ee9f073cb9950def2c35260816800",
+          "description": "<b>Хорошая компания</b>: Случайная встреча с другими путешественниками напоминает персонажам, что на дорогах ещё встречаются порядочные люди. Разумеется, если сами персонажи не отличаются порядочностью, они могут попытаться воспользоваться ситуацией."
+        },
+        "tClz0mLwQMclXqQF": {
+          "sourceDescriptionSha256": "f4be810ce7577fbaf8a8ef68c08cfb6fdf950c267e1ec74936fb3cf3998e5eb3",
+          "description": "<b>Вот это полезно!</b>: Персонажи узнают нечто важное для своего приключения: слух, содержание потерянного послания, становятся свидетелями того, чего им видеть не полагалось, или получают подобные сведения."
+        },
+        "mJNhQDy4i0kGVxGL": {
+          "sourceDescriptionSha256": "2b12736b58d493956238ec5a90808b2329eb8114259f34ab16c3843b2c1be2aa",
+          "description": "<b>Прекрасный ночлег</b>: Персонажи проходят мимо уютного постоялого двора. Если они готовы потратить несколько монет, то обретут душевный покой, досыта поедят и избавятся от всех сохранявшихся состояний."
+        },
+        "2OlBIuxjk9Baeyiz": {
+          "sourceDescriptionSha256": "72c204ed7b598bb23f0d6e94b48ee0f30456ad61127271d26de75c07fddf0a56",
+          "description": "<b>Свободное время</b>: Путешествие проходит настолько спокойно и беспрепятственно, что у персонажей остаётся свободное время. Каждый персонаж может предпринять дополнительное дорожное занятие."
+        },
+        "A6LIWOeByoITvko1": {
+          "sourceDescriptionSha256": "351ffa33486ef691856e02ff911868e18fd03e7d29c38fcdee637b6ad0bf4f1e",
+          "description": "<b>Доброе слово</b>: Простой добрый поступок персонажей приводит попутчика в восторг. Весть об их поступке достигает места назначения, и как минимум один встреченный там персонаж ведущего будет хорошего мнения о героях."
+        },
+        "KeYRuE57EKq54X3b": {
+          "sourceDescriptionSha256": "6d58cdaf6d6d44653ee232e0b0ac5c08c301e3226f2479cf3240458bbcc56d4e",
+          "description": "<b>Короткий путь!</b>: Ещё раз изучив карты или расспросив местных жителей, персонажи находят короткий путь через эту местность. Они могут пропустить следующий этап путешествия."
+        },
+        "VbCb4CTZVQyicoYu": {
+          "sourceDescriptionSha256": "c57a1b56366fac23af1b8fae37da8e86245cc56dbce63dca9c3d0a43a1ce7602",
+          "description": "<b>Спокойное путешествие</b>: Путь проходит благополучно, персонажи хорошо отдыхают, пейзажи вдохновляют, а возможно, им встречается целитель или отзывчивый жрец. Персонажи могут восстановить все раны и снять все состояния @Condition[Fatigued]."
+        }
+      }
+    },
+    "tAC9KkxanOvPiLH3": {
+      "sourceName": "Optional Encounters (Schaffenfest)",
+      "name": "Дополнительные встречи (Шаффенфест)",
+      "results": {
+        "GzojC5I1YNMeOapG": {
+          "sourceDescriptionSha256": "73479d6d7d8b77299d66c1ad0c501182d2c203f72ffe6bddb5970aacd897e4db",
+          "description": "@UUID[JournalEntry.MB5a0zBGJcZhEYUI.JournalEntryPage.KrRntV6J4kytBcjR#accusation]{Обвинение}"
+        },
+        "rkEJgtVYEZYooKbN": {
+          "sourceDescriptionSha256": "fd8ae5c1eef1b25af1a5d46af91471c0343da3c1b43e07b7b2efba4cedbe7f48",
+          "description": "@UUID[JournalEntry.MB5a0zBGJcZhEYUI.JournalEntryPage.KrRntV6J4kytBcjR#arrest]{Арест}"
+        },
+        "lGouUAobCAbyySQO": {
+          "sourceDescriptionSha256": "0f8b6b4dff51bdde0fa353a0739b63249fbbaccc6471e55445fc487ba6f8ffce",
+          "description": "@UUID[JournalEntry.MB5a0zBGJcZhEYUI.JournalEntryPage.KrRntV6J4kytBcjR#beer-tent]{Пивной шатёр}"
+        },
+        "GBpxG5ztfQbawSfR": {
+          "sourceDescriptionSha256": "e58e65c204779412a0898734ceab7ec0a9495f42a645ac567237cee3f9931066",
+          "description": "@UUID[JournalEntry.MB5a0zBGJcZhEYUI.JournalEntryPage.KrRntV6J4kytBcjR#beggar]{Нищий}"
+        },
+        "mYduv1oyjsTxblnz": {
+          "sourceDescriptionSha256": "57fd36424cf9fe2768993245bcd73e29ea14a50ae631d8d608d60609e08f3053",
+          "description": "@UUID[JournalEntry.MB5a0zBGJcZhEYUI.JournalEntryPage.KrRntV6J4kytBcjR#bigotry]{Предубеждения}"
+        },
+        "thcxfOA6fCUrJw3U": {
+          "sourceDescriptionSha256": "b15d50eb123a9a2351f8a373564aa6490db2b01636c887d682d061dbf69f545b",
+          "description": "@UUID[JournalEntry.MB5a0zBGJcZhEYUI.JournalEntryPage.KrRntV6J4kytBcjR#bodyguard]{Телохранитель}"
+        },
+        "8C4Pw3GXDP9D2ib7": {
+          "sourceDescriptionSha256": "af5648baeadd23b8758522ec801a55e4eecfbe5b7a87d81f796d1f9ae507f1ae",
+          "description": "@UUID[JournalEntry.MB5a0zBGJcZhEYUI.JournalEntryPage.KrRntV6J4kytBcjR#brawl]{Драка}"
+        },
+        "ewz6OCdBIhvaBJCS": {
+          "sourceDescriptionSha256": "41ccf179834c174d4ac537001ae4c138243adbc9b1f96db871c62264ec1f5984",
+          "description": "@UUID[JournalEntry.MB5a0zBGJcZhEYUI.JournalEntryPage.KrRntV6J4kytBcjR#bunko-artist]{Мошенник}"
+        },
+        "bcn71sZfIJJXhOTc": {
+          "sourceDescriptionSha256": "5d2d0a3de984d3e24311acb493020c61fb9d502f54767da0df1341c2f211ec15",
+          "description": "@UUID[JournalEntry.MB5a0zBGJcZhEYUI.JournalEntryPage.KrRntV6J4kytBcjR#entertainer]{Артист}"
+        },
+        "gVYbQRyBcgBIroIa": {
+          "sourceDescriptionSha256": "3dbfa4982200c7f44b07f05cf2bfa13abc99951e6eed56e55e3b6e4a1900b14e",
+          "description": "@UUID[JournalEntry.MB5a0zBGJcZhEYUI.JournalEntryPage.KrRntV6J4kytBcjR#escaped-livestock]{Сбежавший скот}"
+        },
+        "K2L3koK9OH3e2M7V": {
+          "sourceDescriptionSha256": "17bd6b2cc31ee841fa5d44676628de20c1d2ac70d8f2ea15b20797c2dbb24f7d",
+          "description": "@UUID[JournalEntry.MB5a0zBGJcZhEYUI.JournalEntryPage.KrRntV6J4kytBcjR#fair-games]{Ярмарочные игры}"
+        },
+        "HWzzoObFJJ4UHLkb": {
+          "sourceDescriptionSha256": "59e58da28b0e258f9fc46d11de199fed3b204ca5a111d4a627c5d9c410b7b2fe",
+          "description": "@UUID[JournalEntry.MB5a0zBGJcZhEYUI.JournalEntryPage.KrRntV6J4kytBcjR#mercenaries]{Наёмники}"
+        },
+        "Zb7ebgBbKcm3Mlpi": {
+          "sourceDescriptionSha256": "ef056b00156787c3dd0d725eadfaaa77d55a18851ca7fed660d737116c493032",
+          "description": "@UUID[JournalEntry.MB5a0zBGJcZhEYUI.JournalEntryPage.KrRntV6J4kytBcjR#vendors]{Торговцы}"
+        },
+        "H7Hgjchfohsxxuul": {
+          "sourceDescriptionSha256": "5eb51ca83e61f6ff001ae795f8680d4a010f3d365cdbfaac1b140a9606d29a15",
+          "description": "@UUID[JournalEntry.MB5a0zBGJcZhEYUI.JournalEntryPage.KrRntV6J4kytBcjR#thief]{Вор}"
+        },
+        "WX3PwxcUL3gAFhsa": {
+          "sourceDescriptionSha256": "2077990a2e6c8dab515a77c241e0a980ce326197aa58f09e0996ef156dcdc35b",
+          "description": "@UUID[JournalEntry.MB5a0zBGJcZhEYUI.JournalEntryPage.KrRntV6J4kytBcjR#watch-patrol]{Патруль стражи}"
+        }
+      }
+    },
+    "zvHnOQRykqxZQyq2": {
+      "sourceName": "Harmful Encounters",
+      "name": "Неблагоприятные встречи",
+      "results": {
+        "YiQxFmJe0dJJ3YSf": {
+          "sourceDescriptionSha256": "8fb95a2329b46c14243f7461dba0c3598b3c21eb48664d8ae610e81c8b669059",
+          "description": "<b>Утомительный путь!</b>: Дорога перекрыта: мост разрушен, река запружена, дорога затоплена или возникло другое непреодолимое препятствие. Один персонаж проходит <strong>обычную (+20) проверку Выживания</strong>, чтобы найти подходящий обход. В противном случае всем приходится пробиваться дальше, получая состояние @Condition[Fatigued]."
+        },
+        "CAtJi1NMMDeMF0vN": {
+          "sourceDescriptionSha256": "c55302e885babbf17759840561c1b29f8bd8fbc67fb91aa6b159e386f121eb4d",
+          "description": "<b>Воры!</b>: Персонажей каким-то образом обокрали. Возможно, вор путешествовал вместе с ними, сидел ночью у их костра или лишь ненадолго заговорил с ними на дороге. Они быстро теряют его из виду, но по прибытии замечают впереди: добыча всё ещё при нём. Возможно, кошель стал жертвой ловких пальцев @UUID[Actor.Akw4KEOxJei6b0Hf]{Вольмара Ротте}, а может быть, @UUID[Actor.bemI8rGjEeeIrKvI]{Вильгельм Кинд} увёл одно из верховых животных?"
+        },
+        "aDFYXesUgaaZCnak": {
+          "sourceDescriptionSha256": "0cec3b971f016fa708f5a0beeefffea9970c6263542af2f04b945b6ea213730c",
+          "description": "<b>Недружелюбная местность</b>: В пути персонажам становится ясно, что здесь обитают разбойники, чудовища или кто похуже. Можно рискнуть и пройти через эту территорию: каждому персонажу потребуется успешная <strong>серьёзная (+0) проверка Скрытности (сельская местность)</strong>, иначе группа попадёт в засаду. Или можно пойти в обход, получив состояние @Condition[Fatigued] из-за тяжёлого перехода."
+        },
+        "LvtHIH3cm1LdfG6Y": {
+          "sourceDescriptionSha256": "bfec540d66fc12a6405dda83fe8ac29a751b1b1ac70760b43923e6fbc921c8e6",
+          "description": "<b>Отравленная земля</b>: Местность, через которую идут персонажи, осквернена старым производством, войной или тёмной магией. С виду всё нормально, но реки несут заразу, животные испорчены, а в воздухе таится болезнь. Персонажам, которые попробуют добывать здесь пропитание, заберут местные припасы или задержатся слишком надолго, придётся столкнуться с ядами, болезнями, а возможно, и со Скверной."
+        },
+        "cPvGDaTmdvgrH26i": {
+          "sourceDescriptionSha256": "77cf9d394487534fbdc706f97599ba6fd98f91f5ac6891935a3e9556add45dc2",
+          "description": "<b>Даже природа вас ненавидит!</b>: Природа угрожает персонажам: опасные животные, грозы, болезни, насекомые — что угодно. Это может привести к схватке, получению состояния или небольшой, но жестокой стычке, если для укрытия они выберут не ту пастушью хижину. Рассмотрите существ из раздела Compendium.wfrp4e-core.journals.3ZynTGhFpgwv6l1n.JournalEntryPage.ahM2hOJnyXcSKrdS]{Звери Рейкланда}."
+        },
+        "oyiXO4RZMgXFrxLk": {
+          "sourceDescriptionSha256": "2a8c72a69f72c53d0590ebf581d2ee9e19fed5cf1f831c0aefa311e2f49c3a41",
+          "description": "<b>Ужасная погода</b>: Когда персонажи разбивают лагерь, небо темнеет, ветер усиливается, и ночью погода неожиданно меняется. К следующему броску @Table[weather]{Погода} прибавьте +40 (правый щелчок позволяет применить модификатор). Если это последний этап путешествия, непогода вместо этого обрушивается на место назначения, где все оказываются в дурном настроении."
+        },
+        "ESyjNNZMTKRNqPAD": {
+          "sourceDescriptionSha256": "34c10c2e266b8aa8dda21881b5736bdd83307789926149c592ce7f2870b2a48d",
+          "description": "<b>Повреждённое снаряжение</b>: Из-за тряской дороги, потерянного вьюка или порванной палатки важная часть дорожного снаряжения персонажей утрачена или уничтожена. Это может быть хороший непромокаемый плащ, палатка или треснувшее колесо телеги. Может потребоваться ремонт, либо персонажу придётся терпеть непогоду, рискуя пострадать от воздействия окружающей среды."
+        },
+        "8woubRQIUa75Apg6": {
+          "sourceDescriptionSha256": "a2f0b4678f62326c13346a6ea5b8250d9b6fa1ac7092d89f5ab46ec14be0d3f3",
+          "description": "<b>Антисанитария!</b>: Неудачное место для лагеря или кишащий паразитами постоялый двор — все персонажи подверглись опасности заражения ужасной болезнью @UUID[Compendium.wfrp4e-core.items.BC4QyBeYAiw8cRuM]{Грузовая оспа}!"
+        },
+        "QlUv20c2aAi71rl3": {
+          "sourceDescriptionSha256": "c2effcc1dcd37b5455f01e1d232f234ed0070c2d4bd6c65c48bb7e8593f1d746",
+          "description": "<b>Сбежавшее животное!</b>: Ночью одно из верховых животных персонажей сбегает из лагеря или конюшни. Чтобы вернуть беглеца, персонаж должен получить состояние @Condition[Fatigued]. При ночных поисках под дождём, ливнем, снегом или в метель ему также придётся пройти проверку на воздействие окружающей среды."
+        }
+      }
+    },
+    "CDKkq67DcUSY399E": {
+      "sourceName": "Зона попадания - Четвероногие",
+      "name": "Зона попадания - Четвероногие",
+      "results": {
+        "oVUDbvYHQhToBaQM": {
+          "sourceDescriptionSha256": "9bb0aacc6d51f1408ed983b84c42e941fca204de70ff5595a4d1b7cff8b22815",
+          "description": "Голова"
+        },
+        "kmRcfCxMs8dZosT8": {
+          "sourceDescriptionSha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9",
+          "description": "Туловище"
+        },
+        "xSpgeWRfKdXAJOqY": {
+          "sourceDescriptionSha256": "34c67221ca9508a27bd336b5b5f46d173c29043b3bf7013e4c502cfe0ff29273",
+          "description": "Передняя левая нога"
+        },
+        "CkBEI2tvddTPHxAm": {
+          "sourceDescriptionSha256": "96d15ce6a749f811362b73abc1c6268094cb7f5c5f2362a94081c1cdf8669bc9",
+          "description": "Передняя правая нога"
+        },
+        "TBDgsjLhyXD2JnbC": {
+          "sourceDescriptionSha256": "38a9df970f36c00a7a5587af51d419bfe82dc363754320faf1ed685b0625ed29",
+          "description": "Задняя левая нога"
+        },
+        "5whWpykKnGVuQzM4": {
+          "sourceDescriptionSha256": "055b87cf096523fad0221dfb2d6b85a974dd1aed6717ba3c18658dfec49eb909",
+          "description": "Задняя правая нога"
+        }
+      }
+    },
+    "UPz8QWKneNcPPAgp": {
+      "sourceName": "Делирий",
+      "name": "Делирий",
+      "results": {
+        "rzLrm9axHHs6O4Ek": {
+          "sourceDescriptionSha256": "81dccb325a02c07bb1eddd3a5e885ac51fbd79f4dcb122b6549301385ccf7c1c",
+          "description": "<b>Просветление</b>: Наступает период блаженного покоя. Все состояния, ранее полученные от делирия, снимаются."
+        },
+        "Vtgnka8dPg6i6Sqi": {
+          "sourceDescriptionSha256": "954a589667dbc189bf7ae9a118b6a03b8c26baae2fb148333f2837324d20f9a6",
+          "description": "<b>Беспокойный сон</b>: Вы ворочаетесь во сне и не отдыхаете. Получите 1 @Condition[Unconscious] на следующий час и 1 @Condition[Fatigued] на следующие [[/r 1d10]] часов."
+        },
+        "wjUUEucJxc8jAyPU": {
+          "sourceDescriptionSha256": "8417cf753d4c2da7d2069e73ffec1802df9b4cc53eab40467bc0ac5a464dd960",
+          "description": "<b>Смятение</b>: Странные искажённые видения дают одно состояние @Condition[Stunned] на следующий час."
+        },
+        "3OeZjdvQrQdEfMaS": {
+          "sourceDescriptionSha256": "765a309b3930e5c5abf3c632327161ad9ff8a6ad2dd0d20a4848e98bfbce7667",
+          "description": "<b>Галлюцинации</b>: Вы видите странные пугающие образы и должны проходить проверку против Ужаса 3 каждые 10 минут в течение следующего часа. Также получите +1 @Condition[Stunned] на следующие [[/r 1d10]] часов."
+        }
+      }
+    },
+    "o8w4yttEZTotQ7jW": {
+      "sourceName": "Случайные встречи",
+      "name": "Случайные встречи",
+      "results": {
+        "xxMT8d6GwiKnjs8K": {
+          "sourceDescriptionSha256": "28f0f9d581e81bfd4dcc3d6821165acbdf92855468d71915d8872bc62a90f822",
+          "description": "<b>Подозрительная обстановка</b>: В сегодняшнем пути что-то не так: дорога странно тиха, дичи мало, редкие встречные косятся и спешат прочь. Что-то неладно… Или вам лишь кажется."
+        },
+        "xMivwBfo1DTxtkEL": {
+          "sourceDescriptionSha256": "a70032981ebc1356c90412088edbb8821cf4866105b1746b0d71b7114c867a85",
+          "description": "<b>Поле битвы</b>: Персонажи находят место недавнего сражения. Резня зеленокожих, дорожное ограбление, стычка с разбойниками или нечто хуже? Немногие мародёры успели обыскать тела, и взять ещё есть что… Но далеко ли виновники и как отнесутся к чужакам, подбирающим остатки?"
+        },
+        "41fq6XqaisN7rJDv": {
+          "sourceDescriptionSha256": "71248bf306a8682d878b704f03a0b0a1f4da777826e499ed604c9463898ba34b",
+          "description": "<b>Несчастная толпа</b>: Персонажи проходят мимо процессии сбившихся в кучу угнетённых людей. Беженцы, кающиеся, прокажённые или нечто зловещее? Кем бы ни была основная группа, среди неё могут скрываться дополнительные угрозы."
+        },
+        "7PSb46OX9S2XTuu5": {
+          "sourceDescriptionSha256": "f31d0af4ec48f1e2168521f47f07f7923e024469a7b465787151c7362348717b",
+          "description": "<b>Только не они снова!</b>: Соперник или иной источник раздражения преследует персонажей в пути. Играйте комично, но сделайте его по-настоящему назойливым и постоянно возвращающимся бедствием. Возможно, @UUID[Actor.1h2eSRt6aRo25Eu3]{Дельберц Трётте} никак не перестанет втягивать их в очередную схему быстрого обогащения."
+        },
+        "yTONlTXSEJoqu3nx": {
+          "sourceDescriptionSha256": "e011dd157817d9350cdf1f1dcfb10b37e827a0a0a7a9030cb19215348657d9fe",
+          "description": "<b>Дорожные искушения</b>: Взгляд привлекает необычное: роскошный уютный постоялый двор в глуши, оставленный костёр с аппетитным жареным кабаном, звуки бродячего цирка. Свернут ли персонажи с пути, чтобы исследовать и насладиться? Какие скрытые опасности окружают соблазны?"
+        },
+        "oVOcph6xuhjj7WHx": {
+          "sourceDescriptionSha256": "4c015b2de531ec401a42f03aac3a4b54ac3b28254040eeed6b33ab6d6868ac69",
+          "description": "<b>Дурное влияние!</b>: Персонажи обижают попутчика — мнимой обидой, случайным столкновением или намеренным оскорблением. Как бы то ни было, по прибытии он распространяет о группе дурные и, возможно, ложные слухи."
+        },
+        "vHFQTWWaJLg7h5QY": {
+          "sourceDescriptionSha256": "5648211745f49e5640476b28e52fe3fc622f37854b69c250140d1d4211c55ea5",
+          "description": "<b>Платная дорога</b>: Впереди местный дворянин, торговое предприятие или «частная инициатива» установили пошлину. Заплатят ли персонажи грабительский сбор соразмерно своему статусу или попытаются обойти власти? Подробнее см. @UUID[JournalEntry.t3btEsGyiZjofqZ8.JournalEntryPage.Rk1hXBHuKmJnM6fS#toll-houses]{Заставы}."
+        },
+        "7SSCPEq66ByG0nr2": {
+          "sourceDescriptionSha256": "6dd59aec193ec903ce75a63152f4eb8fc02e8f41c9a54c322d10d081d9e0633d",
+          "description": "<b>То, чего не должно быть</b>: Здесь есть нечто неуместное: чёрный каменный обелиск среди зелёного леса, странные руны на стволах, мерцающий холодный свет за отблесками костра. Что бы это ни было, другие тоже видели его, и в месте назначения полнятся слухи."
+        },
+        "eri9iTAOoJaahpyO": {
+          "sourceDescriptionSha256": "e30759fc94b4c8942b1cb74e3c37967969eba0c9fa56e8df230d0ff4eb1b9519",
+          "description": "<b>Провидение</b>: Боги посылают весть: откровение о прошлом, толкование настоящего или предупреждение о будущем. Они говорят не как смертные, а знаками природы и обстоятельств: ворон со скорпионом, дёргающимся в клюве; олень, пронзённый сквозь грудь цветущей ветвью. Проверка Знания (теология) даст больше сведений, но символы должны быть понятны всем жителям Империи."
+        },
+        "bK9WYAbKBprINMdo": {
+          "sourceDescriptionSha256": "920b374f5231faf222fe9c20fc0341dfe0e2d8969c1469c51a5519cd5c809456",
+          "description": "<b>Друг в беде</b>: Другому путнику или группе нужна помощь. Возможно, сломалась телега или досаждают волки. Если персонажи проводят их до цели, те могут отблагодарить за безопасное прибытие."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,3146 @@
+{
+  "label": "Предметы (Враг в тени)",
+  "mapping": {
+    "effects": {
+      "path": "effects",
+      "converter": "ruOverlayEffects"
+    },
+    "contraction": {
+      "path": "system.contraction.value",
+      "converter": "ruOverlayEisDiseaseField"
+    },
+    "symptoms": {
+      "path": "system.symptoms.value",
+      "converter": "ruOverlayEisDiseaseField"
+    },
+    "incubationValue": {
+      "path": "system.incubation.value",
+      "converter": "ruOverlayEisDiseaseField"
+    },
+    "incubationUnit": {
+      "path": "system.incubation.unit",
+      "converter": "ruOverlayEisDiseaseField"
+    },
+    "durationUnit": {
+      "path": "system.duration.unit",
+      "converter": "ruOverlayEisDiseaseField"
+    }
+  },
+  "entries": {
+    "0MxaNsefsQObrIQy": {
+      "name": "Дополнительные ноги",
+      "description": "<p>+1 Скорость; эту мутацию нельзя скрыть</p>",
+      "effects": {
+        "item": "0MxaNsefsQObrIQy",
+        "effects": {
+          "2LAaB9MqA025tcAA": {
+            "sourceName": "Multiple Legs",
+            "name": "Дополнительные ноги",
+            "scripts": []
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "0TeeOpkYRgKeSjiZ": {
+      "name": "Мощь Хаоса (Тзинч)",
+      "description": "<p>Персонаж призывает Темных Богов Хаоса себе на помощь, создавая небольшой эфирный разрыв. Порог сотворения любых заклинания, произнесенных в радиусе [рейтинг харизмы] ярдов от точки, на которую нацелено заклинание, уменьшаются вдвое. Любой персонаж, находящийся в области воздействия должен успешно проходить <strong>Заурядную (+20) проверку Стойкости</strong> в конце каждого раунда или получить +1 пункт скверны. Любой, кто сотворяет заклинание в зоне воздействия, проходит проверки с </strong>Заурядной (+20)</strong> сложностью.</p>\n\n<p> <b>Школа:</b> Цели заклинаний из Школы Тзинча раздираются преобразующей магией Хаоса. Цели, пораженные заклинанием из Школы Тзинча, должны успешно пройти <strong>Серьезную (+0) проверку Cтойкости</strong> или получить +1 пункт скверны. Если они пройдут проверку, то вместо этого получат +1 пункт удачи, который можно использовать как обычно. Таковы прихоти Тзинча.</p>",
+      "effects": {
+        "item": "0TeeOpkYRgKeSjiZ",
+        "effects": {
+          "OpjmUwcDJXeOUSWe": {
+            "sourceName": "Power of Chaos",
+            "name": "Мощь Хаоса",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "CN Halved",
+                "label": "Порог сотворения уменьшен вдвое",
+                "trigger": "prePrepareItem",
+                "script": "[Script.33PWizq5F7pkKnQT]"
+              },
+              {
+                "index": 1,
+                "sourceLabel": "Difficulty",
+                "label": "Сложность",
+                "trigger": "dialog",
+                "script": "[Script.KG4TxnXiLLpfWOQO]"
+              },
+              {
+                "index": 2,
+                "sourceLabel": "End Round",
+                "label": "Конец раунда",
+                "trigger": "endRound",
+                "script": "[Script.4pQW4WLyhjbZR85k]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "0VpEA88S9JOvyEFS": {
+      "name": "Пучки перьев",
+      "description": "<p>Совершите дважды бросок, чтобы определить @Table[hitloc]{части тела}</p>",
+      "effects": {
+        "item": "0VpEA88S9JOvyEFS",
+        "effects": {
+          "DkXBoIpEZth3QSgZ": {
+            "sourceName": "Patchy Feathers",
+            "name": "Пучки перьев",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Patchy Feathers",
+                "label": "Пучки перьев",
+                "trigger": "immediate",
+                "script": "[Script.iBEPQ3NwtI9DfkEy]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "0ZxDmvsU1HIBzuSP": {
+      "name": "Истощение",
+      "description": "<p>-10 сила, +5 проворство</p>",
+      "effects": {
+        "item": "0ZxDmvsU1HIBzuSP",
+        "effects": {
+          "PPXqHpK6l3npgr31": {
+            "sourceName": "Emaciated",
+            "name": "Истощение",
+            "scripts": []
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "1Ht88EsWOOkQeCk6": {
+      "name": "Перепончатые лапы",
+      "description": "<p>Персонаж получает черту @UUID[Compendium.wfrp4e-core.items.sJ3yX1kvzu2hgNq5]{амфибия}; эту мутацию можно скрыть только одеждой</p>",
+      "effects": {
+        "item": "1Ht88EsWOOkQeCk6",
+        "effects": {
+          "QxybiNIQSEDctScR": {
+            "sourceName": "Webbed Feet",
+            "name": "Перепончатые лапы",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Webbed Feet",
+                "label": "Перепончатые лапы",
+                "trigger": "immediate",
+                "script": "[Script.eHRv7f2BTtle6Y1K]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "1JMeEaM2nDHU5gp7": {
+      "name": "Звериная шкура",
+      "description": "<p>Вы больше не страдаете от последствий воздействия в холодном климате; эффекты воздействия в жарком климате удваиваются ; эту мутацию нельзя скрыть</p>"
+    },
+    "1T6t6Cu4LvKWUMO5": {
+      "name": "Единение с магией",
+      "description": "<p><span class=\"fontstyle0\">Все заклинания, произнесенные в пределах Рейтинга СВ ярдов от вас, получаются +1 УУ к сотворению. Этот бонус можно получить только один раз за сотворение, независимо от того, сколько персонажей с талантом находится рядом.</span></p>",
+      "effects": {
+        "item": "1T6t6Cu4LvKWUMO5",
+        "effects": {
+          "n82gqJU3NCAgXQwY": {
+            "sourceName": "Suffused with Magic",
+            "name": "Единение с магией",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Claim Suffused with Magic bonus",
+                "label": "Учесть бонус единения с магией",
+                "trigger": "dialog",
+                "script": "[Script.TY0xSQ00XXyEr49r]"
+              }
+            ]
+          },
+          "NM54wG5D1lcnNind": {
+            "sourceName": "Suffused with Magic",
+            "name": "Единение с магией",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Claim Suffused with Magic bonus",
+                "label": "Учесть бонус единения с магией",
+                "trigger": "dialog",
+                "script": "[Script.TY0xSQ00XXyEr49r]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "1g4x4kW7is39y7vu": {
+      "name": "Одержимость (Тзинч)",
+      "description": "<p>У персонажа должен быть любимый или важный предмет, принадлежащий цели. Персонаж вплетает магию, наполненную скверной Хаоса, в объект, который, в свою очередь, воздействует на цель. Цель становятся одержимой чем-то: точная природа одержимости зависит от конкретного человека и используемой школы. Например, при использовании Школы Нургла <em>Одержимость</em> может привести к тому, что недавно раненая цель начнет ковырять свои струпья. Школа Слаанеш могут заставить гедониста или гурмана переедать.</p>\n<p>Цель должна успешно проходить <strong>Заурядную (+20) проверку Стойкости</strong> каждый час или поддаваться своей одержимости. В случае неудачи следующая проверка становятся <strong>Серьезной (+0)</strong>. Последующие неудачи делают проверки все более сложными, пока они не станут <strong>Безумными (-30)</strong>. Если цель когда-нибудь совершит неудачную проверку (выбросит дубль во время проваленной проверки), цель становится полностью одержимой. Она может только потакать своей навязчивой идее, независимо от затрат или последствий, в течение [[/r d10]]-[рейтинг силы воли] часов (минимум 1 час). В конце срока действия заклинания, в дополнение к любым другим физическим, социальным или финансовым последствиям, цель должна успешно пройти </strong>Серьезную (+0) проверку Стойкости</strong> или получить +1 пункт скверны.</p>\n<p>Это заклинание может воздействовать на цель только один раз для каждой Школы, с помощью которой оно было сотворено. Любые попытки воздействовать на ту же цель с помощью этого заклинания не имеют никакого эффекта. </p>\n\n<p> <b>Школа:</b> Цели заклинаний из Школы Тзинча раздираются преобразующей магией Хаоса. Цели, пораженные заклинанием из Школы Тзинча, должны успешно пройти <strong>Серьезную (+0) проверку Cтойкости</strong> или получить +1 пункт скверны. Если они пройдут проверку, то вместо этого получат +1 пункт удачи, который можно использовать как обычно. Таковы прихоти Тзинча.</p>"
+    },
+    "21Wrt7zj0HBHRI5K": {
+      "name": "Тяжелый боевой конь",
+      "description": "<p>@UUID[Actor.NJxgxApkhZixXYEj]{Тяжелый боевой конь} (Дестриэ)</p>\n<p>Грузоподъемность: 20</p>"
+    },
+    "24ffgX9chl463jsM": {
+      "name": "Крысиная голова",
+      "description": "<p>Персонаж получает черты @UUID[Compendium.wfrp4e-core.items.pLW9SVX0TVTYPiPv]{Укус +4} и @UUID[Compendium.wfrp4e-core.items.V0c3qBU1CMm8bmsW]{заразный}; эту мутацию нельзя скрыть</p>",
+      "effects": {
+        "item": "24ffgX9chl463jsM",
+        "effects": {
+          "88JuLRWkZ2PKDFDQ": {
+            "sourceName": "Rat Head",
+            "name": "Крысиная голова",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Rat Head",
+                "label": "Крысиная голова",
+                "trigger": "immediate",
+                "script": "[Script.ZGlJnrIemqul24j7]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "3TDE8Or2cx1HEXbR": {
+      "name": "Нечестивый посланник (Неделимый)",
+      "description": "<p>Персонаж вызывает рой мелких демонов, управляемых его волей. Форма демонов зависит от божества персонажа. Демоны передадут цели короткое сообщение (около 25 слов). Они перемещаются практически мгновенно и невидимы (и неслышимы) для любого, у кого нет таланта @UUID[Compendium.wfrp4e-core.items.OEjUvJKi0xmBwbS2]{второе зрение}, даже когда передают свое сообщение. Любой, у кого есть талант, может успешно пройти </strong>Тяжелую (-20) проверку Наблюдательности</strong>, чтобы заметить рой и услышать сообщение. За каждые +2 УУ можно удвоить длину сообщения.</p>"
+    },
+    "3YbX5MUDVsFeHhnJ": {
+      "name": "Безумное блуждание",
+      "description": "<p>Персонаж получает черту @UUID[Compendium.wfrp4e-core.items.9GNpAqgsKzxZKJpp]{безмозглый}, когда находится в одиночестве</p>",
+      "effects": {
+        "item": "3YbX5MUDVsFeHhnJ",
+        "effects": {
+          "1MV02DxPhNRJnqas": {
+            "sourceName": "Mindless Wandering",
+            "name": "Безумное блуждание",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Mindless Wandering",
+                "label": "Безумное блуждание",
+                "trigger": "immediate",
+                "script": "[Script.Q68WiUWY7GxiXBbT]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "4AxwPjHE5H7qh6FD": {
+      "name": "Пылающая кожа",
+      "description": "<p>Существа и предметы, которые физически касаются вас, должны пройти проверку атлетики или получить 1 состояние @Condition[охвачен огнём].; эту мутацию нельзя скрыть</p>"
+    },
+    "4DUyxZdDXi2ei1ru": {
+      "name": "Волчья голова",
+      "description": "<p>+1 к классу брони головы; Персонаж получает черту @UUID[Compendium.wfrp4e-core.items.pLW9SVX0TVTYPiPv]{Укус +6}; Персонаж получает талант @UUID[Compendium.wfrp4e-core.items.9h82z72XGo9tfgQS]{обострённое восприятие (нюх)}; эту мутацию нельзя скрыть</p>",
+      "effects": {
+        "item": "4DUyxZdDXi2ei1ru",
+        "effects": {
+          "skfndKZRqt0Dq6kP": {
+            "sourceName": "Wolf Head",
+            "name": "Волчья голова",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Snake Head",
+                "label": "Змеиная голова",
+                "trigger": "immediate",
+                "script": "[Script.6JrUjs3g5x6bFnj3]"
+              },
+              {
+                "index": 1,
+                "sourceLabel": "AP",
+                "label": "Очки брони",
+                "trigger": "APCalc",
+                "script": "[Script.gpuBg3y9rocJL7yT]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "4uiNFVlWe50InlYX": {
+      "name": "Облако мух",
+      "description": "<p>Персонаж получает черту @UUID[Compendium.wfrp4e-core.items.MVI0lXcg6vvtooAF]{дезориентация}; эту мутацию нельзя скрыть</p>",
+      "effects": {
+        "item": "4uiNFVlWe50InlYX",
+        "effects": {
+          "XXCIpwVfdcffNhwz": {
+            "sourceName": "Cloud of Flies",
+            "name": "Облако мух",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Cloud of Flies",
+                "label": "Облако мух",
+                "trigger": "immediate",
+                "script": "[Script.ljpM7muMyxGD04EX]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "4y99oLqMiPLptOaH": {
+      "name": "Длиные ноги",
+      "description": "<p>+2 Скорость; эту мутацию нельзя скрыть</p>",
+      "effects": {
+        "item": "4y99oLqMiPLptOaH",
+        "effects": {
+          "rRxJCLcyaxe6090M": {
+            "sourceName": "Long Legs",
+            "name": "Длиные ноги",
+            "scripts": []
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "5Um84CPA7CeUERij": {
+      "name": "Апостол Перемен",
+      "description": "<p>При получении мутации, бросьте два раза 1к100 и выберите ту, которая вам больше нравится.</p>"
+    },
+    "5h10PaMCFJLM2H6S": {
+      "name": "Взрыв скверны (Неделимый)",
+      "description": "<p>Персонаж направляет нечестивую магию во взрывоопасный сгусток скверны и направляет его во врагов. Это магический снаряд с уроном +5, нацеленный на всех, кто находится в области воздействия. Каждый, кого затронуло заклинание, должен успешно пройти <strong>Серьезную (+0) проверку Выносливости</strong> или получить 1 пункт скверны.</p>",
+      "effects": {
+        "item": "5h10PaMCFJLM2H6S",
+        "effects": {
+          "f0ylOlHNyqtg71Qx": {
+            "sourceName": "Blast of Corruption (Undivided)",
+            "name": "Взрыв скверны (Неделимый)",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Blast of Corruption (Undivided)",
+                "label": "Взрыв скверны (Неделимый)",
+                "trigger": "immediate",
+                "script": "[Script.VlFUDaKUYoBYKYn0]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "6RHQo1l5ulJkpVgn": {
+      "name": "Дополнительный рот",
+      "description": "<p>Совершите бросок, чтобы определить @Table[hitloc]{часть тела}; эту мутацию можно скрыть только одеждой</p>",
+      "effects": {
+        "item": "6RHQo1l5ulJkpVgn",
+        "effects": {
+          "3djNvzmIVtmPZ7Oa": {
+            "sourceName": "Extra Mouth",
+            "name": "Дополнительный рот",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Extra Mouth",
+                "label": "Дополнительный рот",
+                "trigger": "immediate",
+                "script": "[Script.toSrgcvWq9b5eN0K]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "6mL7LVtjlpKqfzLD": {
+      "name": "За пределами боли",
+      "description": "<p>Персонаж получает черту @UUID[Compendium.wfrp4e-core.items.wMwSRDmgiF2IdCJr]{невосприимчивость к боли}</p>",
+      "effects": {
+        "item": "6mL7LVtjlpKqfzLD",
+        "effects": {
+          "0087dQe9lTuqsJ6e": {
+            "sourceName": "Beyond Pain",
+            "name": "За пределами боли",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Beyond Pain",
+                "label": "За пределами боли",
+                "trigger": "immediate",
+                "script": "[Script.8AoA4bnstBtglRGZ]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "6nNUdl9DlfCspbkT": {
+      "name": "Разрыв эфира (Неделимый)",
+      "description": "<p>Твои грязные, нечестивые слова разрывают саму ткань реальности, пробивая дыру, через которую свободно могут проходить слуги Темных Богов. Появляется неровный портал в эфир.</p><p>В конце каждого раунда один низший демон приходит из Царств Хаоса через портал. Вы не контролируете этих демонов, но, скорее всего, они будут защищать вас и нападать на ваших врагов, если на то будет воля вашего нечестивого хозяина. Призванные демоны зависят от ваших Школ Хаоса: @UUID[Compendium.wfrp4e-core.actors.8gG2Wim6wAlJWRax]{Демонетки Слаанеш}, Чумоносцы Нургла, @UUID[Compendium.wfrp4e-eis.actors.iDy8SDTwJSlCzZMl]{Ужасы Тзинча}, @UUID[Compendium.wfrp4e-core.actors.KZkuwdOYmE3nwB2n]{Кровопускатели Кхорна} и @UUID[Compendium.wfrp4e-eis.actors.piVHq2Y1a9PhHlZJ]{фурии Хаоса} для Колдунов Хаоса Неделимого. Пока заклинание действует, любые демоны, которых оно призывает, невосприимчивы к черте @UUID[Compendium.wfrp4e-core.items.D0ImWEIMSDgElsnl]{Нестабильность}.</p><p>За каждые +5 УУ Избытка магии персонаж может увеличить число призванных демонов на +1.</p><p>Живые существа должны проходить </strong>Заурядную (+20) проверку Стойкости</strong> в конце каждого раунда, в котором они могут видеть разрыв и в случае провала получить +1 пункт скверны. Любое живое существо, достаточно глупое или невезучее, чтобы войти в разлом, попадает в Царство Хаоса и немедленно умирает, если только не потратит пункт судьбы. В этом случае оно возвращаются в реальность, возможно, спасенное какой-то силой для еще не выполненной цели. </p><p>Если персонаж совершил неудачную (выбросили дубль при проваленной проверке) проверку, демоны, пришедшие из Царств Хаоса, принадлежат противоборствующему божеству и вполне могут быть враждебны своему призывателю! </p>"
+    },
+    "7FHg4zjzkMjhi0yJ": {
+      "name": "Пони",
+      "description": "<p>@UUID[Actor.12ARFrc7Dokxc72q]{Пони}</p>\n<p>Грузоподъемность: 14</p>"
+    },
+    "7GFCYoVdFuhwSVPy": {
+      "name": "Клюв",
+      "description": "<p>Персонаж получает черту @UUID[Compendium.wfrp4e-core.items.pLW9SVX0TVTYPiPv]{Укус +3}; эту мутацию нельзя скрыть</p>",
+      "effects": {
+        "item": "7GFCYoVdFuhwSVPy",
+        "effects": {
+          "qyu6ePlGQ98qEm1h": {
+            "sourceName": "Beaked Face",
+            "name": "Клюв",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Beaked Face",
+                "label": "Клюв",
+                "trigger": "addItems",
+                "script": "[Script.Be5rdfnZorbILhpC]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "7koQRhc8sEl1XkWN": {
+      "name": "Одноглазый",
+      "description": "<p>-20 дистанционный бой; эту мутацию можно скрыть только одеждой</p>",
+      "effects": {
+        "item": "7koQRhc8sEl1XkWN",
+        "effects": {
+          "sEnR7uButWPYfZIp": {
+            "sourceName": "One Eye",
+            "name": "Одноглазый",
+            "scripts": []
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "8HKXprgF2We8U75i": {
+      "name": "Собака",
+      "description": "<p>@UUID[Actor.iaVpUaCKx1qEYkq1]{Собака}</p>\n<p>Грузоподъемность: 8</p>"
+    },
+    "8LccDWq0NReTeE0B": {
+      "name": "Длинная шея",
+      "description": "<p>Половина попаданий по телу приходятся на голову; эту мутацию нельзя скрыть</p>",
+      "effects": {
+        "item": "8LccDWq0NReTeE0B",
+        "effects": {
+          "zcc7htyjfLyJfquD": {
+            "sourceName": "Long Neck",
+            "name": "Длинная шея",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Long Neck",
+                "label": "Длинная шея",
+                "trigger": "preTakeDamage",
+                "script": "[Script.FiD3mvWIBHNNIuO9]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "928Gc6cj8SMR9UvK": {
+      "name": "Необычная кожа",
+      "description": "<p>Необычный цвет или текстура: оранжевый, полосатый, пятнистый, бородавчатый и т. д.; эту мутацию нельзя скрыть</p>"
+    },
+    "99tpweD3L8O6AImv": {
+      "name": "Повелитель удачи",
+      "description": "<p>Чернокнижники Тзинча часто заключают сделки со своим хозяином, чтобы тот открыл им тайну их грядущей судьбы. Гадать таким образом опасно, потому что Тзинч - капризный бог, даже когда дело касается его любимых слуг. Как только заклинание произнесено, его нельзя использовать снова, пока его действие не закончится. Определите результат проверки <strong>языка (магический)</strong> для произнесения заклинания. За каждый положительный УУ заклинатель получает пункт удачи, который он может использовать как обычно пока действует заклинание. Однако, если проверка провалена, то за каждый отрицательный уровень успеха заклинателю даруется пункт скверны, поскольку он получает головокружительное множество тревожных отголосков будущего. </span></p>\n\n<p> <b>Школа:</b> Цели заклинаний из Школы Тзинча раздираются преобразующей магией Хаоса. Цели, пораженные заклинанием из Школы Тзинча, должны успешно пройти <strong>Серьезную (+0) проверку Cтойкости</strong> или получить +1 пункт скверны. Если они пройдут проверку, то вместо этого получат +1 пункт удачи, который можно использовать как обычно. Таковы прихоти Тзинча.</p>",
+      "effects": {
+        "item": "99tpweD3L8O6AImv",
+        "effects": {
+          "qRYINhWYqnpN1MHC": {
+            "sourceName": "Master of Fortune",
+            "name": "Повелитель удачи",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Cast Check",
+                "label": "Проверка сотворения",
+                "trigger": "rollCastTest",
+                "script": "[Script.A0OK0qAMmnf8iNJf]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "9P3ZBMJlDD7komF0": {
+      "name": "Благословение Тзинча",
+      "description": "<p><span class=\"fontstyle0\">Тзинч, Бог магии Хаоса, одарил вас червячком-паразитом, поселившемся в голове. Когда вы приобретаете этот Талант, одно Заклинание свободно проскальзывает в ваш разум, поселяется там и звучит тихим шёпотом во сне. Заклинание можно выбрать из любой Школы магии.</span></p>\n <p><span class=\"fontstyle0\"><br>После этого вы можете приобрести по одному заклинанию Цветной магии, ценой 100 очков опыта, за каждое запоминенное заклинание Тзинча.</span> </p>",
+      "effects": {
+        "item": "9P3ZBMJlDD7komF0",
+        "effects": {
+          "Nr1kKY6LcbgJDkWC": {
+            "sourceName": "Tzeentch's Blessing",
+            "name": "Благословение Тзинча",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Tzeentch's Blessing",
+                "label": "Благословение Тзинча",
+                "trigger": "immediate",
+                "script": "[Script.iuSoKntfJ4eAPafQ]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "9jsz5qK4tf58DbRz": {
+      "name": "Короткие ноги",
+      "description": "<p>-1 Скорость; эту мутацию нельзя скрыть</p>",
+      "effects": {
+        "item": "9jsz5qK4tf58DbRz",
+        "effects": {
+          "NSz8Ru9B7z24VSEM": {
+            "sourceName": "Short Legs",
+            "name": "Короткие ноги",
+            "scripts": []
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "9uNiVxLE4qVSLmd5": {
+      "name": "Чудовищная паранойа",
+      "description": "<p>Персонаж получает черту @UUID[Compendium.wfrp4e-core.items.IPKRMGry6WotuS1G]{пугливость}</p>",
+      "effects": {
+        "item": "9uNiVxLE4qVSLmd5",
+        "effects": {
+          "0L3HsrJoCE52OFCF": {
+            "sourceName": "Monstrous Paranoia",
+            "name": "Чудовищная паранойа",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Monstrous Paranoia",
+                "label": "Чудовищная паранойа",
+                "trigger": "immediate",
+                "script": "[Script.3R6Y4NpNTqPc83wh]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "AbhmfpmtEASoCV6R": {
+      "name": "Ненасытный голод",
+      "description": "<p>Персонаж получает черту @UUID[Compendium.wfrp4e-core.items.xneBqGOs1QS7kfUr]{голод}</p>",
+      "effects": {
+        "item": "AbhmfpmtEASoCV6R",
+        "effects": {
+          "vG1BM5eEfyEVfmMu": {
+            "sourceName": "Ravenous Hunger",
+            "name": "Ненасытный голод",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Ravenous Hunger",
+                "label": "Ненасытный голод",
+                "trigger": "immediate",
+                "script": "[Script.xL4S0H1RP8hhXW7c]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "AjJNwBmIV1VRPtLS": {
+      "name": "Остроголовый",
+      "description": "<p>Персонаж получает черту @UUID[Compendium.wfrp4e-core.items.9GNpAqgsKzxZKJpp]{безмозглый}; он не может носить шлем; эту мутацию нельзя скрыть</p>",
+      "effects": {
+        "item": "AjJNwBmIV1VRPtLS",
+        "effects": {
+          "fFiiAloLIhZ1jjEk": {
+            "sourceName": "Pointed Head",
+            "name": "Остроголовый",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Pointed Head",
+                "label": "Остроголовый",
+                "trigger": "immediate",
+                "script": "[Script.2wk0yrRPlPsdqr3L]"
+              },
+              {
+                "index": 1,
+                "sourceLabel": "No Head AP",
+                "label": "Без брони на голове",
+                "trigger": "prepareItem",
+                "script": "[Script.GNl5Zk7BZ2jhRV1I]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "An6mEyE7rgtyGatt": {
+      "name": "Избранник Тзинча",
+      "description": "<p>@UUID[Compendium.wfrp4e-eis.journals.IZVgB7zmTm4rK2yJ.JournalEntryPage.okL3l1pH269uRycI]{Маг-культист Тзинча}</p>"
+    },
+    "AwIx8XPEzkHjX1JA": {
+      "name": "Нечестивый посланник (Тзинч)",
+      "description": "<p>Персонаж вызывает рой мелких демонов, управляемых его волей. Форма демонов зависит от божества персонажа. Демоны передадут цели короткое сообщение (около 25 слов). Они перемещаются практически мгновенно и невидимы (и неслышимы) для любого, у кого нет таланта @UUID[Compendium.wfrp4e-core.items.OEjUvJKi0xmBwbS2]{второе зрение}, даже когда передают свое сообщение. Любой, у кого есть талант, может успешно пройти </strong>Тяжелую (-20) проверку Наблюдательности</strong>, чтобы заметить рой и услышать сообщение. За каждые +2 УУ можно удвоить длину сообщения.</p>\n\n<p> <b>Школа:</b> Цели заклинаний из Школы Тзинча раздираются преобразующей магией Хаоса. Цели, пораженные заклинанием из Школы Тзинча, должны успешно пройти <strong>Серьезную (+0) проверку Cтойкости</strong> или получить +1 пункт скверны. Если они пройдут проверку, то вместо этого получат +1 пункт удачи, который можно использовать как обычно. Таковы прихоти Тзинча.</p>"
+    },
+    "B8nIGc6B4mkMU6X0": {
+      "name": "Стрела скверны (Тзинч)",
+      "description": "Персонаж направляет нечестивую магию в сгусток скверны и бросает его во врага. Это <em>магический снаряд</em> с уроном +6. Каждый, кого затронуло заклинание, должен успешно пройти <strong>Серьезную (+0) проверку Стойкости</strong> или получить 1 пункт скверны. </p>\n\n<p> <b>Школа:</b> Цели заклинаний из Школы Тзинча раздираются преобразующей магией Хаоса. Цели, пораженные заклинанием из Школы Тзинча, должны успешно пройти <strong>Серьезную (+0) проверку Cтойкости</strong> или получить +1 пункт скверны. Если они пройдут проверку, то вместо этого получат +1 пункт удачи, который можно использовать как обычно. Таковы прихоти Тзинча.</p>",
+      "effects": {
+        "item": "B8nIGc6B4mkMU6X0",
+        "effects": {
+          "BcIqqg2LrTJdON5l": {
+            "sourceName": "Bolt of Corruption (Tzeentch)",
+            "name": "Стрела скверны (Тзинч)",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Bolt of Corruption (Tzeentch)",
+                "label": "Стрела скверны (Тзинч)",
+                "trigger": "immediate",
+                "script": "[Script.VlFUDaKUYoBYKYn0]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "BDwo5yO8GM1cMiBA": {
+      "name": "Шипастая кожа",
+      "description": "<p>Персонаж не может носить доспехи; +1 класс брони ко всем зонам попадания; получает свободную атаку чертой (@UUID[Compendium.wfrp4e-core.items.AtpAudHA4ybXVlWM]{Оружие +4} при атаке с разгона; эту мутацию нельзя скрыть</p>",
+      "effects": {
+        "item": "BDwo5yO8GM1cMiBA",
+        "effects": {
+          "BHMP8YUjcE6pqECA": {
+            "sourceName": "Spiked Skin",
+            "name": "Шипастая кожа",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Spiked Skin",
+                "label": "Шипастая кожа",
+                "trigger": "prepareData",
+                "script": "[Script.mBcLf11upaHS8AQq]"
+              },
+              {
+                "index": 1,
+                "sourceLabel": "Weapon",
+                "label": "Оружие",
+                "trigger": "immediate",
+                "script": "[Script.9VfeubiCV83LN9iY]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "BoF0SgCc7ldSFc79": {
+      "name": "Маг-культист",
+      "description": "<p>@UUID[Compendium.wfrp4e-eis.journals.IZVgB7zmTm4rK2yJ.JournalEntryPage.okL3l1pH269uRycI]{Маг-культист Тзинча}</p>"
+    },
+    "C92TVClDYiJfF2V6": {
+      "name": "Многосуставчатые ноги",
+      "description": "<p>+5 проворство; эту мутацию нельзя скрыть</p>",
+      "effects": {
+        "item": "C92TVClDYiJfF2V6",
+        "effects": {
+          "E1IaFC6xWO3Q5gOA": {
+            "sourceName": "Extra Leg Joints",
+            "name": "Многосуставчатые ноги",
+            "scripts": []
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "CEkEhklDcsfUCLZR": {
+      "name": "Безголовый",
+      "description": "<p>Персонаж получает черту @UUID[Compendium.wfrp4e-core.items.pTorrE0l3VybAbtn]{аура страха (2)}; попадания в голову считаются промахом; эту мутацию нельзя скрыть</p>",
+      "effects": {
+        "item": "CEkEhklDcsfUCLZR",
+        "effects": {
+          "6RuZCzP2rRrQwq9Z": {
+            "sourceName": "Headless",
+            "name": "Безголовый",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Fear",
+                "label": "Страх",
+                "trigger": "immediate",
+                "script": "[Script.hSlEY2oh8quVmdXR]"
+              },
+              {
+                "index": 1,
+                "sourceLabel": "Headless",
+                "label": "Безголовый",
+                "trigger": "preTakeDamage",
+                "script": "[Script.dM449AU0FQRnOc3l]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "CHqfy42NcbhTWM32": {
+      "name": "Метка Тзинча",
+      "description": "<p><span class=\"fontstyle0\">Тзинч, Повелитель Перемен, отметил это существо физическим клеймом, отметив его как важную фигуру в Великой игре. Это существо получает [[/r ceil(1d10/3)]]{1d10/3} Мутаций, чередующихся между Физическими и Ментальными. Все физические мутации должны быть определены броском по таблице мутаций Тзинча. Это существо получает @UUID[Compendium.wfrp4e-core.items.sYbgpSnRqSZWgwFP]{Этикет(Последователи Тзинча)}, и подвержено Враждебности по отношению к явным Нурглитам. Существо также испытывает Враждебность Нурглитов, если они могут видеть Метку Тзинча. Дополнительно существо может приобрести за обычную цену следующие таланты, как если-бы они были карьерными талантами: @UUID[Compendium.wfrp4e-core.items.1IZWRr7BYOIcqPlQ]{Эфирный унисон}, @UUID[Compendium.wfrp4e-core.items.3O9clK7LGyuLTHPW]{Школа Магии(любая)}, @UUID[Compendium.wfrp4e-core.items.hiU7vhBOVpVI8c7C]{Магия Хаоса(Тзинч)}, @UUID[Compendium.wfrp4e-core.items.9sMAf0xmehjEmUao]{Быстрые руки}, @UUID[Compendium.wfrp4e-core.items.BYChSVfMG004eflQ]{Безупречная дикция}, @UUID[Compendium.wfrp4e-core.items.6w30u0VPsAicrqb5]{Магическое чутье}, @UUID[Compendium.wfrp4e-core.items.mdPGZsn2396dEpOf]{Простейшая магия}, @UUID[Compendium.wfrp4e-core.items.OEjUvJKi0xmBwbS2]{Второе зрение}, @UUID[Compendium.wfrp4e-core.items.F2EiuAc6IpaGd4J7]{Боевой маг}, and @UUID[Compendium.wfrp4e-core.items.qdMbxW09FUoYBzmB]{Ведьма!}</span></p>",
+      "effects": {
+        "item": "CHqfy42NcbhTWM32",
+        "effects": {
+          "ez2unEp9QFaquz2B": {
+            "sourceName": "Mark of Tzeentch",
+            "name": "Метка Тзинча",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Mutations",
+                "label": "Мутации",
+                "trigger": "addItems",
+                "script": "[Script.5M6IgCUncCwyxHok]"
+              },
+              {
+                "index": 1,
+                "sourceLabel": "Talents",
+                "label": "Таланты",
+                "trigger": "prepareData",
+                "script": "[Script.2vTVR0quRZQtjNfQ]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "D51YLwyoWIVsjq4w": {
+      "name": "Боевой конь",
+      "description": "<p>@UUID[Compendium.wfrp4e-eis.actors.QhEFgUrPzF2NNWoS]{Боевой конь} (Хобби)</p>\n<p>Грузоподъемность: 18</p>"
+    },
+    "DJK1Tsz0fna0ADg2": {
+      "name": "Изменение цветов",
+      "description": "<p>Персонаж получает черту @UUID[Compendium.wfrp4e-core.items.MVI0lXcg6vvtooAF]{дезориентация}; эту мутацию нельзя скрыть</p>",
+      "effects": {
+        "item": "DJK1Tsz0fna0ADg2",
+        "effects": {
+          "ynV9F0BUqWLcehWl": {
+            "sourceName": "Shifting Colours",
+            "name": "Изменение цветов",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Shifting Colours",
+                "label": "Изменение цветов",
+                "trigger": "immediate",
+                "script": "[Script.ljpM7muMyxGD04EX]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "DhpMRsuTBgD69JW1": {
+      "name": "Пурпурная рука",
+      "description": "<p>Это заклинание - мелкое проклятие, используемое колдунами Пурпурной Руки для запугивания и получения покорности от дерзких сообщников. Из всех невербальных кодов, используемых Пурпурной Рукой, смысл этого проклятия предельно ясен: немедленно исправляйся или понесешь наказание.</p>\n<p>Для того, чтобы произнести заклинание, колдун должен сначала получить небольшую часть своей цели: для этого подойдет волос или обрезанный ноготь. Если у заклинателя есть предмет и заклинание успешно применено, ладони цели станут темно-фиолетовыми. Действие заклинания длится в течение одного часа за каждый уровень успеха, полученный при произнесении заклинания. </p>\n\n<p> <b>Школа:</b> Цели заклинаний из Школы Тзинча раздираются преобразующей магией Хаоса. Цели, пораженные заклинанием из Школы Тзинча, должны успешно пройти <strong>Серьезную (+0) проверку Cтойкости</strong> или получить +1 пункт скверны. Если они пройдут проверку, то вместо этого получат +1 пункт удачи, который можно использовать как обычно. Таковы прихоти Тзинча.</p>"
+    },
+    "EXgBFl9iZnBEH5QF": {
+      "name": "Безликий",
+      "description": "<p>Персонаж получает @UUID[Compendium.wfrp4e-core.items.pTorrE0l3VybAbtn]{аура страха (2)}; эту мутацию можно скрыть только одеждой</p>",
+      "effects": {
+        "item": "EXgBFl9iZnBEH5QF",
+        "effects": {
+          "g1yxmmdQR6VC0ueN": {
+            "sourceName": "Blank Face",
+            "name": "Безликий",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Blank Face",
+                "label": "Безликий",
+                "trigger": "immediate",
+                "script": "[Script.hSlEY2oh8quVmdXR]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "F5zx5gSLAGC2hiDE": {
+      "name": "Маленькая голова",
+      "description": "<p>Персонаж получает черту @UUID[Compendium.wfrp4e-core.items.9GNpAqgsKzxZKJpp]{безмозглый}; эту мутацию нельзя скрыть</p>",
+      "effects": {
+        "item": "F5zx5gSLAGC2hiDE",
+        "effects": {
+          "neSSF9CwfqHhyKax": {
+            "sourceName": "Pin Head",
+            "name": "Маленькая голова",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Pin Head",
+                "label": "Маленькая голова",
+                "trigger": "immediate",
+                "script": "[Script.2wk0yrRPlPsdqr3L]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "FBrMliYVuBh0tliN": {
+      "name": "Звериный нос",
+      "description": "<p>+10 выслеживание; эту мутацию можно скрыть только одеждой</p>",
+      "effects": {
+        "item": "FBrMliYVuBh0tliN",
+        "effects": {
+          "BBPHWbXAPyDJl5ly": {
+            "sourceName": "Whiskered Snout",
+            "name": "Звериный нос",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Tracking",
+                "label": "Выслеживание",
+                "trigger": "dialog",
+                "script": "[Script.xPDMpOvC1ZBVxrNg]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "FH1VCEoqOzlHfCeL": {
+      "name": "Разрыв эфира (Тзинч)",
+      "description": "<p>Твои грязные, нечестивые слова разрывают саму ткань реальности, пробивая дыру, через которую свободно могут проходить слуги Темных Богов. Появляется неровный портал в эфир.</p><p>В конце каждого раунда один низший демон приходит из Царств Хаоса через портал. Вы не контролируете этих демонов, но, скорее всего, они будут защищать вас и нападать на ваших врагов, если на то будет воля вашего нечестивого хозяина. Призванные демоны зависят от ваших Школ Хаоса: @UUID[Compendium.wfrp4e-core.actors.8gG2Wim6wAlJWRax]{Демонетки Слаанеш}, Чумоносцы Нургла, @UUID[Compendium.wfrp4e-eis.actors.iDy8SDTwJSlCzZMl]{Ужасы Тзинча}, @UUID[Compendium.wfrp4e-core.actors.KZkuwdOYmE3nwB2n]{Кровопускатели Кхорна} и @UUID[Compendium.wfrp4e-eis.actors.piVHq2Y1a9PhHlZJ]{фурии Хаоса} для Колдунов Хаоса Неделимого. Пока заклинание действует, любые демоны, которых оно призывает, невосприимчивы к черте @UUID[Compendium.wfrp4e-core.items.D0ImWEIMSDgElsnl]{Нестабильность}.</p><p>За каждые +5 УУ Избытка магии персонаж может увеличить число призванных демонов на +1.</p><p>Живые существа должны проходить </strong>Заурядную (+20) проверку Стойкости</strong> в конце каждого раунда, в котором они могут видеть разрыв и в случае провала получить +1 пункт скверны. Любое живое существо, достаточно глупое или невезучее, чтобы войти в разлом, попадает в Царство Хаоса и немедленно умирает, если только не потратит пункт судьбы. В этом случае оно возвращаются в реальность, возможно, спасенное какой-то силой для еще не выполненной цели. </p><p>Если персонаж совершил неудачную (выбросили дубль при проваленной проверке) проверку, демоны, пришедшие из Царств Хаоса, принадлежат противоборствующему божеству и вполне могут быть враждебны своему призывателю! </span></p><p><strong>Школа:</strong> Цели заклинаний из Школы Тзинча раздираются преобразующей магией Хаоса. Цели, пораженные заклинанием из Школы Тзинча, должны успешно пройти <strong>Серьезную (+0) проверку Cтойкости</strong> или получить +1 пункт скверны. Если они пройдут проверку, то вместо этого получат +1 пункт удачи, который можно использовать как обычно. Таковы прихоти Тзинча.</p>"
+    },
+    "FHavChaObRV39maA": {
+      "name": "Раб тьмы (Неделимый)",
+      "description": "<p>Персонаж умоляет своего покровителя забрать душу своей цели, заменив ее чем-то ужасным. Проведите <strong>встречную проверку силы воли</strong>, которую заклинателю необходимо выиграть, по крайней мере, на 2 УУ. Если проверка прошла успешно, душа жертвы с криком отправляется в Царство Хаоса, а оставшееся тело будет захвачено демоном. Если цель не потратит пункт судьбы, контроль над персонажем передается ведущему. Если не выиграть встречную проверку на 2 и более УУ, вместо этого совершите бросок по таблице @Table[majormis]{сильной магической отдачи}, и заклинание не сработает. Если персонаж не справился с проверкой, его бог накажет его за высокомерие. Душа персонажа вырвана из тела, чтобы никогда в него не вернуться, если не потратить пункт судьбы, чтобы противостоять этому, хотя покровитель вряд ли будет доволен, если персонаж груб отвергнет его право на эту душу.</p>\n<p>Учитывая риски и ограничения, присущие этому заклинанию, оно обычно накладывается на жертв, которые были 'подготовлены' к своей участи; они были связаны, накачаны наркотиками и/или иным образом успокоены.</p>",
+      "effects": {
+        "item": "FHavChaObRV39maA",
+        "effects": {
+          "p0TQIeb2pLseVedE": {
+            "sourceName": "Slave to Darkness (Undivided)",
+            "name": "Раб тьмы (Неделимый)",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Slave to Darkness (Undivided)",
+                "label": "Раб тьмы (Неделимый)",
+                "trigger": "immediate",
+                "script": "[Script.CCwuu3bPLCpVGAmb]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "FRwy5vKNrmkW9qRI": {
+      "name": "Шипастая чешуя",
+      "description": "<p>+1 классу брони всех частей тела; эту мутацию можно скрыть только одеждой</p>",
+      "effects": {
+        "item": "FRwy5vKNrmkW9qRI",
+        "effects": {
+          "z3rhTQKhmXVq4EUY": {
+            "sourceName": "Thorny Scales",
+            "name": "Шипастая чешуя",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Spiked Skin",
+                "label": "Шипастая кожа",
+                "trigger": "prepareData",
+                "script": "[Script.mBcLf11upaHS8AQq]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "FZo7yPItCapm3vF3": {
+      "name": "Раб тьмы (Тзинч)",
+      "description": "<p>Персонаж умоляет своего покровителя забрать душу своей цели, заменив ее чем-то ужасным. Проведите <strong>встречную проверку силы воли</strong>, которую заклинателю необходимо выиграть, по крайней мере, на 2 УУ. Если проверка прошла успешно, душа жертвы с криком отправляется в Царство Хаоса, а оставшееся тело будет захвачено демоном. Если цель не потратит пункт судьбы, контроль над персонажем передается ведущему. Если не выиграть встречную проверку на 2 и более УУ, вместо этого совершите бросок по таблице @Table[majormis]{сильной магической отдачи}, и заклинание не сработает. Если персонаж не справился с проверкой, его бог накажет его за высокомерие. Душа персонажа вырвана из тела, чтобы никогда в него не вернуться, если не потратить пункт судьбы, чтобы противостоять этому, хотя покровитель вряд ли будет доволен, если персонаж груб отвергнет его право на эту душу.</p>\n<p>Учитывая риски и ограничения, присущие этому заклинанию, оно обычно накладывается на жертв, которые были 'подготовлены' к своей участи; они были связаны, накачаны наркотиками и/или иным образом успокоены.</p>\n\n<p> <b>Школа:</b> Цели заклинаний из Школы Тзинча раздираются преобразующей магией Хаоса. Цели, пораженные заклинанием из Школы Тзинча, должны успешно пройти <strong>Серьезную (+0) проверку Cтойкости</strong> или получить +1 пункт скверны. Если они пройдут проверку, то вместо этого получат +1 пункт удачи, который можно использовать как обычно. Таковы прихоти Тзинча.</p>",
+      "effects": {
+        "item": "FZo7yPItCapm3vF3",
+        "effects": {
+          "OIpXAbkLwhQ4ofpW": {
+            "sourceName": "Slave to Darkness (Tzeentch)",
+            "name": "Раб тьмы (Тзинч)",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Slave to Darkness (Tzeentch)",
+                "label": "Раб тьмы (Тзинч)",
+                "trigger": "immediate",
+                "script": "[Script.CCwuu3bPLCpVGAmb]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "FiuDSQMSXg1W3tCN": {
+      "name": "Рассеянная мечтательность",
+      "effects": {
+        "item": "FiuDSQMSXg1W3tCN",
+        "effects": {
+          "cdzW1v5BUoKPz7LZ": {
+            "sourceName": "Fantasist",
+            "name": "Рассеянная мечтательность",
+            "scripts": []
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "Fn4oyaEu8T7ulH5r": {
+      "name": "Оглушительный крик",
+      "description": "<p>Персонаж получает черту @UUID[Compendium.wfrp4e-core.items.MVI0lXcg6vvtooAF]{дезориентация}</p>",
+      "effects": {
+        "item": "Fn4oyaEu8T7ulH5r",
+        "effects": {
+          "7aVwqW5QAIE1iCPK": {
+            "sourceName": "Deafening Cry",
+            "name": "Оглушительный крик",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Deafening Cry",
+                "label": "Оглушительный крик",
+                "trigger": "immediate",
+                "script": "[Script.ljpM7muMyxGD04EX]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "G5hGQI0pQDuZ9uyL": {
+      "name": "Приятный субъект (Тзинч)",
+      "description": "<p>Заклинатель наполняет цель (возможно, себя) искаженными <em>Дхаром</em> потоками <em>Улгу</em>, окутывая ее аурой сокрытия. Пока заклинание действует, изъяны и пороки цели скрыты от глаз. Шрамы, уродства и, самое главное, мутации невозможно обнаружить, без использования Чудес.</p>\n<p>В то время как очевидные уродства скрыты, цель может казаться странной или диковинной, в ней слишком много жизни или она неестественно привлекательна. Успешная <strong>Тяжелая (-20) проверка Наблюдательности</strong> даст понять что что-то не так, хотя и не выяснит что именно. Для персонажей с талантом @UUID[Compendium.wfrp4e-core.items.OEjUvJKi0xmBwbS2]{второе зрение} проверка является <strong>Серьезной (+0)</strong>, и в случае успеха наблюдатель понимает, что цель под действием заклинания, но не видит, что оно скрывает. </p>\n\n<p> <b>Школа:</b> Цели заклинаний из Школы Тзинча раздираются преобразующей магией Хаоса. Цели, пораженные заклинанием из Школы Тзинча, должны успешно пройти <strong>Серьезную (+0) проверку Cтойкости</strong> или получить +1 пункт скверны. Если они пройдут проверку, то вместо этого получат +1 пункт удачи, который можно использовать как обычно. Таковы прихоти Тзинча.</p>"
+    },
+    "GFDf08YjfA3rBcew": {
+      "name": "Панцирь",
+      "description": "<p>+1 к классу брони на две случайные зоны попадания; эту мутацию можно скрыть только одеждой</p>",
+      "effects": {
+        "item": "GFDf08YjfA3rBcew",
+        "effects": {
+          "xhtAoZlxJWRZsYCa": {
+            "sourceName": "Carapace",
+            "name": "Панцирь",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Location",
+                "label": "Зона попадания",
+                "trigger": "immediate",
+                "script": "[Script.TpZItJ5Ugbazaobd]"
+              },
+              {
+                "index": 1,
+                "sourceLabel": "AP",
+                "label": "Очки брони",
+                "trigger": "APCalc",
+                "script": "[Script.hfO4INH3EeETDTFt]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "GYTx4tjkS1rLXoCe": {
+      "name": "Демонический облик (Неделимый)",
+      "description": "<p>Персонаж направляет преобразующую силу Хаоса в свою плоть, временно принося свою оболочку в жертву своему богу. Тело персонажа искривляется, принимая облик демона, преданного его богу-покровителю. Совершите бросок по таблице @Table[demonic-mien]{демонического облика} и получите соответствующую черту на время действия заклинания. За каждые +2 УУ вы можете как увеличить длительность, так и совершить дополнительный бросок по таблице. Если персонаж получит черту @UUID[Compendium.wfrp4e-core.items.v3uzEthcq0JRar0J]{демон} и его здоровье упадет до 0, душу утянет в Царство Хаоса, как описано в правилах черты.</p>",
+      "effects": {
+        "item": "GYTx4tjkS1rLXoCe",
+        "effects": {
+          "99NbTlWGJ1VARore": {
+            "sourceName": "Demonic Mien",
+            "name": "Демонический облик",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Demonic Mien",
+                "label": "Демонический облик",
+                "trigger": "rollCastTest",
+                "script": "[Script.iLpq4yCFN6YACrYA]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "HAw3VRN8XcsBClPT": {
+      "name": "Богохульная душа",
+      "description": "<p>Персонаж получает @UUID[Compendium.wfrp4e-core.items.aE3pyW20Orvdjzj0]{ненависть (религия)}</p>",
+      "effects": {
+        "item": "HAw3VRN8XcsBClPT",
+        "effects": {
+          "gWjoSiOt2CyCQK9a": {
+            "sourceName": "Blasphemous Soul",
+            "name": "Богохульная душа",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Hatred",
+                "label": "Ненависть",
+                "trigger": "immediate",
+                "script": "[Script.ZI2YnAAGoLpmVDIL]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "HEtGCvMRVpCOdtWq": {
+      "name": "Паучья голова",
+      "description": "<p>Персонаж получает черты @UUID[Compendium.wfrp4e-core.items.pLW9SVX0TVTYPiPv]{Укус +3} и @UUID[Compendium.wfrp4e-core.items.gFkRm9wS65qe18Xv]{яд (средний)}; эту мутацию нельзя скрыть</p>",
+      "effects": {
+        "item": "HEtGCvMRVpCOdtWq",
+        "effects": {
+          "24wb7vStnLJr5tYc": {
+            "sourceName": "Giant Spider Head",
+            "name": "Паучья голова",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Giant Spider Head",
+                "label": "Паучья голова",
+                "trigger": "immediate",
+                "script": "[Script.O9fc0hLHdkTgSuLg]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "IOxLxxGPIwj6Zjk2": {
+      "name": "Любитель острых ощущений",
+      "effects": {
+        "item": "IOxLxxGPIwj6Zjk2",
+        "effects": {
+          "MZXaSq7UFGPFbX7P": {
+            "sourceName": "Thrill Seeker",
+            "name": "Любитель острых ощущений",
+            "scripts": []
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "Jre2KJsz5gB700CY": {
+      "name": "Длинные руки",
+      "description": "<p>Если у персонажа и его оппонента есть оружие одинаковой длины, то оружие персонажа считается более длинным; эту мутацию нельзя скрыть</p>",
+      "effects": {
+        "item": "Jre2KJsz5gB700CY",
+        "effects": {
+          "tf3lKEYm14VlXvRm": {
+            "sourceName": "Long Arms",
+            "name": "Длинные руки",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Long Arms - Attacker",
+                "label": "Длинные руки — атакующий",
+                "trigger": "preOpposedAttacker",
+                "script": "[Script.PI1QNaKFeqood6d7]"
+              },
+              {
+                "index": 1,
+                "sourceLabel": "Long Arms - Defender",
+                "label": "Длинные руки — защищающийся",
+                "trigger": "preOpposedDefender",
+                "script": "[Script.VzgTGb5QXKoyPNh3]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "K74AhzejwTdzTc1w": {
+      "name": "Пневмония",
+      "description": "<p>Это скопление жидкости в лёгких, возникающее вследствие других болезней, которые вызывают воспаление, жар и порой смерть. В просторечии пневмонию называют «хрипом Морра» — по леденящему звуку, возникающему при попытке глубоко вдохнуть.</p>\n<p>Персонаж с Пневмонией должен совершать <strong>Сложную (+0) проверку Стойкости</strong> каждый день, когда он испытывает неудобство, отправляясь в путешествие, участвуя в сражении или совершает другую физическую активность. Провал проверки приводит к тому что Лихорадка становится Серьезной. Пока действует Симптом @Symptom[Жар (тяжёлое воздействие)] проверку необходимо совершать каждый день, в противном же случае также развивается симптом @Symptom[Летальный исход].</p>",
+      "effects": {
+        "item": "K74AhzejwTdzTc1w",
+        "effects": {
+          "3cuBForXOhXNVHkw": {
+            "sourceName": "Fever",
+            "name": "Жар",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "@effect.name",
+                "label": "@effect.name",
+                "trigger": "dialog",
+                "script": "args.fields.modifier -= 10"
+              }
+            ]
+          },
+          "LdgZyEq4sEbNXbjq": {
+            "sourceName": "Coughs and Sneezes",
+            "name": "Чихание и кашель",
+            "scripts": []
+          },
+          "uAElEYbzoPc7Ae94": {
+            "sourceName": "Malaise",
+            "name": "Слабость",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "@effect.name",
+                "label": "@effect.name",
+                "trigger": "update",
+                "script": "let fatigued = this.actor.hasCondition(\"fatigued\")\n                            if (!fatigued)\n                            {\n                                this.actor.addCondition(\"fatigued\")\n                                ui.notifications.notify(\"Fatigued added to \" + this.actor.name + \" which cannot be removed until the Malaise symptom is gone.\")\n                            }"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      },
+      "contraction": {
+        "collection": "wfrp4e-eis.items",
+        "item": "K74AhzejwTdzTc1w",
+        "type": "disease",
+        "field": "contraction",
+        "sourceValues": [
+          "See Common Cold"
+        ],
+        "translation": "См. «Простуда»."
+      },
+      "symptoms": {
+        "collection": "wfrp4e-eis.items",
+        "item": "K74AhzejwTdzTc1w",
+        "type": "disease",
+        "field": "symptoms",
+        "sourceValues": [
+          "Coughs and Sneezes, Fever, Malaise"
+        ],
+        "translation": "Чихание и кашель, Жар, Слабость"
+      },
+      "incubationValue": {
+        "collection": "wfrp4e-eis.items",
+        "item": "K74AhzejwTdzTc1w",
+        "type": "disease",
+        "field": "incubationValue",
+        "sourceValues": [
+          "Instantaneous"
+        ],
+        "translation": "Мгновенно"
+      },
+      "durationUnit": {
+        "collection": "wfrp4e-eis.items",
+        "item": "K74AhzejwTdzTc1w",
+        "type": "disease",
+        "field": "durationUnit",
+        "sourceValues": [
+          "дней",
+          "days"
+        ],
+        "translation": "days"
+      }
+    },
+    "KoPj0rsFrR8bmweR": {
+      "name": "Мастер-магус",
+      "description": "<p>@UUID[Compendium.wfrp4e-eis.journals.IZVgB7zmTm4rK2yJ.JournalEntryPage.okL3l1pH269uRycI]{Маг-культист Тзинча}</p>"
+    },
+    "LCWnv34fdBh786Lg": {
+      "name": "Голова с гребнем",
+      "description": "<p>Персонаж получает талант @UUID[Compendium.wfrp4e-core.items.6l3jvIAvrKxt0lA9]{привлекательность} при общении с мутантами и зверолюдами; эту мутацию нельзя скрыть</p>",
+      "effects": {
+        "item": "LCWnv34fdBh786Lg",
+        "effects": {
+          "pd25Q5jvE4qEnucM": {
+            "sourceName": "Crested Head",
+            "name": "Голова с гребнем",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Charm Tests to influence Mutants",
+                "label": "Проверки обаяния при воздействии на мутантов",
+                "trigger": "dialog",
+                "script": "[Script.956dUb5sd6OtbWZR]"
+              },
+              {
+                "index": 1,
+                "sourceLabel": "Attractive",
+                "label": "Привлекательность",
+                "trigger": "rollTest",
+                "script": "[Script.Qgn92fZyc3Psn8QJ]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "MT16sKCPRQmiy4MJ": {
+      "name": "Дополнительные руки",
+      "description": "<p>Персонаж получает 1 свободную атаку; эту мутацию нельзя скрыть</p>"
+    },
+    "MUPhnpdYek3h1mm8": {
+      "name": "Проклятый разум",
+      "description": "<p>Персонаж получает черту @UUID[Compendium.wfrp4e-core.items.IAWyzDfC286a9MPz]{невозмутимость} на [[/r 1d10]] раундов каждый раз, когда находится @Condition[в панике], после чего получает [[/r 1d10]] состояний 'в панике'</p>",
+      "effects": {
+        "item": "MUPhnpdYek3h1mm8",
+        "effects": {
+          "tMO4lna22MZ6UXyF": {
+            "sourceName": "Blasted Mind",
+            "name": "Проклятый разум",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Blasted Mind",
+                "label": "Проклятый разум",
+                "trigger": "update",
+                "script": "[Script.jGDk7avWFSnyFoql]"
+              },
+              {
+                "index": 1,
+                "sourceLabel": "Add Broken",
+                "label": "Добавить панику",
+                "trigger": "manual",
+                "script": "[Script.syqqBkyP5tGqZ78t]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "Mjw7ToPBKMbmZgnu": {
+      "name": "Верховая лошадь",
+      "description": "<p>@UUID[Actor.4DTXl9hXbWlfLa5J]{Верховая лошадь} (aka Palfrey)</p>\n<p>Грузоподъемность: 16</p>"
+    },
+    "NCZJR8oP1BydpEaL": {
+      "name": "Собачья голова",
+      "description": "<p>Персонаж получает черту @UUID[Compendium.wfrp4e-core.items.pLW9SVX0TVTYPiPv]{Укус +5}; эту мутацию нельзя скрыть</p>",
+      "effects": {
+        "item": "NCZJR8oP1BydpEaL",
+        "effects": {
+          "e41fpikurzInfA9J": {
+            "sourceName": "Dog Head",
+            "name": "Собачья голова",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Dog Head",
+                "label": "Собачья голова",
+                "trigger": "immediate",
+                "script": "[Script.ohl803m0tUwNfKAk]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "NSfDyRFhjIirrGmd": {
+      "name": "Гибкие руки",
+      "description": "<p>Персонаж можете считать оружие, которое держит в руках, на 2 ступени длиннее</p>",
+      "effects": {
+        "item": "NSfDyRFhjIirrGmd",
+        "effects": {
+          "SOZwe4JHmM0IFkEw": {
+            "sourceName": "Elastic Arms",
+            "name": "Гибкие руки",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Elastic Arms",
+                "label": "Гибкие руки",
+                "trigger": "prePrepareItem",
+                "script": "[Script.ILqHxk7deotgI3KD]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "NilfYPRh9dIbFH2y": {
+      "name": "Золотая аура Тзинча",
+      "description": "<p>Это одно из самых простых и практичных заклинаний в арсенале чернокнижника Тзинча. Кружащийся вихрь желтого огня вызывается из эфира и обволакивает тело заклинателя, защищая его от ударов и снарядов. Пока заклинание действует, заклинатель получает черту @UUID[Compendium.wfrp4e-core.items.Bvd2aZ0gQUXHfCTh]{оберег 9+}. </p>\n\n<p> <b>Школа:</b> Цели заклинаний из Школы Тзинча раздираются преобразующей магией Хаоса. Цели, пораженные заклинанием из Школы Тзинча, должны успешно пройти <strong>Серьезную (+0) проверку Cтойкости</strong> или получить +1 пункт скверны. Если они пройдут проверку, то вместо этого получат +1 пункт удачи, который можно использовать как обычно. Таковы прихоти Тзинча.</p>",
+      "effects": {
+        "item": "NilfYPRh9dIbFH2y",
+        "effects": {
+          "NsMVCHVJqym5FEtd": {
+            "sourceName": "Tzeentch's Golden Aura",
+            "name": "Золотая аура Тзинча",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Ward",
+                "label": "Оберег",
+                "trigger": "prepareData",
+                "script": "[Script.d6mVm08o8SeklAcW]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "OJy15qOyhb81qY2C": {
+      "name": "Смещённое лицо",
+      "description": "<p>Персонаж получает черту @UUID[Compendium.wfrp4e-core.items.pTorrE0l3VybAbtn]{аура страха (1)}; Персонажи, пытающиеся определить, лжете ли вы, получают штраф -20 к интуиции; эту мутацию можно скрыть только одеждой</p>",
+      "effects": {
+        "item": "OJy15qOyhb81qY2C",
+        "effects": {
+          "QInAT77RDWXXTZDU": {
+            "sourceName": "Rearranged Face",
+            "name": "Смещённое лицо",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Rearranged Face",
+                "label": "Смещённое лицо",
+                "trigger": "immediate",
+                "script": "[Script.IkGegSuQwwVPhrjF]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "OKFUSUiOkwUE7QNU": {
+      "name": "Змеиная голова",
+      "description": "<p>+1 к классу брони головы; Персонаж получает @UUID[Compendium.wfrp4e-core.items.pLW9SVX0TVTYPiPv]{Укус +3} и @UUID[Compendium.wfrp4e-core.items.gFkRm9wS65qe18Xv]{яд (обычный)}; эту мутацию нельзя скрыть</p>",
+      "effects": {
+        "item": "OKFUSUiOkwUE7QNU",
+        "effects": {
+          "DTZwKaIoj9HuiOSh": {
+            "sourceName": "Snake Head",
+            "name": "Змеиная голова",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Snake Head",
+                "label": "Змеиная голова",
+                "trigger": "immediate",
+                "script": "[Script.O9fc0hLHdkTgSuLg]"
+              },
+              {
+                "index": 1,
+                "sourceLabel": "AP",
+                "label": "Очки брони",
+                "trigger": "APCalc",
+                "script": "[Script.gpuBg3y9rocJL7yT]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "OrupYvTOI2jdOiUo": {
+      "name": "Длинные пальцы",
+      "description": "<p>+10 ловкость; эту мутацию нельзя скрыть</p>",
+      "effects": {
+        "item": "OrupYvTOI2jdOiUo",
+        "effects": {
+          "1XhWFrvjDRyhqcss": {
+            "sourceName": "Distended Digits",
+            "name": "Длинные пальцы",
+            "scripts": []
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "P448U1YiALUtDOYv": {
+      "name": "Медвежья голова",
+      "description": "<p>+1 к Классу брони головы; персонаж получает черту @UUID[Compendium.wfrp4e-core.items.pLW9SVX0TVTYPiPv]{Укус +9}; эту мутацию нельзя скрыть.</p>",
+      "effects": {
+        "item": "P448U1YiALUtDOYv",
+        "effects": {
+          "STdELJ0HeNEwRur0": {
+            "sourceName": "Bear Head",
+            "name": "Медвежья голова",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Bear Head",
+                "label": "Медвежья голова",
+                "trigger": "immediate",
+                "script": "[Script.zUv9e0A3OEXWY9Mv]"
+              },
+              {
+                "index": 1,
+                "sourceLabel": "AP",
+                "label": "Очки брони",
+                "trigger": "APCalc",
+                "script": "[Script.gpuBg3y9rocJL7yT]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "P4kooD6L7C6EOEBE": {
+      "name": "Кожистое щупальце",
+      "description": "<p>Персонаж получает @UUID[Compendium.wfrp4e-core.items.4xF7M6ylIiGntekh]{# щупальце}; эту мутацию можно скрыть только одеждой</p>",
+      "effects": {
+        "item": "P4kooD6L7C6EOEBE",
+        "effects": {
+          "AuIzkxFiPPjRRYlU": {
+            "sourceName": "Fleshy Tentacle",
+            "name": "Кожистое щупальце",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Fleshy Tentacle",
+                "label": "Кожистое щупальце",
+                "trigger": "immediate",
+                "script": "[Script.oHenUKtaS3jT5xQn]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "P7D3Iuh2ueGNTqdg": {
+      "name": "Омерзительный запах",
+      "description": "<p>Персонаж получает @UUID[Compendium.wfrp4e-core.items.MVI0lXcg6vvtooAF]{дезориентация}</p>",
+      "effects": {
+        "item": "P7D3Iuh2ueGNTqdg",
+        "effects": {
+          "4UX2ZiDJ85UiooOr": {
+            "sourceName": "Foul Odour",
+            "name": "Омерзительный запах",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Deafening Cry",
+                "label": "Оглушительный крик",
+                "trigger": "immediate",
+                "script": "[Script.ljpM7muMyxGD04EX]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "PTNrW1z4zZtpLW2i": {
+      "name": "Настойчивая паника",
+      "effects": {
+        "item": "PTNrW1z4zZtpLW2i",
+        "effects": {
+          "SSI0fCQDApOIlYOI": {
+            "sourceName": "Panicked Urgency",
+            "name": "Настойчивая паника",
+            "scripts": []
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "Q9X19Laf3dW5Ygem": {
+      "name": "Птичьи лапки",
+      "description": "<p>Персонаж получает черту @UUID[Compendium.wfrp4e-core.items.rOV2s6PQBBrhpMOv]{лесной житель}</p>",
+      "effects": {
+        "item": "Q9X19Laf3dW5Ygem",
+        "effects": {
+          "4xG93kvHvpx9IwR3": {
+            "sourceName": "Bird's Feet",
+            "name": "Птичьи лапки",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Bird's Feet",
+                "label": "Птичьи лапки",
+                "trigger": "immediate",
+                "script": "[Script.cApfxL7Ic0NKdoSr]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "R0uUNtxsHEEddMLV": {
+      "name": "Огненный шторм Тзинча",
+      "description": "<p>Вихревая буря пурпурного тайного огня вырывается наружу, вызванная вашим нечестивым зовом. <em>Огненный шторм Тзинча</em> - это <em>магический снаряд</em>. Все, кто находится в пределах [рейтинг инициативы] от цели, получают урон +9 и получают +1 состояние @Condition[охвачен огнём].</p>\n<p>Если это заклинание опустит до 0 здоровье персонажа небольшого или большего размера или здоровье опустится состоянием охвачен огнем от огненного шторма Тзинча, бросьте [[/r 1d10]]. Если выпало 9 два @UUID[Compendium.wfrp4e-eis.actors.iDy8SDTwJSlCzZMl]{Розовых Ужаса} (см. стр. 90) вылезают из тела цели, охваченного магическим пламенем, оканчивая муки несчастного. </p>\n<p><strong>Школа:</strong> Цели заклинаний из Школы Тзинча раздираются преобразующей магией Хаоса. Цели, пораженные заклинанием из Школы Тзинча, должны успешно пройти <strong>Серьезную (+0) проверку Cтойкости</strong> или получить +1 пункт скверны. Если они пройдут проверку, то вместо этого получат +1 пункт удачи, который можно использовать как обычно. Таковы прихоти Тзинча</p>",
+      "effects": {
+        "item": "R0uUNtxsHEEddMLV",
+        "effects": {
+          "FRfP4hUQarIWkpfA": {
+            "sourceName": "Tzeentch's Firestorm",
+            "name": "Огненный шторм Тзинча",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Pink Fire of Tzeentch",
+                "label": "Розовое пламя Тзинча",
+                "trigger": "immediate",
+                "script": "[Script.KD4nCSdSXJVJmk0R]"
+              },
+              {
+                "index": 1,
+                "sourceLabel": "Check 0 Wounds",
+                "label": "Проверить нулевое здоровье",
+                "trigger": "takeDamage",
+                "script": "[Script.GRfCxtYzmEx2LYU7]"
+              },
+              {
+                "index": 2,
+                "sourceLabel": "Check Ablaze",
+                "label": "Проверить состояние горения",
+                "trigger": "update",
+                "script": "[Script.6MSodMuZ5xk2JJJ9]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "R4qQc4fnxQzuNg9l": {
+      "name": "Простуда",
+      "description": "<p>Сезонная, как осенний листопад, простуда всё-же является вечным бичом Старого Света. Начинаясь с чихания и покашливания, она имеет все шансы усугубиться, если не попытаться это предотвратить. У каждого старика в Империи есть свой набор надёжнейших дедовских средств от простуды, а также несколько историй, как она проводила их друзей и близких в Сады Морра.</p>\n<p>Персонажи с простудой, снова пострадав от непогоды в дождь или снегопад, продолжительность заболевания увеличивается на [[/r 1d10]] дней. Если персонаж более простудой больше 14 дней, она перерастает в @UUID[Compendium.wfrp4e-eis.items.K74AhzejwTdzTc1w]{Пневмонию}.</p>",
+      "effects": {
+        "item": "R4qQc4fnxQzuNg9l",
+        "effects": {
+          "i7X6lRySdFmQLOH0": {
+            "sourceName": "Coughs and Sneezes",
+            "name": "Чихание и кашель",
+            "scripts": []
+          },
+          "hYDKgm6KAXfnZ1Vu": {
+            "sourceName": "Malaise",
+            "name": "Слабость",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "@effect.name",
+                "label": "@effect.name",
+                "trigger": "update",
+                "script": "let fatigued = this.actor.hasCondition(\"fatigued\")\n                            if (!fatigued)\n                            {\n                                this.actor.addCondition(\"fatigued\")\n                                ui.notifications.notify(\"Fatigued added to \" + this.actor.name + \" which cannot be removed until the Malaise symptom is gone.\")\n                            }"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      },
+      "contraction": {
+        "collection": "wfrp4e-eis.items",
+        "item": "R4qQc4fnxQzuNg9l",
+        "type": "disease",
+        "field": "contraction",
+        "sourceValues": [
+          "If you fail a Challenging (+0) Endurance Test when exposed to the elements, or when an infected person sneezes or coughs in your immediate vicinity."
+        ],
+        "translation": "При провале серьёзной (+0) проверки стойкости при воздействии непогоды либо когда заражённый кашляет или чихает поблизости."
+      },
+      "symptoms": {
+        "collection": "wfrp4e-eis.items",
+        "item": "R4qQc4fnxQzuNg9l",
+        "type": "disease",
+        "field": "symptoms",
+        "sourceValues": [
+          "Coughs and Sneezes, Malaise"
+        ],
+        "translation": "Чихание и кашель, Слабость"
+      },
+      "incubationUnit": {
+        "collection": "wfrp4e-eis.items",
+        "item": "R4qQc4fnxQzuNg9l",
+        "type": "disease",
+        "field": "incubationUnit",
+        "sourceValues": [
+          "часов",
+          "hours"
+        ],
+        "translation": "hours"
+      },
+      "durationUnit": {
+        "collection": "wfrp4e-eis.items",
+        "item": "R4qQc4fnxQzuNg9l",
+        "type": "disease",
+        "field": "durationUnit",
+        "sourceValues": [
+          "дней",
+          "days"
+        ],
+        "translation": "days"
+      }
+    },
+    "R9tmGw2LBoHvzWne": {
+      "name": "Мощь Хаоса (Неделимый)",
+      "description": "<p>Персонаж призывает Темных Богов Хаоса себе на помощь, создавая небольшой эфирный разрыв. Порог сотворения любых заклинания, произнесенных в радиусе [рейтинг харизмы] ярдов от точки, на которую нацелено заклинание, уменьшаются вдвое. Любой персонаж, находящийся в области воздействия должен успешно проходить <strong>Заурядную (+20) проверку Стойкости</strong> в конце каждого раунда или получить +1 пункт скверны. Любой, кто сотворяет заклинание в зоне воздействия, проходит проверки с </strong>Заурядной (+20)</strong> сложностью.</p>",
+      "effects": {
+        "item": "R9tmGw2LBoHvzWne",
+        "effects": {
+          "OS6hrsvAtkFvv9zl": {
+            "sourceName": "Power of Chaos",
+            "name": "Мощь Хаоса",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "CN Halved",
+                "label": "Порог сотворения уменьшен вдвое",
+                "trigger": "prePrepareItem",
+                "script": "[Script.33PWizq5F7pkKnQT]"
+              },
+              {
+                "index": 1,
+                "sourceLabel": "Difficulty",
+                "label": "Сложность",
+                "trigger": "dialog",
+                "script": "[Script.KG4TxnXiLLpfWOQO]"
+              },
+              {
+                "index": 2,
+                "sourceLabel": "End Round",
+                "label": "Конец раунда",
+                "trigger": "endRound",
+                "script": "[Script.4pQW4WLyhjbZR85k]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "RGayIjR72yJlTvZx": {
+      "name": "Звериные ноги",
+      "description": "<p>+1 Скорости; эту мутацию можно скрыть только одеждой; <strong>Трудная (-10) проверка Атлетики </strong> чтобы ходить нормальной походкой</p>",
+      "effects": {
+        "item": "RGayIjR72yJlTvZx",
+        "effects": {
+          "tvLLf6a1A7wkXRfI": {
+            "sourceName": "Animalistic Legs",
+            "name": "Звериные ноги",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Animalistic Legs",
+                "label": "Звериные ноги",
+                "trigger": "manual",
+                "script": "[Script.CCK1iIfPmB398ziT]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "RHm2O18BgWkm23Da": {
+      "name": "Голый череп",
+      "description": "<p>Персонаж получает черту @UUID[Compendium.wfrp4e-core.items.pTorrE0l3VybAbtn]{аура страха (2)}; эту мутацию можно скрыть только одеждой</p>",
+      "effects": {
+        "item": "RHm2O18BgWkm23Da",
+        "effects": {
+          "0GtID90uoOoOdop8": {
+            "sourceName": "Skull Face",
+            "name": "Голый череп",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Skull Face",
+                "label": "Голый череп",
+                "trigger": "immediate",
+                "script": "[Script.hSlEY2oh8quVmdXR]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "RQIux5somIMmUCGG": {
+      "name": "Сочащийся гной",
+      "description": "<p>Совершите бросок, чтобы определить @Table[hitloc]{часть тела}</p>",
+      "effects": {
+        "item": "RQIux5somIMmUCGG",
+        "effects": {
+          "QuOpZnmriF6RZZHZ": {
+            "sourceName": "Weeping Pus",
+            "name": "Сочащийся гной",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Weeping Pus",
+                "label": "Сочащийся гной",
+                "trigger": "immediate",
+                "script": "[Script.iBEPQ3NwtI9DfkEy]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "RR3xRb1fOSQxzJcJ": {
+      "name": "Порывистая ненависть",
+      "description": "<p>Персонаж получает черту @UUID[Compendium.wfrp4e-core.items.aE3pyW20Orvdjzj0]{ненависть (цель)}. Совершайте бросок по таблице @Table[fixations]{навязчивых идей} раз в день, чтобы выбрать цель</p>",
+      "effects": {
+        "item": "RR3xRb1fOSQxzJcJ",
+        "effects": {
+          "EHnxIyt8q35G5l85": {
+            "sourceName": "Fitful Hatred",
+            "name": "Порывистая ненависть",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Fitful Hatred",
+                "label": "Порывистая ненависть",
+                "trigger": "immediate",
+                "script": "[Script.bQyVajMN1ETwlzvM]"
+              },
+              {
+                "index": 1,
+                "sourceLabel": "Roll Hatred Target",
+                "label": "Определить цель ненависти",
+                "trigger": "manual",
+                "script": "[Script.StAderQaQQsxb6Rv]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "S3gO8NSZVVvtAZxG": {
+      "name": "Приятный субъект (Неделимый)",
+      "description": "<p>Заклинатель наполняет цель (возможно, себя) искаженными <em>Дхаром</em> потоками <em>Улгу</em>, окутывая ее аурой сокрытия. Пока заклинание действует, изъяны и пороки цели скрыты от глаз. Шрамы, уродства и, самое главное, мутации невозможно обнаружить, без использования Чудес.</p>\n<p>В то время как очевидные уродства скрыты, цель может казаться странной или диковинной, в ней слишком много жизни или она неестественно привлекательна. Успешная <strong>Тяжелая (-20) проверка Наблюдательности</strong> даст понять что что-то не так, хотя и не выяснит что именно. Для персонажей с талантом @UUID[Compendium.wfrp4e-core.items.OEjUvJKi0xmBwbS2]{второе зрение} проверка является <strong>Серьезной (+0)</strong>, и в случае успеха наблюдатель понимает, что цель под действием заклинания, но не видит, что оно скрывает.</p>"
+    },
+    "SMXvl791YcurXc5W": {
+      "name": "Стрела скверны (Неделимый)",
+      "description": "Персонаж направляет нечестивую магию в сгусток скверны и бросает его во врага. Это <em>магический снаряд</em> с уроном +6. Каждый, кого затронуло заклинание, должен успешно пройти <strong>Серьезную (+0) проверку Стойкости</strong> или получить 1 пункт скверны.</p>",
+      "effects": {
+        "item": "SMXvl791YcurXc5W",
+        "effects": {
+          "g3X027r29G9dcaOm": {
+            "sourceName": "Bolt of Corruption (Undivided)",
+            "name": "Стрела скверны (Неделимый)",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Bolt of Corruption (Undivided)",
+                "label": "Стрела скверны (Неделимый)",
+                "trigger": "immediate",
+                "script": "[Script.VlFUDaKUYoBYKYn0]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "SyeYK3NrI8nHsl5q": {
+      "name": "Упряжная лошадь",
+      "description": "<p>@UUID[Actor.guaFC5d5WK8ExDhk]{Упряжная лошадь}</p>\n<p>Грузоподъемность: 20</p>"
+    },
+    "TDtgI5zFoQGQAhkd": {
+      "name": "Двухголовый",
+      "description": "<p>Персонаж получает талант @UUID[Compendium.wfrp4e-core.items.IFKWu98qmWpaSfUi]{амбидекстр}; эту мутацию нельзя скрыть</p>",
+      "effects": {
+        "item": "TDtgI5zFoQGQAhkd",
+        "effects": {
+          "1bDvqcgOPlD5HGow": {
+            "sourceName": "Two Heads",
+            "name": "Двухголовый",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Two Heads",
+                "label": "Двухголовый",
+                "trigger": "immediate",
+                "script": "[Script.AmOMCUaWLJ2iJAt5]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "TKGWAFJwwFlB5qhk": {
+      "name": "Дурной глаз",
+      "description": "<p>Персонаж может сотворить заклинание @UUID[Compendium.wfrp4e-core.items.CnydL8p3PVAuF98w]{сглаз} без прохождения проверки, просто потратив очко удачи; необходимо немедленно совершить бросок на @Table[minormis]{слабую магическую отдачу}</p>",
+      "effects": {
+        "item": "TKGWAFJwwFlB5qhk",
+        "effects": {
+          "crxKhefNS5hbtEIN": {
+            "sourceName": "Evil Eye",
+            "name": "Дурной глаз",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Evil Eye",
+                "label": "Дурной глаз",
+                "trigger": "immediate",
+                "script": "[Script.nHJdlqbOP0ECgywb]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "UEtCmYgyDGU1bPSF": {
+      "name": "Звериное лицо (пёс)",
+      "description": "<p>Персонаж чувствует непреодолимое желание упасть на колени и завыть. Когда его челюсть максимально вытягивается, он начинает задыхаться, так как покрытая густой шерстью морда лезет наружу прямо сквозь лицо. Человеческий нос, губы и зубы просто отслаиваются, становясь не более чем остатками прежнего существования, а на их месте появляется оскаленная собачья морда.</p>\n<p>-20 харизма и 10 интеллект. Персонаж получает талант @UUID[Compendium.wfrp4e-core.items.9h82z72XGo9tfgQS]{обострённое восприятие (нюх)}.</p>",
+      "effects": {
+        "item": "UEtCmYgyDGU1bPSF",
+        "effects": {
+          "moBHXdKClLBZNY7E": {
+            "sourceName": "Bestial Face (Dog)",
+            "name": "Звериное лицо (пёс)",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Bestial Face (Dog)",
+                "label": "Звериное лицо (пёс)",
+                "trigger": "immediate",
+                "script": "[Script.9JnPK1jNUEso7Pv8]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "UHdgMrc2RP5szE7U": {
+      "name": "Бычья голова",
+      "description": "<p>+1 к классу брони головы; Персонаж получает черту @UUID[Compendium.wfrp4e-core.items.BqPZn6q3VHn9HUrW]{Рога} ; эту мутацию нельзя скрыть</p>",
+      "effects": {
+        "item": "UHdgMrc2RP5szE7U",
+        "effects": {
+          "wAgqSCaQxR1jVB6x": {
+            "sourceName": "Bull Head",
+            "name": "Бычья голова",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Boar Head",
+                "label": "Кабанья голова",
+                "trigger": "immediate",
+                "script": "[Script.bRtZH0xRh8dgqMeW]"
+              },
+              {
+                "index": 1,
+                "sourceLabel": "AP",
+                "label": "Очки брони",
+                "trigger": "APCalc",
+                "script": "[Script.gpuBg3y9rocJL7yT]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "UOGORIbMyGWflehS": {
+      "name": "Стрела перемен",
+      "description": "<p>Пульсирующая стрела сверкающей энергии Хаоса разрывает воздух. <strong>Стрела перемен</strong> - это <em>магический снаряд</em>, цель которого получает урон +7. Кроме того, цель должна успешно пройти <strong>Серьезную (+0) проверку Стойкости</strong>. В случае провала, цель получает +1 пункт скверны. В случае неудачи, цель немедленно совершает бросок по таблице мутаций(@Table[expandedmutatemental]{разум} или @Table[expandedmutatephys]{тело}) и получает талант @UUID[Compendium.wfrp4e-core.items.hiU7vhBOVpVI8c7C]{Магия Хаоса (Тзинч)}. Персонаж, на которого действует это заклинание, может противостоять мутации, потратив пункт <em>решимости</em>. </p><p><strong>Школа:</strong> Цели заклинаний из Школы Тзинча раздираются преобразующей магией Хаоса. Цели, пораженные заклинанием из Школы Тзинча, должны успешно пройти <strong>Серьезную (+0) проверку Cтойкости</strong> или получить +1 пункт скверны. Если они пройдут проверку, то вместо этого получат +1 пункт удачи, который можно использовать как обычно. Таковы прихоти Тзинча.</p>",
+      "effects": {
+        "item": "UOGORIbMyGWflehS",
+        "effects": {
+          "35UAihuCR5o2saMI": {
+            "sourceName": "Bolt of Change",
+            "name": "Стрела перемен",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Bolt of Change",
+                "label": "Стрела перемен",
+                "trigger": "immediate",
+                "script": "[Script.HASsi6wYHVALExWq]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "UZ5bcKjFGbRcrHL6": {
+      "name": "Животный разум",
+      "description": "<p>Персонаж получает черту @UUID[Compendium.wfrp4e-core.items.AGcJl5rHjkyIQBPP]{зверь} на [[/r 1d10]] часов, если проваливает проверку силы воли.</p>",
+      "effects": {
+        "item": "UZ5bcKjFGbRcrHL6",
+        "effects": {
+          "OnOp8V9RQwyKUe69": {
+            "sourceName": "Animalistic Psyche",
+            "name": "Животный разум",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Animalistic Psyche",
+                "label": "Животный разум",
+                "trigger": "rollTest",
+                "script": "[Script.oWa7RkScnl6lR5vd]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "VJ0LFX9q5NeOv7jT": {
+      "name": "Орлиная голова",
+      "description": "<p>Персонаж получает @UUID[Compendium.wfrp4e-core.items.pLW9SVX0TVTYPiPv]{Укус +4}; эту мутацию нельзя скрыть</p>",
+      "effects": {
+        "item": "VJ0LFX9q5NeOv7jT",
+        "effects": {
+          "DF8Khb0mqu7eIR5n": {
+            "sourceName": "Eagle Head",
+            "name": "Орлиная голова",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Eagle Head",
+                "label": "Орлиная голова",
+                "trigger": "immediate",
+                "script": "[Script.JavuFNZ9Pj5elVLc]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "VSE9hlaLztX5HzI9": {
+      "name": "Восхитительное осквернение",
+      "description": "<p> Получайте состояние @Condition[устал]{усталости} за каждую неделю, в течение которой вы не получили пункт скверны, или за то, что вы не несете ответственности за то, что другой персонаж получил пункт скверны; вы теряете все состояния усталости если что-то из вышеперечисленного произошло.</p>"
+    },
+    "VSISxXBnDMIuZFCu": {
+      "name": "Хвост",
+      "description": "<p>Персонаж получает черту @UUID[Compendium.wfrp4e-core.items.UnJ25lL8aUzem5JO]{удар хвостом +3}; эту мутацию можно скрыть только одеждой.</p>",
+      "effects": {
+        "item": "VSISxXBnDMIuZFCu",
+        "effects": {
+          "qyu6ePlGQ98qEm1h": {
+            "sourceName": "Tail",
+            "name": "Хвост",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Tail",
+                "label": "Хвост",
+                "trigger": "immediate",
+                "script": "[Script.Ip8sctF9SIE1Z2vF]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "VvMSLXiRF4mI2KSY": {
+      "name": "Искажающее бешенство",
+      "description": "<p>Персонаж получает черту @UUID[Compendium.wfrp4e-core.items.yRhhOlt18COq4e1q]{Ярость}; находясь в ярости, временно получаете еще одну случайную физическую мутацию</p>",
+      "effects": {
+        "item": "VvMSLXiRF4mI2KSY",
+        "effects": {
+          "AnA7OcRZyIghYQfy": {
+            "sourceName": "Warp Frenzy",
+            "name": "Искажающее бешенство",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Warp Frenzy",
+                "label": "Искажающее бешенство",
+                "trigger": "immediate",
+                "script": "[Script.SRmfstEs278bP9Pz]"
+              },
+              {
+                "index": 1,
+                "sourceLabel": "Add Mutation",
+                "label": "Добавить мутацию",
+                "trigger": "manual",
+                "script": "[Script.U1UpSRJOSjPpO4HS]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "W2jyjRFnuNadvPGa": {
+      "name": "Железная кожа",
+      "description": "<p>+2 к классу брони всех частей тела; -10 проворство</p>",
+      "effects": {
+        "item": "W2jyjRFnuNadvPGa",
+        "effects": {
+          "wj8ju9mUcJqgq4t3": {
+            "sourceName": "Iron Skin",
+            "name": "Железная кожа",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Iron Skin",
+                "label": "Железная кожа",
+                "trigger": "prepareData",
+                "script": "[Script.S6tUyFJvGMV19mvP]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "WSzbWokq1EVHRl0z": {
+      "name": "Маяк искажения",
+      "description": "<p> Каждый раз когда персонаж подвергается воздействию психической особенности он получает черту @UUID[Compendium.wfrp4e-core.items.xsGbDFqK2qh7lsIj]{источник скверны} (слабый).</p>",
+      "effects": {
+        "item": "WSzbWokq1EVHRl0z",
+        "effects": {
+          "Orfl3rex4Qx4OWVb": {
+            "sourceName": "Beacon of Corruption",
+            "name": "Маяк искажения",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Beacon of Corruption",
+                "label": "Маяк искажения",
+                "trigger": "immediate",
+                "script": "[Script.TrIYdcG3jDER4WgY]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "WYFaXngDpdp9rG5G": {
+      "name": "Тучность",
+      "description": "<p>-1 Скорость, +5 сила, +5 выносливость</p>",
+      "effects": {
+        "item": "WYFaXngDpdp9rG5G",
+        "effects": {
+          "qBzPQtKVyE85af7w": {
+            "sourceName": "Corpulent",
+            "name": "Тучность",
+            "scripts": []
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "Wmo0Yr7EyukRCOJq": {
+      "name": "Пламя разума",
+      "description": "<p>Воздух вокруг пальцев персонажа искривляется, создавая вспышку мерцающей, туманной магической энергии, которую можно швырнуть в цель. Любой, кто пострадал от <em>пламени разума</em>, должен успешно пройти </strong>Серьезную (+0) проверку Хладнокровия</strong> или получить 1 пункт скверны. За каждые +2 УУ персонаж может заставить одну цель получить дополнительный пункт скверны, если проверка хладнокровия не была пройдена успешно. Если в результате этого должна появиться мутация, цель автоматически совершает бросок по таблице @Table[expandedmutatemental]{ментальных мутаций} и получает +1 состояние @Condition[охвачен огнём], когда неестественное пламя изливается из каждого отверстия в его голове. </p>\n\n<p> <b>Школа:</b> Цели заклинаний из Школы Тзинча раздираются преобразующей магией Хаоса. Цели, пораженные заклинанием из Школы Тзинча, должны успешно пройти <strong>Серьезную (+0) проверку Cтойкости</strong> или получить +1 пункт скверны. Если они пройдут проверку, то вместо этого получат +1 пункт удачи, который можно использовать как обычно. Таковы прихоти Тзинча.</p>",
+      "effects": {
+        "item": "Wmo0Yr7EyukRCOJq",
+        "effects": {
+          "tktZi4OuuYUujjbM": {
+            "sourceName": "Mindfire",
+            "name": "Пламя разума",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Mindfire",
+                "label": "Пламя разума",
+                "trigger": "immediate",
+                "script": "[Script.z5HfNUrHy5MS3K7a]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "WpRH3fKU33jGmtUt": {
+      "name": "Длинный язык",
+      "description": "<p>-10 ко всем проверкам языка, когда персонаж пытается что-то сказать; эту мутацию нельзя скрыть</p>",
+      "effects": {
+        "item": "WpRH3fKU33jGmtUt",
+        "effects": {
+          "xyP1z3rpZTMsv3yq": {
+            "sourceName": "Lolling Tongue",
+            "name": "Длинный язык",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Language Tests when Speaking",
+                "label": "Проверки языка при разговоре",
+                "trigger": "dialog",
+                "script": "[Script.xvGxwv7X0Vq3vNqb]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "XbWHvyzcS2dYBLxy": {
+      "name": "Кислотная кровь",
+      "description": "<p>Персонаж получает черту @UUID[Compendium.wfrp4e-core.items.M5QSWOYt2Rbv2yxW]{едкий ихор}</p>",
+      "effects": {
+        "item": "XbWHvyzcS2dYBLxy",
+        "effects": {
+          "J8YGmjMyRokGPt7k": {
+            "sourceName": "Acid Blood",
+            "name": "Кислотная кровь",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Acid Blood",
+                "label": "Кислотная кровь",
+                "trigger": "immediate",
+                "script": "[Script.4QoxhoekgVeZcQA7]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "ZUDKdhab8rGJEL5n": {
+      "name": "Прозрачная кожа",
+      "description": "<p>Персонаж получает черту @UUID[Compendium.wfrp4e-core.items.pTorrE0l3VybAbtn]{аура страха (2)}; эту мутацию нельзя скрыть</p>",
+      "effects": {
+        "item": "ZUDKdhab8rGJEL5n",
+        "effects": {
+          "ITm6L96F23Z3WxcG": {
+            "sourceName": "Transparent Skin",
+            "name": "Прозрачная кожа",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Transparent Skin",
+                "label": "Прозрачная кожа",
+                "trigger": "immediate",
+                "script": "[Script.hSlEY2oh8quVmdXR]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "ZuCoMd6USGH0MDfH": {
+      "name": "Жабры",
+      "description": "<p>Персонаж может дышать под водой; эту мутацию можно скрыть только одеждой</p>"
+    },
+    "bGxDVux4RfbD1YhB": {
+      "name": "Приросшее оружие",
+      "description": "<p>Ловкость навсегда снижается до 0. Персонажа нельзя обезоружить; эту мутацию нельзя скрыть</p>",
+      "effects": {
+        "item": "bGxDVux4RfbD1YhB",
+        "effects": {
+          "zDNhOWBVfdHCThyL": {
+            "sourceName": "Beweaponed Extremities",
+            "name": "Приросшее оружие",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Beweaponed Extremities",
+                "label": "Приросшее оружие",
+                "trigger": "prepareData",
+                "script": "[Script.i7xl0jNpLnBT2h2l]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "c3T3NCS9SPDdEQyy": {
+      "name": "Кольцо Опсианона",
+      "description": "<p>Гидеон носит золотое кольцо с чёрным гранёным обсидианом.</p>"
+    },
+    "c3y0CqTW5cQm0hMe": {
+      "name": "Перевёртыш",
+      "description": "<p><span class=\"fontstyle0\">Это существо может по желанию менять свой облик, оборачиваясь из человека в обозначенное Существо. Трансформация занимает полный Раунд, в течение которого оно не может совершить ни Движение, ни Действие. Когда луна Маннслиб полна, это существо должно пройти </span><strong><span class=\"fontstyle2\">Заурядную (+20) проверку Силы Воли </span></strong><span class=\"fontstyle0\">, чтобы избежать принудительной трансформации. Существа, приобретающие данную Черту, испытывают серьезные сложности с Проверкой Силы воли на первых порах (по усмотрению ведущего). При трансформации существо сохраняет свои ментальные атрибуты (</span><span class=\"fontstyle2\">Инт</span><span class=\"fontstyle0\">, </span><span class=\"fontstyle2\">СВ</span><span class=\"fontstyle0\">, и </span><span class=\"fontstyle2\">Х</span><span class=\"fontstyle0\">), но остальная часть его профиля становится профилем обозначенного Существа.</span></p>"
+    },
+    "cCEVXrJUB9l682JF": {
+      "name": "Огнедышащий",
+      "description": "<p>Персонаж получает черту @UUID[Compendium.wfrp4e-core.items.uqGxFOEqeurwkAO3]{Смертоносное дыхание 5 (огонь)}</p>",
+      "effects": {
+        "item": "cCEVXrJUB9l682JF",
+        "effects": {
+          "k3qPq3qyQ3fS4SSh": {
+            "sourceName": "Breathe Fire",
+            "name": "Огнедышащий",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Breathe Fire",
+                "label": "Огнедышащий",
+                "trigger": "immediate",
+                "script": "[Script.x76tKw4L8dX00ikE]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "cDBVmh9Kc24MbDfo": {
+      "name": "Осёл или Мул",
+      "description": "<p>@UUID[Actor.lOO8BfzQfP7omFe0]{Осёл} or @UUID[Actor.jd77heDEL6v768Nd]{Мул}</p>\n<p>Грузоподъемность: 14</p>"
+    },
+    "cSx0NYRkh984z0Np": {
+      "name": "Светящаяся кожа",
+      "description": "<p>Яркость как у горящей свечи; эту мутацию нельзя скрыть</p>",
+      "effects": {
+        "item": "cSx0NYRkh984z0Np",
+        "effects": {
+          "m46DkZXVjqliXmOS": {
+            "sourceName": "Glowing Skin",
+            "name": "Светящаяся кожа",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Glowing Skin",
+                "label": "Светящаяся кожа",
+                "trigger": "createToken",
+                "script": "[Script.XthZ3GCC3WhsEI2g]"
+              },
+              {
+                "index": 1,
+                "sourceLabel": "Active Tokens",
+                "label": "Активные токены",
+                "trigger": "immediate",
+                "script": "[Script.KJLAan0glJlyOyqF]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "d1Wbfp3mDRK1r3nV": {
+      "name": "Эфирная утечка",
+      "description": "<p>Персонаж получает талант @UUID[Compendium.wfrp4e-core.items.qdMbxW09FUoYBzmB]{Ведьма!}</p>",
+      "effects": {
+        "item": "d1Wbfp3mDRK1r3nV",
+        "effects": {
+          "CnfJryZOhwFya12f": {
+            "sourceName": "Aethyric Leak",
+            "name": "Эфирная утечка",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Aethyric Leak",
+                "label": "Эфирная утечка",
+                "trigger": "immediate",
+                "script": "[Script.nuIpPD4uaZRuJni8]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "dDILARjlekBnsR0j": {
+      "name": "Пурпурный менингит",
+      "description": "<p>Пурпурный менингит - страшная болезнь. Голова раздувается до ужасающих размеров и сопровождается приступами лихорадки и бреда. Лицо приобретает ужасающий сливовый оттенок, глаза лезут из орбит, а язык распухает, занимая весь рот и даже больше. Смерть обычно наступает в течение недели.</p>",
+      "effects": {
+        "item": "dDILARjlekBnsR0j",
+        "effects": {
+          "FfzDGn3C7lGejtMw": {
+            "sourceName": "Blight",
+            "name": "Летальный исход",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "@effect.name",
+                "label": "@effect.name",
+                "trigger": "manual",
+                "script": "let difficulty = \"\"\n                            if (this.effect.name.includes(\"Moderate\"))\n                                difficulty = \"easy\"\n                            else if (this.effect.name.includes(\"Severe\"))\n                                difficulty = \"average\"\n                            else\n                                difficulty = \"veasy\"\n        \n                            let test = await this.actor.setupSkill(game.i18n.localize(\"NAME.Endurance\"), {context : {failure : this.actor.name + \" dies from Blight\"}, fields: {difficulty}, appendTitle : \" - Blight\"})\n                            await test.roll();\n                            if (test.failed)\n                            {\n                                this.actor.addCondition(\"dead\");\n                            }"
+              }
+            ]
+          },
+          "yz4uu7drpqAdgDHI": {
+            "sourceName": "Delirium",
+            "name": "Делирий",
+            "scripts": []
+          },
+          "zYT2EGXLTx4C4Sqm": {
+            "sourceName": "Convulsions",
+            "name": "Судороги",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "@effect.name",
+                "label": "@effect.name",
+                "trigger": "dialog",
+                "script": "let modifier = 0\n                            if (this.effect.name.includes(\"Moderate\"))\n                                modifier = -20\n                            else\n                                modifier = -10\n                            args.fields.modifier += modifier"
+              }
+            ]
+          },
+          "md6jbudojM2vZAeN": {
+            "sourceName": "Fever (Severe)",
+            "name": "Жар (тяжёлое воздействие)",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "@effect.name",
+                "label": "@effect.name",
+                "trigger": "dialog",
+                "script": "args.fields.modifier -= 10"
+              }
+            ]
+          },
+          "bUJQQ8oJtWJme0AZ": {
+            "sourceName": "Lingering (Challenging)",
+            "name": "Осложнения (обычная проверка)",
+            "scripts": []
+          },
+          "XaNdqKSz2UzniBBG": {
+            "sourceName": "Swelling (face and head).",
+            "name": "Отёк (лицо и голова)",
+            "scripts": []
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      },
+      "contraction": {
+        "collection": "wfrp4e-eis.items",
+        "item": "dDILARjlekBnsR0j",
+        "type": "disease",
+        "field": "contraction",
+        "sourceValues": [
+          "If you fail an <b>Average (+20) Endurance</b> Test when physical contact is made with an infected individual (at a rate of 1 Test per hour of exposure)."
+        ],
+        "translation": "При провале заурядной (+20) проверки стойкости после физического контакта с заражённым: одна проверка за каждый час контакта."
+      },
+      "symptoms": {
+        "collection": "wfrp4e-eis.items",
+        "item": "dDILARjlekBnsR0j",
+        "type": "disease",
+        "field": "symptoms",
+        "sourceValues": [
+          "Blight, Convulsions, Delirium, Fever (Severe), Lingering (Challenging), Swelling (face and head)."
+        ],
+        "translation": "Летальный исход, Судороги, Делирий, Жар (тяжёлое воздействие), Осложнения (обычная проверка), Отёк (лицо и голова)."
+      },
+      "incubationUnit": {
+        "collection": "wfrp4e-eis.items",
+        "item": "dDILARjlekBnsR0j",
+        "type": "disease",
+        "field": "incubationUnit",
+        "sourceValues": [
+          "часов",
+          "hours"
+        ],
+        "translation": "hours"
+      },
+      "durationUnit": {
+        "collection": "wfrp4e-eis.items",
+        "item": "dDILARjlekBnsR0j",
+        "type": "disease",
+        "field": "durationUnit",
+        "sourceValues": [
+          "дней",
+          "days"
+        ],
+        "translation": "days"
+      }
+    },
+    "dzVPZv5iuUYeAfaI": {
+      "name": "Слово Тзинча",
+      "description": "<p>Когда с вашего языкы срываются искаженные звуковые узоры этого богохульного заклинания, кажется, что два голоса звучат из вашего горла, в нечестивой и неестественной гармонии друг с другом. Ваши слова имеют дополнительное значение для тех, на кого действует заклинание, хотя цели никогда не могут вспомнить, что было сказано. У них остается навязчивое предчувствие, как будто они забыли что-то очень важное о своем собственном будущем.</p>\n<p>Живые цели, затронутые заклинанием, должны пройти <strong>встречную проверку интеллекта</strong>. Если цель проигрывает, она получают состояние @Condition[ошеломлён], +1 дополнительное состояние ошеломления за каждый проигранный УУ. Если их проверка будет неудачной, они получат состояние @Condition[без сознания] и 1 пункт скверны.</p>\n<p>Как только все состояния будут сняты, затронутые цели должны успешно пройти Заурядную (+20) проверку Стойкости</strong> или получить +1 пункт скверны. Если проверка будет неудачной, они немедленно получат 1 @Table[expandedmutatemental]{ментальную мутацию} и не могут иметь краткосрочных амбиций в течение следующих [[/r 1d10]] недель. </p>\n\n<p> <b>Школа:</b> Цели заклинаний из Школы Тзинча раздираются преобразующей магией Хаоса. Цели, пораженные заклинанием из Школы Тзинча, должны успешно пройти <strong>Серьезную (+0) проверку Cтойкости</strong> или получить +1 пункт скверны. Если они пройдут проверку, то вместо этого получат +1 пункт удачи, который можно использовать как обычно. Таковы прихоти Тзинча.<p>",
+      "effects": {
+        "item": "dzVPZv5iuUYeAfaI",
+        "effects": {
+          "7e8tRh93XBV8ATSv": {
+            "sourceName": "Word of Tzeentch",
+            "name": "Слово Тзинча",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Word of Tzeentch",
+                "label": "Слово Тзинча",
+                "trigger": "immediate",
+                "script": "[Script.uLBDnWC3S0lRitbj]"
+              },
+              {
+                "index": 1,
+                "sourceLabel": "Check Conditions",
+                "label": "Проверить состояния",
+                "trigger": "update",
+                "script": "[Script.Ux4buMc7llF1Kg8p]"
+              },
+              {
+                "index": 2,
+                "sourceLabel": "Deletion",
+                "label": "Удаление",
+                "trigger": "deleteEffect",
+                "script": "[Script.hDC6lroDEPVBituR]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "e0Km0uHZL9MoShjD": {
+      "name": "Одержимость (Неделимый)",
+      "description": "<p>У персонажа должен быть любимый или важный предмет, принадлежащий цели. Персонаж вплетает магию, наполненную скверной Хаоса, в объект, который, в свою очередь, воздействует на цель. Цель становятся одержимой чем-то: точная природа одержимости зависит от конкретного человека и используемой школы. Например, при использовании Школы Нургла <em>Одержимость</em> может привести к тому, что недавно раненая цель начнет ковырять свои струпья. Школа Слаанеш могут заставить гедониста или гурмана переедать.</p>\n<p>Цель должна успешно проходить <strong>Заурядную (+20) проверку Стойкости</strong> каждый час или поддаваться своей одержимости. В случае неудачи следующая проверка становятся <strong>Серьезной (+0)</strong>. Последующие неудачи делают проверки все более сложными, пока они не станут <strong>Безумными (-30)</strong>. Если цель когда-нибудь совершит неудачную проверку (выбросит дубль во время проваленной проверки), цель становится полностью одержимой. Она может только потакать своей навязчивой идее, независимо от затрат или последствий, в течение [[/r d10]]-[рейтинг силы воли] часов (минимум 1 час). В конце срока действия заклинания, в дополнение к любым другим физическим, социальным или финансовым последствиям, цель должна успешно пройти </strong>Серьезную (+0) проверку Стойкости</strong> или получить +1 пункт скверны.</p>\n<p>Это заклинание может воздействовать на цель только один раз для каждой Школы, с помощью которой оно было сотворено. Любые попытки воздействовать на ту же цель с помощью этого заклинания не имеют никакого эффекта.</p>"
+    },
+    "e2qdJ1brdc6DoPa4": {
+      "name": "Крылья",
+      "description": "<p>Персонаж получает черту @UUID[Compendium.wfrp4e-core.items.EO05HX7jql0g605A]{Полёт 60}; эту мутацию можно скрыть только одеждой</p>",
+      "effects": {
+        "item": "e2qdJ1brdc6DoPa4",
+        "effects": {
+          "KtXa4oOa2jVvLzB6": {
+            "sourceName": "Wings",
+            "name": "Крылья",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Wings",
+                "label": "Крылья",
+                "trigger": "immediate",
+                "script": "[Script.w7K0lbxQKJ2tsc6f]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "eWWKMUW6rB40XDeW": {
+      "name": "Аколит культа",
+      "description": "<p>@UUID[Compendium.wfrp4e-eis.journals.IZVgB7zmTm4rK2yJ.JournalEntryPage.okL3l1pH269uRycI]{Маг-культист Тзинча}</p>"
+    },
+    "ejfCuaUgNuJsb5sT": {
+      "name": "Глаза-стебельки",
+      "description": "<p>Персонаж может осматривать препятствия над/вокруг них; эту мутацию нельзя скрыть</p>"
+    },
+    "fgcNAGRYoUhE3yb9": {
+      "name": "Жабьи ноги",
+      "description": "<p>Скорость персонажа уменьшена до 2 и не может быть увеличена; он получает черту @UUID[Compendium.wfrp4e-core.items.j6v78dnOOdCB6c3d]{прыгучесть}; эту мутацию нельзя скрыть</p>",
+      "effects": {
+        "item": "fgcNAGRYoUhE3yb9",
+        "effects": {
+          "sFqO3hkhZGo8OiC2": {
+            "sourceName": "Hopper",
+            "name": "Жабьи ноги",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Hopper",
+                "label": "Жабьи ноги",
+                "trigger": "immediate",
+                "script": "[Script.q3nRyXaxksdCiLFM]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "gG99k8ioiEswj5W7": {
+      "name": "Кабанья голова",
+      "description": "<p>+1 к классу брони головы; @UUID[Compendium.wfrp4e-core.items.BqPZn6q3VHn9HUrW]{рога (бивни)}; эту мутацию нельзя скрыть</p>",
+      "effects": {
+        "item": "gG99k8ioiEswj5W7",
+        "effects": {
+          "oQtPvciP6gOTbEax": {
+            "sourceName": "Boar Head",
+            "name": "Кабанья голова",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Boar Head",
+                "label": "Кабанья голова",
+                "trigger": "immediate",
+                "script": "[Script.hZAax4emLahEEqcZ]"
+              },
+              {
+                "index": 1,
+                "sourceLabel": "AP",
+                "label": "Очки брони",
+                "trigger": "APCalc",
+                "script": "[Script.gpuBg3y9rocJL7yT]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "gnYTBH7VDDEraDVT": {
+      "name": "Дар Тзинча",
+      "description": "<p>Слова персонажа, пропитанные запутанными предвидением Изменяющего Пути, искажают его разум, открывая ему доступ к новым тайным знаниям. Выберите одно заклинание из любой Школы (для поддержания темпа игры ведущий может установить ограничение по времени в девять секунд). Пока действует <em>Дар Тзинча</em>, персонаж можете произносить новое заклинание так, словно он его запомнил, но не может записать его в гримуар, свиток или что-то подобное. Если он использует концентрацию для сотворения этого заклинания, тогда он может использовать либо <em>концентрацию (Дхар)</em>, либо навык концентрации, соответствующий Школе, который обычно требуются для этого заклинания.</p>\n<p>Если при концентрации или произнесении этого нового заклинания персонаж получает магическую отдачу, заклинание <em>Дар Тзинча</em> с презрением покидает его разум, а также стирается из гримуара, если оно позволило себя записать.</p>\n\n<p> <b>Школа:</b> Цели заклинаний из Школы Тзинча раздираются преобразующей магией Хаоса. Цели, пораженные заклинанием из Школы Тзинча, должны успешно пройти <strong>Серьезную (+0) проверку Cтойкости</strong> или получить +1 пункт скверны. Если они пройдут проверку, то вместо этого получат +1 пункт удачи, который можно использовать как обычно. Таковы прихоти Тзинча.</p>",
+      "effects": {
+        "item": "gnYTBH7VDDEraDVT",
+        "effects": {
+          "zLzN51B758mRYPE4": {
+            "sourceName": "Boon of Tzeentch",
+            "name": "Дар Тзинча",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Add Spell",
+                "label": "Добавить заклинание",
+                "trigger": "addItems",
+                "script": "[Script.Z6jNlyZMECkW4Hon]"
+              },
+              {
+                "index": 1,
+                "sourceLabel": "Casting/Channelling",
+                "label": "Сотворение и концентрация",
+                "trigger": "rollTest",
+                "script": "[Script.M5bh0heeafA2fQQ8]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "hFZ2eJUdWBIiZiqI": {
+      "name": "Выпученные глаза",
+      "description": "<p>+10 инициативы; эту мутацию можно скрыть только одеждой</p>",
+      "effects": {
+        "item": "hFZ2eJUdWBIiZiqI",
+        "effects": {
+          "OybZ7FU03ZCYSYqS": {
+            "sourceName": "Bulging Eyes",
+            "name": "Выпученные глаза",
+            "scripts": []
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "hb34QOyWEGIkd8PG": {
+      "name": "Взрыв скверны (Тзинч)",
+      "description": "<p>Персонаж направляет нечестивую магию во взрывоопасный сгусток скверны и направляет его во врагов. Это магический снаряд с уроном +5, нацеленный на всех, кто находится в области воздействия. Каждый, кого затронуло заклинание, должен успешно пройти <strong>Серьезную (+0) проверку Выносливости</strong> или получить 1 пункт скверны.</p>\n\n<p> <b>Школа:</b> Цели заклинаний из Школы Тзинча раздираются преобразующей магией Хаоса. Цели, пораженные заклинанием из Школы Тзинча, должны успешно пройти <strong>Серьезную (+0) проверку Cтойкости</strong> или получить +1 пункт скверны. Если они пройдут проверку, то вместо этого получат +1 пункт удачи, который можно использовать как обычно. Таковы прихоти Тзинча.</p>",
+      "effects": {
+        "item": "hb34QOyWEGIkd8PG",
+        "effects": {
+          "lwRGuVu0RZipzAMT": {
+            "sourceName": "Blast of Corruption (Tzeentch)",
+            "name": "Взрыв скверны (Тзинч)",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Blast of Corruption (Tzeentch)",
+                "label": "Взрыв скверны (Тзинч)",
+                "trigger": "immediate",
+                "script": "[Script.VlFUDaKUYoBYKYn0]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "hiNRXBk70tszyUsY": {
+      "name": "Гниющая плоть",
+      "description": "<p>Персонаж получает черты @UUID[Compendium.wfrp4e-core.items.pTorrE0l3VybAbtn]{аура страха (2)} и @UUID[Compendium.wfrp4e-core.items.V0c3qBU1CMm8bmsW]{заразный}</p>",
+      "effects": {
+        "item": "hiNRXBk70tszyUsY",
+        "effects": {
+          "iqSDeX5LNfs4X66b": {
+            "sourceName": "Rotting Flesh",
+            "name": "Гниющая плоть",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Rotting Flesh",
+                "label": "Гниющая плоть",
+                "trigger": "immediate",
+                "script": "[Script.lSOAZ4FG44bT4jh1]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "hrTMJNF0CFX8JXhI": {
+      "name": "Пламя Тзинча",
+      "description": "<p><span class=\"fontstyle0\">Существо объято пламенем Тзинча</span><span class=\"fontstyle2\">&rsquo;</span><span class=\"fontstyle0\">, слетающее с кончиков пальцев, вырывающееся из глаз и рта. Все существа одного типа (например Розовые или Голубые Ужасы), находящиеся поблизости, объединяют свою силу. Один Ужас выбирается в качестве средоточия(заклинателя) и может сотворить 1 заклинание Тзинча: Розовые ужасы произносят @UUID[Compendium.wfrp4e-eis.items.sklbZU3K8ogeu3mC]{Розовое пламя Тзинча}; другие существа произносят заклинание @UUID[Compendium.wfrp4e-eis.items.wY6JAt76eArBroYC]{Голубое пламя Тзинча} Spell. Каждое дополнительно участвующее в объединении сил существо добавляет +1 УУ, вплоть до максимума +9 УУ, в качестве Свободного действия.</span></p>"
+    },
+    "iNynHyu1el6fXJ6J": {
+      "name": "Мерцающее пламя переменчивой судьбы",
+      "description": "<p>Персонаж вызывает поток магического огня, который шипит, потрескивает и горит без топлива. Огонь не обладает физическими свойствами и не сжигает, не наносит урон и не выделяет тепло. Все живые существа и демоны, которые могут видеть огонь, получают возможность перебрасывать проверки, словно они потратили пункт удачи, даже если проверка успешна. Каждый раз, когда они делают, они должны затем успешно пройти </strong>Серьезную (+0) проверку Стойкости</strong> или получить +1 пункт скверны(@Corruption[minor]{слабая}). Персонажи, несущие Метку Тзинча, не получают скверну. Проверки на сопротивление скверне нельзя перебрасывать, используя эффект этого заклинания. </p>\n\n<p> <b>Школа:</b> Цели заклинаний из Школы Тзинча раздираются преобразующей магией Хаоса. Цели, пораженные заклинанием из Школы Тзинча, должны успешно пройти <strong>Серьезную (+0) проверку Cтойкости</strong> или получить +1 пункт скверны. Если они пройдут проверку, то вместо этого получат +1 пункт удачи, который можно использовать как обычно. Таковы прихоти Тзинча.</p>"
+    },
+    "iSleU9g1CPmmJRP2": {
+      "name": "Ощущение клубка",
+      "description": "<p>Глаза персонажа начинают светиться розовым и голубым, когда он произносит запретные магические слова. Пелена спадает с его глаз, и на несколько мимолетных мгновений он видит взаимосвязанную судьбу всех вещей. Персонаж можете выбрать одну цель в своём поле зрения и ведущий должен рассказать ее мотивацию, краткосрочные и долгосрочные амбиции.</span> </p>\n\n<p> <b>Школа:</b> Цели заклинаний из Школы Тзинча раздираются преобразующей магией Хаоса. Цели, пораженные заклинанием из Школы Тзинча, должны успешно пройти <strong>Серьезную (+0) проверку Cтойкости</strong> или получить +1 пункт скверны. Если они пройдут проверку, то вместо этого получат +1 пункт удачи, который можно использовать как обычно. Таковы прихоти Тзинча.</p>"
+    },
+    "j2fJWOX4xLgdVdfc": {
+      "name": "Несмываемая грязь",
+      "description": "<p>Персонаж получает @Symptom[Nausea]{тошноту} на [[/r 1d10]] часов после контакта с грязью</p>",
+      "effects": {
+        "item": "j2fJWOX4xLgdVdfc",
+        "effects": {
+          "Uyn0WlVzvUXwL2n9": {
+            "sourceName": "Lingering Foulness",
+            "name": "Несмываемая грязь",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Lingering Foulness",
+                "label": "Несмываемая грязь",
+                "trigger": "manual",
+                "script": "[Script.hA8PzeiCsHqqlUZm]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "lpBpQGZMy2inQlZq": {
+      "name": "Трёхглазый",
+      "description": "<p>Персонаж получает черту @UUID[Compendium.wfrp4e-core.items.9h82z72XGo9tfgQS]{обостренной восприятие (зрение)}; эту мутацию можно скрыть только одеждой</p>",
+      "effects": {
+        "item": "lpBpQGZMy2inQlZq",
+        "effects": {
+          "wVIDaaXbWNnY8k7A": {
+            "sourceName": "Three Eyes",
+            "name": "Трёхглазый",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Three Eyes",
+                "label": "Трёхглазый",
+                "trigger": "immediate",
+                "script": "[Script.ZNu4B0OdjkM9lmtu]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "mu7okaGNwsxc4yWJ": {
+      "name": "Вол",
+      "description": "<p>@UUID[Actor.l7G0hmzl6VMnAXtL]{Вол}</p>\n<p>Грузоподъемность: 30</p>"
+    },
+    "nJJU7N7pjtscQIHi": {
+      "name": "Переносчик болезни",
+      "description": "<p><span class=\"fontstyle0\">Существо источает означенную болезнь, и передаёт её при контакте. При прикосновении пострадавший должен совершить Проверку Заражения, но проверка на 2 шага сложнее обычного. Если жертва заражается болезнью, её инкубационный период меняется на 'Отсутсвует'</span></p>"
+    },
+    "nMZamRegEI8TtE5I": {
+      "name": "Поглощение",
+      "description": "<p><span class=\"fontstyle0\">В конце раунда, если существо имеет Преимущество больше, чем связанные с ним боем враги, оно поглощает одного противника равного размера или меньше. Поглощённая жертва получает состояния </span>@Condition[Обездвижен] <span class=\"fontstyle0\">в количестве, равном Рейтингу Силы существа и считается находящейся @UUID[JournalEntry.t36Z4DOhYnfX1dr3]{В клинче}. Поглощённая жертва теряет Рейтинг Силы существа здоровья в конце каждого раунда; Броня и Рейтинг Выносливости не уменьшают этот урон. Существо исцеляется на то-же самое количество Здоровья. Если поглощённая жертва погибает, существо отступает, чтобы переварить поглощённое тело в течение следующих нескольких дней. Любая атака, поражающая существо, наносит такое-же количество урона поглощённой жертве.</span></p>"
+    },
+    "nWBhRUDdfs07LopR": {
+      "name": "Разделение",
+      "description": "<p><span class=\"fontstyle0\">Если существо получает Травму, оно разделяется на две части и заменяется двумя @UUID[Actor.cLOGeMqUty61nYB9]{Голубыми ужасами}, которые полностью здоровы.</span></p>"
+    },
+    "nYa9BHTKSIxtuNqc": {
+      "name": "Двойная жизнь",
+      "description": "<p><span class=\"fontstyle0\">Персонаж настолько искусен в сохранении своего Альтер эго, что способен жить двумя абсолютно разными жизнями. Когда персонаж приобретает этот талант, он можете взять вторую Карьеру наравне с Карьерой Хаоса. Теперь он принадлежит одновременно обоим карьерам и может совершать шаги развития и приобретать Таланты из обеих. Любые изменения карьеры по-прежнему требуют одобрения ведущего, чтобы лучшим образом соответствовать ходу кампании и отражать его двойную жизнь.</span></p>",
+      "effects": {
+        "item": "nYa9BHTKSIxtuNqc",
+        "effects": {
+          "5Askn9k0Q1UO2uyN": {
+            "sourceName": "Double Life",
+            "name": "Двойная жизнь",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Choose Career",
+                "label": "Выбрать карьеру",
+                "trigger": "addItems",
+                "script": "[Script.a02tlRCXpaoaDjSN]"
+              },
+              {
+                "index": 1,
+                "sourceLabel": "Set Current",
+                "label": "Задать текущее значение",
+                "trigger": "prepareData",
+                "script": "[Script.Lm9IBkc918Duw3US]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "oNEAQK3U4zTVQJ5R": {
+      "name": "Когти",
+      "description": "<p>Руки персонажа получают черту @UUID[Compendium.wfrp4e-core.items.AtpAudHA4ybXVlWM]{Оружие} с уроном, равным рейтингу силы; эту мутацию нельзя скрыть</p>",
+      "effects": {
+        "item": "oNEAQK3U4zTVQJ5R",
+        "effects": {
+          "OIqEvUj4O3QIJCe1": {
+            "sourceName": "Claws",
+            "name": "Когти",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Claws",
+                "label": "Когти",
+                "trigger": "immediate",
+                "script": "[Script.ZxtOdwsM2Sqj9Zam]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "outL99LlRQa3aSbe": {
+      "name": "Душевнобольной",
+      "description": "<p>Персонаж получает @Symptom[Convulsions]{судороги} на [[/r 1d10]] часов, если проваливает проверку связанную с силой воли</p>",
+      "effects": {
+        "item": "outL99LlRQa3aSbe",
+        "effects": {
+          "SseY2LhecHsExQka": {
+            "sourceName": "Soul Sickness",
+            "name": "Душевнобольной",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Soul Sickness",
+                "label": "Душевнобольной",
+                "trigger": "rollTest",
+                "script": "[Script.IAGla7HJlYN0wa4H]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "qcwonzZPzC9zQKJk": {
+      "name": "Ужасная фобия",
+      "description": "<p>Персонаж получает черту @UUID[Compendium.wfrp4e-core.items.4CMKeDTDrRQZbPIJ]{боязнь} (цель); совершите бросок по таблице @Table[fixations]{навязчивых идей}, чтобы определить цель</p>",
+      "effects": {
+        "item": "qcwonzZPzC9zQKJk",
+        "effects": {
+          "SzLaPJyOwOiy06CO": {
+            "sourceName": "Terrible Phobia",
+            "name": "Ужасная фобия",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Terrible Phobia",
+                "label": "Ужасная фобия",
+                "trigger": "immediate",
+                "script": "[Script.0KG3HoTNoZhaINIj]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "rSH0QjyeYQ3A6ms9": {
+      "name": "Гончие отчаяния",
+      "description": "<p>Персонаж получает @Symptom[слабость] на [[/r 1d10]] часов, если он проваливает проверку, связанную с силой воли</p>",
+      "effects": {
+        "item": "rSH0QjyeYQ3A6ms9",
+        "effects": {
+          "ecbpm6T0nhWbSJpg": {
+            "sourceName": "Hounds of Despair",
+            "name": "Гончие отчаяния",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Hounds of Despair",
+                "label": "Гончие отчаяния",
+                "trigger": "rollTest",
+                "script": "[Script.tNTO1LVN7JqHf4YN]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "rqUrJ0gEmnUPyQNR": {
+      "name": "Козлиная голова",
+      "description": "<p>Персонаж получает черту @UUID[Compendium.wfrp4e-core.items.BqPZn6q3VHn9HUrW]{рога}; эту мутацию нельзя скрыть</p>",
+      "effects": {
+        "item": "rqUrJ0gEmnUPyQNR",
+        "effects": {
+          "FI0pxNGCFKixmg7e": {
+            "sourceName": "Goat Head",
+            "name": "Козлиная голова",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Goat Head",
+                "label": "Козлиная голова",
+                "trigger": "immediate",
+                "script": "[Script.s8idWt9YdMTRfnjV]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "rwvwd9RXLiPc44pe": {
+      "name": "Демонический облик (Тзинч)",
+      "description": "<p>Персонаж направляет преобразующую силу Хаоса в свою плоть, временно принося свою оболочку в жертву своему богу. Тело персонажа искривляется, принимая облик демона, преданного его богу-покровителю. Совершите бросок по таблице @Table[demonic-mien]{демонического облика} и получите соответствующую черту на время действия заклинания. За каждые +2 УУ вы можете как увеличить длительность, так и совершить дополнительный бросок по таблице. Если персонаж получит черту @UUID[Compendium.wfrp4e-core.items.v3uzEthcq0JRar0J]{демон} и его здоровье упадет до 0, душу утянет в Царство Хаоса, как описано в правилах черты. </p>\n\n<p> <b>Школа:</b> Цели заклинаний из Школы Тзинча раздираются преобразующей магией Хаоса. Цели, пораженные заклинанием из Школы Тзинча, должны успешно пройти <strong>Серьезную (+0) проверку Cтойкости</strong> или получить +1 пункт скверны. Если они пройдут проверку, то вместо этого получат +1 пункт удачи, который можно использовать как обычно. Таковы прихоти Тзинча.</p>",
+      "effects": {
+        "item": "rwvwd9RXLiPc44pe",
+        "effects": {
+          "q3lu4F5N1LcCiXNp": {
+            "sourceName": "Demonic Mien (Tzeentch)",
+            "name": "Демонический облик (Тзинч)",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Demonic Mien (Tzeentch)",
+                "label": "Демонический облик (Тзинч)",
+                "trigger": "rollCastTest",
+                "script": "[Script.iLpq4yCFN6YACrYA]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "sV5gPy9ml87AKeX2": {
+      "name": "Липкие руки и ноги",
+      "description": "<p>Персонаж получает черту @UUID[Compendium.wfrp4e-core.items.KII1gWnxIZ8HzmU5]{верхолаз}; эту мутацию можно скрыть только одеждой</p>",
+      "effects": {
+        "item": "sV5gPy9ml87AKeX2",
+        "effects": {
+          "Y93kbcSWp1zpwgZm": {
+            "sourceName": "Suckered Hands and Feet",
+            "name": "Липкие руки и ноги",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Suckered Hands and Feet",
+                "label": "Липкие руки и ноги",
+                "trigger": "immediate",
+                "script": "[Script.Gh7OidY6UdpWBS1g]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "sklbZU3K8ogeu3mC": {
+      "name": "Розовое пламя Тзинча",
+      "description": "<p>Вихрящиеся снаряды розового пламени срываются с ваших вытянутых пальцев, заставляя реальность вопить от боли. <em>Розовое пламя Тзинча</em> - <em>это магический снаряд</em>. Пораженные цели получают урон +6 и +1 состояние @Condition[охвачен огнём]. Если это заклинание опустит до 0 здоровье персонажа небольшого или большего размера или здоровье опустится от состояния охвачен огнем, полученного розовоым пламенем Тзинча, бросьте [[/r 1d10]]. Если выпало 9 @UUID[Compendium.wfrp4e-eis.actors.iDy8SDTwJSlCzZMl]{Розовый ужас} (см. стр. 90) вырываются из агонизирующей плоти персонажа, убивая его в процессе. </p><p><strong>Школа:</strong> Цели заклинаний из Школы Тзинча раздираются преобразующей магией Хаоса. Цели, пораженные заклинанием из Школы Тзинча, должны успешно пройти <strong>Серьезную (+0) проверку Cтойкости</strong> или получить +1 пункт скверны. Если они пройдут проверку, то вместо этого получат +1 пункт удачи, который можно использовать как обычно. Таковы прихоти Тзинча.</p>",
+      "effects": {
+        "item": "sklbZU3K8ogeu3mC",
+        "effects": {
+          "prljNzFYTk5xHTcl": {
+            "sourceName": "Pink Fire of Tzeentch",
+            "name": "Розовое пламя Тзинча",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Pink Fire of Tzeentch",
+                "label": "Розовое пламя Тзинча",
+                "trigger": "immediate",
+                "script": "[Script.Z4WrrlVGpPY4iUbG]"
+              },
+              {
+                "index": 1,
+                "sourceLabel": "Check 0 Wounds",
+                "label": "Проверить нулевое здоровье",
+                "trigger": "takeDamage",
+                "script": "[Script.GRfCxtYzmEx2LYU7]"
+              },
+              {
+                "index": 2,
+                "sourceLabel": "Check Ablaze",
+                "label": "Проверить состояние горения",
+                "trigger": "update",
+                "script": "[Script.6MSodMuZ5xk2JJJ9]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "tXjVy9AgMJgP54yZ": {
+      "name": "Звериная голова",
+      "description": "<p>Совершите бросок по таблице @Table[beasthead]{звериной головы}; эту мутацию нельзя скрыть</p>",
+      "effects": {
+        "item": "tXjVy9AgMJgP54yZ",
+        "effects": {
+          "UIgz9HbLj6lMsTeY": {
+            "sourceName": "Beast Head",
+            "name": "Звериная голова",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Beast Head",
+                "label": "Звериная голова",
+                "trigger": "addItems",
+                "script": "[Script.DmbWR9s5I8LHBwxB]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "uDWDaaFajtHXsyp3": {
+      "name": "Нечеловеческая красота",
+      "description": "<p>+10 харизма; у персонажа не остается шрамов</p>",
+      "effects": {
+        "item": "uDWDaaFajtHXsyp3",
+        "effects": {
+          "9Re8jiaEyiFdozXw": {
+            "sourceName": "Inhuman Beauty",
+            "name": "Нечеловеческая красота",
+            "scripts": []
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "umgfRTZ2QQsBVJdd": {
+      "name": "Проклятие Тзинча",
+      "description": "<p>В трактатах культистов Тзинча говорится, что все заклинания в конечном счете проистекают из его божественной воли и поэтому принадлежат ему. Используя это заклинание, чародей Тзинча может заставить другого волшебника забыть и потерять способность произносить заклинание, которым тот ранее владел.</p>\n<p>Если проклятие Тзинча успешно применено, заклинатель должен успешно пройти <strong>встречную проверку силы воли</strong> против цели. Если заклинатель выигрывает, цель теряет возможность сотворять случайно выбранное заклинание. Действие заклинания длится в течение одного дня за каждый УУ, набранный заклинателем во время встречной проверки. </p>\n\n<p> <b>Школа:</b> Цели заклинаний из Школы Тзинча раздираются преобразующей магией Хаоса. Цели, пораженные заклинанием из Школы Тзинча, должны успешно пройти <strong>Серьезную (+0) проверку Cтойкости</strong> или получить +1 пункт скверны. Если они пройдут проверку, то вместо этого получат +1 пункт удачи, который можно использовать как обычно. Таковы прихоти Тзинча.</p>",
+      "effects": {
+        "item": "umgfRTZ2QQsBVJdd",
+        "effects": {
+          "VUGGwjkm2tQZ6Yzf": {
+            "sourceName": "Curse of Tzeentch",
+            "name": "Проклятие Тзинча",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Curse of Tzeentch",
+                "label": "Проклятие Тзинча",
+                "trigger": "immediate",
+                "script": "[Script.iNAQJa5HyaEckknX]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "vEhuuaYESVY6EU5H": {
+      "name": "Похититель плоти",
+      "description": "<p><span class=\"fontstyle0\">Существо, обладающее Чертой @UUID[Compendium.wfrp4e-core.items.v3uzEthcq0JRar0J]{Демон}</span><span class=\"fontstyle2\"></span><span class=\"fontstyle0\">, может носить плоть любого убитого ею человека. Кроме того, оно может идеально имитировать личность жертвы, ставшей оболочкой, вкусе с имитацией голоса и манер. Для подготовки плоти требуется [[/r 1d10]] Раундов, после чего существо может носить и снимать её по желанию, это занимает 1 Раунд. После подготовки плоть сгниёт только в случае смерти носителя, но она может быть повреждена обычными средствами. Если существо пожелает, оно может вырваться из телесной оболочки, разорвав плоть и получив черту @UUID[Compendium.wfrp4e-core.items.kJNAY1YRaCy9IgmT]{Ужас}</span><span class=\"fontstyle2\">&nbsp;</span><span class=\"fontstyle0\">на один раунд. Плоть после этого использовать уже невозможно.</span></p>\n<p><span class=\"fontstyle0\"><br>Знавшие того, чья плоть и личность была украдена, могут совершить </span><strong><span class=\"fontstyle3\">Тщетную (-40) проверку Интуиции </span></strong><span class=\"fontstyle0\">, чтобы увидеть что что-то не так, хотя и не будут точно знать что именно.</span> .</p>"
+    },
+    "vZYC9wKJexrJltiO": {
+      "name": "Тяжелая упряжная лошадь",
+      "description": "<p>@UUID[Actor.PZiW5RRL0sqmGjaL]{Тяжелая упряжная лошадь}</p>\n<p>Грузоподъемность: 30</p>"
+    },
+    "vgQ9GK4S6kcZgCS8": {
+      "name": "Поспешный мазохизм",
+      "description": "<p>Персонаж получает черту @UUID[Compendium.wfrp4e-core.items.GbDyBCu8ZjDp6dkj]{воинственность}; он не может добровольно совершить бегство из схватки</p>",
+      "effects": {
+        "item": "vgQ9GK4S6kcZgCS8",
+        "effects": {
+          "LMr7iruJt1GyIvG5": {
+            "sourceName": "Hurried Masochism",
+            "name": "Поспешный мазохизм",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Hurried Masochism",
+                "label": "Поспешный мазохизм",
+                "trigger": "immediate",
+                "script": "[Script.0e0UZT2FodOJDdgW]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "wOf9AwaFctvEx5gQ": {
+      "name": "Бесформенный",
+      "description": "<p><span class=\"fontstyle0\">Существо представляет собой бесформенный сгусток. Существо получает только половину урона от атака, кроме огня, холода и магии. Существо игнорирует все Травмы и может быть уничтожено только когда его здоровье опустится до 0 в результате урона огнём, холодом или магией. Если урон до 0 здоровья имеет иную природу, существо переходит в состояние бездействия на </span>r [[/r 1d10]] раундов <span class=\"fontstyle0\">, а затем восстанавливает 1 пункт Здоровья. Бесформенные существа избегают источников излишнего тепла или холода.</span> .</p>",
+      "effects": {
+        "item": "wOf9AwaFctvEx5gQ",
+        "effects": {
+          "lKNdxLICyt0l9hli": {
+            "sourceName": "Amorphous",
+            "name": "Бесформенный",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Amorphous",
+                "label": "Бесформенный",
+                "trigger": "update",
+                "script": "[Script.pR4Q2OnPxXtwRVli]"
+              },
+              {
+                "index": 1,
+                "sourceLabel": "Halve Damage",
+                "label": "Уменьшить урон вдвое",
+                "trigger": "takeDamage",
+                "script": "[Script.ACtDCTLZXmd5uXjX]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "wY6JAt76eArBroYC": {
+      "name": "Голубое пламя Тзинча",
+      "description": "<p>Ваши слова вызывают извивающийся шар сверкающего голубого пламени, который поглощает ваших врагов. <em>Голубое пламя Тзинча</em> - это <em>магический снаряд</em>. Любой, кто находится в пределах [рейтинг инициативы] ярдов от цели, получает +3 урона и получает +1 состояние @Condition[охвачен огнём].</p><p>Если это заклинание опустит до 0 здоровье персонажа небольшого или большего размера или же здоровье опустится состоянием <em>охвачен огнем</em> от <em>Голубого пламени Тзинча</em>, бросьте [[/r 1d10]]. Если выпало 9 два @UUID[Compendium.wfrp4e-eis.actors.cLOGeMqUty61nYB9]{Голубых ужаса Тзинча} (см. стр. 85) вырываются из агонизирующей плоти персонажа, убивая его в процессе.</p><strong>Школа:</strong> Цели заклинаний из Школы Тзинча раздираются преобразующей магией Хаоса. Цели, пораженные заклинанием из Школы Тзинча, должны успешно пройти <strong>Серьезную (+0) проверку Cтойкости</strong> или получить +1 пункт скверны. Если они пройдут проверку, то вместо этого получат +1 пункт удачи, который можно использовать как обычно. Таковы прихоти Тзинча.</p>",
+      "effects": {
+        "item": "wY6JAt76eArBroYC",
+        "effects": {
+          "kpfKJaxLFqOnbIli": {
+            "sourceName": "Blue Fire of Tzeentch",
+            "name": "Голубое пламя Тзинча",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Blue Fire of Tzeentch",
+                "label": "Голубое пламя Тзинча",
+                "trigger": "immediate",
+                "script": "[Script.Z4WrrlVGpPY4iUbG]"
+              },
+              {
+                "index": 1,
+                "sourceLabel": "Check 0 Wounds",
+                "label": "Проверить нулевое здоровье",
+                "trigger": "takeDamage",
+                "script": "[Script.yFMvxecXAZ6T2O0S]"
+              },
+              {
+                "index": 2,
+                "sourceLabel": "Check Ablaze",
+                "label": "Проверить состояние горения",
+                "trigger": "update",
+                "script": "[Script.6MSodMuZ5xk2JJJ9]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "xFN6ucGC0moflQAb": {
+      "name": "Преображение Тзинча",
+      "description": "<p>Подчиняясь воле персонажа, из земли вырываются нити эфирного пламени, окутывая цель коконом магической энергии. Пораженные цели получают состояние @Condition[сбит с ног] и считаются беспомощными пока действует заклинание. Когда преображение Тзинча заканчивается, цель должна пройти встречную <strong>Серьезную (+0) проверку Стойкости</strong> против проверки языка (магический) заклинателя. Если цель проигрывает, она получает +1 пункт скверны, и дополнительное очко за каждый проигранный УУ. </p>\n\n<p> <b>Школа:</b> Цели заклинаний из Школы Тзинча раздираются преобразующей магией Хаоса. Цели, пораженные заклинанием из Школы Тзинча, должны успешно пройти <strong>Серьезную (+0) проверку Cтойкости</strong> или получить +1 пункт скверны. Если они пройдут проверку, то вместо этого получат +1 пункт удачи, который можно использовать как обычно. Таковы прихоти Тзинча.</p>"
+    },
+    "yVGqbdebUNijCZ3r": {
+      "name": "Кривые рога",
+      "description": "<p>+1 к классу брони головы; персонаж получает черту Creature @UUID[Compendium.wfrp4e-core.items.AtpAudHA4ybXVlWM]{оружие} с уроном равным РС; эту мутацию нельзя скрыть</p>",
+      "effects": {
+        "item": "yVGqbdebUNijCZ3r",
+        "effects": {
+          "sDVYmMYP8kgYY1mB": {
+            "sourceName": "Uneven Horns",
+            "name": "Кривые рога",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Spiked Skin",
+                "label": "Шипастая кожа",
+                "trigger": "prepareData",
+                "script": "[Script.OqxeuZfZDfm9ax6h]"
+              },
+              {
+                "index": 1,
+                "sourceLabel": "Weapon",
+                "label": "Оружие",
+                "trigger": "immediate",
+                "script": "[Script.iHn3YzvqNfbwzjZz]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "zJFhxAXWzV6ZEIrS": {
+      "name": "Большие уши",
+      "description": "<p>Персонаж получает @UUID[Compendium.wfrp4e-core.items.9h82z72XGo9tfgQS]{Обострённое восприятие (слух)}; эту мутацию можно скрыть только одеждой</p>",
+      "effects": {
+        "item": "zJFhxAXWzV6ZEIrS",
+        "effects": {
+          "fbgsrMKysKbvjO2o": {
+            "sourceName": "Big Ears",
+            "name": "Большие уши",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Big Ears",
+                "label": "Большие уши",
+                "trigger": "immediate",
+                "script": "[Script.2WSN306tL4apjRtD]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    },
+    "zelpi59bYYr4wMis": {
+      "name": "Неразумное",
+      "description": "<p><span class=\"fontstyle0\">Существо неразумно и живёт только своими природными инстинктами или магическим принуждением. Оно не имеет Инициативы, Интеллекта, Силы Воли и Харизмы и не может совершать проверку этих Характеристик. Для подсчёта Здоровья оно использует свой рейтинг Силы всякий раз, когда в обычно случае использовался бы Рейтинг Силы Воли. Посколько у него нет Инициативы, оно всегда совершает ход последним в Раунде</span>.</p>",
+      "effects": {
+        "item": "zelpi59bYYr4wMis",
+        "effects": {
+          "QUS9Bq5GPe532DP5": {
+            "sourceName": "Mindless",
+            "name": "Неразумное",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Characteristics",
+                "label": "Характеристики",
+                "trigger": "prepareData",
+                "script": "[Script.8yBr6VbdKcrWUuqw]"
+              },
+              {
+                "index": 1,
+                "sourceLabel": "Initiative",
+                "label": "Инициатива",
+                "trigger": "getInitiativeFormula",
+                "script": "[Script.4cOZzUvu1nytcqNn]"
+              },
+              {
+                "index": 2,
+                "sourceLabel": "Wounds",
+                "label": "Здоровье",
+                "trigger": "preWoundCalc",
+                "script": "[Script.T74FEjfFrh3f6MKv]"
+              }
+            ]
+          }
+        },
+        "collection": "wfrp4e-eis.items"
+      }
+    }
+  }
+}

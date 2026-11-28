@@ -1,0 +1,2591 @@
+{
+  "label": "Таблицы (Враг в тени)",
+  "mapping": {
+    "results": {
+      "path": "results",
+      "converter": "convertTableResults"
+    }
+  },
+  "entries": {
+    "2FMjitsYqRS8rtxK": {
+      "name": "Навязчивые идеи",
+      "description": "",
+      "results": {
+        "NB4VCiPlSXbshEl8": {
+          "name": "",
+          "description": "Неодушевлённые предметы"
+        },
+        "WnINw2LagChSKowE": {
+          "name": "",
+          "description": "Бедность"
+        },
+        "k8P6uU9GOo5SB1q7": {
+          "name": "",
+          "description": "Огонь"
+        },
+        "k1woMRjXoTuxqiQa": {
+          "name": "",
+          "description": "Военные деятели и символы войны"
+        },
+        "Hi9fBZPyaCStlEo5": {
+          "name": "",
+          "description": "Представители и символы власти"
+        },
+        "aZ5i0D1CcXmCrVTy": {
+          "name": "",
+          "description": "Религиозные деятели и символы веры"
+        },
+        "il0lb2E3DqsX8Rdj": {
+          "name": "",
+          "description": "Чудовища"
+        },
+        "sJ37ThJkeVhrH8DH": {
+          "name": "",
+          "description": "Мутанты"
+        },
+        "ufCD94dRgENa4bg1": {
+          "name": "",
+          "description": "Полурослики"
+        },
+        "9glgPgWkcXUmRHHP": {
+          "name": "",
+          "description": "Люди"
+        },
+        "oDzBefR1Z1PI04sj": {
+          "name": "",
+          "description": "Гномы"
+        },
+        "v6geD7Z7k9urTwsW": {
+          "name": "",
+          "description": "Эльфы"
+        },
+        "HmasZwCeOHTwAtII": {
+          "name": "",
+          "description": "Дикие животные"
+        },
+        "CWJFUpAm7F2H7PIq": {
+          "name": "",
+          "description": "Домашние животные"
+        },
+        "E3s6DlALvgj0p4Qn": {
+          "name": "",
+          "description": "Магия"
+        },
+        "V4KH7IdoHGoamr6V": {
+          "name": "",
+          "description": "Болезни"
+        },
+        "yenyl6rhu6XyWz57": {
+          "name": "",
+          "description": "Вода"
+        },
+        "9aeVAJBihU62jRVr": {
+          "name": "",
+          "description": "Богатство"
+        },
+        "3XLfRvEmx4m79Ilw": {
+          "name": "",
+          "description": "Счастье"
+        }
+      }
+    },
+    "5iBRldFY9PmS1f7G": {
+      "name": "Звериная голова - Кхорн",
+      "description": "",
+      "results": {
+        "Y0RW4cC3iT5D92l9": {
+          "name": "Bear Head",
+          "description": ""
+        },
+        "lKv3VdWnfsIQBi6h": {
+          "name": "Boar Head",
+          "description": ""
+        },
+        "j5srihczZrtnuyCi": {
+          "name": "Bull Head",
+          "description": ""
+        },
+        "ftqiLjigdnvb9I7o": {
+          "name": "Dog Head",
+          "description": ""
+        },
+        "AdCSMC7rR7ksl0kz": {
+          "name": "Eagle Head",
+          "description": ""
+        },
+        "fKed4wxzTCIzz5XG": {
+          "name": "Goat Head",
+          "description": ""
+        },
+        "vo85v2nPqOyAX0pE": {
+          "name": "Wolf Head",
+          "description": ""
+        },
+        "CC8vtoAJzAX4m54j": {
+          "name": "Snake Head",
+          "description": ""
+        }
+      }
+    },
+    "6oQSawzDAUfAAFSH": {
+      "name": "Расширенные физические мутации - Неделимый",
+      "description": "",
+      "results": {
+        "k3IqEDsV5KGLuHII": {
+          "name": "Animalistic Legs",
+          "description": ""
+        },
+        "SFFcvCYD9KUKg1ew": {
+          "name": "Acid Blood",
+          "description": ""
+        },
+        "WnjdXXBaslOhs46k": {
+          "name": "Beaked Face",
+          "description": ""
+        },
+        "NAFZVIref75L7a1q": {
+          "name": "Beast Head",
+          "description": ""
+        },
+        "hR73MC09aDxlBRt3": {
+          "name": "Beweaponed Extremities",
+          "description": ""
+        },
+        "2rjUAfJf1Z7PqAXA": {
+          "name": "Big Ears",
+          "description": ""
+        },
+        "L5Uguu7RdMbSCnoU": {
+          "name": "Bird's Feet",
+          "description": ""
+        },
+        "Z6suhvKAA9tfiKO6": {
+          "name": "Blank Face",
+          "description": ""
+        },
+        "dFRqiUtLKCon0h11": {
+          "name": "Breathe Fire",
+          "description": ""
+        },
+        "5fdQMTo2URxjMD9r": {
+          "name": "Bulging Eyes",
+          "description": ""
+        },
+        "Bt2QPLxCenl9N6zB": {
+          "name": "Burning Skin",
+          "description": ""
+        },
+        "9l35i6gWrXqkDnoE": {
+          "name": "Carapace",
+          "description": ""
+        },
+        "naTk1Qju4qWe8EYh": {
+          "name": "Claws",
+          "description": ""
+        },
+        "8PigZV2lLu0Iu52a": {
+          "name": "Cloud of Flies",
+          "description": ""
+        },
+        "PnZS2Zw180jrfVCW": {
+          "name": "Corpulent",
+          "description": ""
+        },
+        "JJFgbzYwecvKfG2a": {
+          "name": "Crested Head",
+          "description": ""
+        },
+        "V0ZL9rq8vXWAl6EK": {
+          "name": "Deafening Cry",
+          "description": ""
+        },
+        "ObbDFpDtjaltko8P": {
+          "name": "Distended Digits",
+          "description": ""
+        },
+        "4jtEqLcliXguMdw3": {
+          "name": "Elastic Arms",
+          "description": ""
+        },
+        "JZUG8AXkRsd4KEix": {
+          "name": "Emaciated",
+          "description": ""
+        },
+        "Gr16UAdCwnj2hzu2": {
+          "name": "Evil Eye",
+          "description": ""
+        },
+        "esWXlkGPOq6qLOpe": {
+          "name": "Extra Leg Joints",
+          "description": ""
+        },
+        "qDWJzXSUQaMBYZaG": {
+          "name": "Extra Mouth",
+          "description": ""
+        },
+        "ZKb3098VZJCAEgoe": {
+          "name": "Eyestalks",
+          "description": ""
+        },
+        "Vl2UYAz2K53PlFTa": {
+          "name": "Fleshy Tentacle",
+          "description": ""
+        },
+        "DL1I4zUHDRpl9mwI": {
+          "name": "Foul Odour",
+          "description": ""
+        },
+        "5Y3aXudlMiWo4Fdd": {
+          "name": "Furred Skin",
+          "description": ""
+        },
+        "iHW9e5sdeTcvwyq8": {
+          "name": "Gills",
+          "description": ""
+        },
+        "FnBPbMaa13XXS1pj": {
+          "name": "Glowing Skin",
+          "description": ""
+        },
+        "jDHxhtMggeBr5sUp": {
+          "name": "Headless",
+          "description": ""
+        },
+        "XBxsMwcHvoOfJy67": {
+          "name": "Hopper",
+          "description": ""
+        },
+        "Kfkln4up1HmU8kN0": {
+          "name": "Inhuman Beauty",
+          "description": ""
+        },
+        "5cx18p4EX3UoMRGD": {
+          "name": "Iron Skin",
+          "description": ""
+        },
+        "X4RFdFbOHzLuRCNR": {
+          "name": "Lolling Tongue",
+          "description": ""
+        },
+        "GoUrjVzsvSxz1jEC": {
+          "name": "Long Arms",
+          "description": ""
+        },
+        "l7F5ze0FhF1oSEhI": {
+          "name": "Long Legs",
+          "description": ""
+        },
+        "J9ZzxmjKqCxsO7um": {
+          "name": "Long Neck",
+          "description": ""
+        },
+        "JIYrGqqyhozh21PW": {
+          "name": "Multiple Arms",
+          "description": ""
+        },
+        "suVaZHvVRIIRrDwn": {
+          "name": "Multiple Legs",
+          "description": ""
+        },
+        "sAr5lPdkc2vKYeLf": {
+          "name": "One Eye",
+          "description": ""
+        },
+        "p1jLjLODjFcldfG3": {
+          "name": "Patchy Feathers",
+          "description": ""
+        },
+        "RB6RvYT0R6hQq6WW": {
+          "name": "Pin Head",
+          "description": ""
+        },
+        "09fryDrF3FndrhjW": {
+          "name": "Pointed Head",
+          "description": ""
+        },
+        "mWAJKrgoECGXFPDf": {
+          "name": "Rearranged Face",
+          "description": ""
+        },
+        "lcMxTHIdy4TbPjNa": {
+          "name": "Rotting Flesh",
+          "description": ""
+        },
+        "Qr0btSeNVJq0z7cI": {
+          "name": "Shifting Colours",
+          "description": ""
+        },
+        "xmUozFfYfdgdSxHC": {
+          "name": "Short Legs",
+          "description": ""
+        },
+        "2HDBUq0QF4WXU0Lp": {
+          "name": "Skull Face",
+          "description": ""
+        },
+        "bzxjpgOAtheXdxND": {
+          "name": "Spiked Skin",
+          "description": ""
+        },
+        "IgYC84TZYfz8pvRi": {
+          "name": "Suckered Hands and Feet",
+          "description": ""
+        },
+        "fJ9B8ySFVkE0Us5L": {
+          "name": "Tail",
+          "description": ""
+        },
+        "66TsOFbcp84Cw1ei": {
+          "name": "Thorny Scales",
+          "description": ""
+        },
+        "VBT6OjqbuafTpna8": {
+          "name": "Three Eyes",
+          "description": ""
+        },
+        "cPapQipNWFXj6e3x": {
+          "name": "Transparent Skin",
+          "description": ""
+        },
+        "kpTcx0MBV3uQ9hxq": {
+          "name": "Two Heads",
+          "description": ""
+        },
+        "kjtNEjlnw9s5JUxM": {
+          "name": "Uneven Horns",
+          "description": ""
+        },
+        "Hhqe6C9erL565xEZ": {
+          "name": "Unusual Skin",
+          "description": ""
+        },
+        "1JmQKgIg7G2EAj0U": {
+          "name": "Warp Frenzy",
+          "description": ""
+        },
+        "FsLgvssfWDqLcVMK": {
+          "name": "Webbed Feet",
+          "description": ""
+        },
+        "uPMNRpC52G3JRQ9B": {
+          "name": "Weeping Pus",
+          "description": ""
+        },
+        "UI0rEzQ6Zx4ip2B0": {
+          "name": "Whiskered Snout",
+          "description": ""
+        },
+        "PPRHzK13efCV5b5e": {
+          "name": "Wings",
+          "description": ""
+        }
+      }
+    },
+    "801P0Pcpu3zWIhQ0": {
+      "name": "Звериная голова - Тзинч",
+      "description": "",
+      "results": {
+        "JnzWJX3D5KPcvGxl": {
+          "name": "Bear Head",
+          "description": ""
+        },
+        "XZMBEJlQI4gaVXVT": {
+          "name": "Boar Head",
+          "description": ""
+        },
+        "DSqIH77CLVZuu8wx": {
+          "name": "Bull Head",
+          "description": ""
+        },
+        "LdS5AERwD5qcMynV": {
+          "name": "Dog Head",
+          "description": ""
+        },
+        "YLsKHoOuTgVDlNCq": {
+          "name": "Eagle Head",
+          "description": ""
+        },
+        "o8vZdzbP7RsuEMeK": {
+          "name": "Rat Head",
+          "description": ""
+        },
+        "j77TSpyLS4V5lZRZ": {
+          "name": "Goat Head",
+          "description": ""
+        },
+        "ltWa0609KlsUpyLN": {
+          "name": "Wolf Head",
+          "description": ""
+        },
+        "YmoPM69H5dXGZTCP": {
+          "name": "Snake Head",
+          "description": ""
+        },
+        "7JW5oW6SJIRO73rN": {
+          "name": "Giant Spider Head",
+          "description": ""
+        }
+      }
+    },
+    "8s1L1v6RzXks3NBY": {
+      "name": "Дополнительные встречи (малые коллекторы)",
+      "description": "",
+      "results": {
+        "atcLEQHFJ7aEecvf": {
+          "name": "",
+          "description": "@UUID[JournalEntry.qxnXlkXKtBuIHNfu.JournalEntryPage.HT7DjzPOPFuzWrpw#amoeba]{Амёба}"
+        },
+        "kWnUUPKUW0dSlOiX": {
+          "name": "",
+          "description": "@UUID[JournalEntry.qxnXlkXKtBuIHNfu.JournalEntryPage.HT7DjzPOPFuzWrpw#bats]{Летучие мыши}"
+        },
+        "i1Pa3jIClHKkXaS1": {
+          "name": "",
+          "description": "@UUID[JournalEntry.qxnXlkXKtBuIHNfu.JournalEntryPage.HT7DjzPOPFuzWrpw#deadly-mould]{Смертоносная плесень}"
+        },
+        "rhy3INZTMeUNDfXY": {
+          "name": "",
+          "description": "@UUID[JournalEntry.qxnXlkXKtBuIHNfu.JournalEntryPage.HT7DjzPOPFuzWrpw#methane-pocket]{Скопление метана}"
+        },
+        "4UBcu8UrReRpIreS": {
+          "name": "",
+          "description": "@UUID[JournalEntry.qxnXlkXKtBuIHNfu.JournalEntryPage.HT7DjzPOPFuzWrpw#unseen-obstacle]{Незаметное препятствие}"
+        },
+        "Z0M0pdHS4k1RIO5D": {
+          "name": "",
+          "description": "@UUID[JournalEntry.qxnXlkXKtBuIHNfu.JournalEntryPage.HT7DjzPOPFuzWrpw#hole]{Яма}"
+        }
+      }
+    },
+    "Aibs1l42u1DGzRNE": {
+      "name": "Демонический облик - Тзинч",
+      "description": "",
+      "results": {
+        "fKT47ruTNdP4jIS9": {
+          "name": "",
+          "description": "@UUID[Compendium.wfrp4e-core.items.pTorrE0l3VybAbtn]{Fear(3)}"
+        },
+        "HRV8xGKd1pGFf4Uc": {
+          "name": "",
+          "description": "@Table[expandedmutatephys]{Mutation}"
+        },
+        "JUU8uYyLWJs0OHrO": {
+          "name": "",
+          "description": "@UUID[Compendium.wfrp4e-core.items.uqGxFOEqeurwkAO3]{Breath +9 (Fire)}"
+        },
+        "w1pqiHVLEHhTkWxm": {
+          "name": "",
+          "description": "@UUID[Compendium.wfrp4e-core.items.v3uzEthcq0JRar0J]{Daemonic (9)}"
+        },
+        "Z9SgnguAtLauGn03": {
+          "name": "",
+          "description": "@UUID[Compendium.wfrp4e-core.items.tNWrJUOArwfWXsPw]{Ethereal}"
+        },
+        "izwgEvJSoZdJWwKu": {
+          "name": "",
+          "description": "@UUID[Compendium.wfrp4e-core.items.EO05HX7jql0g605A]{Flight(9)}"
+        },
+        "KMAwx8tCTBsw3JRy": {
+          "name": "",
+          "description": "@UUID[Compendium.wfrp4e-core.items.mDgEMOoJpi8DkRYb]{Magical}"
+        },
+        "hZrqGTkGgSWGIauO": {
+          "name": "",
+          "description": "@UUID[Compendium.wfrp4e-core.items.yrkI7ATjqLPDTFmZ]{Magic Resistance}}"
+        },
+        "WwMQQWNRSfIY4gwa": {
+          "name": "",
+          "description": "@UUID[Compendium.wfrp4e-core.items.vY0CHKsJRV3gYBj3]{Spellcaster (any one)}"
+        }
+      }
+    },
+    "BXLASUIUfEkbNbAN": {
+      "name": "Зима - таблица погоды",
+      "description": "",
+      "results": {
+        "HduCPpRuOFiNerjt": {
+          "name": "",
+          "description": "@UUID[JournalEntry.1tdhntCNqK83TS94.JournalEntryPage.WHkF67bhn4ZHktqe#fair]{Fair}"
+        },
+        "MDKT8T8awvxFTpM0": {
+          "name": "",
+          "description": "@UUID[JournalEntry.1tdhntCNqK83TS94.JournalEntryPage.WHkF67bhn4ZHktqe#rain]{Rain}"
+        },
+        "hkrIcqAL5HcjfraO": {
+          "name": "",
+          "description": "@UUID[JournalEntry.1tdhntCNqK83TS94.JournalEntryPage.WHkF67bhn4ZHktqe#downpour]{Downpour}"
+        },
+        "qSycoBy3MAC9YTTN": {
+          "name": "",
+          "description": "@UUID[JournalEntry.1tdhntCNqK83TS94.JournalEntryPage.WHkF67bhn4ZHktqe#snow]{Snow}"
+        },
+        "z1b5dhR84IqRyEQP": {
+          "name": "",
+          "description": "@UUID[JournalEntry.1tdhntCNqK83TS94.JournalEntryPage.WHkF67bhn4ZHktqe#blizzard]{Blizzard}"
+        }
+      }
+    },
+    "CDKkq67DcUSY399E": {
+      "name": "Зона попадания - Четвероногие",
+      "description": "",
+      "results": {
+        "oVUDbvYHQhToBaQM": {
+          "name": "",
+          "description": "Голова"
+        },
+        "kmRcfCxMs8dZosT8": {
+          "name": "",
+          "description": "Туловище"
+        },
+        "xSpgeWRfKdXAJOqY": {
+          "name": "",
+          "description": "Передняя левая нога"
+        },
+        "CkBEI2tvddTPHxAm": {
+          "name": "",
+          "description": "Передняя правая нога"
+        },
+        "TBDgsjLhyXD2JnbC": {
+          "name": "",
+          "description": "Задняя левая нога"
+        },
+        "5whWpykKnGVuQzM4": {
+          "name": "",
+          "description": "Задняя правая нога"
+        }
+      }
+    },
+    "HIlYwE7LxsW7OX0z": {
+      "name": "Расширенные ментальные мутации - Нургл",
+      "description": "",
+      "results": {
+        "unfExiCrtb9aeGNu": {
+          "name": "Animalistic Psyche",
+          "description": ""
+        },
+        "3UwZKvIUH6WagnTx": {
+          "name": "Awful Cravings",
+          "description": ""
+        },
+        "kUZrwHL4b1uJQiQ5": {
+          "name": "Beacon of Corruption",
+          "description": ""
+        },
+        "LmUOekElwbh5G6wg": {
+          "name": "Beast Within",
+          "description": ""
+        },
+        "uMxKquDDM8pd0E7h": {
+          "name": "Beyond Pain",
+          "description": ""
+        },
+        "SLrbIwOMeo0ppEbO": {
+          "name": "Blasphemous Soul",
+          "description": ""
+        },
+        "2p380YJbmb4r59gV": {
+          "name": "Blasted Mind",
+          "description": ""
+        },
+        "vOtDnbZAzNqjzUhC": {
+          "name": "Chaotic Dreams",
+          "description": ""
+        },
+        "4tfbXebheYgyPdAx": {
+          "name": "Crawling Skin",
+          "description": ""
+        },
+        "0wakPiksezbKYS33": {
+          "name": "Hateful Impulses",
+          "description": ""
+        },
+        "qdTC6KMJXMDFuqGV": {
+          "name": "Hollow Heart",
+          "description": ""
+        },
+        "rKbvIUXzFBC82Xrv": {
+          "name": "Hounds of Despair",
+          "description": ""
+        },
+        "MeaYF1bJtRvHuK8R": {
+          "name": "Hurried Masochism",
+          "description": ""
+        },
+        "Gx8x7jZS3cTJKIO1": {
+          "name": "Lingering Foulness",
+          "description": ""
+        },
+        "xaCjYzOsyqqPGX9G": {
+          "name": "Lonely Spirit",
+          "description": ""
+        },
+        "rHNggAwKQBsK5jpQ": {
+          "name": "Mental Blocks",
+          "description": ""
+        },
+        "yJ5Ydnmb2Ga5fJmt": {
+          "name": "Mindless Wandering",
+          "description": ""
+        },
+        "S5JZ4UzyNVAE2hA2": {
+          "name": "Monstrous Paranoia",
+          "description": ""
+        },
+        "RGkRiF8cnZIOZ96Z": {
+          "name": "Panicked Urgency",
+          "description": ""
+        },
+        "ect0MY93VFQOhtTv": {
+          "name": "Ravenous Hunger",
+          "description": ""
+        },
+        "t9FzRCrLvO8Z1nmC": {
+          "name": "Shaky Morale",
+          "description": ""
+        },
+        "xtKzMad3AGlcJLds": {
+          "name": "Soul Sickness",
+          "description": ""
+        },
+        "JtJSPTCmOaJjE3tK": {
+          "name": "Suspicious Mind",
+          "description": ""
+        },
+        "a0YSSo109CLRRQlG": {
+          "name": "Terrible Phobia",
+          "description": ""
+        },
+        "En6BjcGDhSv86rZa": {
+          "name": "Tortured Visions",
+          "description": ""
+        },
+        "VyJTgLobt1Ty4UXe": {
+          "name": "Totally Unhinged",
+          "description": ""
+        },
+        "I0jUcyGhgPQysSrb": {
+          "name": "Worried Jitters",
+          "description": ""
+        },
+        "CdwUhg1CyLm8e328": {
+          "name": "Aethyric Leak",
+          "description": ""
+        }
+      }
+    },
+    "Il315RbrrVIgKFsU": {
+      "name": "Расширенные ментальные мутации - Кхорн",
+      "description": "",
+      "results": {
+        "sUw9Tf31ae8Ulhx0": {
+          "name": "Animalistic Psyche",
+          "description": ""
+        },
+        "FN2cRLY6ohDlRNlR": {
+          "name": "Awful Cravings",
+          "description": ""
+        },
+        "h1P52WxZBWIRnGOX": {
+          "name": "Beacon of Corruption",
+          "description": ""
+        },
+        "urYOoVCRazo5yS6P": {
+          "name": "Beast Within",
+          "description": ""
+        },
+        "YAKpqGZupNGK77bY": {
+          "name": "Beyond Pain",
+          "description": ""
+        },
+        "pztLZ39bVmdvEpdi": {
+          "name": "Blasphemous Soul",
+          "description": ""
+        },
+        "ZJtvUKpiqByiTv5M": {
+          "name": "Blasted Mind",
+          "description": ""
+        },
+        "Bn9kIjkAKrVIuRvk": {
+          "name": "Chaotic Dreams",
+          "description": ""
+        },
+        "m9vWL9TBnaQ10Dka": {
+          "name": "Crawling Skin",
+          "description": ""
+        },
+        "LcKQX4FNhkbRQE2m": {
+          "name": "Fantasist",
+          "description": ""
+        },
+        "uBqouGLFIMU061GI": {
+          "name": "Fitful Hatred",
+          "description": ""
+        },
+        "22LwkumvJAqxDByv": {
+          "name": "Hateful Impulses",
+          "description": ""
+        },
+        "0Bw1I3eD3rEJAvYf": {
+          "name": "Hollow Heart",
+          "description": ""
+        },
+        "qLuXhC9tnTMDLtco": {
+          "name": "Hurried Masochism",
+          "description": ""
+        },
+        "LFLhF8L70dIk0hd1": {
+          "name": "Mental Blocks",
+          "description": ""
+        },
+        "HRGCICxShBClWmbG": {
+          "name": "Mindless Wandering",
+          "description": ""
+        },
+        "dYQFXSLOrLhZoWSM": {
+          "name": "Panicked Urgency",
+          "description": ""
+        },
+        "u4eh8KnUzucOjHu7": {
+          "name": "Ravenous Hunger",
+          "description": ""
+        },
+        "rZ1wXlslPWgnWdCJ": {
+          "name": "Shaky Morale",
+          "description": ""
+        },
+        "Gq0rW2JKaBOAij5G": {
+          "name": "Soul Sickness",
+          "description": ""
+        },
+        "9hSrbolOHGuE6Qc6": {
+          "name": "Suspicious Mind",
+          "description": ""
+        },
+        "sFGB7B79rePvpAbb": {
+          "name": "Terrible Phobia",
+          "description": ""
+        },
+        "Y4Auze1KK4Pjq0Fb": {
+          "name": "Thrill Seeker",
+          "description": ""
+        },
+        "0etOzsx51Dq3Kqte": {
+          "name": "Tortured Visions",
+          "description": ""
+        },
+        "SBwnpMVTfjMcoXoB": {
+          "name": "Totally Unhinged",
+          "description": ""
+        },
+        "yNLjK4vrppqXaiSo": {
+          "name": "Unending Malice",
+          "description": ""
+        },
+        "8kRrNL7vwOMZjc3a": {
+          "name": "Worried Jitters",
+          "description": ""
+        }
+      }
+    },
+    "J4l0H05a5JmQlQfL": {
+      "name": "Неприятности - транспорт",
+      "description": "",
+      "results": {
+        "3JyqOZayptxpd7yE": {
+          "name": "",
+          "description": "По какой-то случайности поводья рвутся и возница не может управлять транспортом, ускоряться или замедляться. Если возница не предпримет каких-либо действий для остановки транспорта, он может во что-либо врезаться! Если транспорт двигался со скоростью Шага и не был взять под контроль за [[/r 1d10]] раундов, он ударяется обо что-то и оказывается повреждён. Если он двигался быстрее Шага, вместо этого он разбивается. Эта ситуация может произойти также в случае гибели или иной неспособности возницы управлять. @UUID[JournalEntry.GHueUtHKzlhvsd8L.JournalEntryPage.lLe63oYqpVSctopI#out-of-control!]{Потеря управления!}"
+        },
+        "CYh3jW6d8AXjvTMa": {
+          "name": "",
+          "description": "Поломка - поломалось что-то жизненно важное: колесо, перекосило ось или что-то подобное. Транспорт может продолжать движение со скоростью Шага до тех пор, пока его не отремонтирует кто-либо, обладающий соответствующими ремеслом, например ремесло (плотник) или ремесло (каретник). Если ехать быстрее, транспорт оказывается Серьезно сломан после [[/r 1d10]] раундов. @UUID[JournalEntry.GHueUtHKzlhvsd8L.JournalEntryPage.lLe63oYqpVSctopI#damaged]{Поломка}"
+        },
+        "whO4kgFMUiSHOB40": {
+          "name": "",
+          "description": "<p>Серьезно сломан - сломалось что-то жизненно важное: упряжь, колесо или ось. если транспорт тянула упряжка лошадей, возможно они отвязались; возница должен успено пройти Сложную (+0) проверку Атлетики чтобы отпустить поводья и избежать выпадения с сиденья. Провал означает @UUID[Compendium.wfrp4e-core.journals.NS3YGlJQxwTggjRX.Journal Entry Page.bdfiyhEYtKs7irqc#falling]{падение} и @UUID[.lLe63oYqpVSctopI#being-dragged]{протаскивание по земле}.</p><p>Транспорт немедленно получает [[/r 1d10]], которые поглощаются Рейтингом Выносливости как обычно до минимума в 1. Транспорт не может двигаться дальше, пока его не отремонтирует кто-либо, обладающий соответствующими ремеслом, например ремесло (плотник) или ремесло (каретник). Любой, находящийся в транспорте, немедленно получает 1 ранение, не поглощающееся Рейтингом Выносливости и Классом брони. Если транспорт двигался быстрее скорости Шага, расценивай результат как аварию </p>@UUID[JournalEntry.GHueUtHKzlhvsd8L.JournalEntryPage.lLe63oYqpVSctopI#broken]{Серьезно сломан}"
+        },
+        "jp3R63ZuFfXHHRHH": {
+          "name": "",
+          "description": "Авария - транспорт сталкивается с чем-то на скорости. Пассажиры столкнувшихся транспортных средств получают [[/r 2d10]] урона, поглощающихся Рейтингом Выносливости и классом брони, но как минимум 1. Транспорту немедленно наносится [[/r 2d10]] пунктов урона, поглощающихся Рейтингом Выносливости. Разбившиеся транспортные средства должны быть кем-либо, обладающими соответствующим ремеслом, например ремесло (плотник) или ремесло (каретник), прежде чем снова можно будет им управлять. @UUID[JournalEntry.GHueUtHKzlhvsd8L.JournalEntryPage.lLe63oYqpVSctopI#crash!]{Авария!}"
+        }
+      }
+    },
+    "JGMaOUFnjYhLgiDS": {
+      "name": "Расширенные ментальные мутации - Слаанеш",
+      "description": "",
+      "results": {
+        "AyLY8IW7VI7kOZ3G": {
+          "name": "Aethyric Leak",
+          "description": ""
+        },
+        "e1Ub5989R3i41h9U": {
+          "name": "Animalistic Psyche",
+          "description": ""
+        },
+        "W20WEVj2TgQO8QoN": {
+          "name": "Awful Cravings",
+          "description": ""
+        },
+        "k39uh5pZ7GKl19lQ": {
+          "name": "Beacon of Corruption",
+          "description": ""
+        },
+        "Pf9hcMNMr7G99HVq": {
+          "name": "Beast Within",
+          "description": ""
+        },
+        "fIVvkoxRZhaC0QAf": {
+          "name": "Beyond Pain",
+          "description": ""
+        },
+        "kRJ2tOSEoR0c3tdl": {
+          "name": "Blasphemous Soul",
+          "description": ""
+        },
+        "wbzOs16E9raTjFdB": {
+          "name": "Blasted Mind",
+          "description": ""
+        },
+        "8XOfM6TjXH7dwZOT": {
+          "name": "Chaotic Dreams",
+          "description": ""
+        },
+        "y9Hi0AoNsXoWumvD": {
+          "name": "Crawling Skin",
+          "description": ""
+        },
+        "IXNddUCcQQBR5cgQ": {
+          "name": "Fantasist",
+          "description": ""
+        },
+        "aCwW7TvTipnIE4R8": {
+          "name": "Fitful Hatred",
+          "description": ""
+        },
+        "lZfCA4hBWYmzt96n": {
+          "name": "Glorious Corruption",
+          "description": ""
+        },
+        "QTyGsUCyJcFKLdA2": {
+          "name": "Hollow Heart",
+          "description": ""
+        },
+        "daaoyuxCZJFMYijC": {
+          "name": "Hounds of Despair",
+          "description": ""
+        },
+        "YYZrQP1CCoGhdJV3": {
+          "name": "Hurried Masochism",
+          "description": ""
+        },
+        "atra1uKPUdTOE4LB": {
+          "name": "Jealous Thoughts",
+          "description": ""
+        },
+        "I40EVA3zLv2wngUb": {
+          "name": "Lonely Spirit",
+          "description": ""
+        },
+        "rfDqPc21R1E43O2R": {
+          "name": "Mental Blocks",
+          "description": ""
+        },
+        "LBtUaipsRzKBMAKY": {
+          "name": "Monstrous Paranoia",
+          "description": ""
+        },
+        "YVdUCaJnLbCbOdZ6": {
+          "name": "Panicked Urgency",
+          "description": ""
+        },
+        "aLEmRJZQHsfw8YD1": {
+          "name": "Ravenous Hunger",
+          "description": ""
+        },
+        "yFpBEKeErNZ4Qsw8": {
+          "name": "Shaky Morale",
+          "description": ""
+        },
+        "GLy2a9SunJBkkxnO": {
+          "name": "Soul Sickness",
+          "description": ""
+        },
+        "u7K0SK5O7VQK9X1T": {
+          "name": "Suspicious Mind",
+          "description": ""
+        },
+        "0fVKlHCI9IgAaAh6": {
+          "name": "Thrill Seeker",
+          "description": ""
+        },
+        "tO9Ck0WreIH2WtRz": {
+          "name": "Tortured Visions",
+          "description": ""
+        },
+        "KB3Uqwz5ACSL1rFx": {
+          "name": "Totally Unhinged",
+          "description": ""
+        },
+        "UdfLnqK14kc5XTKJ": {
+          "name": "Unending Malice",
+          "description": ""
+        },
+        "OlmaecNtXjDHNq8n": {
+          "name": "Worried Jitters",
+          "description": ""
+        }
+      }
+    },
+    "Oi3bKabrrjoEiVRQ": {
+      "name": "Дополнительные встречи (главные коллекторы)",
+      "description": "",
+      "results": {
+        "atcLEQHFJ7aEecvf": {
+          "name": "",
+          "description": "@UUID[JournalEntry.qxnXlkXKtBuIHNfu.JournalEntryPage.HT7DjzPOPFuzWrpw#amoeba]{Амёба}"
+        },
+        "kWnUUPKUW0dSlOiX": {
+          "name": "",
+          "description": "@UUID[JournalEntry.qxnXlkXKtBuIHNfu.JournalEntryPage.HT7DjzPOPFuzWrpw#bats]{Летучие мыши}"
+        },
+        "i1Pa3jIClHKkXaS1": {
+          "name": "",
+          "description": "@UUID[JournalEntry.qxnXlkXKtBuIHNfu.JournalEntryPage.HT7DjzPOPFuzWrpw#deadly-mould]{Смертоносная плесень}"
+        },
+        "rhy3INZTMeUNDfXY": {
+          "name": "",
+          "description": "@UUID[JournalEntry.qxnXlkXKtBuIHNfu.JournalEntryPage.HT7DjzPOPFuzWrpw#rats]{Крысы}"
+        },
+        "4UBcu8UrReRpIreS": {
+          "name": "",
+          "description": "@UUID[JournalEntry.qxnXlkXKtBuIHNfu.JournalEntryPage.HT7DjzPOPFuzWrpw#thief]{Вор}"
+        },
+        "42cKXHdVG5JkSl8h": {
+          "name": "",
+          "description": "@UUID[JournalEntry.qxnXlkXKtBuIHNfu.JournalEntryPage.HT7DjzPOPFuzWrpw#methane-pocket]{Скопление метана}"
+        },
+        "8f6InfWEwjYoJSZG": {
+          "name": "",
+          "description": "@UUID[JournalEntry.qxnXlkXKtBuIHNfu.JournalEntryPage.HT7DjzPOPFuzWrpw#dangerous-walkway]{Опасный проход}"
+        },
+        "Z0M0pdHS4k1RIO5D": {
+          "name": "",
+          "description": "@UUID[JournalEntry.qxnXlkXKtBuIHNfu.JournalEntryPage.HT7DjzPOPFuzWrpw#unseen-obstacle]{Незаметное препятствие}"
+        }
+      }
+    },
+    "QcZT0gHJCrbC3iR6": {
+      "name": "Расширенные физические мутации - Тзинч",
+      "description": "",
+      "results": {
+        "KdPFFem2bZiRsKqv": {
+          "name": "Animalistic Legs",
+          "description": ""
+        },
+        "SUnGoGqh1vPOJ6kd": {
+          "name": "Acid Blood",
+          "description": ""
+        },
+        "ae8vxZkJzbdtoc7B": {
+          "name": "Beaked Face",
+          "description": ""
+        },
+        "ht3EgIDZeIIj1Tz7": {
+          "name": "Beast Head",
+          "description": ""
+        },
+        "ZnqQRFwPE23dx8W8": {
+          "name": "Beweaponed Extremities",
+          "description": ""
+        },
+        "cHQSw7XwtHCX27O3": {
+          "name": "Big Ears",
+          "description": ""
+        },
+        "qPmQScWmI93ej14R": {
+          "name": "Bird's Feet",
+          "description": ""
+        },
+        "lEAkGoCJf2fh4b59": {
+          "name": "Blank Face",
+          "description": ""
+        },
+        "7NHr9s8ShqCFi7aI": {
+          "name": "Breathe Fire",
+          "description": ""
+        },
+        "OD1cAaKJEbhdhGr6": {
+          "name": "Bulging Eyes",
+          "description": ""
+        },
+        "KnEaG7SYJpA4yAgz": {
+          "name": "Burning Skin",
+          "description": ""
+        },
+        "988FSXNL9MVJkgSA": {
+          "name": "Carapace",
+          "description": ""
+        },
+        "BKejBSZj4gK43NF1": {
+          "name": "Claws",
+          "description": ""
+        },
+        "Zru9R0mvN9lUrt5G": {
+          "name": "Crested Head",
+          "description": ""
+        },
+        "RUOby2beID0SygaB": {
+          "name": "Deafening Cry",
+          "description": ""
+        },
+        "kidWg8uumYh9a6Yn": {
+          "name": "Distended Digits",
+          "description": ""
+        },
+        "L5YzOpE9IhUj3Zox": {
+          "name": "Elastic Arms",
+          "description": ""
+        },
+        "FgPweyu4HWErL8UM": {
+          "name": "Emaciated",
+          "description": ""
+        },
+        "W7MOq3HsKElwxrRU": {
+          "name": "Evil Eye",
+          "description": ""
+        },
+        "zrCOd16Tu34swG6E": {
+          "name": "Extra Leg Joints",
+          "description": ""
+        },
+        "JUh6U1FXVCitRJSv": {
+          "name": "Extra Mouth",
+          "description": ""
+        },
+        "Qjy96AZ4NqqFd0iN": {
+          "name": "Eyestalks",
+          "description": ""
+        },
+        "FD1sGnILzLFODbOB": {
+          "name": "Fleshy Tentacle",
+          "description": ""
+        },
+        "MChJMG2ChTUEMo7u": {
+          "name": "Foul Odour",
+          "description": ""
+        },
+        "jPyjO7x5W42c0RSG": {
+          "name": "Furred Skin",
+          "description": ""
+        },
+        "AWIGVwnhYugrBsK0": {
+          "name": "Gills",
+          "description": ""
+        },
+        "rXHqcQb67vvaLm4w": {
+          "name": "Glowing Skin",
+          "description": ""
+        },
+        "n7GJM7XSKOi6GSlk": {
+          "name": "Headless",
+          "description": ""
+        },
+        "hhwz0uZxnyKgTmpZ": {
+          "name": "Hopper",
+          "description": ""
+        },
+        "SHefA0fsxt013zjr": {
+          "name": "Inhuman Beauty",
+          "description": ""
+        },
+        "Rnw7LuAj6R66rijf": {
+          "name": "Iron Skin",
+          "description": ""
+        },
+        "uULCtJRrDRw3keyF": {
+          "name": "Long Arms",
+          "description": ""
+        },
+        "9BMLLDkDfm7rb5BB": {
+          "name": "Long Legs",
+          "description": ""
+        },
+        "fhhodwBUFsBAi8I8": {
+          "name": "Long Neck",
+          "description": ""
+        },
+        "6mSUXb8rw2DZVgwv": {
+          "name": "Multiple Arms",
+          "description": ""
+        },
+        "m4Ry6ph7cJcRLhbW": {
+          "name": "Multiple Legs",
+          "description": ""
+        },
+        "OyiDMAwTaPEgKfsN": {
+          "name": "One Eye",
+          "description": ""
+        },
+        "CjO9oMRnjiZRpVMD": {
+          "name": "Patchy Feathers",
+          "description": ""
+        },
+        "tr473ZcdjFxvB3TP": {
+          "name": "Rearranged Face",
+          "description": ""
+        },
+        "UPomSq6KuuCJk5KJ": {
+          "name": "Shifting Colours",
+          "description": ""
+        },
+        "JwjXvsVQPnBEayIH": {
+          "name": "Short Legs",
+          "description": ""
+        },
+        "ZRax4nzhpoqG7kYa": {
+          "name": "Suckered Hands and Feet",
+          "description": ""
+        },
+        "WT0tmmkEUKrxmlq6": {
+          "name": "Tail",
+          "description": ""
+        },
+        "HSfGrCjCw6EbvEQi": {
+          "name": "Thorny Scales",
+          "description": ""
+        },
+        "7SnaTedHkzR01bh9": {
+          "name": "Three Eyes",
+          "description": ""
+        },
+        "rwGDS8mKMSyT5TR1": {
+          "name": "Transparent Skin",
+          "description": ""
+        },
+        "M8fVvtJMrWTXvBZq": {
+          "name": "Two Heads",
+          "description": ""
+        },
+        "DrWbDYDu1ZeVNi2S": {
+          "name": "Uneven Horns",
+          "description": ""
+        },
+        "yqpZMb5i6naA7bEm": {
+          "name": "Unusual Skin",
+          "description": ""
+        },
+        "EjB817S9NNQF86WX": {
+          "name": "Warp Frenzy",
+          "description": ""
+        },
+        "C4oY0XlSZzDZnmA5": {
+          "name": "Webbed Feet",
+          "description": ""
+        },
+        "yMrW84bQUU5MV4SC": {
+          "name": "Whiskered Snout",
+          "description": ""
+        },
+        "3lRprbJvE3ATWq9h": {
+          "name": "Wings",
+          "description": ""
+        }
+      }
+    },
+    "S8xb5vxQ6bpKeqif": {
+      "name": "Звериная голова - Слаанеш",
+      "description": "",
+      "results": {
+        "C7MKJunASey9elhr": {
+          "name": "Bear Head",
+          "description": ""
+        },
+        "jThSzi8tXfVCiPTk": {
+          "name": "Boar Head",
+          "description": ""
+        },
+        "Xl8slsun9V4X9nA6": {
+          "name": "Bull Head",
+          "description": ""
+        },
+        "YS71AoWeMC1tMast": {
+          "name": "Dog Head",
+          "description": ""
+        },
+        "uBHHNejoLl8cG9PC": {
+          "name": "Eagle Head",
+          "description": ""
+        },
+        "TvBpQKuyOM8x7rzj": {
+          "name": "Goat Head",
+          "description": ""
+        },
+        "oxhYNjxAP07C32h3": {
+          "name": "Wolf Head",
+          "description": ""
+        },
+        "qPqzNwo5yyWsuIAm": {
+          "name": "Snake Head",
+          "description": ""
+        }
+      }
+    },
+    "UPz8QWKneNcPPAgp": {
+      "name": "Делирий",
+      "description": "",
+      "results": {
+        "rzLrm9axHHs6O4Ek": {
+          "name": "",
+          "description": "<b>Просветление</b>: Наступает период блаженного покоя. Все состояния, ранее полученные от делирия, снимаются."
+        },
+        "Vtgnka8dPg6i6Sqi": {
+          "name": "",
+          "description": "<b>Беспокойный сон</b>: Вы ворочаетесь во сне и не отдыхаете. Получите 1 @Condition[Unconscious] на следующий час и 1 @Condition[Fatigued] на следующие [[/r 1d10]] часов."
+        },
+        "wjUUEucJxc8jAyPU": {
+          "name": "",
+          "description": "<b>Смятение</b>: Странные искажённые видения дают одно состояние @Condition[Stunned] на следующий час."
+        },
+        "3OeZjdvQrQdEfMaS": {
+          "name": "",
+          "description": "<b>Галлюцинации</b>: Вы видите странные пугающие образы и должны проходить проверку против Ужаса 3 каждые 10 минут в течение следующего часа. Также получите +1 @Condition[Stunned] на следующие [[/r 1d10]] часов."
+        }
+      }
+    },
+    "ViruKIslPphOEEqC": {
+      "name": "Звериная голова - Неделимый",
+      "description": "",
+      "results": {
+        "BPjN4gqjLF6ebjIp": {
+          "name": "Bear Head",
+          "description": ""
+        },
+        "xhc7sHQU4m2TY985": {
+          "name": "Boar Head",
+          "description": ""
+        },
+        "u1FUuHM31Ki8GRot": {
+          "name": "Bull Head",
+          "description": ""
+        },
+        "OAyWH9xRRRibXjwi": {
+          "name": "Dog Head",
+          "description": ""
+        },
+        "M5husDKjy2N5EST5": {
+          "name": "Eagle Head",
+          "description": ""
+        },
+        "mi1MNxbZtt5fEoWS": {
+          "name": "Rat Head",
+          "description": ""
+        },
+        "28ObWNQkd58h4x0C": {
+          "name": "Goat Head",
+          "description": ""
+        },
+        "uToAXXLJg9g5G3d5": {
+          "name": "Wolf Head",
+          "description": ""
+        },
+        "gr1FLTg5LkKOhTXR": {
+          "name": "Snake Head",
+          "description": ""
+        },
+        "muMRO7amKq0Sl8IZ": {
+          "name": "Giant Spider Head",
+          "description": ""
+        }
+      }
+    },
+    "Wlq6Fd8c9edaWfzt": {
+      "name": "Расширенные физические мутации - Кхорн",
+      "description": "",
+      "results": {
+        "Kn5A09jLbHXAhoVB": {
+          "name": "Animalistic Legs",
+          "description": ""
+        },
+        "VgzLHq6eM4Ej483R": {
+          "name": "Acid Blood",
+          "description": ""
+        },
+        "rIciBgwJqGpHKXwQ": {
+          "name": "Beaked Face",
+          "description": ""
+        },
+        "qjAxztnFaizJbEI2": {
+          "name": "Beast Head",
+          "description": ""
+        },
+        "BpECnYbIdlwDB3Sv": {
+          "name": "Beweaponed Extremities",
+          "description": ""
+        },
+        "XlhKTfcP1SJ61Nb9": {
+          "name": "Big Ears",
+          "description": ""
+        },
+        "SbV6Z1lZDo8lkRad": {
+          "name": "Breathe Fire",
+          "description": ""
+        },
+        "O0aFmJPpDHle5OgT": {
+          "name": "Bulging Eyes",
+          "description": ""
+        },
+        "XGm3EYyKnjPQiOkB": {
+          "name": "Burning Skin",
+          "description": ""
+        },
+        "7vVcr4Zb0lJ8qfqU": {
+          "name": "Carapace",
+          "description": ""
+        },
+        "UPx6o7WevNRCQ0qP": {
+          "name": "Claws",
+          "description": ""
+        },
+        "VaBeAKMy8DziGA2H": {
+          "name": "Crested Head",
+          "description": ""
+        },
+        "YeXrD0tPSky14ml9": {
+          "name": "Deafening Cry",
+          "description": ""
+        },
+        "1PUGVsMx7aiMdmFU": {
+          "name": "Distended Digits",
+          "description": ""
+        },
+        "l1L3l8JLednjeTHv": {
+          "name": "Emaciated",
+          "description": ""
+        },
+        "fXXlQr5Pd5hdEDuE": {
+          "name": "Extra Leg Joints",
+          "description": ""
+        },
+        "nq5tJnhCzM41Vr8d": {
+          "name": "Extra Mouth",
+          "description": ""
+        },
+        "9kdLEWIefNP0L2aa": {
+          "name": "Furred Skin",
+          "description": ""
+        },
+        "AEC4Z5Aind7KCzmN": {
+          "name": "Glowing Skin",
+          "description": ""
+        },
+        "hWc72vCAUoT6XU7k": {
+          "name": "Headless",
+          "description": ""
+        },
+        "kKEEx4VKAnIjgcCe": {
+          "name": "Hopper",
+          "description": ""
+        },
+        "cBoYFw0LqmxEOFz5": {
+          "name": "Iron Skin",
+          "description": ""
+        },
+        "JZFRC0AT31dXtBpF": {
+          "name": "Lolling Tongue",
+          "description": ""
+        },
+        "FSUHamnyJ9CHy1Qm": {
+          "name": "Long Arms",
+          "description": ""
+        },
+        "m0un2oidqudQ8IsJ": {
+          "name": "Long Legs",
+          "description": ""
+        },
+        "Z3BiXk4pWyBezj8O": {
+          "name": "Multiple Arms",
+          "description": ""
+        },
+        "XjQcp6djHmncrDnn": {
+          "name": "Multiple Legs",
+          "description": ""
+        },
+        "HF5GCrRGt78vLOwc": {
+          "name": "One Eye",
+          "description": ""
+        },
+        "TcvWJcioA2nouEAR": {
+          "name": "Pin Head",
+          "description": ""
+        },
+        "fc5RTVudX7dwcG6O": {
+          "name": "Pointed Head",
+          "description": ""
+        },
+        "U6y7xLoOLwlEjT7Y": {
+          "name": "Rearranged Face",
+          "description": ""
+        },
+        "YezNOvgpH1LCKXWF": {
+          "name": "Shifting Colours",
+          "description": ""
+        },
+        "FkmRlSONa7Mf7rCJ": {
+          "name": "Short Legs",
+          "description": ""
+        },
+        "9pw4sDgTzuhyjpPi": {
+          "name": "Skull Face",
+          "description": ""
+        },
+        "IwMxn88zgB4pG0Oh": {
+          "name": "Spiked Skin",
+          "description": ""
+        },
+        "CEx1XYSslthKcrQc": {
+          "name": "Suckered Hands and Feet",
+          "description": ""
+        },
+        "FIQctNBSuoW65pa5": {
+          "name": "Tail",
+          "description": ""
+        },
+        "CeJsu2tyXt9ScxF8": {
+          "name": "Thorny Scales",
+          "description": ""
+        },
+        "W3hqNcwFJh4Pzeg6": {
+          "name": "Three Eyes",
+          "description": ""
+        },
+        "3q7EGJCFcSZb3H2J": {
+          "name": "Transparent Skin",
+          "description": ""
+        },
+        "AzRGmEQRx8tE9qbp": {
+          "name": "Two Heads",
+          "description": ""
+        },
+        "yndvHbDZMsGt8tBr": {
+          "name": "Uneven Horns",
+          "description": ""
+        },
+        "tb0kFCp001XIWa7x": {
+          "name": "Unusual Skin",
+          "description": ""
+        },
+        "rgJzRO1rMxV9JgJy": {
+          "name": "Warp Frenzy",
+          "description": ""
+        },
+        "L3pbc1YiGwOxmg96": {
+          "name": "Webbed Feet",
+          "description": ""
+        },
+        "yuwmZKYW4eQb8mYU": {
+          "name": "Weeping Pus",
+          "description": ""
+        },
+        "3FC1vihbWfRL1dA5": {
+          "name": "Whiskered Snout",
+          "description": ""
+        },
+        "2FgUWdhbeOYPAHLv": {
+          "name": "Wings",
+          "description": ""
+        }
+      }
+    },
+    "cL9568fX5ZbnCs62": {
+      "name": "Расширенные ментальные мутации - Неделимый",
+      "description": "",
+      "results": {
+        "aSui36bJDirE3Jqb": {
+          "name": "Aethyric Leak",
+          "description": ""
+        },
+        "HOuz3TEGQBqt3OVr": {
+          "name": "Animalistic Psyche",
+          "description": ""
+        },
+        "Po6aJJclTAx7DwoB": {
+          "name": "Awful Cravings",
+          "description": ""
+        },
+        "VwiLgRUfaQSKt78r": {
+          "name": "Beacon of Corruption",
+          "description": ""
+        },
+        "I47sE1ZU0KTRcjJx": {
+          "name": "Beast Within",
+          "description": ""
+        },
+        "u3Ve9VFIUKJKuIE7": {
+          "name": "Beyond Pain",
+          "description": ""
+        },
+        "56KZJIKxG7xxUjnG": {
+          "name": "Blasphemous Soul",
+          "description": ""
+        },
+        "SCAuRrBAi1rMmiub": {
+          "name": "Blasted Mind",
+          "description": ""
+        },
+        "hPBlZo7XAxtZcffp": {
+          "name": "Chaotic Dreams",
+          "description": ""
+        },
+        "AMAhpaJ14uWqZNnK": {
+          "name": "Crawling Skin",
+          "description": ""
+        },
+        "fS7xhy5tz2hHadhv": {
+          "name": "Fantasist",
+          "description": ""
+        },
+        "jPMRSSPvZtIdLBWt": {
+          "name": "Fitful Hatred",
+          "description": ""
+        },
+        "xq0OoIm5vpunpZDC": {
+          "name": "Glorious Corruption",
+          "description": ""
+        },
+        "WRJjwtLjVRxyA9TD": {
+          "name": "Hateful Impulses",
+          "description": ""
+        },
+        "hP0p956WIZ9AC68P": {
+          "name": "Hollow Heart",
+          "description": ""
+        },
+        "msPdqcgBJ6h7ZXhw": {
+          "name": "Hounds of Despair",
+          "description": ""
+        },
+        "DHkdwu2hN4IayoXq": {
+          "name": "Hurried Masochism",
+          "description": ""
+        },
+        "MjRjgLrBoyzdFV82": {
+          "name": "Jealous Thoughts",
+          "description": ""
+        },
+        "kvDOoKz8AamnOsGd": {
+          "name": "Lingering Foulness",
+          "description": ""
+        },
+        "yGfZGFuss567785c": {
+          "name": "Lonely Spirit",
+          "description": ""
+        },
+        "lW1dl0WUxHLqO062": {
+          "name": "Mental Blocks",
+          "description": ""
+        },
+        "p5xlatzZtufSPIXq": {
+          "name": "Mindless Wandering",
+          "description": ""
+        },
+        "6vwLcbLJ8PtgN6PV": {
+          "name": "Monstrous Paranoia",
+          "description": ""
+        },
+        "mbz6BX4skJvMeTHi": {
+          "name": "Panicked Urgency",
+          "description": ""
+        },
+        "lni3UuKH8wtNxaNS": {
+          "name": "Ravenous Hunger",
+          "description": ""
+        },
+        "hGzaD7H1nnwE86Cn": {
+          "name": "Shaky Morale",
+          "description": ""
+        },
+        "LGqBqqhaUHn0YatM": {
+          "name": "Soul Sickness",
+          "description": ""
+        },
+        "CWa3btnHlnYmmovb": {
+          "name": "Suspicious Mind",
+          "description": ""
+        },
+        "8yGLyB7MzuPsRNLi": {
+          "name": "Terrible Phobia",
+          "description": ""
+        },
+        "WNNipMVDBIzjpTsR": {
+          "name": "Thrill Seeker",
+          "description": ""
+        },
+        "dwffjFO0x01RAaNr": {
+          "name": "Tortured Visions",
+          "description": ""
+        },
+        "Hm1At63Xq7WNR7sn": {
+          "name": "Totally Unhinged",
+          "description": ""
+        },
+        "teKdwwoYM0s6TTEn": {
+          "name": "Unending Malice",
+          "description": ""
+        },
+        "2T3DFqn1lOGvVvbz": {
+          "name": "Worried Jitters",
+          "description": ""
+        }
+      }
+    },
+    "eldNRTpeuchWMmlB": {
+      "name": "Демонический облик - Нургл",
+      "description": "",
+      "results": {
+        "YP7EkVTeVMxxK9D0": {
+          "name": "",
+          "description": "@UUID[Compendium.wfrp4e-core.items.a8MC97PLzl10WocT]{Big}"
+        },
+        "cAUQnbUMgnbBEipH": {
+          "name": "",
+          "description": "@UUID[Compendium.wfrp4e-core.items.uqGxFOEqeurwkAO3]{Breath +7 (Corrosion &amp; Poison)}"
+        },
+        "sl3ZzhC5wUZiIpNk": {
+          "name": "",
+          "description": "@UUID[Compendium.wfrp4e-core.items.v3uzEthcq0JRar0J]{Daemonic 7}"
+        },
+        "yV1vrllG9b4pTGjL": {
+          "name": "",
+          "description": "@UUID[Compendium.wfrp4e-core.items.PaW8i6JOxWyzAZCz]{Disease(Nurgle's Rot)}"
+        },
+        "UqjH3JP4lXbVXN5C": {
+          "name": "",
+          "description": "@UUID[Compendium.wfrp4e-core.items.MVI0lXcg6vvtooAF]{Distracting(Stench)}"
+        },
+        "BOj8KXfo6fd3Psu3": {
+          "name": "",
+          "description": "@UUID[Compendium.wfrp4e-core.items.pTorrE0l3VybAbtn]{Fear(3)}"
+        },
+        "VS7ppk65rDPKDuoj": {
+          "name": "",
+          "description": "@UUID[Compendium.wfrp4e-core.items.TBcdTlYSRH8Rd1x0]{Infestation}"
+        },
+        "feSWbw3U0QYrlj6M": {
+          "name": "",
+          "description": "@Table[expandedmutatephys]{Mutation}"
+        },
+        "DdGHacWigw51rHw1": {
+          "name": "",
+          "description": "@UUID[Compendium.wfrp4e-core.items.SfUUdOGjdYpr3KSR]{Regenerate}"
+        },
+        "Ju4BIBtOPlgQjRTF": {
+          "name": "",
+          "description": "@UUID[Compendium.wfrp4e-core.items.JzeN9MZ0xUDvpE2l]{Vomit}"
+        }
+      }
+    },
+    "iUFJ2mYmXj564CzL": {
+      "name": "Расширенные ментальные мутации - Тзинч",
+      "description": "",
+      "results": {
+        "I2NLzWnvuxxCwu5n": {
+          "name": "Aethyric Leak",
+          "description": ""
+        },
+        "gl0m2iJCusfPUg1V": {
+          "name": "Animalistic Psyche",
+          "description": ""
+        },
+        "nwexcTYMg2guQLWl": {
+          "name": "Awful Cravings",
+          "description": ""
+        },
+        "DzEWFfZ0S44mMqgS": {
+          "name": "Beacon of Corruption",
+          "description": ""
+        },
+        "yD7JRfbJw3yY3yuo": {
+          "name": "Beast Within",
+          "description": ""
+        },
+        "sMQfY7d7w5pqsIKH": {
+          "name": "Beyond Pain",
+          "description": ""
+        },
+        "nb84DnQGjksFbT3y": {
+          "name": "Blasphemous Soul",
+          "description": ""
+        },
+        "rg6yY9yNqQ9fKInO": {
+          "name": "Chaotic Dreams",
+          "description": ""
+        },
+        "c4D2mGN2Yz6LW1to": {
+          "name": "Fantasist",
+          "description": ""
+        },
+        "zjybShTYAprIvh54": {
+          "name": "Glorious Corruption",
+          "description": ""
+        },
+        "lePqEgPlBd7Swtjn": {
+          "name": "Hateful Impulses",
+          "description": ""
+        },
+        "Uy14HpohXX7lPaJH": {
+          "name": "Hollow Heart",
+          "description": ""
+        },
+        "Z21xux4U05H6JIAy": {
+          "name": "Hounds of Despair",
+          "description": ""
+        },
+        "GiSsuBJ2oBQXJ8PM": {
+          "name": "Jealous Thoughts",
+          "description": ""
+        },
+        "D4InadsKFB7DgwXY": {
+          "name": "Lingering Foulness",
+          "description": ""
+        },
+        "4udvTBFfzvIi0H5e": {
+          "name": "Mindless Wandering",
+          "description": ""
+        },
+        "HHItDG6g5bsl5WpO": {
+          "name": "Monstrous Paranoia",
+          "description": ""
+        },
+        "qdZrl9Auwrv09aqQ": {
+          "name": "Panicked Urgency",
+          "description": ""
+        },
+        "99ec1pJBwbV32N3I": {
+          "name": "Ravenous Hunger",
+          "description": ""
+        },
+        "6uJYVn4uMDBIlkH0": {
+          "name": "Shaky Morale",
+          "description": ""
+        },
+        "FkXuQ6QoLcapR1h8": {
+          "name": "Soul Sickness",
+          "description": ""
+        },
+        "8PyPv1iKt63Kbi0G": {
+          "name": "Suspicious Mind",
+          "description": ""
+        },
+        "eC0vctJ9RYRl3rfp": {
+          "name": "Terrible Phobia",
+          "description": ""
+        },
+        "k39Qyz18La5VExZL": {
+          "name": "Thrill Seeker",
+          "description": ""
+        },
+        "NZruATmd8JRAdKBI": {
+          "name": "Tortured Visions",
+          "description": ""
+        },
+        "DnKzt6xOCjZ0Wcmk": {
+          "name": "Totally Unhinged",
+          "description": ""
+        },
+        "GnyDOnVS5DdrAI27": {
+          "name": "Unending Malice",
+          "description": ""
+        },
+        "s1dW4hmHNXP3hScU": {
+          "name": "Worried Jitters",
+          "description": ""
+        }
+      }
+    },
+    "jkRP5HTexP6UDMDI": {
+      "name": "Расширенные физические мутации - Слаанеш",
+      "description": "",
+      "results": {
+        "uyNECLvN4knV5gG4": {
+          "name": "Animalistic Legs",
+          "description": ""
+        },
+        "Q5i5sX0UECtXtmFi": {
+          "name": "Acid Blood",
+          "description": ""
+        },
+        "yVwmPZJemeaBxi8M": {
+          "name": "Beaked Face",
+          "description": ""
+        },
+        "T6NQ13KyJ2JNleUv": {
+          "name": "Beast Head",
+          "description": ""
+        },
+        "QTNJZkWMT3lcj7tc": {
+          "name": "Beweaponed Extremities",
+          "description": ""
+        },
+        "3NCBJ2jCHgcOnuTy": {
+          "name": "Big Ears",
+          "description": ""
+        },
+        "1H8ZLf8IRTeikExZ": {
+          "name": "Breathe Fire",
+          "description": ""
+        },
+        "xqP3KqSa4vNT68Ir": {
+          "name": "Carapace",
+          "description": ""
+        },
+        "zqoUPxFMx80OyAIe": {
+          "name": "Claws",
+          "description": ""
+        },
+        "Lm1eBS0l2cf6NsIU": {
+          "name": "Corpulent",
+          "description": ""
+        },
+        "eI97fLogP4X5aPAq": {
+          "name": "Crested Head",
+          "description": ""
+        },
+        "HP3b4FgQ4bwO5W5t": {
+          "name": "Deafening Cry",
+          "description": ""
+        },
+        "42tBaVJazeDycF99": {
+          "name": "Distended Digits",
+          "description": ""
+        },
+        "bFb7oonEQEgyuvCS": {
+          "name": "Elastic Arms",
+          "description": ""
+        },
+        "6Ij4UXEpBq9KHhzr": {
+          "name": "Emaciated",
+          "description": ""
+        },
+        "afft8j9H8l1NeVpW": {
+          "name": "Evil Eye",
+          "description": ""
+        },
+        "iNYBlPQKXqy2i35T": {
+          "name": "Extra Leg Joints",
+          "description": ""
+        },
+        "yeC4lAQkwoMeglGb": {
+          "name": "Extra Mouth",
+          "description": ""
+        },
+        "RQKlcy3xPAA0qMrC": {
+          "name": "Eyestalks",
+          "description": ""
+        },
+        "4SrQjK2Bf3IyIcZ2": {
+          "name": "Fleshy Tentacle",
+          "description": ""
+        },
+        "9H7Z38BCdbikLUbd": {
+          "name": "Furred Skin",
+          "description": ""
+        },
+        "MWSXGvr4Fc087OdI": {
+          "name": "Gills",
+          "description": ""
+        },
+        "SYFTPcPGL55dzprC": {
+          "name": "Glowing Skin",
+          "description": ""
+        },
+        "IA3NVBcOxSYZaO6D": {
+          "name": "Hopper",
+          "description": ""
+        },
+        "eemBGVAQOoUnKrQz": {
+          "name": "Inhuman Beauty",
+          "description": ""
+        },
+        "WQVUOtq3whsk55NH": {
+          "name": "Iron Skin",
+          "description": ""
+        },
+        "eOmzudD5gL0NFAIC": {
+          "name": "Lolling Tongue",
+          "description": ""
+        },
+        "qNzeUWmT9CxAJhO2": {
+          "name": "Long Arms",
+          "description": ""
+        },
+        "Hr7Kw8XhJwkc9fFV": {
+          "name": "Long Legs",
+          "description": ""
+        },
+        "heIQCWp7BejO5d7Q": {
+          "name": "Long Neck",
+          "description": ""
+        },
+        "51rbHKr8A73NOUzC": {
+          "name": "Multiple Arms",
+          "description": ""
+        },
+        "Hhr6swZ5lwdrocVB": {
+          "name": "Multiple Legs",
+          "description": ""
+        },
+        "QsgoT5hJbxg4html": {
+          "name": "One Eye",
+          "description": ""
+        },
+        "BZxPRw8txeESk70T": {
+          "name": "Patchy Feathers",
+          "description": ""
+        },
+        "c0ikg2oC2KuKAYfi": {
+          "name": "Pin Head",
+          "description": ""
+        },
+        "lVn3ucOKaP3fQR6Z": {
+          "name": "Pointed Head",
+          "description": ""
+        },
+        "KupQGBG0HuZtwU32": {
+          "name": "Shifting Colours",
+          "description": ""
+        },
+        "OYfyb93NxzPLVmWF": {
+          "name": "Short Legs",
+          "description": ""
+        },
+        "ELhP2DnW8MdaZ0QI": {
+          "name": "Spiked Skin",
+          "description": ""
+        },
+        "eLQBQhLU3NyC0lPR": {
+          "name": "Suckered Hands and Feet",
+          "description": ""
+        },
+        "GHl7rWfH2VCplhKR": {
+          "name": "Tail",
+          "description": ""
+        },
+        "jUKd24cax3QS2G2r": {
+          "name": "Thorny Scales",
+          "description": ""
+        },
+        "jSbo3aLNGCA8HQX5": {
+          "name": "Three Eyes",
+          "description": ""
+        },
+        "AiZ1YYuBgMzPLyxb": {
+          "name": "Two Heads",
+          "description": ""
+        },
+        "DqZzZnFqfJqvR8Kf": {
+          "name": "Unusual Skin",
+          "description": ""
+        },
+        "bBQLGjYDqUgqsja2": {
+          "name": "Warp Frenzy",
+          "description": ""
+        },
+        "mHDprxwFLWg0EWN7": {
+          "name": "Webbed Feet",
+          "description": ""
+        },
+        "H1T662ZHiGJ1mcm5": {
+          "name": "Wings",
+          "description": ""
+        }
+      }
+    },
+    "mt2SIbr47G5S7YlZ": {
+      "name": "Благоприятные встречи",
+      "description": "",
+      "results": {
+        "GfQdWcS4MW96h7yC": {
+          "name": "",
+          "description": "<b>Хорошая компания</b>: Случайная встреча с другими путешественниками напоминает персонажам, что на дорогах ещё встречаются порядочные люди. Разумеется, если сами персонажи не отличаются порядочностью, они могут попытаться воспользоваться ситуацией."
+        },
+        "tClz0mLwQMclXqQF": {
+          "name": "",
+          "description": "<b>Вот это полезно!</b>: Персонажи узнают нечто важное для своего приключения: слух, содержание потерянного послания, становятся свидетелями того, чего им видеть не полагалось, или получают подобные сведения."
+        },
+        "mJNhQDy4i0kGVxGL": {
+          "name": "",
+          "description": "<b>Прекрасный ночлег</b>: Персонажи проходят мимо уютного постоялого двора. Если они готовы потратить несколько монет, то обретут душевный покой, досыта поедят и избавятся от всех сохранявшихся состояний."
+        },
+        "2OlBIuxjk9Baeyiz": {
+          "name": "",
+          "description": "<b>Свободное время</b>: Путешествие проходит настолько спокойно и беспрепятственно, что у персонажей остаётся свободное время. Каждый персонаж может предпринять дополнительное дорожное занятие."
+        },
+        "A6LIWOeByoITvko1": {
+          "name": "",
+          "description": "<b>Доброе слово</b>: Простой добрый поступок персонажей приводит попутчика в восторг. Весть об их поступке достигает места назначения, и как минимум один встреченный там персонаж ведущего будет хорошего мнения о героях."
+        },
+        "KeYRuE57EKq54X3b": {
+          "name": "",
+          "description": "<b>Короткий путь!</b>: Ещё раз изучив карты или расспросив местных жителей, персонажи находят короткий путь через эту местность. Они могут пропустить следующий этап путешествия."
+        },
+        "VbCb4CTZVQyicoYu": {
+          "name": "",
+          "description": "<b>Спокойное путешествие</b>: Путь проходит благополучно, персонажи хорошо отдыхают, пейзажи вдохновляют, а возможно, им встречается целитель или отзывчивый жрец. Персонажи могут восстановить все раны и снять все состояния @Condition[Fatigued]."
+        }
+      }
+    },
+    "nWFIs7NTZba5U4ud": {
+      "name": "Лето - таблица погоды",
+      "description": "",
+      "results": {
+        "ahAFb6TJuBzx8YUX": {
+          "name": "",
+          "description": "@UUID[JournalEntry.1tdhntCNqK83TS94.JournalEntryPage.WHkF67bhn4ZHktqe#dry]{Dry}"
+        },
+        "TyLGPAxnpgR0fTWO": {
+          "name": "",
+          "description": "@UUID[JournalEntry.1tdhntCNqK83TS94.JournalEntryPage.WHkF67bhn4ZHktqe#fair]{Fair}"
+        },
+        "OzehNWi2WoWfWrgR": {
+          "name": "",
+          "description": "@UUID[JournalEntry.1tdhntCNqK83TS94.JournalEntryPage.WHkF67bhn4ZHktqe#rain]{Rain}"
+        },
+        "NEH5NMuFHWWkjwbn": {
+          "name": "",
+          "description": "@UUID[JournalEntry.1tdhntCNqK83TS94.JournalEntryPage.WHkF67bhn4ZHktqe#downpour]{Downpour}"
+        }
+      }
+    },
+    "o8w4yttEZTotQ7jW": {
+      "name": "Случайные встречи",
+      "description": "",
+      "results": {
+        "xxMT8d6GwiKnjs8K": {
+          "name": "",
+          "description": "<b>Подозрительная обстановка</b>: В сегодняшнем пути что-то не так: дорога странно тиха, дичи мало, редкие встречные косятся и спешат прочь. Что-то неладно… Или вам лишь кажется."
+        },
+        "xMivwBfo1DTxtkEL": {
+          "name": "",
+          "description": "<b>Поле битвы</b>: Персонажи находят место недавнего сражения. Резня зеленокожих, дорожное ограбление, стычка с разбойниками или нечто хуже? Немногие мародёры успели обыскать тела, и взять ещё есть что… Но далеко ли виновники и как отнесутся к чужакам, подбирающим остатки?"
+        },
+        "41fq6XqaisN7rJDv": {
+          "name": "",
+          "description": "<b>Несчастная толпа</b>: Персонажи проходят мимо процессии сбившихся в кучу угнетённых людей. Беженцы, кающиеся, прокажённые или нечто зловещее? Кем бы ни была основная группа, среди неё могут скрываться дополнительные угрозы."
+        },
+        "7PSb46OX9S2XTuu5": {
+          "name": "",
+          "description": "<b>Только не они снова!</b>: Соперник или иной источник раздражения преследует персонажей в пути. Играйте комично, но сделайте его по-настоящему назойливым и постоянно возвращающимся бедствием. Возможно, @UUID[Actor.1h2eSRt6aRo25Eu3]{Дельберц Трётте} никак не перестанет втягивать их в очередную схему быстрого обогащения."
+        },
+        "yTONlTXSEJoqu3nx": {
+          "name": "",
+          "description": "<b>Дорожные искушения</b>: Взгляд привлекает необычное: роскошный уютный постоялый двор в глуши, оставленный костёр с аппетитным жареным кабаном, звуки бродячего цирка. Свернут ли персонажи с пути, чтобы исследовать и насладиться? Какие скрытые опасности окружают соблазны?"
+        },
+        "oVOcph6xuhjj7WHx": {
+          "name": "",
+          "description": "<b>Дурное влияние!</b>: Персонажи обижают попутчика — мнимой обидой, случайным столкновением или намеренным оскорблением. Как бы то ни было, по прибытии он распространяет о группе дурные и, возможно, ложные слухи."
+        },
+        "vHFQTWWaJLg7h5QY": {
+          "name": "",
+          "description": "<b>Платная дорога</b>: Впереди местный дворянин, торговое предприятие или «частная инициатива» установили пошлину. Заплатят ли персонажи грабительский сбор соразмерно своему статусу или попытаются обойти власти? Подробнее см. @UUID[JournalEntry.t3btEsGyiZjofqZ8.JournalEntryPage.Rk1hXBHuKmJnM6fS#toll-houses]{Заставы}."
+        },
+        "7SSCPEq66ByG0nr2": {
+          "name": "",
+          "description": "<b>То, чего не должно быть</b>: Здесь есть нечто неуместное: чёрный каменный обелиск среди зелёного леса, странные руны на стволах, мерцающий холодный свет за отблесками костра. Что бы это ни было, другие тоже видели его, и в месте назначения полнятся слухи."
+        },
+        "eri9iTAOoJaahpyO": {
+          "name": "",
+          "description": "<b>Провидение</b>: Боги посылают весть: откровение о прошлом, толкование настоящего или предупреждение о будущем. Они говорят не как смертные, а знаками природы и обстоятельств: ворон со скорпионом, дёргающимся в клюве; олень, пронзённый сквозь грудь цветущей ветвью. Проверка Знания (теология) даст больше сведений, но символы должны быть понятны всем жителям Империи."
+        },
+        "bK9WYAbKBprINMdo": {
+          "name": "",
+          "description": "<b>Друг в беде</b>: Другому путнику или группе нужна помощь. Возможно, сломалась телега или досаждают волки. Если персонажи проводят их до цели, те могут отблагодарить за безопасное прибытие."
+        }
+      }
+    },
+    "pjbN3IDj6oHMTaNL": {
+      "name": "Неприятности - езда",
+      "description": "",
+      "results": {
+        "ZiYvHqATsTDF0V8m": {
+          "name": "",
+          "description": "Порванная сбруя - подпруга, поводья или какая-то другая часть сбруи скакуна повреждена и двигаться становится сложнее. Всадник должен пройти Трудную (-10) проверку верховой езды или упасть (высота 2 ярда). До тех пор, пока повреждение не будет отремонтировано, на все будущие проверки верховой езды накладывается штраф -20. @UUID[JournalEntry.GHueUtHKzlhvsd8L.JournalEntryPage.lLe63oYqpVSctopI#broken-tack]{Порванная сбруя}"
+        },
+        "ZwhWIfWOt54jW6M8": {
+          "name": "",
+          "description": "Потерянная подкова - Животное теряет подкову. Всадник должен пройти Трудную (-10) проверку верховой езды или упасть (высота 2 ярда). Животное должно передвигаться шагом, пока кузнец не подкует его заново. Принуждение животного двигаться быстрее приведёт к его хромоте. @UUID[JournalEntry.GHueUtHKzlhvsd8L.JournalEntryPage.lLe63oYqpVSctopI#cast-shoe]{Потерянная подкова}"
+        },
+        "vZ3btPyjhiyF9Buj": {
+          "name": "",
+          "description": "Хромота - животное не может двигаться быстрее половины своей скорости шага, на нём нельзя ездить верхом и его нельзя заставлять тащить вьюки или тянуть телегу. Попытка продолжить путешествие с животным, используя @UUID[Journal Entry.1tdhntCNqK83TS94]{правила путешествия} увеличивает продолжительность путешествия на 1 этап. Любая попытка сделать что-либо из вышеперечисленного обходится животному уроном [[/r 1d10]], не учитывающим Рейтинг Выносливости. При броске 8+ животное должно пройти Сложную (+0) проверку Стойкости или получит @Table[critleg]{травму ноги}.@UUID[JournalEntry.GHueUtHKzlhvsd8L.JournalEntryPage.lLe63oYqpVSctopI#lame]{Хромота}"
+        },
+        "mOf8aAzcdRIjgkjj": {
+          "name": "",
+          "description": "Сломанная нога - животное страдает от @UUID[Compendium.wfrp4e-core.items.2iult41Jehz0F1O8]{серьезного перелома} ноги и становится нетранспортабельно. Если сломанная кость когда-либо срастётся, Скорость животного уменшится наполовину. Обычно, когда лошадь или другое верховое животное ломает ногу, надежды на то, что она выживет, мало. @UUID[JournalEntry.GHueUtHKzlhvsd8L.JournalEntryPage.lLe63oYqpVSctopI#broken-leg]{Сломанная нога}"
+        }
+      }
+    },
+    "tAC9KkxanOvPiLH3": {
+      "name": "Дополнительные встречи (Шаффенфест)",
+      "description": "",
+      "results": {
+        "GzojC5I1YNMeOapG": {
+          "name": "",
+          "description": "@UUID[JournalEntry.MB5a0zBGJcZhEYUI.JournalEntryPage.KrRntV6J4kytBcjR#accusation]{Обвинение}"
+        },
+        "rkEJgtVYEZYooKbN": {
+          "name": "",
+          "description": "@UUID[JournalEntry.MB5a0zBGJcZhEYUI.JournalEntryPage.KrRntV6J4kytBcjR#arrest]{Арест}"
+        },
+        "lGouUAobCAbyySQO": {
+          "name": "",
+          "description": "@UUID[JournalEntry.MB5a0zBGJcZhEYUI.JournalEntryPage.KrRntV6J4kytBcjR#beer-tent]{Пивной шатёр}"
+        },
+        "GBpxG5ztfQbawSfR": {
+          "name": "",
+          "description": "@UUID[JournalEntry.MB5a0zBGJcZhEYUI.JournalEntryPage.KrRntV6J4kytBcjR#beggar]{Нищий}"
+        },
+        "mYduv1oyjsTxblnz": {
+          "name": "",
+          "description": "@UUID[JournalEntry.MB5a0zBGJcZhEYUI.JournalEntryPage.KrRntV6J4kytBcjR#bigotry]{Предубеждения}"
+        },
+        "thcxfOA6fCUrJw3U": {
+          "name": "",
+          "description": "@UUID[JournalEntry.MB5a0zBGJcZhEYUI.JournalEntryPage.KrRntV6J4kytBcjR#bodyguard]{Телохранитель}"
+        },
+        "8C4Pw3GXDP9D2ib7": {
+          "name": "",
+          "description": "@UUID[JournalEntry.MB5a0zBGJcZhEYUI.JournalEntryPage.KrRntV6J4kytBcjR#brawl]{Драка}"
+        },
+        "ewz6OCdBIhvaBJCS": {
+          "name": "",
+          "description": "@UUID[JournalEntry.MB5a0zBGJcZhEYUI.JournalEntryPage.KrRntV6J4kytBcjR#bunko-artist]{Мошенник}"
+        },
+        "bcn71sZfIJJXhOTc": {
+          "name": "",
+          "description": "@UUID[JournalEntry.MB5a0zBGJcZhEYUI.JournalEntryPage.KrRntV6J4kytBcjR#entertainer]{Артист}"
+        },
+        "gVYbQRyBcgBIroIa": {
+          "name": "",
+          "description": "@UUID[JournalEntry.MB5a0zBGJcZhEYUI.JournalEntryPage.KrRntV6J4kytBcjR#escaped-livestock]{Сбежавший скот}"
+        },
+        "K2L3koK9OH3e2M7V": {
+          "name": "",
+          "description": "@UUID[JournalEntry.MB5a0zBGJcZhEYUI.JournalEntryPage.KrRntV6J4kytBcjR#fair-games]{Ярмарочные игры}"
+        },
+        "HWzzoObFJJ4UHLkb": {
+          "name": "",
+          "description": "@UUID[JournalEntry.MB5a0zBGJcZhEYUI.JournalEntryPage.KrRntV6J4kytBcjR#mercenaries]{Наёмники}"
+        },
+        "Zb7ebgBbKcm3Mlpi": {
+          "name": "",
+          "description": "@UUID[JournalEntry.MB5a0zBGJcZhEYUI.JournalEntryPage.KrRntV6J4kytBcjR#vendors]{Торговцы}"
+        },
+        "H7Hgjchfohsxxuul": {
+          "name": "",
+          "description": "@UUID[JournalEntry.MB5a0zBGJcZhEYUI.JournalEntryPage.KrRntV6J4kytBcjR#thief]{Вор}"
+        },
+        "WX3PwxcUL3gAFhsa": {
+          "name": "",
+          "description": "@UUID[JournalEntry.MB5a0zBGJcZhEYUI.JournalEntryPage.KrRntV6J4kytBcjR#watch-patrol]{Патруль стражи}"
+        }
+      }
+    },
+    "uIGX0DVM0LOPV1sV": {
+      "name": "Весна - таблица погоды",
+      "description": "",
+      "results": {
+        "T5KbCzfCcVm6gi2o": {
+          "name": "",
+          "description": "@UUID[JournalEntry.1tdhntCNqK83TS94.JournalEntryPage.WHkF67bhn4ZHktqe#dry]{Dry}"
+        },
+        "mIqJhEepCSruiFvR": {
+          "name": "",
+          "description": "@UUID[JournalEntry.1tdhntCNqK83TS94.JournalEntryPage.WHkF67bhn4ZHktqe#fair]{Fair}"
+        },
+        "7BF8qvUW4LW1UHme": {
+          "name": "",
+          "description": "@UUID[JournalEntry.1tdhntCNqK83TS94.JournalEntryPage.WHkF67bhn4ZHktqe#rain]{Rain}"
+        },
+        "ammDIdNa6PU179aO": {
+          "name": "",
+          "description": "@UUID[JournalEntry.1tdhntCNqK83TS94.JournalEntryPage.WHkF67bhn4ZHktqe#downpour]{Downpour}"
+        },
+        "vDjhMpRcVfqqwYoS": {
+          "name": "",
+          "description": "@UUID[JournalEntry.1tdhntCNqK83TS94.JournalEntryPage.WHkF67bhn4ZHktqe#snow]{Snow}"
+        }
+      }
+    },
+    "uaQDh07hphJwKbIc": {
+      "name": "Осень - таблица погоды",
+      "description": "",
+      "results": {
+        "1PZuaP2y7i4ASa1G": {
+          "name": "",
+          "description": "@UUID[JournalEntry.1tdhntCNqK83TS94.JournalEntryPage.WHkF67bhn4ZHktqe#dry]{Dry}"
+        },
+        "mtNNpVLJSgCdGMBT": {
+          "name": "",
+          "description": "@UUID[JournalEntry.1tdhntCNqK83TS94.JournalEntryPage.WHkF67bhn4ZHktqe#fair]{Fair}"
+        },
+        "eR9hCq0nlP17bomI": {
+          "name": "",
+          "description": "@UUID[JournalEntry.1tdhntCNqK83TS94.JournalEntryPage.WHkF67bhn4ZHktqe#rain]{Rain}"
+        },
+        "jESndLwcTA4U1EXH": {
+          "name": "",
+          "description": "@UUID[JournalEntry.1tdhntCNqK83TS94.JournalEntryPage.WHkF67bhn4ZHktqe#downpour]{Downpour}"
+        },
+        "JAhMkQiMkoux1Yko": {
+          "name": "",
+          "description": "@UUID[JournalEntry.1tdhntCNqK83TS94.JournalEntryPage.WHkF67bhn4ZHktqe#snow]{Snow}"
+        }
+      }
+    },
+    "ugVsHoQGJaDePJ11": {
+      "name": "Демонический облик - Слаанеш",
+      "description": "",
+      "results": {
+        "vxZpGwM6hSrshLRc": {
+          "name": "",
+          "description": "@UUID[Compendium.wfrp4e-core.items.pTorrE0l3VybAbtn]{Fear(3)}"
+        },
+        "ipPW0kREm3jNnEe4": {
+          "name": "",
+          "description": "@Table[expandedmutatephys]{Mutation}"
+        },
+        "qHnGdUdqJVhtieff": {
+          "name": "",
+          "description": "@UUID[Compendium.wfrp4e-core.items.v3uzEthcq0JRar0J]{Daemonic (6)}"
+        },
+        "LHBrRJCZ5TWm4Xjj": {
+          "name": "",
+          "description": "@UUID[Compendium.wfrp4e-core.items.MVI0lXcg6vvtooAF]{Distracting}"
+        },
+        "U5CSAHDXqYWL4M67": {
+          "name": "",
+          "description": "@UUID[Compendium.wfrp4e-core.items.yRhhOlt18COq4e1q]{Frenzy}"
+        },
+        "6R2a0UvOTIw1f5cV": {
+          "name": "",
+          "description": "@UUID[Compendium.wfrp4e-core.items.IAWyzDfC286a9MPz]{Immunity to Psychology}"
+        },
+        "K310Ude4kRZEt2O3": {
+          "name": "",
+          "description": "@UUID[Compendium.wfrp4e-core.items.wMwSRDmgiF2IdCJr]{Painless}"
+        },
+        "KBoPG3amK1f8vWTW": {
+          "name": "",
+          "description": "@UUID[Compendium.wfrp4e-core.items.0eEJ280MIC0IbEop]{Petrifying Gaze}"
+        },
+        "w0kW7OHppg8I1PH3": {
+          "name": "",
+          "description": "@UUID[Compendium.wfrp4e-core.items.xg6z63j6BH5AaqLL]{Tongue Attack (6 yards) +6}"
+        },
+        "PAGRA8M96cwjSdjY": {
+          "name": "",
+          "description": "@UUID[Compendium.wfrp4e-core.items.gFkRm9wS65qe18Xv]{Venom}"
+        }
+      }
+    },
+    "vA6ewTlQs7JcDelv": {
+      "name": "Звериная голова - Нургл",
+      "description": "",
+      "results": {
+        "cUOcDbNyPCG3Fwr7": {
+          "name": "Bear Head",
+          "description": ""
+        },
+        "frc3IJZtzmou63TB": {
+          "name": "Boar Head",
+          "description": ""
+        },
+        "xlK1DTzC27Qf3keq": {
+          "name": "Dog Head",
+          "description": ""
+        },
+        "eRHDSR30vJRtW9jd": {
+          "name": "Eagle Head",
+          "description": ""
+        },
+        "0NOLUq5sXkzyVruf": {
+          "name": "Rat Head",
+          "description": ""
+        },
+        "BcrFcXOLx7FrHwzh": {
+          "name": "Goat Head",
+          "description": ""
+        },
+        "KxyMyLEZW1f6C1Ke": {
+          "name": "Snake Head",
+          "description": ""
+        },
+        "Sxy10iACdLYMTHUZ": {
+          "name": "Giant Spider Head",
+          "description": ""
+        }
+      }
+    },
+    "x6Ubbxs23muXUBBS": {
+      "name": "Расширенные физические мутации - Нургл",
+      "description": "",
+      "results": {
+        "bc8ddSwBmsrBpzdv": {
+          "name": "Animalistic Legs",
+          "description": ""
+        },
+        "EXLUXFd1ARKZLjwo": {
+          "name": "Acid Blood",
+          "description": ""
+        },
+        "1ts1BYzAtQdzJn7d": {
+          "name": "Beast Head",
+          "description": ""
+        },
+        "wcfTEtmzFhwdq3Fa": {
+          "name": "Beweaponed Extremities",
+          "description": ""
+        },
+        "hUwDZmOWDlkSiNSH": {
+          "name": "Big Ears",
+          "description": ""
+        },
+        "8MnSq0QGz6rynSf7": {
+          "name": "Bird's Feet",
+          "description": ""
+        },
+        "ZgJHen8LgILtgnJo": {
+          "name": "Blank Face",
+          "description": ""
+        },
+        "6g0155u9LUa4hKAC": {
+          "name": "Breathe Fire",
+          "description": ""
+        },
+        "lBtVeL4lBHs1f1hW": {
+          "name": "Bulging Eyes",
+          "description": ""
+        },
+        "UfDjaLq9ROAtjy4Y": {
+          "name": "Carapace",
+          "description": ""
+        },
+        "vfMURX2Rc7bCjMmy": {
+          "name": "Claws",
+          "description": ""
+        },
+        "DhxobeL6rJV894nT": {
+          "name": "Cloud of Flies",
+          "description": ""
+        },
+        "6emSJw3kv50hg8kV": {
+          "name": "Corpulent",
+          "description": ""
+        },
+        "EZxQVQ2x9QH1WjlX": {
+          "name": "Crested Head",
+          "description": ""
+        },
+        "xoRlFAdRowhGMUF8": {
+          "name": "Deafening Cry",
+          "description": ""
+        },
+        "FQIbttapzdEr2qu5": {
+          "name": "Elastic Arms",
+          "description": ""
+        },
+        "5gZmWrlsXsRs7yxX": {
+          "name": "Emaciated",
+          "description": ""
+        },
+        "JSUTtNDI6xB9TVxB": {
+          "name": "Evil Eye",
+          "description": ""
+        },
+        "0fi3snQ4LBGEyzfV": {
+          "name": "Extra Mouth",
+          "description": ""
+        },
+        "Ep5cSXghFMhdzoXU": {
+          "name": "Eyestalks",
+          "description": ""
+        },
+        "1PtboIggZx1uVS8Y": {
+          "name": "Fleshy Tentacle",
+          "description": ""
+        },
+        "vlibx3TsZUjJ1ahO": {
+          "name": "Foul Odour",
+          "description": ""
+        },
+        "29CV0kuPAwlhggOf": {
+          "name": "Furred Skin",
+          "description": ""
+        },
+        "OHM1hhX20vAEDVya": {
+          "name": "Gills",
+          "description": ""
+        },
+        "MoCSB5kOsWvB71zf": {
+          "name": "Headless",
+          "description": ""
+        },
+        "NYhZMxY7C8Vktwp6": {
+          "name": "Hopper",
+          "description": ""
+        },
+        "GK4xkMPvAZuHYYsY": {
+          "name": "Lolling Tongue",
+          "description": ""
+        },
+        "vVcpZyTh1PcvZ59j": {
+          "name": "Multiple Arms",
+          "description": ""
+        },
+        "YqkkuBvb4dcput8t": {
+          "name": "Multiple Legs",
+          "description": ""
+        },
+        "1yHQ1Hez0ujpnH6Q": {
+          "name": "One Eye",
+          "description": ""
+        },
+        "DCBuXvXEMvgIGw17": {
+          "name": "Pin Head",
+          "description": ""
+        },
+        "cgIGnsZEHbvCeUyn": {
+          "name": "Pointed Head",
+          "description": ""
+        },
+        "MboI9nI4MYMUmsAx": {
+          "name": "Rearranged Face",
+          "description": ""
+        },
+        "96RfgqzP5s9mmT5R": {
+          "name": "Rotting Flesh",
+          "description": ""
+        },
+        "E7IRGty0WIbXoVOC": {
+          "name": "Short Legs",
+          "description": ""
+        },
+        "KmvXIJ1AEoQ0LaD2": {
+          "name": "Suckered Hands and Feet",
+          "description": ""
+        },
+        "x8O8VRxeuCW1KImi": {
+          "name": "Tail",
+          "description": ""
+        },
+        "tZrvq0dsBXDPXPhr": {
+          "name": "Three Eyes",
+          "description": ""
+        },
+        "oourskZiwjM8X8tO": {
+          "name": "Transparent Skin",
+          "description": ""
+        },
+        "Afexxp3ewsgj2O0n": {
+          "name": "Two Heads",
+          "description": ""
+        },
+        "9toYESIZn7YCPkMx": {
+          "name": "Uneven Horns",
+          "description": ""
+        },
+        "JE1uXiqgSjtpyxTe": {
+          "name": "Unusual Skin",
+          "description": ""
+        },
+        "1ifK59HdxDV9MsPz": {
+          "name": "Webbed Feet",
+          "description": ""
+        },
+        "UwHfwQYFZcoD7WKJ": {
+          "name": "Weeping Pus",
+          "description": ""
+        }
+      }
+    },
+    "xw4BXgjJnF1oU839": {
+      "name": "Демонический облик - Неделимый",
+      "description": "",
+      "results": {
+        "qrHa1sEXl7UAbnEZ": {
+          "name": "",
+          "description": "@UUID[Compendium.wfrp4e-core.items.pTorrE0l3VybAbtn]{Fear(3)}"
+        },
+        "p9kCDbzXlACt4kmd": {
+          "name": "",
+          "description": "@UUID[Compendium.wfrp4e-core.items.mDgEMOoJpi8DkRYb]{Magical}"
+        },
+        "q5ruF472TIQteyBL": {
+          "name": "",
+          "description": "@UUID[Compendium.wfrp4e-core.items.v3uzEthcq0JRar0J]{Daemonic (8)}"
+        },
+        "k4Wn7V7lycIXMM2P": {
+          "name": "",
+          "description": "@UUID[Compendium.wfrp4e-core.items.9NROryHer1uXAKwY]{Elite}"
+        },
+        "eVyv2anFUaffX7cn": {
+          "name": "",
+          "description": "@UUID[Compendium.wfrp4e-core.items.9MjH4xyVrd3Inzak]{Fast}"
+        },
+        "eIDu11kZRQwepFxx": {
+          "name": "",
+          "description": "@UUID[Compendium.wfrp4e-core.items.EO05HX7jql0g605A]{Flight (8)}"
+        },
+        "fKZSRM96jWPPmedI": {
+          "name": "",
+          "description": "@UUID[Compendium.wfrp4e-core.items.BqPZn6q3VHn9HUrW]{Horns +10}"
+        },
+        "WL6DfQCBmrOCmSED": {
+          "name": "",
+          "description": "@UUID[Compendium.wfrp4e-core.items.UnJ25lL8aUzem5JO]{Tail Attack (+10)}"
+        }
+      }
+    },
+    "zvHnOQRykqxZQyq2": {
+      "name": "Неблагоприятные встречи",
+      "description": "",
+      "results": {
+        "YiQxFmJe0dJJ3YSf": {
+          "name": "",
+          "description": "<b>Утомительный путь!</b>: Дорога перекрыта: мост разрушен, река запружена, дорога затоплена или возникло другое непреодолимое препятствие. Один персонаж проходит <strong>обычную (+20) проверку Выживания</strong>, чтобы найти подходящий обход. В противном случае всем приходится пробиваться дальше, получая состояние @Condition[Fatigued]."
+        },
+        "CAtJi1NMMDeMF0vN": {
+          "name": "",
+          "description": "<b>Воры!</b>: Персонажей каким-то образом обокрали. Возможно, вор путешествовал вместе с ними, сидел ночью у их костра или лишь ненадолго заговорил с ними на дороге. Они быстро теряют его из виду, но по прибытии замечают впереди: добыча всё ещё при нём. Возможно, кошель стал жертвой ловких пальцев @UUID[Actor.Akw4KEOxJei6b0Hf]{Вольмара Ротте}, а может быть, @UUID[Actor.bemI8rGjEeeIrKvI]{Вильгельм Кинд} увёл одно из верховых животных?"
+        },
+        "aDFYXesUgaaZCnak": {
+          "name": "",
+          "description": "<b>Недружелюбная местность</b>: В пути персонажам становится ясно, что здесь обитают разбойники, чудовища или кто похуже. Можно рискнуть и пройти через эту территорию: каждому персонажу потребуется успешная <strong>серьёзная (+0) проверка Скрытности (сельская местность)</strong>, иначе группа попадёт в засаду. Или можно пойти в обход, получив состояние @Condition[Fatigued] из-за тяжёлого перехода."
+        },
+        "LvtHIH3cm1LdfG6Y": {
+          "name": "",
+          "description": "<b>Отравленная земля</b>: Местность, через которую идут персонажи, осквернена старым производством, войной или тёмной магией. С виду всё нормально, но реки несут заразу, животные испорчены, а в воздухе таится болезнь. Персонажам, которые попробуют добывать здесь пропитание, заберут местные припасы или задержатся слишком надолго, придётся столкнуться с ядами, болезнями, а возможно, и со Скверной."
+        },
+        "cPvGDaTmdvgrH26i": {
+          "name": "",
+          "description": "<b>Даже природа вас ненавидит!</b>: Природа угрожает персонажам: опасные животные, грозы, болезни, насекомые — что угодно. Это может привести к схватке, получению состояния или небольшой, но жестокой стычке, если для укрытия они выберут не ту пастушью хижину. Рассмотрите существ из раздела Compendium.wfrp4e-core.journals.3ZynTGhFpgwv6l1n.JournalEntryPage.ahM2hOJnyXcSKrdS]{Звери Рейкланда}."
+        },
+        "oyiXO4RZMgXFrxLk": {
+          "name": "",
+          "description": "<b>Ужасная погода</b>: Когда персонажи разбивают лагерь, небо темнеет, ветер усиливается, и ночью погода неожиданно меняется. К следующему броску @Table[weather]{Погода} прибавьте +40 (правый щелчок позволяет применить модификатор). Если это последний этап путешествия, непогода вместо этого обрушивается на место назначения, где все оказываются в дурном настроении."
+        },
+        "ESyjNNZMTKRNqPAD": {
+          "name": "",
+          "description": "<b>Повреждённое снаряжение</b>: Из-за тряской дороги, потерянного вьюка или порванной палатки важная часть дорожного снаряжения персонажей утрачена или уничтожена. Это может быть хороший непромокаемый плащ, палатка или треснувшее колесо телеги. Может потребоваться ремонт, либо персонажу придётся терпеть непогоду, рискуя пострадать от воздействия окружающей среды."
+        },
+        "8woubRQIUa75Apg6": {
+          "name": "",
+          "description": "<b>Антисанитария!</b>: Неудачное место для лагеря или кишащий паразитами постоялый двор — все персонажи подверглись опасности заражения ужасной болезнью @UUID[Compendium.wfrp4e-core.items.BC4QyBeYAiw8cRuM]{Грузовая оспа}!"
+        },
+        "QlUv20c2aAi71rl3": {
+          "name": "",
+          "description": "<b>Сбежавшее животное!</b>: Ночью одно из верховых животных персонажей сбегает из лагеря или конюшни. Чтобы вернуть беглеца, персонаж должен получить состояние @Condition[Fatigued]. При ночных поисках под дождём, ливнем, снегом или в метель ему также придётся пройти проверку на воздействие окружающей среды."
+        }
+      }
+    }
+  }
+}

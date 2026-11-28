@@ -117,7 +117,10 @@
             "name": "Язык (боевой арго)",
             "effects": {},
             "sourceDescription": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Language}",
-            "description": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Язык}"
+            "description": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Язык}",
+            "sourceNames": [
+              "Language (Battle)"
+            ]
           },
           "FsE7y9g4k6vzuF2E": {
             "sourceName": "Language (Classical)",
@@ -133,7 +136,10 @@
             "name": "Язык (магический)",
             "effects": {},
             "sourceDescription": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Language}",
-            "description": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Язык}"
+            "description": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Язык}",
+            "sourceNames": [
+              "Language (Magick)"
+            ]
           },
           "CzmfgIvs2bm5Iee2": {
             "sourceName": "Language (Tilean)",
@@ -1473,7 +1479,10 @@
             "name": "Язык (боевой арго)",
             "effects": {},
             "sourceDescription": "<p>@Embed[Compendium.wfrp4e-core.journals.JournalEntry.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Language}",
-            "description": "<p>@Embed[Compendium.wfrp4e-core.journals.JournalEntry.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Язык}"
+            "description": "<p>@Embed[Compendium.wfrp4e-core.journals.JournalEntry.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Язык}",
+            "sourceNames": [
+              "Language (Battle)"
+            ]
           },
           "9vTEBMBUbGLSLS9j": {
             "sourceName": "Language (Bretonnian)",
@@ -1497,7 +1506,10 @@
             "name": "Язык (магический)",
             "effects": {},
             "sourceDescription": "<p>@Embed[Compendium.wfrp4e-core.journals.JournalEntry.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Language}",
-            "description": "<p>@Embed[Compendium.wfrp4e-core.journals.JournalEntry.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Язык}"
+            "description": "<p>@Embed[Compendium.wfrp4e-core.journals.JournalEntry.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Язык}",
+            "sourceNames": [
+              "Language (Magick)"
+            ]
           },
           "409gn4fiUq3vE7DD": {
             "sourceName": "Language (Wastelander)",
@@ -2604,7 +2616,10 @@
             },
             "sourceDescription": "<p>Perhaps because they are magical, wear a special talisman, or are just plain lucky, some blows just seem to miss. Roll [[/r 1d10]] after any blow is received, if the creature rolls Rating or higher, the blow is ignored, even if it is a critical.</p>",
             "description": "<p>Магическая природа, зачарованный талисман или невероятное везение, похоже, уберегают существо от вражеских атак. Если оно становится целью успешной (в том числе удачной) атаки, необходимо бросить 1d10 и сравнить выпавший результат с указанным в скобках порогом. Существо игнорирует атаку, если выпавший результат равен порогу черты или превышает его.</p>",
-            "descriptionProvenance": "exact-Core-original-content-and-type"
+            "descriptionProvenance": "exact-Core-original-content-and-type",
+            "sourceNames": [
+              "Ward"
+            ]
           },
           "wd9lYOQRnFBoeYDB": {
             "sourceName": "Weapon (Teeth and Horns)",
@@ -3078,7 +3093,10 @@
             "name": "Язык (боевой арго)",
             "effects": {},
             "sourceDescription": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Language}",
-            "description": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Язык}"
+            "description": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Язык}",
+            "sourceNames": [
+              "Language (Battle)"
+            ]
           },
           "ZICk43yXtvFuPPwK": {
             "sourceName": "Language (Bretonnian)",
@@ -3102,7 +3120,10 @@
             "name": "Язык (магический)",
             "effects": {},
             "sourceDescription": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Language}",
-            "description": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Язык}"
+            "description": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Язык}",
+            "sourceNames": [
+              "Language (Magick)"
+            ]
           },
           "FbbMpOVpcTUDBVXG": {
             "sourceName": "Leadership",
@@ -4639,7 +4660,10 @@
             },
             "sourceDescription": "<p>Perhaps because they are magical, wear a special talisman, or are just plain lucky, some blows just seem to miss. Roll [[/r 1d10]] after any blow is received, if the creature rolls Rating or higher, the blow is ignored, even if it is a critical.</p>",
             "description": "<p>Магическая природа, зачарованный талисман или невероятное везение, похоже, уберегают существо от вражеских атак. Если оно становится целью успешной (в том числе удачной) атаки, необходимо бросить 1d10 и сравнить выпавший результат с указанным в скобках порогом. Существо игнорирует атаку, если выпавший результат равен порогу черты или превышает его.</p>",
-            "descriptionProvenance": "exact-Core-original-content-and-type"
+            "descriptionProvenance": "exact-Core-original-content-and-type",
+            "sourceNames": [
+              "Ward"
+            ]
           },
           "hkv292H85BguGp8k": {
             "sourceName": "Weapon (Huge Glaive)",
@@ -4887,7 +4911,10 @@
             "name": "Язык (гильдейский арго)",
             "effects": {},
             "sourceDescription": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Language}",
-            "description": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Язык}"
+            "description": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Язык}",
+            "sourceNames": [
+              "Language (Guilder)"
+            ]
           },
           "XJpFgWXU3DwCsQOf": {
             "sourceName": "Language (Khazalid)",
@@ -4903,7 +4930,10 @@
             "name": "Язык (магический)",
             "effects": {},
             "sourceDescription": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Language}",
-            "description": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Язык}"
+            "description": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Язык}",
+            "sourceNames": [
+              "Language (Magick)"
+            ]
           },
           "mgXAFkqm7mhGgsOt": {
             "sourceName": "Language (Wastelander)",
@@ -5024,7 +5054,10 @@
             "name": "Ремесло (инженер)",
             "effects": {},
             "sourceDescription": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.jmFSm7UvmHEq52iu caption=false]{Trade}",
-            "description": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.jmFSm7UvmHEq52iu caption=false]{Ремесло}"
+            "description": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.jmFSm7UvmHEq52iu caption=false]{Ремесло}",
+            "sourceNames": [
+              "Trade (Engineer)"
+            ]
           },
           "burUgrU9Vku1mdrg": {
             "sourceName": "Trade (Goldsmith)",
@@ -7032,7 +7065,10 @@
             "name": "Язык (магический)",
             "effects": {},
             "sourceDescription": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Language}",
-            "description": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Язык}"
+            "description": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Язык}",
+            "sourceNames": [
+              "Language (Magick)"
+            ]
           },
           "lSyomYsGV5t4waW4": {
             "sourceName": "Language (Nehekharan)",
@@ -7958,7 +7994,10 @@
             "name": "Язык (магический)",
             "effects": {},
             "sourceDescription": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Language}",
-            "description": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Язык}"
+            "description": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Язык}",
+            "sourceNames": [
+              "Language (Magick)"
+            ]
           },
           "AYpXA5CT9kjhYRl8": {
             "sourceName": "Leadership",
@@ -9149,7 +9188,10 @@
             },
             "sourceDescription": "<p>Perhaps because they are magical, wear a special talisman, or are just plain lucky, some blows just seem to miss. Roll [[/r 1d10]] after any blow is received, if the creature rolls Rating or higher, the blow is ignored, even if it is a critical.</p>",
             "description": "<p>Магическая природа, зачарованный талисман или невероятное везение, похоже, уберегают существо от вражеских атак. Если оно становится целью успешной (в том числе удачной) атаки, необходимо бросить 1d10 и сравнить выпавший результат с указанным в скобках порогом. Существо игнорирует атаку, если выпавший результат равен порогу черты или превышает его.</p>",
-            "descriptionProvenance": "exact-Core-original-content-and-type"
+            "descriptionProvenance": "exact-Core-original-content-and-type",
+            "sourceNames": [
+              "Ward"
+            ]
           },
           "nxHZgy5VTHBDWkry": {
             "sourceName": "Bolt (Light)",
@@ -9649,7 +9691,10 @@
             "name": "Язык (магический)",
             "effects": {},
             "sourceDescription": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Language}",
-            "description": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Язык}"
+            "description": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Язык}",
+            "sourceNames": [
+              "Language (Magick)"
+            ]
           },
           "1z7if3uRUyi6PIbL": {
             "sourceName": "Lore (Magic)",
@@ -10158,7 +10203,10 @@
             "name": "Язык (магический)",
             "effects": {},
             "sourceDescription": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Language}",
-            "description": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Язык}"
+            "description": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Язык}",
+            "sourceNames": [
+              "Language (Magick)"
+            ]
           },
           "aM4YMK6HJVg4Qodj": {
             "sourceName": "Leadership",
@@ -11003,7 +11051,10 @@
             "name": "Язык (боевой арго)",
             "effects": {},
             "sourceDescription": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Language}",
-            "description": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Язык}"
+            "description": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Язык}",
+            "sourceNames": [
+              "Language (Battle)"
+            ]
           },
           "gy6mSqxLbfvFlHVi": {
             "sourceName": "Language (Classical)",
@@ -11019,7 +11070,10 @@
             "name": "Язык (магический)",
             "effects": {},
             "sourceDescription": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Language}",
-            "description": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Язык}"
+            "description": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Язык}",
+            "sourceNames": [
+              "Language (Magick)"
+            ]
           },
           "J8T5I2DA8bBY1oBP": {
             "sourceName": "Lore (Dragons)",
@@ -12468,7 +12522,10 @@
             "name": "Язык (боевой арго)",
             "effects": {},
             "sourceDescription": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Language}",
-            "description": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Язык}"
+            "description": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Язык}",
+            "sourceNames": [
+              "Language (Battle)"
+            ]
           },
           "wRO4CDxcv6Hfvy1h": {
             "sourceName": "Язык (магический)",
@@ -12476,7 +12533,10 @@
             "name": "Язык (магический)",
             "effects": {},
             "sourceDescription": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Language}",
-            "description": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Язык}"
+            "description": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Язык}",
+            "sourceNames": [
+              "Language (Magick)"
+            ]
           },
           "NcMrRYaMXQBQsKmX": {
             "sourceName": "Language (Wastelander)",
@@ -13274,7 +13334,10 @@
             },
             "sourceDescription": "<p>Perhaps because they are magical, wear a special talisman, or are just plain lucky, some blows just seem to miss. Roll [[/r 1d10]] after any blow is received, if the creature rolls Rating or higher, the blow is ignored, even if it is a critical.</p>",
             "description": "<p>Магическая природа, зачарованный талисман или невероятное везение, похоже, уберегают существо от вражеских атак. Если оно становится целью успешной (в том числе удачной) атаки, необходимо бросить 1d10 и сравнить выпавший результат с указанным в скобках порогом. Существо игнорирует атаку, если выпавший результат равен порогу черты или превышает его.</p>",
-            "descriptionProvenance": "exact-Core-original-content-and-type"
+            "descriptionProvenance": "exact-Core-original-content-and-type",
+            "sourceNames": [
+              "Ward"
+            ]
           },
           "reSKj4Ons9k8MQHJ": {
             "sourceName": "Weapon (Claws)",
@@ -13468,7 +13531,10 @@
             "name": "Язык (магический)",
             "effects": {},
             "sourceDescription": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Language}",
-            "description": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Язык}"
+            "description": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Язык}",
+            "sourceNames": [
+              "Language (Magick)"
+            ]
           },
           "MAw93w9j5yWQHljW": {
             "sourceName": "Leadership",
@@ -14648,7 +14714,10 @@
             "name": "Язык (магический)",
             "effects": {},
             "sourceDescription": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Language}",
-            "description": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Язык}"
+            "description": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.xo5U0kL08xCPe6kl caption=false]{Язык}",
+            "sourceNames": [
+              "Language (Magick)"
+            ]
           },
           "goNucMUQYbS2rnP8": {
             "sourceName": "Corruption",

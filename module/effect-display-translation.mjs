@@ -1,16 +1,19 @@
+import {displayScriptHash} from './display-script-hash.mjs';
 // Presentation-only translations bound to native Core Item and ActiveEffect IDs.
 export function translateEffectDisplay(value, binding, source, compendium) {
   const collection = compendium?.metadata?.id ?? compendium?.collection;
-  if (!['wfrp4e-core.items', 'wfrp4e-archives2.items', 'wfrp4e-archives3.items', 'wfrp4e-wom.items', 'wfrp4e-helf.items'].includes(collection) || !Array.isArray(value) || !binding || source?._id !== binding.item) return value;
+  if (!['wfrp4e-eis.items', 'wfrp4e-core.items', 'wfrp4e-archives2.items', 'wfrp4e-archives3.items', 'wfrp4e-wom.items', 'wfrp4e-helf.items'].includes(collection) || !Array.isArray(value) || !binding || source?._id !== binding.item) return value;
   if (collection !== 'wfrp4e-core.items' && binding.collection !== collection) return value;
   return value.map(effect => {
     const row = binding.effects?.[effect._id];
     if (!row) return effect;
+    if (collection === 'wfrp4e-eis.items' && ![row.sourceName,row.name].includes(effect.name)) return effect;
     const out = structuredClone(effect);
     out.name = row.name;
+    if(row.description&&[row.sourceDescription,row.description].includes(out.description))out.description=row.description;
     for (const script of row.scripts ?? []) {
       const actual = out.system?.scriptData?.[script.index];
-      if (!actual || (actual.trigger ?? null) !== script.trigger || (actual.script ?? null) !== script.script) continue;
+      if (!actual || (actual.trigger ?? null) !== script.trigger || (script.scriptSha256 ? displayScriptHash(actual.script ?? '') !== script.scriptSha256 : (actual.script ?? null) !== script.script)) continue;
       if (actual.label === script.sourceLabel || actual.label === script.label) actual.label = script.label;
     }
     return out;
@@ -28,7 +31,7 @@ export function effectDisplayConverter(previousConverter) {
 export function translateActorDisplay(context) {
  const {value,translation:binding,source,contextCompendium:pack}=context;
  const collection=pack?.metadata?.id??pack?.collection;
- if(!['wfrp4e-core.actors','wfrp4e-archives1.actors','wfrp4e-archives2.actors','wfrp4e-archives3.actors','wfrp4e-wom.actors','wfrp4e-helf.actors'].includes(collection)||source?._id!==binding?.actor||!Array.isArray(value))return value;
+ if(!['wfrp4e-eis.actors','wfrp4e-core.actors','wfrp4e-archives1.actors','wfrp4e-archives2.actors','wfrp4e-archives3.actors','wfrp4e-wom.actors','wfrp4e-helf.actors'].includes(collection)||source?._id!==binding?.actor||!Array.isArray(value))return value;
  if(collection!=='wfrp4e-core.actors'&&binding.collection!==collection)return value;
  return value.map(item=>{
   const row=binding.items?.[item._id];
@@ -36,14 +39,14 @@ export function translateActorDisplay(context) {
   const out=structuredClone(item);out.name=row.name;
   if(row.description&&out.system?.description&&(row.sourceDescription===undefined||[row.sourceDescription,row.description].includes(out.system.description.value)))out.system.description.value=row.description;
   if(Array.isArray(out.effects))out.effects=translateEffectDisplay(out.effects,{item:item._id,effects:row.effects},{_id:item._id},{collection:'wfrp4e-core.items'});
-  if(['wfrp4e-wom.actors','wfrp4e-helf.actors'].includes(collection)) {
+  if(['wfrp4e-eis.actors','wfrp4e-wom.actors','wfrp4e-helf.actors'].includes(collection)) {
    for(const [field,b] of Object.entries(row.displayFields??{})) {
     if(!['range','target','duration','tests'].includes(field))continue;
     const current=out.system?.[field];
     if(current&&[b.source,b.translation].includes(current.value))current.value=b.translation;
    }
   }
-  if(['wfrp4e-wom.actors','wfrp4e-helf.actors'].includes(collection) && out.type==='career') {
+  if(['wfrp4e-eis.actors','wfrp4e-wom.actors','wfrp4e-helf.actors'].includes(collection) && out.type==='career') {
    for(const [field,b] of Object.entries(row.careerFields??{})) {
     if(['skills','talents','trappings'].includes(field)) {
      const current=out.system?.[field];
@@ -92,4 +95,12 @@ export function translateHighElfSceneNotes({value,translation:binding,source,con
  const collection=pack?.metadata?.id??pack?.collection;
  if(collection!=='wfrp4e-helf.scenes'||binding?.scene!==source?._id||!Array.isArray(value))return value;
  return value.map(note=>{const b=binding.notes?.[note._id];return b&&[b.source,b.translation].includes(note.text)?{...note,text:b.translation}:note;});
+}
+
+// Exact EIS Scene/child IDs and source text guards; never change geometry or visibility.
+export function translateEisSceneChildren({value,translation:binding,source,contextCompendium:pack}) {
+ const collection=pack?.metadata?.id??pack?.collection;
+ if(collection!=='wfrp4e-eis.scenes'||binding?.scene!==source?._id||!['notes','drawings','levels'].includes(binding.field)||!Array.isArray(value))return value;
+ const key=binding.field==='levels'?'name':'text';
+ return value.map(child=>{const row=binding.children?.[child._id];return row&&[row.source,row.translation].includes(child[key])?{...structuredClone(child),[key]:row.translation}:child;});
 }
