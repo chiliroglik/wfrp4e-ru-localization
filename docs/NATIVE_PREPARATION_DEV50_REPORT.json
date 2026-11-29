@@ -1,0 +1,31 @@
+{
+  "foundry": "14.370",
+  "system": "10.0.3",
+  "installedOverlay": "0.3.0-dev.49",
+  "patches": {
+    "systemEffectsGuard": true,
+    "spellFormulaPrototypes": 1
+  },
+  "scenesRead": 19,
+  "tokensRead": 176,
+  "syntheticActorsChecked": 153,
+  "linkedWorldActorsSkipped": 23,
+  "actor": "j3XNhduYwpEeBcOk",
+  "spell": "cNQKXCPY3f1Y6bNt",
+  "originalFormula": "Willpower Bonus",
+  "bonus": 5,
+  "damage": 5,
+  "magicMissileDamage": 10,
+  "mutationAttempts": 0,
+  "errorCount": 0,
+  "errors": [],
+  "worldDocumentsWritten": false,
+  "serverModuleUpdated": false,
+  "fullAdventureImportTested": false,
+  "converterHash": "77ebc0708a6890ecce519a4943fcf3e81bfb1d635d8b624a1a83d9dfa6ff45d9",
+  "version": "0.3.0-dev.50",
+  "nodeTestsPassed": 61,
+  "pythonTestsPassed": 39,
+  "translationDictionariesUnchanged": 40,
+  "fullCandidateStartupTested": false
+}

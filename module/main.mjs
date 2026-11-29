@@ -41,3 +41,5 @@ import './imported-folder-display-main.mjs';
 import './dotr-display-main.mjs';
 
 import './tribes-display-main.mjs';
+
+import './native-preparation-compat-main.mjs';
