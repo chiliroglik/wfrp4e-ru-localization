@@ -1,0 +1,710 @@
+{
+  "label": "Таблицы (Племена и бедствия)",
+  "mapping": {
+    "results": {
+      "path": "results",
+      "converter": "ruOverlayTribesChildren"
+    }
+  },
+  "entries": {
+    "pKedC3EkqX9TMwpX": {
+      "name": "Враждебность орков и гоблинов",
+      "results": {
+        "collection": "wfrp4e-tribes.tables",
+        "documentId": "pKedC3EkqX9TMwpX",
+        "field": "results",
+        "children": {
+          "t3EjEbBPaNc9HvXQ": {
+            "fields": {
+              "description": {
+                "source": "<p><strong>Jibes</strong>. The Orcs and Goblins sneer and jeer at one another, but only feelings are hurt.</p>",
+                "translation": "<p><strong>Насмешки.</strong> Орки и гоблины осыпают друг друга издёвками. Задета только гордость.</p>"
+              }
+            },
+            "children": {}
+          },
+          "LpR7niPyteLTlu3q": {
+            "fields": {
+              "description": {
+                "source": "<p><strong>Brawl.</strong> Two members of the group attack one another with fists. Other members of the group gather around to spectate.</p>",
+                "translation": "<p><strong>Потасовка.</strong> Двое участников пускают в ход кулаки. Остальные собираются поглазеть.</p>"
+              }
+            },
+            "children": {}
+          },
+          "M4v3AZoCYeZXPjep": {
+            "fields": {
+              "description": {
+                "source": "<p><strong>Bullying.</strong> [[1d10]] members of the group begin to beat up their weakest member.</p>",
+                "translation": "<p><strong>Травля.</strong> [[1d10]] участников группы принимаются избивать самого слабого.</p>"
+              }
+            },
+            "children": {}
+          },
+          "VgNng7UXVFTTpJbZ": {
+            "fields": {
+              "description": {
+                "source": "<p><strong>Scapegoat.</strong> The leader of the group reestablishes order by blaming a subordinate and attacking them with weapons.</p>",
+                "translation": "<p><strong>Козёл отпущения.</strong> Предводитель сваливает вину на подчинённого и нападает на него с оружием, восстанавливая порядок.</p>"
+              }
+            },
+            "children": {}
+          },
+          "Je03CEnHoIxFYi6A": {
+            "fields": {
+              "description": {
+                "source": "<p><strong>Mutiny.</strong> The group splits in two mutually resentful factions who go their separate ways.</p>",
+                "translation": "<p><strong>Мятеж.</strong> Группа раскалывается на две враждующие части, которые расходятся.</p>"
+              }
+            },
+            "children": {}
+          },
+          "ko06atgdXb58sV5y": {
+            "fields": {
+              "description": {
+                "source": "<p><strong>Fight.</strong> [[1d10+1]] members of the group attack each other with weapons.</p>",
+                "translation": "<p><strong>Драка.</strong> [[1d10+1]] участников нападают друг на друга с оружием.</p>"
+              }
+            },
+            "children": {}
+          }
+        }
+      }
+    },
+    "UcuymHRGIe9gvckb": {
+      "name": "Черты орочьих и гоблинских врагов — амбиции",
+      "results": {
+        "collection": "wfrp4e-tribes.tables",
+        "documentId": "UcuymHRGIe9gvckb",
+        "field": "results",
+        "children": {
+          "Q2dA0kRq324MVeRv": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Waaagh!:</b> The baseline goal of any ambitious Orc or Goblin — assemble a large army, lead them to conquests, win renown and more followers, lead them to greater conquests, and so on...</p>",
+                "translation": "<p><b>Вааагх!.</b> Обычное стремление честолюбивых орков и гоблинов: собрать большую армию, повести её на завоевания, прославиться, набрать ещё больше бойцов, повести их на новые завоевания и так далее.</p>"
+              }
+            },
+            "children": {}
+          },
+          "NnHwE6Dh9efZoBwp": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Consolidation:</b> Much as this chief might wish to lead a grand army, he is wary of expanding too quickly too soon. He looks to ensuring the loyalty of lieutenants and vassals, and the security of his borders, before taking on further conquests.</p>",
+                "translation": "<p><b>Укрепление власти.</b> Вождь хотел бы повести в бой великую армию, но опасается расширяться слишком быстро. Прежде чем продолжать завоевания, он добивается верности командиров и вассалов и укрепляет границы.</p>"
+              }
+            },
+            "children": {}
+          },
+          "TFsCGHB17mlttaNb": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Alliance:</b> The chief wishes to build an alliance with a neighbouring tribe. Whilst he would undoubtably like to vassalise them given an opportunity, he is patient and cooperative for the time being.</p>",
+                "translation": "<p><b>Союз.</b> Вождь хочет заключить союз с соседним племенем. При случае он непременно сделал бы соседей вассалами, но пока готов терпеть и сотрудничать.</p>"
+              }
+            },
+            "children": {}
+          },
+          "Xbe7nmdNwBuF1Mdv": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Revenge:</b> The chief nurses a grievance against a neighbouring enemy, or an old tribe he was once ousted from. He may desist from violence against others who might help him secure vengeance.</p>",
+                "translation": "<p><b>Месть.</b> Вождь затаил обиду на соседа или прежнее племя, из которого его изгнали. Он может оставить в покое тех, кто поможет ему отомстить.</p>"
+              }
+            },
+            "children": {}
+          },
+          "0lhddBIlOGDWu5eG": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Complacency:</b> Having carved out a petty fiefdom and assembled a band of warriors, this chief wishes to sit back and enjoy the spoils of war.</p>",
+                "translation": "<p><b>Самодовольство.</b> Вождь отвоевал небольшое владение, собрал отряд воинов и теперь хочет отдохнуть и насладиться добычей.</p>"
+              }
+            },
+            "children": {}
+          },
+          "7B9yKWIycYrfsRxs": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Independence:</b> This chief is the minion of a yet more powerful threat and resents his servile position.  His immediate goal is to liberate his tribe, or escape to a territory far from his master’s gaze.</p>",
+                "translation": "<p><b>Независимость.</b> Вождь прислуживает более сильному противнику и тяготится этим. Прежде всего он хочет освободить племя или уйти в земли, где хозяин его не достанет.</p>"
+              }
+            },
+            "children": {}
+          },
+          "zqoShJLQ4sye3Ybc": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Legacy:</b> The chief is not satisfied to match the achievements of other Orc and Goblin Warlords. He wishes to achieve a lasting reputation. Whilst this ultimately involves assembling a huge Waaagh! they may practice patience and even tolerance in the short term.</p>",
+                "translation": "<p><b>Наследие.</b> Вождю мало сравняться с другими военачальниками. Он желает славы, которая переживёт его. В конце концов это потребует огромного Вааагх!, но пока он способен проявить терпение и даже терпимость.</p>"
+              }
+            },
+            "children": {}
+          },
+          "p8bVrLJ9U4mjJ0ue": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Blasphemy:</b> This chief yearns for the regard of Gork and Mork. He casts down temples and statues to rival gods, raises huge idols, and performs bloodthirsty rites and sacrifices.</p>",
+                "translation": "<p><b>Богохульство.</b> Вождь жаждет внимания Горка и Морка. Он рушит храмы и статуи других богов, ставит огромных идолов и проводит кровавые обряды и жертвоприношения.</p>"
+              }
+            },
+            "children": {}
+          }
+        }
+      }
+    },
+    "12nZfDxGRQrNl1tS": {
+      "name": "Черты орочьих и гоблинских врагов — жестокость",
+      "results": {
+        "collection": "wfrp4e-tribes.tables",
+        "documentId": "12nZfDxGRQrNl1tS",
+        "field": "results",
+        "children": {
+          "Q2dA0kRq324MVeRv": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Thuggish:</b> Violence and cruelty are to be expected in an Orc or Goblin leader. This one is no better than most, but no worse either, and if his self-interest is considered, he may be baragined with.</p>",
+                "translation": "<p><b>Громила.</b> От вождя зеленокожих ждут жестокости и насилия. Этот ничем не хуже и не лучше прочих, и с ним можно договориться, если учесть его выгоду.</p>"
+              }
+            },
+            "children": {}
+          },
+          "NnHwE6Dh9efZoBwp": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Sadistic:</b> Orcs and Goblins are spiteful at the best of times, but this one has a particular taste for cruelty, indulging in death and destruction in a particularly gruesome manner, and making an entertainment of his enemies’ pain and humiliation.</p>",
+                "translation": "<p><b>Садист.</b> Орки и гоблины злобны и без того, но этот особенно любит жестокость. Он предаётся убийствам и разрушению с особой изобретательностью, забавляясь болью и унижением врагов.</p>"
+              }
+            },
+            "children": {}
+          },
+          "TFsCGHB17mlttaNb": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Challenger:</b> The chieftain displays a crude code of honour and seeks to confront ever more powerful enemies. He may go so far as to arrange safe passage for an enemy he wishes to match himself against.</p>",
+                "translation": "<p><b>Любитель поединков.</b> Вождь придерживается грубого кодекса чести и ищет всё более сильных соперников. Он может даже обеспечить безопасный проход врагу, с которым хочет помериться силами.</p>"
+              }
+            },
+            "children": {}
+          },
+          "Xbe7nmdNwBuF1Mdv": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Raider:</b> This chief is comfortable operating beyond the borders of his territory, and may lead a nomadic force with many mounted warriors. Their raiding activites may take place far from their own lands.</p>",
+                "translation": "<p><b>Налётчик.</b> Вождь охотно действует за пределами своих владений. Он может возглавлять кочующий отряд с множеством всадников. Набеги могут уводить его далеко от родных земель.</p>"
+              }
+            },
+            "children": {}
+          },
+          "0lhddBIlOGDWu5eG": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Besieger:</b> Wary of open battle, this chief enjoys laying waste to cities and forts, and may employ many war machines.</p>",
+                "translation": "<p><b>Осадник.</b> Вождь осторожен в открытом бою, зато любит опустошать города и крепости и может использовать множество боевых машин.</p>"
+              }
+            },
+            "children": {}
+          },
+          "7B9yKWIycYrfsRxs": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Pillager:</b> All Orcs and Goblins snatch loot and captives, but this one is remarkable in his thoroughness. No survivors escape, no items of worth remain, settlements are razed to dust and ashes.</p>",
+                "translation": "<p><b>Разоритель.</b> Все зеленокожие захватывают добычу и пленников, но этот особенно дотошен. Никто не уходит живым, ничего ценного не остаётся, поселения уничтожены дотла.</p>"
+              }
+            },
+            "children": {}
+          },
+          "zqoShJLQ4sye3Ybc": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Boaster:</b> This chief foreshadows the coming of his forces by sending a boastful herald, or dispatching a captive whose previous mistreatment is testament to the chief ’s cruelty. This envoy does not discuss terms, it just satisfies the chief to intimidate his enemies in this way.</p>",
+                "translation": "<p><b>Хвастун.</b> Вождь возвещает о приближении войска, отправляя хвастливого глашатая или измученного пленника как свидетельство своей жестокости. Посланник не ведёт переговоров, он нужен лишь для устрашения.</p>"
+              }
+            },
+            "children": {}
+          },
+          "p8bVrLJ9U4mjJ0ue": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Horror:</b> Orcs and Goblins typically make a show of their conquests, but this chief raises the display of wretched captives and vanquished foes to a grotesque art form.</p>",
+                "translation": "<p><b>Ужас.</b> Орки и гоблины обычно выставляют трофеи напоказ, но этот вождь превратил выставление несчастных пленников и поверженных врагов в отвратительное искусство.</p>"
+              }
+            },
+            "children": {}
+          }
+        }
+      }
+    },
+    "sJFVjKvzS2D5yclJ": {
+      "name": "Черты орочьих и гоблинских врагов — хитрость",
+      "results": {
+        "collection": "wfrp4e-tribes.tables",
+        "documentId": "sJFVjKvzS2D5yclJ",
+        "field": "results",
+        "children": {
+          "Q2dA0kRq324MVeRv": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Unimaginative:</b> The chief is an exemplar of the fact that Orcs and Goblins are not known for their genius. Ordering a full frontal assault is about the limit of his tactical nous.</p>",
+                "translation": "<p><b>Без выдумки.</b> Этот вождь подтверждает репутацию орков и гоблинов как не слишком умных созданий. Его тактическая мысль не идёт дальше приказа атаковать в лоб.</p>"
+              }
+            },
+            "children": {}
+          },
+          "NnHwE6Dh9efZoBwp": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Preferred Enemy:</b> The chief has learned the habits of a particular foe, and knows how to exploit them in war. Many Orcs and Goblins goad Dwarfs through offences to their honour and pride, but some learn to manipulate other foes.</p>",
+                "translation": "<p><b>Излюбленный враг.</b> Вождь изучил привычки конкретного противника и умеет пользоваться ими в бою. Многие зеленокожие выводят гномов из себя оскорблениями их чести, но некоторые умеют манипулировать и другими врагами.</p>"
+              }
+            },
+            "children": {}
+          },
+          "TFsCGHB17mlttaNb": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Bodyguard:</b> Most Orc and Goblin chiefs maintain a few bodyguards, but this one ensures that his minders are tough, well-armed, loyal, and ever-present. He may keep a fierce beast or monster as a bodyguard.</p>",
+                "translation": "<p><b>Телохранители.</b> У большинства вождей есть несколько охранников, но этот тщательно следит, чтобы его телохранители были крепкими, верными, хорошо вооружёнными и всегда на месте. Его охранником может стать свирепый зверь или чудовище.</p>"
+              }
+            },
+            "children": {}
+          },
+          "Xbe7nmdNwBuF1Mdv": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Fortifier:</b> This chief understands the value of a well garrisoned fort, and rarely leaves its walls. When conquering new territory, he makes the building or capture of a fort an immediate priority.</p>",
+                "translation": "<p><b>Укрепитель.</b> Вождь понимает ценность крепости с хорошим гарнизоном и редко покидает стены. Захватив новые земли, он в первую очередь строит или занимает там крепость.</p>"
+              }
+            },
+            "children": {}
+          },
+          "0lhddBIlOGDWu5eG": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Vassals:</b> This chieftain dominates several smaller tribes whose territory borders his own, and relies on them to take the brunt of an attack.</p>",
+                "translation": "<p><b>Вассалы.</b> Вождь подчинил несколько соседних мелких племён. Он рассчитывает, что они примут на себя основной удар при нападении.</p>"
+              }
+            },
+            "children": {}
+          },
+          "7B9yKWIycYrfsRxs": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Council:</b> Orc and Goblin rulers tend to be absolutist in the extreme, but this one is willing to share a little power. He may delegate important roles to lieutenants, or heed the advice of a council of Shamans.</p>",
+                "translation": "<p><b>Совет.</b> Вожди зеленокожих обычно правят единолично, но этот готов поделиться властью. Он поручает важные дела командирам или прислушивается к совету шаманов.</p>"
+              }
+            },
+            "children": {}
+          },
+          "zqoShJLQ4sye3Ybc": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Scapegoats:</b> This chieftain has an understanding of the habits of a neighbouring threat — such as  monster, or bandit group, or another tribe of Orcs and Goblins. The chief ’s tribe plant clues to suggest that this threat is responsible for his own depredations.</p>",
+                "translation": "<p><b>Козлы отпущения.</b> Вождь изучил повадки соседнего чудовища, разбойников или другого племени зеленокожих. Его бойцы подбрасывают улики, чтобы свалить на соседей собственные бесчинства.</p>"
+              }
+            },
+            "children": {}
+          },
+          "p8bVrLJ9U4mjJ0ue": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Sly:</b> The chief adopts guerilla tactics, setting traps about his territory, ordering troops to harrass enemies before battle, and feigning flight through treacherous terrain.</p>",
+                "translation": "<p><b>Хитрец.</b> Вождь ведёт партизанскую войну. Он устраивает ловушки на своих землях, посылает отряды тревожить противника перед боем и заманивает преследователей ложным отступлением через опасную местность.</p>"
+              }
+            },
+            "children": {}
+          }
+        }
+      }
+    },
+    "CK6bI5IkAH6zCrt6": {
+      "name": "Магия брюха — осечки",
+      "results": {
+        "collection": "wfrp4e-tribes.tables",
+        "documentId": "CK6bI5IkAH6zCrt6",
+        "field": "results",
+        "children": {
+          "9BKlHMhrBDyHr015": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Besmirched.</b> The Butcher loses control of their bowels, with predictably messy results. Ogres, a crude folk, do not set much store by cleanliness, but this is embarrassing nevertheless. The Butcher suffers –2 SL to all Fellowship Tests until they clean themselves up.</p>",
+                "translation": "<p><b>Опозорился.</b> Мясник теряет контроль над кишечником с предсказуемо грязным исходом. Огры не особенно ценят чистоту, но и им бывает стыдно. Мясник получает −2 УУ ко всем проверкам общительности, пока не приведёт себя в порядок.</p>"
+              }
+            },
+            "children": {}
+          },
+          "trTEJuebkJalRuKt": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Gobstopper.</b> The Butcher bites their tongue. They must make a <b>Hard (–20) Endurance</b> Test. If the test is failed they may not speak (so may not cast Gut Magic) as they struggle with the pain. This lasts for [[1d10]] Rounds.</p>",
+                "translation": "<p><b>Прикусил язык.</b> Мясник прикусывает язык и проходит <strong>тяжёлую (−20) проверку выносливости</strong>. При провале он не может говорить и творить магию брюха из-за боли в течение [[1d10]] раундов.</p>"
+              }
+            },
+            "children": {}
+          },
+          "Y818JAUhvTgMyk1i": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Rage of the Maw.</b> A part of the Great Maw possesses the Butcher as they open up a direct channel to the power of their god. The Butcher becomes subject to Frenzy.</p>",
+                "translation": "<p><b>Ярость Пасти.</b> Мясник напрямую обращается к силе своего бога, и частью его овладевает Великая Пасть. Он впадает в исступление.</p>"
+              }
+            },
+            "children": {}
+          },
+          "3wKgPCGvt7hJqvCm": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Green Around the Gills.</b> The Butcher suffers from the Nausea symptom for the next [[1d10]] hours.</p>",
+                "translation": "<p><b>Позеленел от дурноты.</b> Мясник страдает симптомом «Тошнота» в течение следующих [[1d10]] часов.</p>"
+              }
+            },
+            "children": {}
+          },
+          "OeZDT4vzsE0qFCfz": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Dental Mishap.</b> The Butcher loses a single tooth.</p>",
+                "translation": "<p><b>Зубная неприятность.</b> Мясник теряет один зуб.</p>"
+              }
+            },
+            "children": {}
+          },
+          "BlAgrsZnHJDnBzjJ": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Runny Guts.</b> The Butcher immediately contracts the Bloody Flux.</p>",
+                "translation": "<p><b>Кишки потекли.</b> Мясник немедленно заболевает кровавым поносом.</p>"
+              }
+            },
+            "children": {}
+          },
+          "emnZRfOhL82pdKs5": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Famishing.</b> The Butcher is wracked by excruciating pangs of hunger. Within the next [[2d10]] Rounds, they must consume a pound of flesh or suffer the effects of Starvation as if they had gone 2 days without food.</p>",
+                "translation": "<p><b>Голодные муки.</b> Мясника терзает нестерпимый голод. В следующие [[2d10]] раундов он должен съесть фунт мяса или испытать последствия голодания, словно не ел двое суток.</p>"
+              }
+            },
+            "children": {}
+          },
+          "FYIKsXbQxTnD9YoK": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Rampant Ravenous Rage.</b> All creatures and Characters within [[3d10]] yards gain the Hungry Creature Trait. If a creature or Character within range already has the Hungry Creature Trait, it must make a <b>Challenging (+0) Cool</b> Test or immediately try to consume the nearest edible item or creature.</p>",
+                "translation": "<p><b>Ненасытная ярость.</b> Все существа и персонажи в пределах [[3d10]] ярдов получают черту «Голодный». Уже обладающие ею проходят <strong>проверку хладнокровия со сложностью (+0)</strong> или тут же пытаются съесть ближайший съедобный предмет или существо.</p>"
+              }
+            },
+            "children": {}
+          },
+          "Rglb4xLAiLQp3lMI": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Roiling Reflux.</b> The Butcher vurps up caustic gobbets of stomach acid. For the next [[1d10]] Rounds they must take a <b>Challenging (+0) Endurance</b> Test each Turn and suffer 1 Wound every time they fail the test. During this time they benefit from the Vomit Creature Trait.</p>",
+                "translation": "<p><b>Едкая отрыжка.</b> Мясник отрыгивает едкие сгустки желудочного сока. В следующие [[1d10]] раундов он каждый ход проходит <strong>проверку выносливости со сложностью (+0)</strong> и теряет 1 рану за каждый провал. На это время он получает черту «Рвота».</p>"
+              }
+            },
+            "children": {}
+          },
+          "gHl0Z3ZGPYzI9p2e": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Flatulent Eruption.</b> The Butcher’s gut churns and writhes, emitting a great cloud of magical by-product. Any Character within 20 yards of the Butcher must take a <b>Challenging (+0) Endurance</b> Test. Those who fail suffer from the Nausea symptom for the next [[1d10]] hours.</p>",
+                "translation": "<p><b>Газовое извержение.</b> Брюхо мясника бурлит и выпускает облако магических испарений. Каждый в пределах 20 ярдов проходит <strong>проверку выносливости со сложностью (+0)</strong>. Провалившие страдают симптомом «Тошнота» следующие [[1d10]] часов.</p>"
+              }
+            },
+            "children": {}
+          },
+          "ueBTPWx6399rlvaL": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Shattered Teeth.</b> The Butcher loses [[1d10]] teeth.</p>",
+                "translation": "<p><b>Раздробленные зубы.</b> Мясник теряет [[1d10]] зубов.</p>"
+              }
+            },
+            "children": {}
+          },
+          "n11mkZjLuUleTfyM": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Trapped Wind.</b> A painful build-up of gas causes crippling pain. The Butcher suffers from three @Condition[Poisoned]{Poisoned} Conditions. These are removed in the normal way. When the last @Condition[Poisoned]{Poisoned} Condition is removed, the gas is vented, with the same effect as the Flatulent Eruption result above.</p>",
+                "translation": "<p><b>Вздутие.</b> Скопившиеся газы причиняют мучительную боль. Мясник получает три уровня состояния @Condition[Poisoned]{«Отравлен»}, которые снимаются обычным способом. Когда снимается последний уровень состояния @Condition[Poisoned]{«Отравлен»}, газы выходят и срабатывает эффект «Газового извержения».</p>"
+              }
+            },
+            "children": {}
+          },
+          "Bi8hj0kkt6xQzzOH": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Displeasure of the Maw.</b> Iridescent light shines from the Butcher’s mouth and eyes and they bellow in pain as their god shows his displeasure. The Butcher suffers a hit of [[1d10]] Damage to their Body Location.</p>",
+                "translation": "<p><b>Недовольство Пасти.</b> Изо рта и глаз мясника льётся переливчатый свет, и он ревёт от боли: бог недоволен. Мясник получает попадание с уроном [[1d10]] в корпус.</p>"
+              }
+            },
+            "children": {}
+          },
+          "UhzRGtebUwDIQPwJ": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Corpomantic Maelstrom.</b> The Butcher reels and retches. For the next [[1d10]] Turns, the Butcher must take a Difficult (-10) Endurance Test. If the test is failed, they vomit copiously. Any Characters (friend or foe) within 5 Yards of the Butcher must succeed a <b>Hard (–20) Dodge</b> Test to avoid the vomit. Those who fail are hit with a Weapon Damage of the Butcher’s Toughness Bonus +4 and must take a @Condition[Stunned]{Stunned} Condition.</p>",
+                "translation": "<p><b>Буря в кишках.</b> Мясника шатает и мутит. В течение следующих [[1d10]] ходов он проходит трудную (−10) проверку выносливости. При провале его обильно рвёт. Все в пределах 5 ярдов, и союзники, и враги, проходят <strong>тяжёлую (−20) проверку уворота</strong>. Провалившие получают попадание с уроном, равным бонусу стойкости мясника +4, и состояние @Condition[Stunned]{«Ошеломлён»}.</p>"
+              }
+            },
+            "children": {}
+          },
+          "q5rtC4rUR0p2SpQM": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Maimed Tongue.</b> The Butcher bites off a chunk of their own tongue. They suffer a Wound and may not speak (and thus may not cast Gut Magic) for [[1d10]] days after the miscast. After this time, the wound heals, but the Butcher suffers –2 SL to Language Tests or any other tests involving speech.</p>",
+                "translation": "<p><b>Изувеченный язык.</b> Мясник откусывает кусок языка. Он теряет рану и не может говорить или творить магию брюха в течение [[1d10]] дней после осечки. Затем рана заживает, но проверки языка и прочие проверки, связанные с речью, получают −2 УУ.</p>"
+              }
+            },
+            "children": {}
+          },
+          "QaWoCVTXNUCCksWR": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Gastromantic Ravaging.</b> The Butcher turns white, emitting a thin wail as their system is ravaged. The Butcher suffers a hit of [[2d10]] Damage to their Body Location.</p>",
+                "translation": "<p><b>Разгром желудка.</b> Мясник бледнеет и тонко воет, пока его внутренности разрушаются. Он получает попадание с уроном [[2d10]] в корпус.</p>"
+              }
+            },
+            "children": {}
+          },
+          "G2QLrmy5H2hIAaX6": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Jawbreaker.</b> The Butcher suffers the Broken Jaw Critical Wound: They gain 3 @Condition[Stunned]{Stunned} Conditions, must pass a <b>Challenging (+0) Endurance</b> Test or gain an @Condition[Unconscious]{Unconscious} Condition, and suffer a Broken Bone (Major) injury.</p>",
+                "translation": "<p><b>Сломанная челюсть.</b> Мясник получает критическую рану «Сломанная челюсть», 3 уровня состояния @Condition[Stunned]{«Ошеломлён»} и тяжёлый перелом. Он проходит <strong>проверку выносливости со сложностью (+0)</strong> или получает состояние @Condition[Unconscious]{«Без сознания»}.</p>"
+              }
+            },
+            "children": {}
+          },
+          "fpFjFqKWxScdYz5y": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Suppurating Ulcers.</b> The Butcher drops to their knees, blood pouring from their mouth as the Great Maw eats away at them from the inside. The Butcher suffers a hit of [[3d10]] Damage to their Body Location.</p>",
+                "translation": "<p><b>Гнойные язвы.</b> Мясник падает на колени, изо рта льётся кровь, а Великая Пасть пожирает его изнутри. Он получает попадание с уроном [[3d10]] в корпус.</p>"
+              }
+            },
+            "children": {}
+          },
+          "ggZigIxXoCDF7M1K": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Thaumaphagic Catastrophe.</b> The Butcher spasms and squeals as their magic goes horribly awry before bursting apart in an explosion of stinking offal. The Butcher is killed. Any Characters (friend or foe) within 10 yards of the Butcher must succeed a <b>Hard (–20) Dodge</b> Test to avoid the explosion. Those who fail are hit with a Weapon Damage of the Butcher’s Toughness Bonus +6 and must take a @Condition[Stunned]{Stunned} Condition.</p>",
+                "translation": "<p><b>Чародейское несварение.</b> Мясник дёргается и визжит, когда магия выходит из-под контроля, затем взрывается градом смердящих потрохов. Он погибает. Все в пределах 10 ярдов, союзники и враги, проходят <strong>тяжёлую (−20) проверку уворота</strong>. Провалившие получают попадание с уроном, равным бонусу стойкости мясника +6, и состояние @Condition[Stunned]{«Ошеломлён»}.</p>"
+              }
+            },
+            "children": {}
+          }
+        }
+      }
+    },
+    "XO6PKqFlp2hcvo2p": {
+      "name": "Магия Вааагх! — осечки",
+      "results": {
+        "collection": "wfrp4e-tribes.tables",
+        "documentId": "XO6PKqFlp2hcvo2p",
+        "field": "results",
+        "children": {
+          "xFHX6TYW9yQCPYfS": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Green Haze:</b> The Shaman is surrounded by a cloud of green fog with a horrible musty smell.</p>",
+                "translation": "<p><b>Зелёная дымка.</b> Шамана окутывает зелёный туман с отвратительным затхлым запахом.</p>"
+              }
+            },
+            "children": {}
+          },
+          "ti2z2euU9KsbKYw5": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Mad Yatterin’:</b> The Shaman’s eyes roll back, and he gabbles unintelligibly for [[/r 1d10]] Rounds. During this period, he cannot communicate verbally or make any Casting or Channelling Tests.</p>",
+                "translation": "<p><b>Бредятина.</b> Глаза шамана закатываются, и следующие [[/r 1d10]] раундов он несёт невнятную околесицу. В это время он не может говорить разборчиво и проходить проверки сотворения или концентрации.</p>"
+              }
+            },
+            "children": {}
+          },
+          "Y6BLmA6ZfqDAV0SV": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Ungodly Racket:</b> The Shaman vents Waaagh! Energy as a deafening bellow. He gains the @Condition[Deafened]{Deafened} Condition, as does anyone with @UUID[Compendium.wfrp4e-core.items.Item.9h82z72XGo9tfgQS]{Acute Sense (Hearing)} Talent within 10 yards.</p>",
+                "translation": "<p><b>Дикий рёв.</b> Шаман выпускает энергию Вааагх! оглушительным воплем. Он получает состояние @Condition[Deafened]{«Оглох»}. То же происходит со всеми в пределах 10 ярдов, у кого есть талант @UUID[Compendium.wfrp4e-core.items.Item.9h82z72XGo9tfgQS]{«Острое чувство (слух)»}.</p>"
+              }
+            },
+            "children": {}
+          },
+          "DBnb5LgO8B1Xm6HL": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Shroom Spurt:</b> A crop of fungi grows over the Shaman’s skin, sapping their vitality. Gain a @Condition[Fatigued]{Fatigued} Condition. If a Night Goblin Shaman suffers a Shroom Spurt under the influence of Shaman Shrooms, he must make a <b>Challenging (+0) Endurance</b> Test. Those who fail transform into a patch of Shaman Shrooms themselves.</p>",
+                "translation": "<p><b>Грибы попёрли.</b> На коже шамана вырастает грибница, вытягивая силы. Он получает состояние @Condition[Fatigued]{«Усталость»}. Ночной гоблин под действием шаманских грибов проходит <strong>проверку выносливости (+0)</strong>. При провале он сам становится полянкой шаманских грибов.</p>"
+              }
+            },
+            "children": {}
+          },
+          "kd0rpwhxZN53Fbve": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Fzzzaap!:</b> Bolts of energy rocket from the Shaman’s ears, nose, and mouth, and he gains a @Condition[Stunned]{Stunned} Condition.</p>",
+                "translation": "<p><b>Ф-з-з-зап!.</b> Из ушей, носа и рта шамана бьют разряды. Он получает состояние @Condition[Stunned]{«Ошеломлён»}.</p>"
+              }
+            },
+            "children": {}
+          },
+          "glsFIiK7glXRoLpr": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Body Shock:</b> The Shaman is rocked by uncontrolled magical energy. Suffer two Wounds, ignoring Toughness Bonus and Armour Points. Pass an <b>Average (+20) Endurance</b> Test, or also gain a @Condition[Stunned]{Stunned} Condition.</p>",
+                "translation": "<p><b>Всё тело трясёт.</b> Неуправляемая магия сотрясает шамана. Он теряет 2 раны без учёта бонуса стойкости и очков доспеха. При провале <strong>средней (+20) проверки выносливости</strong> он также получает состояние @Condition[Stunned]{«Ошеломлён»}.</p>"
+              }
+            },
+            "children": {}
+          },
+          "b7CWNGcsabKPJ5PN": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Squig Magnet:</b> A snarling @UUID[Compendium.wfrp4e-core.actors.Actor.VMceSpLje0J7lfP0]{Squig} claws itself out of the ground at the Shaman’s feet… seemingly from nowhere. It attacks the Shaman.</p>",
+                "translation": "<p><b>Сквиг прилез.</b> У ног шамана будто из ниоткуда выкапывается рычащий @UUID[Compendium.wfrp4e-core.actors.Actor.VMceSpLje0J7lfP0]{сквиг}. Он нападает на шамана.</p>"
+              }
+            },
+            "children": {}
+          },
+          "FwvEsionB1lAdWyH": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Whoops!:</b> The spell casts at a random target within 10 yards, including the Shaman himself.</p>",
+                "translation": "<p><b>Упс!.</b> Заклинание поражает случайную цель в пределах 10 ярдов. Целью может стать и сам шаман.</p>"
+              }
+            },
+            "children": {}
+          },
+          "Vumtk7BvbHWrkIiG": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Yuuurgh!:</b> Weird lights flash from the Shaman’s head as he struggles for control. He gains 1 @Condition[Stunned]{Stunned} Condition for every SL gained from his last Channelling Test or Casting Test, to a minimum of 1.</p>",
+                "translation": "<p><b>У-у-ур-рг!.</b> Над головой шамана вспыхивают странные огни, пока он пытается удержать контроль. Он получает по одному уровню состояния @Condition[Stunned]{«Ошеломлён»} за каждый УУ своей последней проверки концентрации или сотворения, минимум один.</p>"
+              }
+            },
+            "children": {}
+          },
+          "NMglw18QMzKcW4Q4": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Get Angry!:</b> Energy arcs from the Shaman’s head to other Orcs, Goblins, and Hobgoblins. The Shaman takes 3 Wounds (ignoring TB and Armour Points) and any Orcs, Goblins, and Hobgoblins within 5 yards must pass a <b>Challenging (+0) Endurance</b> Test or take 1 Wound (ignore TB and Armour) and become subject to Frenzy.</p>",
+                "translation": "<p><b>Разозлись!.</b> Энергия перепрыгивает с головы шамана на других зеленокожих. Шаман теряет 3 раны без учёта бонуса стойкости и доспеха. Все орки, гоблины и хобгоблины в пределах 5 ярдов проходят <strong>проверку выносливости (+0)</strong> или теряют 1 рану без учёта бонуса стойкости и доспеха и впадают в исступление.</p>"
+              }
+            },
+            "children": {}
+          },
+          "r0CqWIisL60L7qhr": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Flying Rocks:</b> Small rocks and pebbles lift off the ground and fly around. The Shaman is hit [[/r 1d10]] times with a Weapon Damage of 2 and anyone within 10 yards is hit once with a Weapon Damage of 2.</p>",
+                "translation": "<p><b>Камни полетели.</b> Камешки поднимаются с земли и разлетаются. Шаман получает [[/r 1d10]] попаданий с уроном оружия 2, остальные в пределах 10 ярдов — по одному такому попаданию.</p>"
+              }
+            },
+            "children": {}
+          },
+          "inh2aMJVmr5di0V1": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Pretty Colours!:</b> Mesmerising technicoloured shapes and lights float around the Shaman’s head. Gain the @Condition[Blinded]{Blinded} Condition for 2 Rounds and 1 @Condition[Fatigued]{Fatigued} Condition.</p>",
+                "translation": "<p><b>Какие красочки!.</b> Вокруг головы шамана плывут завораживающие разноцветные фигуры и огни. Он получает состояние @Condition[Blinded]{«Ослеплён»} на 2 раунда и один уровень состояния @Condition[Fatigued]{«Усталость»}.</p>"
+              }
+            },
+            "children": {}
+          },
+          "pNkBhBZhue5cvxh5": {
+            "fields": {
+              "description": {
+                "source": "<p><b>I’z Gone on Fire!:</b> The Shaman bursts into flames and gains an @Condition[Ablaze]{Ablaze} Condition.</p>",
+                "translation": "<p><b>Я загорелся!.</b> Шаман вспыхивает и получает состояние @Condition[Ablaze]{«Горит»}.</p>"
+              }
+            },
+            "children": {}
+          },
+          "2FlYkgi1KMTxaeWs": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Gertcha!:</b> Gork (or possibly Mork) takes offence at the Shaman’s spellcasting and delivers a mystical slap. Take [[/r 1d10]] Wounds (ignore TB and Armour) and the @Condition[Prone]{Prone} Condition.</p>",
+                "translation": "<p><b>На, получи!.</b> Горк, а может, Морк, возмущён колдовством и даёт шаману волшебную оплеуху. Шаман теряет [[/r 1d10]] ран без учёта бонуса стойкости и доспеха и получает состояние @Condition[Prone]{«Сбит с ног»}.</p>"
+              }
+            },
+            "children": {}
+          },
+          "fPEGTvRIIV3KsovT": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Sorcerous Spew:</b> The Shaman projectile vomits everywhere. Gain 3 @Condition[Stunned]{Stunned} Conditions.</p>",
+                "translation": "<p><b>Колдовская блевота.</b> Шамана рвёт фонтаном во все стороны. Он получает три уровня состояния @Condition[Stunned]{«Ошеломлён»}.</p>"
+              }
+            },
+            "children": {}
+          },
+          "rkuXubnK3qCQTzTh": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Weird Flailing:</b> Mork (or possibly Gork) grabs the Shaman and shakes him about. Gain 2 @Condition[Stunned]{Stunned} Conditions. Anyone within [[/r 1d10]] yards of the Shaman must make a <b>Challenging (+0) Dodge</b> Test or suffer a hit of 3 Damage to a random Hit Location.</p>",
+                "translation": "<p><b>Странная тряска.</b> Морк, а может, Горк, хватает и трясёт шамана. Шаман получает два уровня состояния @Condition[Stunned]{«Ошеломлён»}. Каждый в пределах [[/r 1d10]] ярдов проходит <strong>проверку уворота (+0)</strong> или получает попадание с уроном 3 в случайную зону.</p>"
+              }
+            },
+            "children": {}
+          },
+          "XqnVZo3kp8g3bokj": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Me ‘Ead ‘Urts!:</b> The Shaman’s head swells with pressure and his eyes bulge. Gain 2 @Condition[Stunned]{Stunned} Conditions and suffer [[/r 1d10]] Wounds to the head (ignoring TB and Armour).</p>",
+                "translation": "<p><b>Башка болит!.</b> Голова шамана раздувается, глаза лезут из орбит. Он получает два уровня состояния @Condition[Stunned]{«Ошеломлён»} и теряет [[/r 1d10]] ран от попадания в голову без учёта бонуса стойкости и доспеха.</p>"
+              }
+            },
+            "children": {}
+          },
+          "CNFAlEgIev81GDTB": {
+            "fields": {
+              "description": {
+                "source": "<p><b>I’ve Forgot!:</b> The Shaman suffers a catastrophic brainstorm and permanently forgets one of his spells, determined at random. He also gains a @Condition[Blinded]{Blinded} Condition.</p>",
+                "translation": "<p><b>Я забыл!.</b> Шаман навсегда забывает одно случайное заклинание и получает состояние @Condition[Blinded]{«Ослеплён»}.</p>"
+              }
+            },
+            "children": {}
+          },
+          "Ve8Stei7lf4jXoqz": {
+            "fields": {
+              "description": {
+                "source": "<p><b>I Fink I’m Gonna…:</b> An explosive blast of green energy erupts from the Shaman’s head, and he falls to the ground. Gain the @Condition[Unconscious]{Unconscious} Condition. Orcs and Goblins within 10 yards gain a @Condition[Stunned]{Stunned} Condition.</p>",
+                "translation": "<p><b>Кажись, щас я….</b> Из головы шамана вырывается взрыв зелёной энергии, и он падает. Шаман получает состояние @Condition[Unconscious]{«Без сознания»}. Орки и гоблины в пределах 10 ярдов получают состояние @Condition[Stunned]{«Ошеломлён»}.</p>"
+              }
+            },
+            "children": {}
+          },
+          "u05KnjqFZcQGDhvY": {
+            "fields": {
+              "description": {
+                "source": "<p><b>Eye Melta:</b> The Waaagh! energy escapes through the Shaman’s eyes, melting them out of their sockets. The Shaman loses both eyes as if they were amputated and suffers [[/r 1d10+3]] Wounds to the head.</p>",
+                "translation": "<p><b>Глаза расплавились.</b> Энергия Вааагх! вырывается через глаза шамана и плавит их прямо в глазницах. Он теряет оба глаза, как при ампутации, и теряет [[/r 1d10+3]] ран от попадания в голову.</p>"
+              }
+            },
+            "children": {}
+          },
+          "MNgBxOqah1zwLHn3": {
+            "fields": {
+              "description": {
+                "source": "<p><b>‘EADBANG!:</b> The Shaman’s head explodes with the force of raw magic power. He is very dead.</p>",
+                "translation": "<p><b>Башка бабах!.</b> Голова шамана взрывается от неукротимой магии. Он мертвее мёртвого.</p>"
+              }
+            },
+            "children": {}
+          },
+          "y3m7LnC6knF1nBfq": {
+            "fields": {
+              "description": {
+                "source": "<p><b>‘EADBANGERZ!:</b> The Shaman’s head explodes. Any Orc, Hobgoblin, or Goblin within 10 yards failing a Very <b>Hard (–30) Cool</b> Test suffers the same messy fate.</p>",
+                "translation": "<p><b>Башки бабах!.</b> Голова шамана взрывается. Любой орк, гоблин или хобгоблин в пределах 10 ярдов, проваливший <strong>очень тяжёлую (−30) проверку хладнокровия</strong>, разделяет его судьбу.</p>"
+              }
+            },
+            "children": {}
+          }
+        }
+      }
+    }
+  }
+}

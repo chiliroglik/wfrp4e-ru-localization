@@ -407,6 +407,52 @@
           ]
         }
       }
+    },
+    "wfrp4e-tribes": {
+      "sourceTitle": "WFRP4e - Tribes & Tribulations",
+      "title": "WFRP4e — Племена и бедствия",
+      "folderName": "Племена и бедствия",
+      "folderSourceNames": [
+        "Tribes & Tribulations",
+        "Племена и бедствия"
+      ],
+      "packs": {
+        "wfrp4e-tribes.actors": {
+          "sourceLabel": "Actors (Tribes & Tribulations)",
+          "sourceLabels": [
+            "Actors (Tribes & Tribulations)"
+          ],
+          "label": "Бестиарий (Племена и бедствия)"
+        },
+        "wfrp4e-tribes.items": {
+          "sourceLabel": "Items (Tribes & Tribulations)",
+          "sourceLabels": [
+            "Items (Tribes & Tribulations)"
+          ],
+          "label": "Предметы (Племена и бедствия)"
+        },
+        "wfrp4e-tribes.journals": {
+          "sourceLabel": "Journals (Tribes & Tribulations)",
+          "sourceLabels": [
+            "Journals (Tribes & Tribulations)"
+          ],
+          "label": "Журналы (Племена и бедствия)"
+        },
+        "wfrp4e-tribes.tables": {
+          "sourceLabel": "Tables (Tribes & Tribulations)",
+          "sourceLabels": [
+            "Tables (Tribes & Tribulations)"
+          ],
+          "label": "Таблицы (Племена и бедствия)"
+        },
+        "wfrp4e-tribes.scenes": {
+          "sourceLabel": "Scenes (Tribes & Tribulations)",
+          "sourceLabels": [
+            "Scenes (Tribes & Tribulations)"
+          ],
+          "label": "Сцены (Племена и бедствия)"
+        }
+      }
     }
   }
 }

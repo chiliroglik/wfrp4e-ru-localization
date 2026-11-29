@@ -1,0 +1,696 @@
+{
+  "sourceVersion": "7.2.0",
+  "inputSha256": "ed52e9a53081ef7f1c6b5ac735767839370329cee6066b76ce77a1e808adc1a8",
+  "members": {
+    "ru-wfrp4e/compendium/wfrp4e-tribes.actors.json": "e387cf50f90e4484fe26ff8a37a42d49cdf3da8003be0b9d00856eaf59bfa63a",
+    "ru-wfrp4e/compendium/wfrp4e-tribes.items.json": "620261f2cc628aaa58877b2d543e741a20e80138507ca1ea92966c806a27ae5f",
+    "ru-wfrp4e/compendium/wfrp4e-tribes.journals.json": "823ebc5c1bdc76f89e50a86d91492858afc920e70390e6575d4fe5d8b1855026",
+    "ru-wfrp4e/compendium/wfrp4e-tribes.tables.json": "81a778b10ca091b176a81be065960d2059bc11b31528d3b26fc55dbfe7af9a25",
+    "ru-wfrp4e/compendium/wfrp4e-tribes.scenes.json": "9899ec73ef5bbd27af65224b96fc3851fc1dbf697c00263db0e08bc4e7e38bbf"
+  },
+  "counts": {
+    "actors": {
+      "documents": 49,
+      "pages": 0,
+      "items": 1618,
+      "effects": 352,
+      "results": 0
+    },
+    "items": {
+      "documents": 61,
+      "pages": 0,
+      "items": 0,
+      "effects": 37,
+      "results": 0
+    },
+    "journals": {
+      "documents": 10,
+      "pages": 64,
+      "items": 0,
+      "effects": 0,
+      "results": 0
+    },
+    "tables": {
+      "documents": 6,
+      "pages": 0,
+      "items": 0,
+      "effects": 0,
+      "results": 71
+    },
+    "scenes": {
+      "documents": 1,
+      "pages": 0,
+      "items": 0,
+      "effects": 0,
+      "results": 0
+    }
+  },
+  "bindings": {
+    "wfrp4e-tribes.actors": {
+      "0FiIo40gqALD9JkS": {
+        "inputKey": "0FiIo40gqALD9JkS",
+        "sourceName": "Oglah Khan",
+        "recordSha256": "065ef94970e160f3c7e7ef05fbb1f20d86d9426f52738861d43e70148acfb740"
+      },
+      "2KJUrwRI4pU864aR": {
+        "inputKey": "2KJUrwRI4pU864aR",
+        "sourceName": "“Zschokke” Glahh",
+        "recordSha256": "4b9a39ec214e28ccbe18af479e65c63026fb26f6ca9d3d34c61e948178afbdd1"
+      },
+      "66Wo1hSXagcKf2pt": {
+        "inputKey": "66Wo1hSXagcKf2pt",
+        "sourceName": "Hhrag Wolf-Wispra",
+        "recordSha256": "bc58a18f1baa300c487d8c92b702cb9860ec0655e2838d6b05f4959645761d97"
+      },
+      "74RfnlOUPVUT59hg": {
+        "inputKey": "74RfnlOUPVUT59hg",
+        "sourceName": "Kargun Grimbarden",
+        "recordSha256": "6ff8b3e0b65f800bdeb8a97eadfa12331a7db3e0e10ea02a10fba2950af81d8b"
+      },
+      "8JP3OCKVCW5yEOsx": {
+        "inputKey": "8JP3OCKVCW5yEOsx",
+        "sourceName": "Slith Snake-Wrangla",
+        "recordSha256": "7e95c0464fa1a2bc1fef08abf63f849a4639531888144d87700e05fd0a642be5"
+      },
+      "AaDVi0RxpYIYfihM": {
+        "inputKey": "AaDVi0RxpYIYfihM",
+        "sourceName": "Gobbla, Bloated Cave Squig",
+        "recordSha256": "306ace803b515dd46755c862c66a16ec3217a69f1162f5c59461e82c834541f7"
+      },
+      "BkKXdNQ9Uh4Xz7qC": {
+        "inputKey": "BkKXdNQ9Uh4Xz7qC",
+        "sourceName": "Garn",
+        "recordSha256": "4d57c1a87a6ea9900c55520cf86d0c8352d27e24fc25ffc17fd3a980f542d9fe"
+      },
+      "EEzXuaX6E4x2pNIq": {
+        "inputKey": "EEzXuaX6E4x2pNIq",
+        "sourceName": "Harboth Skullrenda",
+        "recordSha256": "a61077c5431d7e3b8b9be8701c0ce88f4ce1d4b005eb00ffca3a0f5d06b41fa3"
+      },
+      "Ih30xxyL1k17xiDy": {
+        "inputKey": "Ih30xxyL1k17xiDy",
+        "sourceName": "Bruug",
+        "recordSha256": "642c98676ed3d707500e227f9597a67761129ac94140424d42536dc34db4a457"
+      },
+      "Lb9orl5eXam6S1VK": {
+        "inputKey": "Lb9orl5eXam6S1VK",
+        "sourceName": "Ratlicker",
+        "recordSha256": "f4a413a45ae5cb75c813756350ade9a7f68a9cd52fba4a41f816cd8c5c85eb83"
+      },
+      "MNpyoEAR45L4OGSX": {
+        "inputKey": "MNpyoEAR45L4OGSX",
+        "sourceName": "Gaglah Ghran",
+        "recordSha256": "d801321cb471602e104a8135c852c3dd451ae4bd3ef707fa003212669b3621ed"
+      },
+      "PCz8nREq2UdTKO4b": {
+        "inputKey": "PCz8nREq2UdTKO4b",
+        "sourceName": "Rulg Deathcheater",
+        "recordSha256": "e8f524fb48a861e10dfabf28856186ff90c83fcfb9d21f56d8b5bb5a13367121"
+      },
+      "ToQj533X6XbBJl5n": {
+        "inputKey": "ToQj533X6XbBJl5n",
+        "sourceName": "Yrg Beastkiller",
+        "recordSha256": "2ba3e689f10830c9beed5b6f1d4e9ba233a7fc99aa5fe556400aeb56558a0373"
+      },
+      "Um3XP6kL2W5co4UK": {
+        "inputKey": "Um3XP6kL2W5co4UK",
+        "sourceName": "Bograt the Blasted",
+        "recordSha256": "c69b139e1a93e6d9704587431fad7aa08e16538b6484dda9fc2fccdaf18bcc56"
+      },
+      "VSg9s3tzqLO3FxPO": {
+        "inputKey": "VSg9s3tzqLO3FxPO",
+        "sourceName": "Sog’kog",
+        "recordSha256": "f3d03c4be2ebba46073d016ea461192d38729b2b18ed9908a0d536efa76d065c"
+      },
+      "WXH89UJ9BOJNcnTA": {
+        "inputKey": "WXH89UJ9BOJNcnTA",
+        "sourceName": "Boggrub Legbiter",
+        "recordSha256": "678d066ea6605ecc5dca0b887c206776e573ebb3c3f1cdb6e6886d04aa33d0ae"
+      },
+      "WtWxocrjSrJthl8E": {
+        "inputKey": "WtWxocrjSrJthl8E",
+        "sourceName": "Gutbug",
+        "recordSha256": "e62c29dca367b419b105ddb9f0d9137c4ae260f463a08c421846e0223b511165"
+      },
+      "XAGSJ00l3EnV8p94": {
+        "inputKey": "XAGSJ00l3EnV8p94",
+        "sourceName": "Cragtooth",
+        "recordSha256": "29c63be7032fb9c1666e419e19417d3a3dd770c7ce625126fd1a8114b9034b55"
+      },
+      "Yo89tNIPQ1IWX0o5": {
+        "inputKey": "Yo89tNIPQ1IWX0o5",
+        "sourceName": "Hizsss Snakeskin",
+        "recordSha256": "ecd7ad53430a396972258f03181841a81e050650e9e0f288653512c8589dc6fb"
+      },
+      "ZRWoaPw9bKYALA4G": {
+        "inputKey": "ZRWoaPw9bKYALA4G",
+        "sourceName": "Yaskin Forit",
+        "recordSha256": "0978294bd5d48da1594a12ac7715e478d587ed7f9e47556018de5f376fb521e7"
+      },
+      "bTdzdaCpvfxOMlpC": {
+        "inputKey": "bTdzdaCpvfxOMlpC",
+        "sourceName": "Gorfang, Chief Of The Red Fangs",
+        "recordSha256": "315b622f65b1acdc272c51a892c6ef4b9c2fca69b8b1f27583abfd52eade84a5"
+      },
+      "e1BWmwdVnHojvnYQ": {
+        "inputKey": "e1BWmwdVnHojvnYQ",
+        "sourceName": "Vish Venombarb",
+        "recordSha256": "715044b8d949b8a37dc7d863386e7faa25ff381036d38ba64b7f310c94469232"
+      },
+      "ei7r1QJHHkaiKIPo": {
+        "inputKey": "ei7r1QJHHkaiKIPo",
+        "sourceName": "Skarsnik, Warlord Of Eight Peaks",
+        "recordSha256": "c7e6ae17c3ee37684f841611dcd5a8a6bf6c8c17ba2748e4a0cede5714c9a317"
+      },
+      "iiATxXhHxRXXfDMB": {
+        "inputKey": "iiATxXhHxRXXfDMB",
+        "sourceName": "Blackhearted Nurd",
+        "recordSha256": "9047350fc917e68eff432cb64e34d3da4f95778b5829ab2176e08885708f61c5"
+      },
+      "nnX72ge8lSOZSxCf": {
+        "inputKey": "nnX72ge8lSOZSxCf",
+        "sourceName": "Hagblad",
+        "recordSha256": "a8c71b9101ad74d9ff5e73132497b329cfc8bee5eb0439e9ace4d9922bd89e59"
+      },
+      "tHnU3uvUZJ8Y24Mz": {
+        "inputKey": "tHnU3uvUZJ8Y24Mz",
+        "sourceName": "Bugshot",
+        "recordSha256": "d7170270c5d148c12ac081175e9669673e373d9a231ba3249e8a11b9f394a140"
+      },
+      "uQSGd2LE5Tjqdo7m": {
+        "inputKey": "uQSGd2LE5Tjqdo7m",
+        "sourceName": "Matthogg",
+        "recordSha256": "471393e1b98475304646b62f4ca8bc662e1c61ed7a9ac48d334cf8519bb20505"
+      },
+      "woo9rnlJWR41FKOx": {
+        "inputKey": "woo9rnlJWR41FKOx",
+        "sourceName": "Grua Gribbleback",
+        "recordSha256": "f0851b1f8df436873c5b6280091109f28b2253df34d5ff36d93226b2b2047483"
+      },
+      "yZwX2GKgXmIIK97D": {
+        "inputKey": "yZwX2GKgXmIIK97D",
+        "sourceName": "Holg Stuntysticker",
+        "recordSha256": "223653df6f96d660ae2ff38d24bce3ab98ba95df39fd8faee55f7590388e7cd5"
+      },
+      "zDrTAg3PN2k79Jk7": {
+        "inputKey": "zDrTAg3PN2k79Jk7",
+        "sourceName": "Skel Longstrider",
+        "recordSha256": "bbc883ad1c1e7260088ae2b8553f5b22ac2fd8aac278ab51ae1efa94c9ca883d"
+      },
+      "0ZYgd6W17QOY8kC1": {
+        "inputKey": "0ZYgd6W17QOY8kC1",
+        "sourceName": "Common Troll",
+        "recordSha256": "993e3e5eecad90e752fad9161701b9a2ae80b1489a457c54edb6a2d40d822c09"
+      },
+      "5sYBfQCL3oHBzeDE": {
+        "inputKey": "5sYBfQCL3oHBzeDE",
+        "sourceName": "Snotling",
+        "recordSha256": "06f366820e6752253a3b538f1c1e91479e8d3c437351609b8d6ef77cac1777ff"
+      },
+      "BpaeXZtgnzimePIj": {
+        "inputKey": "BpaeXZtgnzimePIj",
+        "sourceName": "Ogre",
+        "recordSha256": "9ac005117d7f7dc5008f8012446f371c7378c6568bc7be9e27932c2881f92ab9"
+      },
+      "KqyjQ3HYtDX2nnfl": {
+        "inputKey": "KqyjQ3HYtDX2nnfl",
+        "sourceName": "Purple Skullback Spider",
+        "recordSha256": "18392354d417625fbf052ed71c633cc238ce8998bc58584d71b63d966f699444"
+      },
+      "Kuc55dZPepnalwjD": {
+        "inputKey": "Kuc55dZPepnalwjD",
+        "sourceName": "Mournfang",
+        "recordSha256": "3c82b6bb61b357de202ba02d3c9ad8816e493fac94b88d6badd3f49d92b963ac"
+      },
+      "Kzc2v8pGJ7lKRzYJ": {
+        "inputKey": "Kzc2v8pGJ7lKRzYJ",
+        "sourceName": "Black Orc",
+        "recordSha256": "b194875ff23fa1a408e12b51e14c40f07b503fd6d2b1adbe19c2888197e6cb74"
+      },
+      "OAvVHNoXPXtH6oxr": {
+        "inputKey": "OAvVHNoXPXtH6oxr",
+        "sourceName": "Night Goblin",
+        "recordSha256": "f56d443e9a31963234c924c3ec16c8cd931d365cea06ca3be67deec725f545df"
+      },
+      "OB1tulO5uRVwHSmh": {
+        "inputKey": "OB1tulO5uRVwHSmh",
+        "sourceName": "Forest Goblin",
+        "recordSha256": "375421f07bf7505266a5df7c82903f38f3eb621194075f6b3fc4304311c383c2"
+      },
+      "SHOfhTBT2BIeQ83w": {
+        "inputKey": "SHOfhTBT2BIeQ83w",
+        "sourceName": "Giant Squig",
+        "recordSha256": "11753e746ca2a735fe4027168e10f6ff024563471e7805a7e9c6976b2c0bc1c1"
+      },
+      "XQzHk7BfEUbGAQpe": {
+        "inputKey": "XQzHk7BfEUbGAQpe",
+        "sourceName": "War Boar",
+        "recordSha256": "a10d352ee3249412f5fec5f2c4764e4b7d8587082785d69f4217b61eb49319c2"
+      },
+      "YcKjomP1R5Il8sPa": {
+        "inputKey": "YcKjomP1R5Il8sPa",
+        "sourceName": "Hobgoblin",
+        "recordSha256": "8b70c5a2c201bbf989de04fba41a5a4a2c362a1cc26a4d26e3282d8d1d799ec1"
+      },
+      "il2lOFMNPccAnrg1": {
+        "inputKey": "il2lOFMNPccAnrg1",
+        "sourceName": "Giant Wolf",
+        "recordSha256": "76a531ed698a432ef6955794ed79f098a2207fab94b6fe9780c41f7bdc0d8e71"
+      },
+      "jcQBCxhtsHPmXi9Y": {
+        "inputKey": "jcQBCxhtsHPmXi9Y",
+        "sourceName": "Hopping Squig",
+        "recordSha256": "8306f085217443942023f8fa96ee7a2d6ad306d4f8fc9ad0631181136282139f"
+      },
+      "lLg48cRMX47NPWod": {
+        "inputKey": "lLg48cRMX47NPWod",
+        "sourceName": "Goblin",
+        "recordSha256": "c475af33cd6eb2854dd87eca4112689eaaabae61554459e6f9154d85b1cc6919"
+      },
+      "mYmPraS8wyHo8E5V": {
+        "inputKey": "mYmPraS8wyHo8E5V",
+        "sourceName": "Giant Spider",
+        "recordSha256": "2bcd31371475c39d4cf51a692973caf3fe7247b544263fa05189752aaeb9bf03"
+      },
+      "p1Clj6iDUuVvcWaL": {
+        "inputKey": "p1Clj6iDUuVvcWaL",
+        "sourceName": "Orc",
+        "recordSha256": "7d4b528368dd9058174ca26d929813e818b2c1e0aa224cb73e4de6601f8ee89b"
+      },
+      "pz4TMmuXJZvxrPmW": {
+        "inputKey": "pz4TMmuXJZvxrPmW",
+        "sourceName": "Gnoblar",
+        "recordSha256": "19c85a02226dbed335838770bb746c0164444446be56706df5b9b4de8c27a264"
+      },
+      "wuIxukcfnItD8tBF": {
+        "inputKey": "wuIxukcfnItD8tBF",
+        "sourceName": "Savage Orc",
+        "recordSha256": "72fb5e68a71638d0dca01301b06d67bbdc27d95f11176f8d80672a322a38bf4f"
+      },
+      "wvIzdXGda8WPqOZs": {
+        "inputKey": "wvIzdXGda8WPqOZs",
+        "sourceName": "Night Goblin Chief",
+        "recordSha256": "1016a6a5d31d0c8a7773f694a705e58f8cd240bbdb60ca07958ded8310f1c1e2"
+      }
+    },
+    "wfrp4e-tribes.items": {
+      "08iPRzlLboeQGQ9q": {
+        "inputKey": "08iPRzlLboeQGQ9q",
+        "sourceName": "Foot of Gork",
+        "recordSha256": "64a1b4df667973ae564362bcd65570b38509d59163aaa95dfe0a54cf5bfc3764"
+      },
+      "1nbMEaprZcKyykYJ": {
+        "inputKey": "1nbMEaprZcKyykYJ",
+        "sourceName": "Curse of Da Bad Moon",
+        "recordSha256": "51624b8d8b5ed045e22d07d83d6c4a9bffde081d8e6d97ee09f337dfd9c54ef6"
+      },
+      "2jjS4bbqO3OhdCNA": {
+        "inputKey": "2jjS4bbqO3OhdCNA",
+        "sourceName": "The Great Green Spite",
+        "recordSha256": "5f3346ecf93541e3806fccfc986d02df5967296d408954ccabc8ed59dd84d29d"
+      },
+      "365kCkNEguGJGZce": {
+        "inputKey": "365kCkNEguGJGZce",
+        "sourceName": "Hungry Troll",
+        "recordSha256": "4647d95af78e3ab706b1a4627fb8c113385df817ede8170c09902fad2ffa1c3c"
+      },
+      "36gWQ974u5ACJF6J": {
+        "inputKey": "36gWQ974u5ACJF6J",
+        "sourceName": "Sated",
+        "recordSha256": "dc083e55da39a6364d65c265d4abe51fb0c2d8396f333361edfd59656207a4dc"
+      },
+      "4EXRCCRzF0iJFcGc": {
+        "inputKey": "4EXRCCRzF0iJFcGc",
+        "sourceName": "Fists of Gork",
+        "recordSha256": "4d9f18976c326d291f534b6dcc371d30ecdfe0d97e05bf6018fe0369d624f0b6"
+      },
+      "4sFqk9uyG9xzD4f8": {
+        "inputKey": "4sFqk9uyG9xzD4f8",
+        "sourceName": "That’s No Mound",
+        "recordSha256": "a94c0398f5ee9daf256ca94ea3530df873d80ca30ac1eea52b8b7544451c1ee0"
+      },
+      "5G5xzG5dlePNp5NX": {
+        "inputKey": "5G5xzG5dlePNp5NX",
+        "sourceName": "Mork Save Us!",
+        "recordSha256": "c4fcb73847d018482abce39d218cf4ffa8222f4dcb4ce061d41f661ea9660aac"
+      },
+      "6GNNpWIGxO9CkTCR": {
+        "inputKey": "6GNNpWIGxO9CkTCR",
+        "sourceName": "Spider Venom Arrow",
+        "recordSha256": "2451efeb25bd47453227afa93bee026dc953237460cb8530874e719bb9eb873b"
+      },
+      "70iAGgmvVDMI8pHU": {
+        "inputKey": "70iAGgmvVDMI8pHU",
+        "sourceName": "Chief",
+        "recordSha256": "2cd45f5b7e03225328560f2868cc9162150782332e57ed1d73ceaa223f53ecb9"
+      },
+      "7CkdhvXcLEjVHdiJ": {
+        "inputKey": "7CkdhvXcLEjVHdiJ",
+        "sourceName": "Glowy Green Amulet",
+        "recordSha256": "fe6281d2337bf4fca60138c000ae232f4c351c2577980f3ceeb0378a7b9526b2"
+      },
+      "8DaHFLF1dcVKhzUE": {
+        "inputKey": "8DaHFLF1dcVKhzUE",
+        "sourceName": "Behave!",
+        "recordSha256": "a13159b010a86895304d7333698c51e7cc059b6c74aeb43a37a2cf458f27bea4"
+      },
+      "8Oz39tLzGSyYqvhj": {
+        "inputKey": "8Oz39tLzGSyYqvhj",
+        "sourceName": "Nikkit!",
+        "recordSha256": "52658c199742b1a2c911c94253dd05ed164d6e558ed52dc8ae5ceced12d94070"
+      },
+      "8xbaJ4dvAi5lKTOV": {
+        "inputKey": "8xbaJ4dvAi5lKTOV",
+        "sourceName": "Chaos Troll",
+        "recordSha256": "5b9c7b35bc239529919bf28a0281df961a4dc161b600fbfbb4a844264848a083"
+      },
+      "FOjT1gemBzykKZQM": {
+        "inputKey": "FOjT1gemBzykKZQM",
+        "sourceName": "‘Ere We Go!",
+        "recordSha256": "cabf302804fa0d9f706d7a2495ccb4f779f27beeb4f9f0ba697374a3eb78751a"
+      },
+      "FcyfTCNFLFcDAmSj": {
+        "inputKey": "FcyfTCNFLFcDAmSj",
+        "sourceName": "Gift of the Spider-God",
+        "recordSha256": "a67d4751b599fe5ed6609698b9b8a9a5ef60a5ca5485963a67147f69d7288f69"
+      },
+      "G4SWModBUqVvHYn1": {
+        "inputKey": "G4SWModBUqVvHYn1",
+        "sourceName": "Effigy of Gork",
+        "recordSha256": "16ad4de98bdc8e4287a34fe6971c4369792562bed176c3f2752581987de1f0a2"
+      },
+      "GsNhlPiH80lL7PWl": {
+        "inputKey": "GsNhlPiH80lL7PWl",
+        "sourceName": "Bloodgruel",
+        "recordSha256": "f88e0d5c629f7e2aa43e246d0276b44353ea53385ebcad531ef8b186746d4ffc"
+      },
+      "HUfCpyM9ajXgLd7w": {
+        "inputKey": "HUfCpyM9ajXgLd7w",
+        "sourceName": "Hulking Troll",
+        "recordSha256": "85c1caef051c91e56a5e55dec1ff5aa1f3957196a6fc30c3f96b3edb319f6c80"
+      },
+      "Hezsw3RwUgOTHtkQ": {
+        "inputKey": "Hezsw3RwUgOTHtkQ",
+        "sourceName": "Spear Chukka",
+        "recordSha256": "208260812952fe7bef9bd01e20e3849701ecaddc721f76dae21afcc32487648a"
+      },
+      "HmgSZSGlhtVJ8NqI": {
+        "inputKey": "HmgSZSGlhtVJ8NqI",
+        "sourceName": "Toothcracker",
+        "recordSha256": "4c804f3dd7963de589df4f5eb0de128ec6a5876d20566d943e02c5b349824e6b"
+      },
+      "IdNdsLDkx7pRZfDz": {
+        "inputKey": "IdNdsLDkx7pRZfDz",
+        "sourceName": "Cunnin’ Words",
+        "recordSha256": "5e1b4ddf82402be5b101ab9d31828e3fab44e1ffbef3a6b8adb3829eb24c14c6"
+      },
+      "JQpxHar7IRNo4DeO": {
+        "inputKey": "JQpxHar7IRNo4DeO",
+        "sourceName": "Doom Diver",
+        "recordSha256": "e2f6c439dd9c022d946e7008b9a1a8fe30679a5db45a7b042861612f00812ff6"
+      },
+      "KVd43e7ZEt00dYgs": {
+        "inputKey": "KVd43e7ZEt00dYgs",
+        "sourceName": "WAAAGH!",
+        "recordSha256": "86b12b17bde2922af6e76d1c65e6b3f313179de08bc9a39f37731f8cdca79e9d"
+      },
+      "Mo8cGV4C9yHgvfiA": {
+        "inputKey": "Mo8cGV4C9yHgvfiA",
+        "sourceName": "Night Shroud",
+        "recordSha256": "a8cd870ceacfa8337239bbd6cb64c86312d6169684e0dfa7f950c41e874c6172"
+      },
+      "NBHYRdik3GxpH5Ik": {
+        "inputKey": "NBHYRdik3GxpH5Ik",
+        "sourceName": "Rock Lobber",
+        "recordSha256": "6b433837bcb9af14024681850ac4bbdefae53fa836f0d24bc24bd07dc6812ff6"
+      },
+      "OAgnlDN1WtficbUn": {
+        "inputKey": "OAgnlDN1WtficbUn",
+        "sourceName": "Dangly Wotnotz",
+        "recordSha256": "17680cf03d08eb747d2a0a9781736d3d1d5a7dc22b5739eeb873adb28d127f52"
+      },
+      "OqAGsYvaIef1akju": {
+        "inputKey": "OqAGsYvaIef1akju",
+        "sourceName": "Bash ‘Em Lads!",
+        "recordSha256": "f72533f82105b525f4e64644e17b660bc9a3268408fed50253e307fecc92d2f4"
+      },
+      "PsP077722dn91NKt": {
+        "inputKey": "PsP077722dn91NKt",
+        "sourceName": "Shaman Staff",
+        "recordSha256": "be4aee013f966b41e8b74b89e53871c68ef441c0c22215cb3cbdf5a8563b794e"
+      },
+      "RGx0Aq6qoooRds6U": {
+        "inputKey": "RGx0Aq6qoooRds6U",
+        "sourceName": "Shaman Lord",
+        "recordSha256": "8489d766a3989c09c74796fa17ba27b18d7e60f1a14c7071422f2e5d79ac678b"
+      },
+      "ReQuWXVSvzjJCwUE": {
+        "inputKey": "ReQuWXVSvzjJCwUE",
+        "sourceName": "The Evil Sun",
+        "recordSha256": "d7db19863671e0aa67061b4c76b7846f9f78f225463d2c03c1da4e2941f0822a"
+      },
+      "TNHYq6zjtAJqKhR1": {
+        "inputKey": "TNHYq6zjtAJqKhR1",
+        "sourceName": "Elite",
+        "recordSha256": "e40db3bf5d7813d16e12fce85afb68bc3c57e6baa5bdf98fdb22373661ace7e1"
+      },
+      "UUmlz6ckqw4RKwpI": {
+        "inputKey": "UUmlz6ckqw4RKwpI",
+        "sourceName": "Vindictive Glare",
+        "recordSha256": "77e4614a37509a71609ae521b25c8187f9719e90038ba642c9fd3b24ade3b3a8"
+      },
+      "VQYkOVCstBYEClJ7": {
+        "inputKey": "VQYkOVCstBYEClJ7",
+        "sourceName": "‘Eadbutt",
+        "recordSha256": "ca90776781bd1eb5ad6dd6b8bb9c655763fead0bdc18d5b77d7b69cdcd3090f8"
+      },
+      "WBzSVh2CZu6jNmxS": {
+        "inputKey": "WBzSVh2CZu6jNmxS",
+        "sourceName": "Warlord",
+        "recordSha256": "3c55f922e15b2e3a01f446276555ea8a9b9af7c22d384d9aa91510cd401104dc"
+      },
+      "WOGVwIbuCZCsN2az": {
+        "inputKey": "WOGVwIbuCZCsN2az",
+        "sourceName": "Gaze of Mork",
+        "recordSha256": "c817d078a1f824aca53865f616b221b1ca1b6385994ba437b1ece5186f1e578d"
+      },
+      "YnjSPOZ8uMnaZYMe": {
+        "inputKey": "YnjSPOZ8uMnaZYMe",
+        "sourceName": "Shaman",
+        "recordSha256": "40134b4145e00630532dcca8b3fc97178f8bcbf952e89f45fd1139ceaf714ba8"
+      },
+      "cAzG6TZEin3sgIbi": {
+        "inputKey": "cAzG6TZEin3sgIbi",
+        "sourceName": "Skirmisher",
+        "recordSha256": "97717a80f884e63d2ed615a890423417bff4a6509d00ba9d54252bb74dadd670"
+      },
+      "chlb4LvQPPm2tP5n": {
+        "inputKey": "chlb4LvQPPm2tP5n",
+        "sourceName": "Bilebrew",
+        "recordSha256": "0f7090085aabccab7157e3bab6e701ed398f824eaa9cb2e58e6a4a0d4a8045e2"
+      },
+      "cmuynHrQm3yOcf1U": {
+        "inputKey": "cmuynHrQm3yOcf1U",
+        "sourceName": "Shaman Shrooms",
+        "recordSha256": "6d6ecbe6216072bd5e1f71df3f45a41d534538c99e9a47bed641f091608fd02b"
+      },
+      "dOAICAm7MZATH9Ay": {
+        "inputKey": "dOAICAm7MZATH9Ay",
+        "sourceName": "Copper Staff",
+        "recordSha256": "3aa04e464649fbd1d78d59a448cea2bed796ca841a9691a538bd4df896e8fcb5"
+      },
+      "dPZmgt3LtDhLl5cH": {
+        "inputKey": "dPZmgt3LtDhLl5cH",
+        "sourceName": "Sneaky Stabbin’",
+        "recordSha256": "ba95be1563f20f2411429dd7a8291e2ad0bb3456a82787df207a2bf054573fa1"
+      },
+      "dQH5cgVP13CRXOfy": {
+        "inputKey": "dQH5cgVP13CRXOfy",
+        "sourceName": "Stone (Catapult)",
+        "recordSha256": "7b5ae5343fe369deb57aa5efb61a69d5cdc74983c0dcab1dc266f9e374032353"
+      },
+      "e5efRwYSsXUWpeHV": {
+        "inputKey": "e5efRwYSsXUWpeHV",
+        "sourceName": "Bolt (Ballista)",
+        "recordSha256": "93d20457f87114c0d34f739c91f5eeb6c42d8688c7247d4134f3599a277ec09e"
+      },
+      "e6uHsikqaIgLYrj3": {
+        "inputKey": "e6uHsikqaIgLYrj3",
+        "sourceName": "The Hand of Gork",
+        "recordSha256": "d3ddb668c72b9b3789f33af599eedcf8139079d840df2e6024bd4810a563f322"
+      },
+      "emoujAp3XkO2DWNV": {
+        "inputKey": "emoujAp3XkO2DWNV",
+        "sourceName": "Get Some Guts",
+        "recordSha256": "9c4c1e6c806bf7128f453cf2822efd0b365f507e20b996406d48ff24c36f3ce2"
+      },
+      "fGCKWdOVGmJojWZk": {
+        "inputKey": "fGCKWdOVGmJojWZk",
+        "sourceName": "Itchy Nuisance",
+        "recordSha256": "7873752fabe9b88981cc9db02a50ba17cbdb04bb1300254cdae11876453135b2"
+      },
+      "h8yXaKhE0lrf493g": {
+        "inputKey": "h8yXaKhE0lrf493g",
+        "sourceName": "Idol of Gork and Mork",
+        "recordSha256": "921f4d438105f5919b8d7dc2575dc2b26cda65ac0bf654132aa995ad086fc747"
+      },
+      "hg8h8LlIgshmkU1j": {
+        "inputKey": "hg8h8LlIgshmkU1j",
+        "sourceName": "Mork Wants Ya!",
+        "recordSha256": "a7d51eee83053c3f34e67e934e64f79677ceb22623e91475a0b3297b01113782"
+      },
+      "hur0eMcmdCZdUIyJ": {
+        "inputKey": "hur0eMcmdCZdUIyJ",
+        "sourceName": "Gork’ll Fix It",
+        "recordSha256": "56804f4eef260ac41c2250d030648c4d75658aaea78137780b385f3d3ade4df3"
+      },
+      "ijf1GeGuA61xuVDo": {
+        "inputKey": "ijf1GeGuA61xuVDo",
+        "sourceName": "Stone Troll",
+        "recordSha256": "4200f7fa00448bd3f3f2951b02b2d63b44b70c939d7f067717d5aaf1eb48972c"
+      },
+      "py2jOQYK7QAsEvzC": {
+        "inputKey": "py2jOQYK7QAsEvzC",
+        "sourceName": "Brainbursta",
+        "recordSha256": "055706b1ef3d86f6f7bfc9f9654ae5069096543f85b7f77c36daa4abcac5b9e5"
+      },
+      "sbSFZOZsTAEE7tmU": {
+        "inputKey": "sbSFZOZsTAEE7tmU",
+        "sourceName": "Effigy of Mork",
+        "recordSha256": "ae1ce0908f3e94bedb43a84e9ac433ad90ded44f6a5813192bd9417dd261b55a"
+      },
+      "scRsJYRgqjAklDyG": {
+        "inputKey": "scRsJYRgqjAklDyG",
+        "sourceName": "Troll Hag",
+        "recordSha256": "c3b600a0a811d7088fa47670db53a1baf2040d13ce58df658e37d8ab5726d2aa"
+      },
+      "t3WDBE2wMvjU7EPS": {
+        "inputKey": "t3WDBE2wMvjU7EPS",
+        "sourceName": "Soldier",
+        "recordSha256": "7007d47907faa41327ca5a311610681e2f64b9c7f478f0b601e9a8e1137a43e2"
+      },
+      "tWKNIkkT8DQfIhy5": {
+        "inputKey": "tWKNIkkT8DQfIhy5",
+        "sourceName": "‘Ard as Nails",
+        "recordSha256": "d42dbd4b3d78610d9559f2cbe476225aaf4af539e0c126a391c23daaf9d61b52"
+      },
+      "uuzN6IH7TXmp0QYc": {
+        "inputKey": "uuzN6IH7TXmp0QYc",
+        "sourceName": "Water Wise",
+        "recordSha256": "a4d7ba0d1746fde8a40b738cd42ba659ba19f2f60c38fb5134a37ca70bd8dacf"
+      },
+      "vWvDjz1eH74SxLES": {
+        "inputKey": "vWvDjz1eH74SxLES",
+        "sourceName": "Starving",
+        "recordSha256": "fa0456dd8c2dd3f2c5cae1383160d5990d3bee04215c92d1bb253b8a6c2c2508"
+      },
+      "ywuCRPOpxJmCcaBC": {
+        "inputKey": "ywuCRPOpxJmCcaBC",
+        "sourceName": "River Troll",
+        "recordSha256": "66e76320ed59c2d6d2ef59cb8e81a529114b1077f96ed10b8ade3d4b8c78cac4"
+      },
+      "zE4iEMZdqF9W8lbd": {
+        "inputKey": "zE4iEMZdqF9W8lbd",
+        "sourceName": "Bile Troll",
+        "recordSha256": "3fbf9b465ed6b04e1327e851e071bd94e894378dd641e0c0f5db551ed5a5fac6"
+      },
+      "zJ17JHDXzMNGmVb3": {
+        "inputKey": "zJ17JHDXzMNGmVb3",
+        "sourceName": "Old Troll",
+        "recordSha256": "85bf1a85e0ff8008cf1f2181860694751426f4f891a718ea383656f4b4ebefc4"
+      }
+    },
+    "wfrp4e-tribes.journals": {
+      "7nyTIvkQ5mx0RN19": {
+        "inputKey": "The Stone Snakes",
+        "sourceName": "The Stone Snakes",
+        "recordSha256": "7507e826885c5e586b1ed2710723e9b40b50646241cddd61012a78728fadc0c4"
+      },
+      "D5wro9jWYnBpxfzG": {
+        "inputKey": "WAAAGH! MAGIC",
+        "sourceName": "WAAAGH! MAGIC",
+        "recordSha256": "0375f921733427e23c4fdfe6e5ddfaec671e26173e8b9c995854cbc71eaf3509"
+      },
+      "JCXx2BuWgOn7STwR": {
+        "inputKey": "The Black Mountain Boyz",
+        "sourceName": "The Black Mountain Boyz",
+        "recordSha256": "dd3a52a5a8b4de7777f01d61c8fc040c79b9c64935dfb8d782d33e038bfd6aad"
+      },
+      "UTbHrbfKGLjkSfwq": {
+        "inputKey": "Orc and Goblin Nemeses",
+        "sourceName": "Orc and Goblin Nemeses",
+        "recordSha256": "be18daacf473ee0c939d4c9beaeed254cbf9fce2cb94fe9f577dcb4db2d09d37"
+      },
+      "WkwDm14RR0Cq4ya1": {
+        "inputKey": "Matthogg’s Payswords",
+        "sourceName": "Matthogg’s Payswords",
+        "recordSha256": "fa7f5be087c361cfa7d0f44827a1701d2170849041d3aa6cb583c539abdfa4cd"
+      },
+      "ZucqNDRVLXYoOMFz": {
+        "inputKey": "The Cluster-Eye Tribe",
+        "sourceName": "The Cluster-Eye Tribe",
+        "recordSha256": "c94171687d612b8858ed82b9fc80954afc4bbb565dcc52d8f41738820af6c955"
+      },
+      "jDT48r8j1yT8c3o5": {
+        "inputKey": "Introduction",
+        "sourceName": "Introduction",
+        "recordSha256": "ef0f8432de039b0e3f0a0a4ca6fa19708dec6367b60401c01730e62a0b22b4aa"
+      },
+      "ozZj1Z94vmJTxoWR": {
+        "inputKey": "The Wolfboyz of Oglah Khan",
+        "sourceName": "The Wolfboyz of Oglah Khan",
+        "recordSha256": "120afbb1790a0571f95ea7dcc3b67edc76f6e52ad4fb9653c5b7cd2e79eb3f92"
+      },
+      "qbuXFHAvk3l18AdO": {
+        "inputKey": "The Broken Nose Goblins",
+        "sourceName": "The Broken Nose Goblins",
+        "recordSha256": "3fe333d363cda92794cd63c143af1ac2eadc8b4103acc020bd7bae65617f1669"
+      },
+      "yZ7RUgqeNceZMVl0": {
+        "inputKey": "Trolls in Several Forms",
+        "sourceName": "Trolls in Several Forms",
+        "recordSha256": "28838d4dc4c3f6f8fccc3b3615e73d9df53db78e8157155132e8975dae2d26c0"
+      }
+    },
+    "wfrp4e-tribes.tables": {
+      "pKedC3EkqX9TMwpX": {
+        "inputKey": "pKedC3EkqX9TMwpX",
+        "sourceName": "Orc and Goblin Animosity",
+        "recordSha256": "6644770ac8d68e26b20e8f6417e38994d1cd9849cfb8dfaf539a1419165472b9"
+      },
+      "UcuymHRGIe9gvckb": {
+        "inputKey": "UcuymHRGIe9gvckb",
+        "sourceName": "Orc and Goblin Nemesis Traits — Ambition",
+        "recordSha256": "24c9c5ffe10f49748a64980e35175c6bcec4c21b9f2ce7e148d77571cce4e80c"
+      },
+      "12nZfDxGRQrNl1tS": {
+        "inputKey": "12nZfDxGRQrNl1tS",
+        "sourceName": "Orc and Goblin Nemesis Traits — Brutality",
+        "recordSha256": "b85d90c787964ef009c74ff30f609db8ad36af724d0c367075dd4bf45fb130c2"
+      },
+      "sJFVjKvzS2D5yclJ": {
+        "inputKey": "sJFVjKvzS2D5yclJ",
+        "sourceName": "Orc and Goblin Nemesis Traits — Cunning",
+        "recordSha256": "c9098251531023f2a85d567b7997ca9c7e035f3830095deac1eacf6aa291957a"
+      },
+      "CK6bI5IkAH6zCrt6": {
+        "inputKey": "CK6bI5IkAH6zCrt6",
+        "sourceName": "Gut Magic Miscast Table",
+        "recordSha256": "2b7fdb4314826d9b842324d8853d6b8706d14da8714c6c8cb91d50e3b4110dd3"
+      },
+      "XO6PKqFlp2hcvo2p": {
+        "inputKey": "XO6PKqFlp2hcvo2p",
+        "sourceName": "Waaagh! Miscast Table",
+        "recordSha256": "7c3c9d3c416abd21a402de5e762407ac4e74414f628b72ff2a04b195ddbb30cc"
+      }
+    },
+    "wfrp4e-tribes.scenes": {
+      "q8t2qqTEOKdwC8sI": {
+        "inputKey": "q8t2qqTEOKdwC8sI",
+        "sourceName": "Territory",
+        "recordSha256": "e71298e1c02cb4e06340e18cb54b90a3c2bd4709e9762aa975e91e6370a053c0"
+      }
+    }
+  },
+  "warnings": []
+}

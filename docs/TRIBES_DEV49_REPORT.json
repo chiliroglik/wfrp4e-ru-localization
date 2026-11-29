@@ -1,0 +1,37 @@
+{
+  "foundry": "14.370",
+  "system": "10.0.3",
+  "native": "7.2.0",
+  "mode": "candidate-converters-on-live-compendium-documents",
+  "counts": {
+    "actors": 49,
+    "items": 61,
+    "journals": 10,
+    "tables": 6,
+    "scenes": 1
+  },
+  "errorCount": 0,
+  "errors": [],
+  "worldDocumentsWritten": false,
+  "serverModuleUpdated": false,
+  "dictionaryHashes": {
+    "wfrp4e-tribes.actors.json": "3dc31f590a6f7624bdd2bd9eb19fac99257dea6c8009b66ff258cff574f50bf7",
+    "wfrp4e-tribes.items.json": "0fd688d1195d0ed707b0dda7103b2d19d11e704a27ade2c3cdaf3deb3eeb6373",
+    "wfrp4e-tribes.journals.json": "11b22f5ff4eeae4c5439bc48cad656662a19e3c560394944a07e52c5b04979d0",
+    "wfrp4e-tribes.tables.json": "6365eedc82dc3bee121553ff23b285b51453b954c1c9e6796583f384477aa121",
+    "wfrp4e-tribes.scenes.json": "d4c3a5f28c282879a64cbad94369ae45203a4d48121634621fc326fa195f5762"
+  },
+  "converterHash": "ae56683af95c35104890f0ff37bcd9c3ea3c0c3a1822dc12d2b0512afd5edc1b",
+  "render": {
+    "journal": "Каменные змеюки",
+    "page": "Вааагх! против машин",
+    "rendered": true,
+    "persisted": false
+  },
+  "version": "0.3.0-dev.49",
+  "previousDictionaryCountUnchanged": 35,
+  "nodeTestsPassed": 54,
+  "fullGameplayTested": false,
+  "pythonTestsPassed": 39,
+  "zipValidated": true
+}

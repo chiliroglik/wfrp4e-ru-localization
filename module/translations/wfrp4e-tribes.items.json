@@ -1,0 +1,1189 @@
+{
+  "label": "Предметы (Племена и бедствия)",
+  "mapping": {
+    "description": {
+      "path": "system.description.value",
+      "converter": "ruOverlayTribesField"
+    },
+    "effects": {
+      "path": "effects",
+      "converter": "ruOverlayTribesChildren"
+    }
+  },
+  "entries": {
+    "08iPRzlLboeQGQ9q": {
+      "name": "Стопа Горка",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "08iPRzlLboeQGQ9q",
+        "field": "system.description.value",
+        "source": "<p>The Shaman raises his head and howls to the sky while waving his hands in bizarre patterns. Gork responds with an almighty foot which descends to crush anything underneath. All targets in the Area of Effect gain the @Condition[Prone] Condition and receive a Damage 8 hit to a random Hit Location ignoring Armour Points, or Damage 4 if they pass a <strong>Difficult (–10) Dodge</strong> Test.</p><p>\n\n <b>Lore:</b> <p>Orc and some Hobgoblin Shamans know an array of crude Orc magic. A selection of their repertoire is provided here. Spells of the Big Waaagh! act as conduits for massive ammounts of Waaagh! energy, and its release emboldens the hearts of nearby Orcs, Goblins, and Hobgoblins. Whenever a Character casts a spell of the Big Waaagh! any Orcs, Hobgoblins, or Goblins within Willpower yards lose any @Condition[Broken] Conditions.</p><p>",
+        "translation": "<p>Шаман поднимает голову, воет в небо и причудливо размахивает руками. В ответ Горк опускает могучую стопу, давя всё под ней. Все цели в области действия получают состояние @Condition[Prone] и удар с уроном 8 по случайной зоне попадания, игнорирующий очки брони. При успешной трудной (–10) проверке уклонения урон составляет 4.</p><p><strong>Традиция магии.</strong> Орки и некоторые хобгоблины-шаманы владеют грубой орочьей магией. Заклинания Большого Вааагха пропускают огромные потоки энергии Вааагха, высвобождение которой придаёт храбрости окрестным оркам, гоблинам и хобгоблинам. Когда персонаж творит заклинание Большого Вааагха, все орки, хобгоблины и гоблины в пределах числа ярдов, равного его силе воли, снимают все состояния @Condition[Broken].</p>"
+      },
+      "effects": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "08iPRzlLboeQGQ9q",
+        "field": "effects",
+        "children": {
+          "y4ZI8aZCI93fUDnP": {
+            "fields": {
+              "name": {
+                "source": "Foot of Gork",
+                "translation": "Стопа Горка"
+              }
+            },
+            "children": {}
+          }
+        }
+      }
+    },
+    "1nbMEaprZcKyykYJ": {
+      "name": "Проклятие Злой Луны",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "1nbMEaprZcKyykYJ",
+        "field": "system.description.value",
+        "source": "<p>The Shaman howls into the sky and summons a horrifying moon with a leering goblinoid face. Enemies in the Area of Effect are temporarily cursed. All gain +1 @Condition[Fatigued] Condition and suffer from a bout of pronounced ill luck. They may not use Fortune Points for the Duration.</p><p>\n\n <b>Lore:</b> <p>The spells of Goblin (and some Hobgoblin) Shamans tend to manifest the Waaagh! as spiteful tricks and hexes. Goblin Shamans grow in confidence as their spells work. If they generate any SL on their Casting Tests, they may spend it on Overcasting or may use it to buy a single Fortune Point. Fortune Points earned in this way can take the Shaman’s normal Fortune above it’s maximum, but must be spent by the end of the encounter, or are lost. </p><p>",
+        "translation": "<p>Шаман воет в небо и призывает жуткую луну с ухмыляющейся гоблинской мордой. Все враги в области действия получают +1 состояние @Condition[Fatigued]. Их преследует невезение, и они не могут тратить очки удачи, пока действует заклинание.</p><p><strong>Традиция магии.</strong> Гоблинские и некоторые хобгоблинские шаманы обращают силу Вааагха в злобные проделки и проклятия. Успешные чары придают гоблинским шаманам уверенности. Положительные уровни успеха проверки сотворения можно потратить на усиление заклинания или на покупку одного очка удачи. Полученное очко может поднять удачу шамана выше максимума, но сгорает, если его не потратить до конца столкновения.</p>"
+      },
+      "effects": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "1nbMEaprZcKyykYJ",
+        "field": "effects",
+        "children": {
+          "Jar1vAeNXRyBtB63": {
+            "fields": {
+              "name": {
+                "source": "Curse of Da Bad Moon",
+                "translation": "Проклятие Злой Луны"
+              }
+            },
+            "children": {}
+          }
+        }
+      }
+    },
+    "2jjS4bbqO3OhdCNA": {
+      "name": "Великая зелёная злоба",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "2jjS4bbqO3OhdCNA",
+        "field": "system.description.value",
+        "source": "<p>The Shaman brings to focus the accumulated spite of nearby Goblins, manifesting it as a thoroughly nasty curse. For the duration of the spell, whenever a Goblin successfully strikes an enemy within the Area of Effect with a melee or ranged attack, it counts as a Critical Hit. If the Shaman casting this spell is a Hobgoblin, then the effects apply to Hobgoblins rather than Goblins.</p><p>\n\n <b>Lore:</b> <p>The spells of Goblin (and some Hobgoblin) Shamans tend to manifest the Waaagh! as spiteful tricks and hexes. Goblin Shamans grow in confidence as their spells work. If they generate any SL on their Casting Tests, they may spend it on Overcasting or may use it to buy a single Fortune Point. Fortune Points earned in this way can take the Shaman’s normal Fortune above it’s maximum, but must be spent by the end of the encounter, or are lost. </p><p>",
+        "translation": "<p>Шаман собирает злобу окрестных гоблинов и обрушивает её на врага в виде мерзкого проклятия. Пока действует заклинание, любое попадание гоблина в ближнем или дальнем бою по врагу в области действия считается критическим. У хобгоблина-шамана заклинание действует на хобгоблинов вместо гоблинов.</p><p><strong>Традиция магии.</strong> Гоблинские и некоторые хобгоблинские шаманы обращают силу Вааагха в злобные проделки и проклятия. Успешные чары придают гоблинским шаманам уверенности. Положительные уровни успеха проверки сотворения можно потратить на усиление заклинания или на покупку одного очка удачи. Полученное очко может поднять удачу шамана выше максимума, но сгорает, если его не потратить до конца столкновения.</p>"
+      },
+      "effects": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "2jjS4bbqO3OhdCNA",
+        "field": "effects",
+        "children": {
+          "hkIwKg4Cu6hLbKAW": {
+            "fields": {
+              "name": {
+                "source": "The Great Green Spite",
+                "translation": "Великая зелёная злоба"
+              }
+            },
+            "children": {}
+          }
+        }
+      }
+    },
+    "365kCkNEguGJGZce": {
+      "name": "Голодный тролль",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "365kCkNEguGJGZce",
+        "field": "system.description.value",
+        "source": "<p>A hungry Troll is driven into a pained, berserk frenzy. These Trolls move with incredible speed, the smell of blood driving them into horrendous feeding frenzies.</p>",
+        "translation": "<p>Голод доводит тролля до болезненного исступления. Такие тролли движутся с невероятной скоростью, а запах крови гонит их в неудержимую жратву.</p>"
+      },
+      "effects": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "365kCkNEguGJGZce",
+        "field": "effects",
+        "children": {
+          "7hVf5O9vLW8byjTv": {
+            "fields": {
+              "name": {
+                "source": "Hungry Troll",
+                "translation": "Голодный тролль"
+              }
+            },
+            "children": {}
+          }
+        }
+      }
+    },
+    "36gWQ974u5ACJF6J": {
+      "name": "Сытый",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "36gWQ974u5ACJF6J",
+        "field": "system.description.value",
+        "source": "<p>Should the Troll be provided with a meal of a creature of @UUID[Compendium.wfrp4e-core.journals.JournalEntry.3ZynTGhFpgwv6l1n.JournalEntryPage.JY7F6lwqt2YGPddY]{Size} Average or larger, and is allowed to consume it in peace, @UUID[Item.365kCkNEguGJGZce] no longer applies.</p>",
+        "translation": "<p>Если троллю дадут съесть существо @UUID[Compendium.wfrp4e-core.journals.JournalEntry.3ZynTGhFpgwv6l1n.JournalEntryPage.JY7F6lwqt2YGPddY]{среднего или более крупного размера} и позволят спокойно закончить трапезу, шаблон @UUID[Item.365kCkNEguGJGZce] перестаёт действовать.</p>"
+      },
+      "effects": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "36gWQ974u5ACJF6J",
+        "field": "effects",
+        "children": {
+          "ImIAJNWUDuqz4O8E": {
+            "fields": {
+              "name": {
+                "source": "Sated",
+                "translation": "Сытый"
+              }
+            },
+            "children": {}
+          }
+        }
+      }
+    },
+    "4EXRCCRzF0iJFcGc": {
+      "name": "Кулаки Горка",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "4EXRCCRzF0iJFcGc",
+        "field": "system.description.value",
+        "source": "<p>The Shaman’s gnarled fists grow large and become as hard as iron. The Shaman must drop any items he holds in his hands and may only attack with his fists, but counts as having @UUID[Compendium.wfrp4e-core.items.Item.jLyoyqwmBVPjRjhM]{Melee (Brawling)} 55 and @UUID[Compendium.wfrp4e-core.items.Item.AtpAudHA4ybXVlWM]{Weapon (Fists) +9} for the duration of the spell.</p><p>\n\n <b>Lore:</b> <p>Orc and some Hobgoblin Shamans know an array of crude Orc magic. A selection of their repertoire is provided here. Spells of the Big Waaagh! act as conduits for massive ammounts of Waaagh! energy, and its release emboldens the hearts of nearby Orcs, Goblins, and Hobgoblins. Whenever a Character casts a spell of the Big Waaagh! any Orcs, Hobgoblins, or Goblins within Willpower yards lose any @Condition[Broken] Conditions.</p><p>",
+        "translation": "<p>Узловатые кулаки шамана раздуваются и становятся твёрдыми как железо. Он роняет всё, что держит в руках, и может атаковать только кулаками. Пока действует заклинание, он считается обладателем навыка @UUID[Compendium.wfrp4e-core.items.Item.jLyoyqwmBVPjRjhM]{«Рукопашный бой (драка)»} 55 и черты @UUID[Compendium.wfrp4e-core.items.Item.AtpAudHA4ybXVlWM]{«Оружие (кулаки) +9»}.</p><p><strong>Традиция магии.</strong> Орки и некоторые хобгоблины-шаманы владеют грубой орочьей магией. Заклинания Большого Вааагха пропускают огромные потоки энергии Вааагха, высвобождение которой придаёт храбрости окрестным оркам, гоблинам и хобгоблинам. Когда персонаж творит заклинание Большого Вааагха, все орки, хобгоблины и гоблины в пределах числа ярдов, равного его силе воли, снимают все состояния @Condition[Broken].</p>"
+      },
+      "effects": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "4EXRCCRzF0iJFcGc",
+        "field": "effects",
+        "children": {
+          "cSFvLb5Y9jaRYe5D": {
+            "fields": {
+              "name": {
+                "source": "Fists of Gork",
+                "translation": "Кулаки Горка"
+              }
+            },
+            "children": {}
+          }
+        }
+      }
+    },
+    "4sFqk9uyG9xzD4f8": {
+      "name": "Это не холм",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "4sFqk9uyG9xzD4f8",
+        "field": "system.description.value",
+        "source": "<p>It can be difficult to tell where earth ends and monster begins. As long as the @UUID[Compendium.wfrp4e-tribes.items.Item.zJ17JHDXzMNGmVb3]{Old Troll} has not moved or taken an Action, it possesses the @UUID[Compendium.wfrp4e-core.items.Item.OzwDT6kzoLYeeR2d]{Stealthy} Trait.</p>",
+        "translation": "<p>Трудно понять, где заканчивается земля и начинается чудовище. Пока @UUID[Compendium.wfrp4e-tribes.items.Item.zJ17JHDXzMNGmVb3]{старый тролль} не перемещался и не совершал действий, у него есть черта @UUID[Compendium.wfrp4e-core.items.Item.OzwDT6kzoLYeeR2d]{«Скрытный»}.</p>"
+      },
+      "effects": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "4sFqk9uyG9xzD4f8",
+        "field": "effects",
+        "children": {
+          "84WqSxGm65CmU0TF": {
+            "fields": {
+              "name": {
+                "source": "That’s No Mound",
+                "translation": "Это не холм"
+              }
+            },
+            "children": {}
+          }
+        }
+      }
+    },
+    "5G5xzG5dlePNp5NX": {
+      "name": "Морк, спаси нас!",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "5G5xzG5dlePNp5NX",
+        "field": "system.description.value",
+        "source": "<p>The Shaman beseeches Mork to provide protection to his allies. For every SL scored on the casting roll, the Shaman may imbue an allied Orc, Goblin, or Hobgoblin within range with the @UUID[Compendium.wfrp4e-core.items.Item.Bvd2aZ0gQUXHfCTh]{Ward 10} Creature Trait. If the target already has a Ward Trait, the rating is improved by 1. A Ward Trait may not be improved to 7+ or better in this manner.</p><p>\n\n <b>Lore:</b> <p>Orc and some Hobgoblin Shamans know an array of crude Orc magic. A selection of their repertoire is provided here. Spells of the Big Waaagh! act as conduits for massive ammounts of Waaagh! energy, and its release emboldens the hearts of nearby Orcs, Goblins, and Hobgoblins. Whenever a Character casts a spell of the Big Waaagh! any Orcs, Hobgoblins, or Goblins within Willpower yards lose any @Condition[Broken] Conditions.</p><p>",
+        "translation": "<p>Шаман молит Морка защитить союзников. За каждый уровень успеха при сотворении он может наделить находящегося в пределах дистанции союзного орка, гоблина или хобгоблина чертой @UUID[Compendium.wfrp4e-core.items.Item.Bvd2aZ0gQUXHfCTh]{«Оберег 10»}. Если у цели уже есть оберег, его значение улучшается на 1. Этим способом оберег нельзя улучшить до 7+ или лучше.</p><p><strong>Традиция магии.</strong> Орки и некоторые хобгоблины-шаманы владеют грубой орочьей магией. Заклинания Большого Вааагха пропускают огромные потоки энергии Вааагха, высвобождение которой придаёт храбрости окрестным оркам, гоблинам и хобгоблинам. Когда персонаж творит заклинание Большого Вааагха, все орки, хобгоблины и гоблины в пределах числа ярдов, равного его силе воли, снимают все состояния @Condition[Broken].</p>"
+      },
+      "effects": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "5G5xzG5dlePNp5NX",
+        "field": "effects",
+        "children": {
+          "y2qjFcYvSztXTXpw": {
+            "fields": {
+              "name": {
+                "source": "Mork Save Us!",
+                "translation": "Морк, спаси нас!"
+              }
+            },
+            "children": {}
+          }
+        }
+      }
+    },
+    "6GNNpWIGxO9CkTCR": {
+      "name": "Стрела с паучьим ядом",
+      "effects": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "6GNNpWIGxO9CkTCR",
+        "field": "effects",
+        "children": {
+          "tWKRyGDD7BT7zIJO": {
+            "fields": {
+              "name": {
+                "source": "Spider Venom Arrow",
+                "translation": "Стрела с паучьим ядом"
+              }
+            },
+            "children": {}
+          }
+        }
+      }
+    },
+    "70iAGgmvVDMI8pHU": {
+      "name": "Вождь",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "70iAGgmvVDMI8pHU",
+        "field": "system.description.value",
+        "source": "<p>A Chief may lead a small warband or be subordinate to the warlord in a larger one. They are experienced warriors who rule mostly by their intimidating reputation.</p>",
+        "translation": "<p>Вождь может возглавлять небольшой боевой отряд или подчиняться военачальнику более крупного войска. Это опытный воин, власть которого держится прежде всего на грозной репутации.</p>"
+      }
+    },
+    "7CkdhvXcLEjVHdiJ": {
+      "name": "Светящийся зелёный амулет",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "7CkdhvXcLEjVHdiJ",
+        "field": "system.description.value",
+        "source": "<p>This small and unobtrusive amulet grows with green power every time the wearer is made the target of a hostile spell. The enchantment upon the amulet is powerful but unstable. The bearer is granted the Magic Resistance 2 Talent. However, every time the bearer is targeted by a spell roll [[/r 1d100]]. On the result of a 01 the amulet violently vents its energies. The Shaman suffers [[/r 1d10]] Wounds (ignore TB and Armour) and the @Condition[Prone] Condition.</p>",
+        "translation": "<p>Этот маленький незаметный амулет вспыхивает зелёной силой всякий раз, когда его владелец становится целью враждебного заклинания. Чары сильны, но нестабильны. Владелец получает талант «Сопротивление магии 2». Каждый раз, когда он становится целью заклинания, бросьте [[/r 1d100]]. При результате 01 амулет бурно высвобождает энергию: шаман теряет [[/r 1d10]] ран, игнорируя бонус стойкости и доспехи, и получает состояние @Condition[Prone].</p>"
+      }
+    },
+    "8DaHFLF1dcVKhzUE": {
+      "name": "Веди себя!",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "8DaHFLF1dcVKhzUE",
+        "field": "system.description.value",
+        "source": "<p>The Shaman snarls at a creature accompanying him, making them subservient. Any Squig, Giant Wolf, Spider (any size), or Snotling affected will follow the Shaman’s commands with the discipline of a well-trained dog. </p><p>\n\n <b>Lore:</b> <p>The spells of Goblin (and some Hobgoblin) Shamans tend to manifest the Waaagh! as spiteful tricks and hexes. Goblin Shamans grow in confidence as their spells work. If they generate any SL on their Casting Tests, they may spend it on Overcasting or may use it to buy a single Fortune Point. Fortune Points earned in this way can take the Shaman’s normal Fortune above it’s maximum, but must be spent by the end of the encounter, or are lost. </p><p>",
+        "translation": "<p>Шаман рычит на сопровождающее его существо, заставляя подчиниться. Сквиг, гигантский волк, паук любого размера или снотлинг выполняет приказы шамана с выучкой дрессированной собаки.</p><p><strong>Традиция магии.</strong> Гоблинские и некоторые хобгоблинские шаманы обращают силу Вааагха в злобные проделки и проклятия. Успешные чары придают гоблинским шаманам уверенности. Положительные уровни успеха проверки сотворения можно потратить на усиление заклинания или на покупку одного очка удачи. Полученное очко может поднять удачу шамана выше максимума, но сгорает, если его не потратить до конца столкновения.</p>"
+      }
+    },
+    "8Oz39tLzGSyYqvhj": {
+      "name": "Стырь!",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "8Oz39tLzGSyYqvhj",
+        "field": "system.description.value",
+        "source": "<p>The Shaman conjures up a pair of green hands. He may attempt to pick the pocket of any target in range as if he were possessed of a Sleight of Hand skill of 55. If the attempt is successful, the target may make a <strong>Challenging (+0) Perception</strong> Test to notice the hands (and loot) flying back to the Shaman.</p><p>\n\n <b>Lore:</b> <p>The spells of Goblin (and some Hobgoblin) Shamans tend to manifest the Waaagh! as spiteful tricks and hexes. Goblin Shamans grow in confidence as their spells work. If they generate any SL on their Casting Tests, they may spend it on Overcasting or may use it to buy a single Fortune Point. Fortune Points earned in this way can take the Shaman’s normal Fortune above it’s maximum, but must be spent by the end of the encounter, or are lost. </p><p>",
+        "translation": "<p>Шаман вызывает пару зелёных рук. Он может обчистить карманы любой цели в пределах дистанции, как если бы у него была ловкость рук 55. Если попытка удачна, цель может пройти сложную (+0) проверку наблюдательности, чтобы заметить руки с добычей, летящие обратно к шаману.</p><p><strong>Традиция магии.</strong> Гоблинские и некоторые хобгоблинские шаманы обращают силу Вааагха в злобные проделки и проклятия. Успешные чары придают гоблинским шаманам уверенности. Положительные уровни успеха проверки сотворения можно потратить на усиление заклинания или на покупку одного очка удачи. Полученное очко может поднять удачу шамана выше максимума, но сгорает, если его не потратить до конца столкновения.</p>"
+      }
+    },
+    "8xbaJ4dvAi5lKTOV": {
+      "name": "Тролль Хаоса",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "8xbaJ4dvAi5lKTOV",
+        "field": "system.description.value",
+        "source": "<p>Chaos Trolls are larger and more vicious than other types of Troll, and always bear signs of mutation.</p><p><strong>Dark Gods’ Blessings:</strong> Roll twice on the @Table[mutatephys]{Physical Corruption Table}, or the Khorne Column.</p><p><strong>Corrupting Vomit:</strong> A Chaos Troll’s vomit corrodes not just the body, but the soul. Those hit risk exposure to @Corruption[moderate]{Corruption (Moderate)}.</p><p></p>",
+        "translation": "<p>Тролли Хаоса крупнее и злобнее остальных троллей и всегда несут следы мутаций.</p><p><strong>Дары Тёмных богов.</strong> Сделайте два броска по @Table[mutatephys]{таблице физических мутаций} или по столбцу Кхорна.</p><p><strong>Оскверняющая рвота.</strong> Рвота тролля Хаоса разъедает тело и душу. Поражённые рискуют подвергнуться @Corruption[moderate]{умеренному осквернению}.</p>"
+      },
+      "effects": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "8xbaJ4dvAi5lKTOV",
+        "field": "effects",
+        "children": {
+          "eEcdPwHPtJ3Hg4lZ": {
+            "fields": {
+              "name": {
+                "source": "Chaos Troll",
+                "translation": "Тролль Хаоса"
+              }
+            },
+            "children": {}
+          }
+        }
+      }
+    },
+    "FOjT1gemBzykKZQM": {
+      "name": "Погнали!",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "FOjT1gemBzykKZQM",
+        "field": "system.description.value",
+        "source": "<p>The Shaman chants a stream of gibberish at his allies, infusing them with aggressive vigour. Targets within the Area of Effect gain +2 Advantage for all Melee Tests. If the Shaman casting this spell is a Hobgoblin the target of the spell will be Hobgoblins rather than Orcs. If using @UUID[Compendium.wfrp4e-up-in-arms.journals.JournalEntry.JSMqi4MYrqsPBDUL.JournalEntryPage.njjUtJFlaiYB2ZMr]{Group Advantage} add Advantage points to the Orc pool equal to the number of targets.</p><p>\n\n <b>Lore:</b> <p>Orc and some Hobgoblin Shamans know an array of crude Orc magic. A selection of their repertoire is provided here. Spells of the Big Waaagh! act as conduits for massive ammounts of Waaagh! energy, and its release emboldens the hearts of nearby Orcs, Goblins, and Hobgoblins. Whenever a Character casts a spell of the Big Waaagh! any Orcs, Hobgoblins, or Goblins within Willpower yards lose any @Condition[Broken] Conditions.</p><p>",
+        "translation": "<p>Шаман обрушивает на союзников поток тарабарщины, наполняя их боевым задором. Цели в области действия получают +2 преимущества для всех проверок рукопашного боя. Хобгоблин-шаман выбирает целями хобгоблинов вместо орков. При использовании @UUID[Compendium.wfrp4e-up-in-arms.journals.JournalEntry.JSMqi4MYrqsPBDUL.JournalEntryPage.njjUtJFlaiYB2ZMr]{группового преимущества} пополните запас орков на число целей.</p><p><strong>Традиция магии.</strong> Орки и некоторые хобгоблины-шаманы владеют грубой орочьей магией. Заклинания Большого Вааагха пропускают огромные потоки энергии Вааагха, высвобождение которой придаёт храбрости окрестным оркам, гоблинам и хобгоблинам. Когда персонаж творит заклинание Большого Вааагха, все орки, хобгоблины и гоблины в пределах числа ярдов, равного его силе воли, снимают все состояния @Condition[Broken].</p>"
+      },
+      "effects": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "FOjT1gemBzykKZQM",
+        "field": "effects",
+        "children": {
+          "YGTzQ6lVLParfCFs": {
+            "fields": {
+              "name": {
+                "source": "‘Ere We Go!",
+                "translation": "Погнали!"
+              }
+            },
+            "children": {}
+          }
+        }
+      }
+    },
+    "FcyfTCNFLFcDAmSj": {
+      "name": "Дар Паучьего бога",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "FcyfTCNFLFcDAmSj",
+        "field": "system.description.value",
+        "source": "<p>The Shaman hisses an invocation to the Feaster from Beyond to aid his allies. All affected Forest Goblins in AoE gain the @UUID[Compendium.wfrp4e-core.items.Item.gFkRm9wS65qe18Xv]{Venom} Trait with <strong>Challenging (+0)</strong> potency. If they already have the @UUID[Compendium.wfrp4e-core.items.Item.gFkRm9wS65qe18Xv]{Venom} Trait, it becomes <strong>Difficult (–10)</strong> potency.</p><p>\n\n <b>Lore:</b> <p>The spells of Goblin (and some Hobgoblin) Shamans tend to manifest the Waaagh! as spiteful tricks and hexes. Goblin Shamans grow in confidence as their spells work. If they generate any SL on their Casting Tests, they may spend it on Overcasting or may use it to buy a single Fortune Point. Fortune Points earned in this way can take the Shaman’s normal Fortune above it’s maximum, but must be spent by the end of the encounter, or are lost. </p><p>",
+        "translation": "<p>Шаман шипит воззвание к Пожирателю из-за Грани и просит помочь союзникам. Все лесные гоблины в области действия получают черту @UUID[Compendium.wfrp4e-core.items.Item.gFkRm9wS65qe18Xv]{«Яд»} со сложной (+0) проверкой сопротивления. Если у гоблина уже есть черта @UUID[Compendium.wfrp4e-core.items.Item.gFkRm9wS65qe18Xv]{«Яд»}, проверка становится трудной (–10).</p><p><strong>Традиция магии.</strong> Гоблинские и некоторые хобгоблинские шаманы обращают силу Вааагха в злобные проделки и проклятия. Успешные чары придают гоблинским шаманам уверенности. Положительные уровни успеха проверки сотворения можно потратить на усиление заклинания или на покупку одного очка удачи. Полученное очко может поднять удачу шамана выше максимума, но сгорает, если его не потратить до конца столкновения.</p>"
+      },
+      "effects": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "FcyfTCNFLFcDAmSj",
+        "field": "effects",
+        "children": {
+          "2y482HKuXVCbLJTH": {
+            "fields": {
+              "name": {
+                "source": "Gift of the Spider-God",
+                "translation": "Дар Паучьего бога"
+              }
+            },
+            "children": {}
+          }
+        }
+      }
+    },
+    "G4SWModBUqVvHYn1": {
+      "name": "Идол Горка",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "G4SWModBUqVvHYn1",
+        "field": "system.description.value",
+        "source": "<p>The Effigy of Gork provides insights into how to inflict harm. A Shaman in possession of an Effigy of Gork may reroll any Melee Tests made to attack an opponent. The results of the rerolled test must stand as the final result, even if they produce worse consequences for the Shaman.</p>",
+        "translation": "<p>Идол Горка подсказывает, как причинить вред. Шаман с идолом может перебросить любую проверку ближнего боя при атаке противника. Новый результат окончателен, даже если он хуже.</p>"
+      }
+    },
+    "GsNhlPiH80lL7PWl": {
+      "name": "Кровавая похлёбка",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "GsNhlPiH80lL7PWl",
+        "field": "system.description.value",
+        "source": "<p>The butcher places a disembodied limb into their mouth and sucks out all the blood and marrow. As the Butcher gulps down the cocktail of juices, their gut gurgles with magical energy, either healing them or, if the maw is displeased, ravaging their insides. If the spell is cast, the Butcher should make an <strong>Easy (+40) Endurance</strong> Test. If the test is passed, the Butcher heals 1 Wound plus 1 Wound for every +1 SL scored on the test. If the test is failed, the Butcher contracts @UUID[Compendium.wfrp4e-core.items.Item.herUmN51D9TiL2Vn]{the Bloody Flux}.</p><p>\n\n <b>Lore:</b> <p>Whenever an Ogre Butcher successfully casts a spell from the Lore of The Great Maw, the offering they consume may restore their health. Roll [[/r 1d10]]. If the result is a 10, or if it is equal to or higher than the CN of the spell being cast, the Butcher recovers Wounds equal to the CN.</p><p>When Butchers suffer a miscast they do not roll on the normal miscasts table. Instead, roll [[/r 1d100]] on the @Table[gutmiscast]{Gut Magic Miscast Table}. If the miscast is a Major Miscast, add 20 to the roll.</p><p>",
+        "translation": "<p>Мясник засовывает в рот оторванную конечность и высасывает кровь и костный мозг. Когда он глотает эту смесь, магия бурлит в брюхе и либо исцеляет его, либо корёжит ему внутренности, если Пасть недовольна. Сотворив заклинание, мясник проходит лёгкую (+40) проверку выносливости. При успехе он восстанавливает 1 рану плюс ещё 1 за каждый положительный уровень успеха. При провале он заболевает @UUID[Compendium.wfrp4e-core.items.Item.herUmN51D9TiL2Vn]{кровавым поносом}.</p><p><strong>Традиция магии.</strong> Когда огр-мясник успешно творит заклинание Великой Пасти, съеденное подношение может исцелить его. Бросьте [[/r 1d10]]. При результате 10 или результате не ниже сложности сотворённого заклинания мясник восстанавливает столько ран, какова сложность заклинания. При магическом сбое мясник бросает [[/r 1d100]] по @Table[gutmiscast]{таблице сбоев магии брюха}. При серьёзном сбое прибавьте к результату 20.</p>"
+      },
+      "effects": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "GsNhlPiH80lL7PWl",
+        "field": "effects",
+        "children": {
+          "dVgnAMYKIc6VCRLk": {
+            "fields": {
+              "name": {
+                "source": "Bloodgruel",
+                "translation": "Кровавая похлёбка"
+              }
+            },
+            "children": {}
+          }
+        }
+      }
+    },
+    "HUfCpyM9ajXgLd7w": {
+      "name": "Громадный тролль",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "HUfCpyM9ajXgLd7w",
+        "field": "system.description.value",
+        "source": "<p>Abundance of food, or conducive environmental conditions, can cause some Trolls to grow to a prodigious size. Such Trolls tend to grow complacent and sluggish.</p>",
+        "translation": "<p>Обилие пищи или благоприятная среда позволяют некоторым троллям вырастать до невероятных размеров. Такие тролли обычно становятся самодовольными и медлительными.</p>"
+      },
+      "effects": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "HUfCpyM9ajXgLd7w",
+        "field": "effects",
+        "children": {
+          "V7gmBSJDb8bSavWq": {
+            "fields": {
+              "name": {
+                "source": "Hulking Troll",
+                "translation": "Громадный тролль"
+              }
+            },
+            "children": {}
+          }
+        }
+      }
+    },
+    "Hezsw3RwUgOTHtkQ": {
+      "name": "Копьемёт",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "Hezsw3RwUgOTHtkQ",
+        "field": "system.description.value",
+        "source": "<p>These are ballistae, influenced many thousands of years ago by greenskins copying Dwarfen equivalents. No greenskin can resist the simple pleasures of watching an enemy speared on a massive bolt. Essentially giant crossbows, spear chukkas are fairly easy to build and repair, although they’re still less reliable than ballistae built by other species. They are a common sight on the battlefield, on fortifications, and on board the largest of their boats. Hobgoblins craft better, wheeled spear chukkas, suited to their nomadic lifestyle.</p>",
+        "translation": "<p>Эти баллисты появились тысячи лет назад, когда зеленокожие скопировали гномьи машины. Ни один зеленокожий не откажется от удовольствия поглядеть, как огромный болт пронзает врага. По сути, это гигантские арбалеты, которые легко собирать и чинить, хотя работают они менее надёжно, чем баллисты других народов. Их часто можно встретить на поле боя, на укреплениях и на борту самых больших судов зеленокожих. Хобгоблины строят более совершенные баллисты на колёсах, удобные для кочевой жизни.</p>"
+      }
+    },
+    "HmgSZSGlhtVJ8NqI": {
+      "name": "Зубодробилка",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "HmgSZSGlhtVJ8NqI",
+        "field": "system.description.value",
+        "source": "<p>The Butcher grinds his way through a lump of earth-encrusted bedrock taken from the peak of a mountain, imbuing themself and their charges with supernatural resilience. The Butcher must take a <strong>Challenging (+0) Endurance</strong> Test, and if they fail they lose 1 tooth for every –1 SL they score on the test. If the spell is cast successfully, the Butcher and all friendly Ogres within the Area of Effect benefit from +20 to any Endurance and Cool Tests they are called on to make, and +1 AP to all Hit Locations, for the duration of the spell.</p><p>\n\n <b>Lore:</b> <p>Whenever an Ogre Butcher successfully casts a spell from the Lore of The Great Maw, the offering they consume may restore their health. Roll [[/r 1d10]]. If the result is a 10, or if it is equal to or higher than the CN of the spell being cast, the Butcher recovers Wounds equal to the CN.</p><p>When Butchers suffer a miscast they do not roll on the normal miscasts table. Instead, roll [[/r 1d100]] on the @Table[gutmiscast]{Gut Magic Miscast Table}. If the miscast is a Major Miscast, add 20 to the roll.</p><p>",
+        "translation": "<p>Мясник разгрызает ком материнской породы, покрытой землёй и взятой с вершины горы, наполняя себя и подопечных сверхъестественной стойкостью. Он проходит сложную (+0) проверку выносливости. При провале он теряет по зубу за каждый отрицательный уровень успеха. Если заклинание успешно сотворено, мясник и все союзные огры в области действия получают +20 ко всем проверкам выносливости и хладнокровия и +1 очко брони во всех зонах попадания на всё время действия.</p><p><strong>Традиция магии.</strong> Когда огр-мясник успешно творит заклинание Великой Пасти, съеденное подношение может исцелить его. Бросьте [[/r 1d10]]. При результате 10 или результате не ниже сложности сотворённого заклинания мясник восстанавливает столько ран, какова сложность заклинания. При магическом сбое мясник бросает [[/r 1d100]] по @Table[gutmiscast]{таблице сбоев магии брюха}. При серьёзном сбое прибавьте к результату 20.</p>"
+      },
+      "effects": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "HmgSZSGlhtVJ8NqI",
+        "field": "effects",
+        "children": {
+          "lXInZbuumNfJWASC": {
+            "fields": {
+              "name": {
+                "source": "Toothcracker (Aura)",
+                "translation": "Зубодробилка (аура)"
+              }
+            },
+            "children": {}
+          },
+          "umFitxhLSdxjnVNC": {
+            "fields": {
+              "name": {
+                "source": "Toothcracker",
+                "translation": "Зубодробилка"
+              }
+            },
+            "children": {}
+          }
+        }
+      }
+    },
+    "IdNdsLDkx7pRZfDz": {
+      "name": "Хитрые словечки",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "IdNdsLDkx7pRZfDz",
+        "field": "system.description.value",
+        "source": "<p>The Shaman calls on Mork to trick a listener into hearing cogent, civilised discourse rather than the mad babble he usually utters. Treat as if the Shaman can speak whatever language the listener understands.</p><p>\n\n <b>Lore:</b> <p>The spells of Goblin (and some Hobgoblin) Shamans tend to manifest the Waaagh! as spiteful tricks and hexes. Goblin Shamans grow in confidence as their spells work. If they generate any SL on their Casting Tests, they may spend it on Overcasting or may use it to buy a single Fortune Point. Fortune Points earned in this way can take the Shaman’s normal Fortune above it’s maximum, but must be spent by the end of the encounter, or are lost. </p><p>",
+        "translation": "<p>Шаман призывает Морка обмануть собеседника, чтобы вместо безумного бормотания тот услышал связную, учтивую речь. Считайте, что шаман говорит на любом языке, который понимает слушатель.</p><p><strong>Традиция магии.</strong> Гоблинские и некоторые хобгоблинские шаманы обращают силу Вааагха в злобные проделки и проклятия. Успешные чары придают гоблинским шаманам уверенности. Положительные уровни успеха проверки сотворения можно потратить на усиление заклинания или на покупку одного очка удачи. Полученное очко может поднять удачу шамана выше максимума, но сгорает, если его не потратить до конца столкновения.</p>"
+      }
+    },
+    "JQpxHar7IRNo4DeO": {
+      "name": "Пикировщик рока",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "JQpxHar7IRNo4DeO",
+        "field": "system.description.value",
+        "source": "<p>This is a small catapult designed to fire a Goblin high into the air. This brave lunatic wears hand-stitched leather wings which they use to direct their ascent and descent, with devastating consequences for whoever they hit on landing. A surprising number of Doom Diver Goblins survive, eager to take another flight high above the earth. </p>",
+        "translation": "<p>Эта небольшая катапульта подбрасывает гоблина высоко в воздух. Храбрец пришивает себе кожаные крылья и с их помощью управляет взлётом и падением. На того, в кого он врежется, обрушиваются сокрушительные последствия. Удивительно многие гоблины выживают и с нетерпением ждут нового полёта.</p>"
+      }
+    },
+    "KVd43e7ZEt00dYgs": {
+      "name": "Вааагх!",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "KVd43e7ZEt00dYgs",
+        "field": "system.description.value",
+        "source": "<p>An unstoppable surge of magical energy emanates from the Shaman, met by the roars of every Orc, Hobgoblin, and Goblin in the vicinity. All Orcs, Hobgoblins, and Goblins in the Area of Effect gain 1 Advantage for specific use on Melee and Ranged Tests. Remove any @Condition[Broken] Conditions and gain +2 SL to Cool and Endurance Tests for the duration of the spell. If using @UUID[Compendium.wfrp4e-up-in-arms.journals.JournalEntry.JSMqi4MYrqsPBDUL.JournalEntryPage.njjUtJFlaiYB2ZMr]{Group Advantage} add Advantage points to the Orc and Goblin pool equal to the number of targets.</p><p>\n\n <b>Lore:</b> <p>Orc and some Hobgoblin Shamans know an array of crude Orc magic. A selection of their repertoire is provided here. Spells of the Big Waaagh! act as conduits for massive ammounts of Waaagh! energy, and its release emboldens the hearts of nearby Orcs, Goblins, and Hobgoblins. Whenever a Character casts a spell of the Big Waaagh! any Orcs, Hobgoblins, or Goblins within Willpower yards lose any @Condition[Broken] Conditions.</p><p>",
+        "translation": "<p>Неудержимый поток магии вырывается из шамана, и все окрестные орки, хобгоблины и гоблины отвечают рёвом. В области действия все они получают 1 преимущество для проверок ближнего и дальнего боя. Они снимают все состояния @Condition[Broken] и получают +2 уровня успеха к проверкам хладнокровия и выносливости на время действия заклинания. При использовании @UUID[Compendium.wfrp4e-up-in-arms.journals.JournalEntry.JSMqi4MYrqsPBDUL.JournalEntryPage.njjUtJFlaiYB2ZMr]{группового преимущества} прибавьте к запасу орков и гоблинов по очку за каждую цель.</p><p><strong>Традиция магии.</strong> Орки и некоторые хобгоблины-шаманы владеют грубой орочьей магией. Заклинания Большого Вааагха пропускают огромные потоки энергии Вааагха, высвобождение которой придаёт храбрости окрестным оркам, гоблинам и хобгоблинам. Когда персонаж творит заклинание Большого Вааагха, все орки, хобгоблины и гоблины в пределах числа ярдов, равного его силе воли, снимают все состояния @Condition[Broken].</p>"
+      },
+      "effects": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "KVd43e7ZEt00dYgs",
+        "field": "effects",
+        "children": {
+          "iOcIUG41ZKjvQ3l0": {
+            "fields": {
+              "name": {
+                "source": "WAAAGH!",
+                "translation": "Вааагх!"
+              }
+            },
+            "children": {}
+          }
+        }
+      }
+    },
+    "Mo8cGV4C9yHgvfiA": {
+      "name": "Ночной покров",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "Mo8cGV4C9yHgvfiA",
+        "field": "system.description.value",
+        "source": "<p>The Shaman tosses a black-capped nightshade mushroom into the air, which bursts to form a cloud of pitch darkness. Anyone within the cloud suffers from a Blinded Condition. Anyone attempting to move within the cloud must pass a <strong>Challenging (+0) Perception</strong> Test or gain the @Condition[Prone] Condition. Characters with @UUID[Compendium.wfrp4e-core.items.Item.FmHDbCOy3pH8yKhm]{Night Vision} or @UUID[Compendium.wfrp4e-core.items.Item.JQa5DLnTs2SEzRrc]{Dark Vision} are immune to the effects of the spell.</p><p>\n\n <b>Lore:</b> <p>The spells of Goblin (and some Hobgoblin) Shamans tend to manifest the Waaagh! as spiteful tricks and hexes. Goblin Shamans grow in confidence as their spells work. If they generate any SL on their Casting Tests, they may spend it on Overcasting or may use it to buy a single Fortune Point. Fortune Points earned in this way can take the Shaman’s normal Fortune above it’s maximum, but must be spent by the end of the encounter, or are lost. </p><p>",
+        "translation": "<p>Шаман подбрасывает гриб с чёрной шляпкой. Тот лопается и окутывает местность кромешной тьмой. Все внутри облака получают состояние «Ослепление». Любой, кто пытается перемещаться внутри, должен пройти сложную (+0) проверку наблюдательности или получить состояние @Condition[Prone]. Персонажи с талантами @UUID[Compendium.wfrp4e-core.items.Item.FmHDbCOy3pH8yKhm]{«Ночное зрение»} или @UUID[Compendium.wfrp4e-core.items.Item.JQa5DLnTs2SEzRrc]{«Зрение во тьме»} невосприимчивы к заклинанию.</p><p><strong>Традиция магии.</strong> Гоблинские и некоторые хобгоблинские шаманы обращают силу Вааагха в злобные проделки и проклятия. Успешные чары придают гоблинским шаманам уверенности. Положительные уровни успеха проверки сотворения можно потратить на усиление заклинания или на покупку одного очка удачи. Полученное очко может поднять удачу шамана выше максимума, но сгорает, если его не потратить до конца столкновения.</p>"
+      },
+      "effects": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "Mo8cGV4C9yHgvfiA",
+        "field": "effects",
+        "children": {
+          "5k9cv5XfTISSCl2R": {
+            "fields": {
+              "name": {
+                "source": "Night Shroud",
+                "translation": "Ночной покров"
+              }
+            },
+            "children": {}
+          }
+        }
+      }
+    },
+    "NBHYRdik3GxpH5Ik": {
+      "name": "Камнемёт",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "NBHYRdik3GxpH5Ik",
+        "field": "system.description.value",
+        "source": "<p>Any kind of greenskin catapult is called a rock lobber, regardless of how it works — if it can lob a big rock at the enemy, it’s a rock lobber. There are many different designs… trebuchets, onagers, mangonels… greenskins can’t pronounce these names, but they’ll cheerfully build one if they can. </p><p>Projectiles aren’t limited to rocks. Heavy captives work very well, especially a fat little Dwarf in plate armour or a few Gobbos trussed together. Snotlings can be fired from rock lobbers to deliver messages to enemies. Assuming they survive the landing, they recite what they have been told by rote.</p>",
+        "translation": "<p>Камнемётом зеленокожие называют любую катапульту, способную швырнуть во врага здоровый камень. Конструкций много: требушеты, онагры, мангонели. Зеленокожие не могут выговорить эти названия, зато охотно построят такую машину, если сумеют.</p><p>Камнями дело не ограничивается. Тяжёлые пленники тоже годятся, особенно упитанный гном в латах или несколько связанных гоблинов. Снотлингов запускают из камнемёта, чтобы передать врагу послание. Если гонец переживёт приземление, он повторит то, что ему велели вызубрить.</p>"
+      }
+    },
+    "OAgnlDN1WtficbUn": {
+      "name": "Болтающиеся побрякушки",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "OAgnlDN1WtficbUn",
+        "field": "system.description.value",
+        "source": "<p>Many Orc and Goblin Shamans wear bangles and pendants bedecked with bones, teeth, and petty fetishes. These items are imbued with Waaagh! power and help regulate the magical power gathered by the Shaman for the purpose of working magic. A Shaman in possession of Dangly Wotnotz may reroll a successful Casting Test in the hope of getting a better result if they wish. They must accept the results of the second roll.</p>",
+        "translation": "<p>Многие орочьи и гоблинские шаманы носят браслеты и подвески с костями, зубами и мелкими фетишами. В них заключена сила Вааагха, помогающая шаману управлять магической энергией. С такими побрякушками он может перебросить успешную проверку сотворения в расчёте на лучший результат. Второй результат обязателен.</p>"
+      }
+    },
+    "OqAGsYvaIef1akju": {
+      "name": "Бей их, пацаны!",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "OqAGsYvaIef1akju",
+        "field": "system.description.value",
+        "source": "<p>The Shaman’s encouraging yawps fill his allies with fighting fervour. For every SL scored on the Casting roll, the Shaman may grant a point of Advantage to an allied Orc, Goblin, or Hobgoblin within range. Several points of Advantage may be granted to one target or spread among those available to the Shaman. If using @UUID[Compendium.wfrp4e-up-in-arms.journals.JournalEntry.JSMqi4MYrqsPBDUL.JournalEntryPage.njjUtJFlaiYB2ZMr]{Group Advantage} add Advantage points to the Orc and Goblin pool equal to SL scored on the Casting roll.</p><p>\n\n <b>Lore:</b> <p>Orc and some Hobgoblin Shamans know an array of crude Orc magic. A selection of their repertoire is provided here. Spells of the Big Waaagh! act as conduits for massive ammounts of Waaagh! energy, and its release emboldens the hearts of nearby Orcs, Goblins, and Hobgoblins. Whenever a Character casts a spell of the Big Waaagh! any Orcs, Hobgoblins, or Goblins within Willpower yards lose any @Condition[Broken] Conditions.</p><p>",
+        "translation": "<p>Подбадривающий рёв шамана разжигает в союзниках боевой пыл. За каждый уровень успеха проверки сотворения он может дать 1 преимущество союзному орку, гоблину или хобгоблину в пределах дистанции. Очки можно отдать одной цели или распределить. При использовании @UUID[Compendium.wfrp4e-up-in-arms.journals.JournalEntry.JSMqi4MYrqsPBDUL.JournalEntryPage.njjUtJFlaiYB2ZMr]{группового преимущества} добавьте в запас орков и гоблинов столько очков, сколько уровней успеха дала проверка сотворения.</p><p><strong>Традиция магии.</strong> Орки и некоторые хобгоблины-шаманы владеют грубой орочьей магией. Заклинания Большого Вааагха пропускают огромные потоки энергии Вааагха, высвобождение которой придаёт храбрости окрестным оркам, гоблинам и хобгоблинам. Когда персонаж творит заклинание Большого Вааагха, все орки, хобгоблины и гоблины в пределах числа ярдов, равного его силе воли, снимают все состояния @Condition[Broken].</p>"
+      },
+      "effects": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "OqAGsYvaIef1akju",
+        "field": "effects",
+        "children": {
+          "6RMFrzDc2RXyQ91E": {
+            "fields": {
+              "name": {
+                "source": "Add Advantage",
+                "translation": "Добавить преимущество"
+              }
+            },
+            "children": {}
+          }
+        }
+      }
+    },
+    "PsP077722dn91NKt": {
+      "name": "Шаманский посох",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "PsP077722dn91NKt",
+        "field": "system.description.value",
+        "source": "<p>The most common magic item possessed by a Shaman is a staff adorned with all manner of gruesome trophies and shiny trinkets. These staffs attract Waaagh! energy even when other Orcs and Goblins are nowhere to be seen. Roll [[/r 1d10]] for any given staff. The Shaman always counts as being within Willpower Bonus yards of this many Orcs when Channelling, Casting, or rolling on the @Table[waaagh-miscast]{Waaagh! Miscasts Table}.</p>",
+        "translation": "<p>Чаще всего из магических вещей у шамана встречается посох, увешанный жуткими трофеями и блестящими безделушками. Посох притягивает энергию Вааагха, даже когда орков и гоблинов поблизости нет. Бросьте [[/r 1d10]] для каждого такого посоха. При проверках концентрации и сотворения, а также при бросках по @Table[waaagh-miscast]{таблице сбоев Вааагха} считайте, что столько орков находятся от шамана в пределах числа ярдов, равного его бонусу силы воли.</p>"
+      }
+    },
+    "RGx0Aq6qoooRds6U": {
+      "name": "Верховный шаман",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "RGx0Aq6qoooRds6U",
+        "field": "system.description.value",
+        "source": "<p>Few Shamans weather the trials of casting untrained magic for long, but Shaman Lords are mighty and intuitive spellcasters and may lead in place of a Warlord.</p>",
+        "translation": "<p>Мало кто из шаманов долго выдерживает испытания, которые приносит необузданная магия. Верховные шаманы владеют могучими чарами и накладывают их по наитию. Такой шаман может возглавить войско вместо военачальника.</p>"
+      },
+      "effects": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "RGx0Aq6qoooRds6U",
+        "field": "effects",
+        "children": {
+          "6qkVii02eu3Uoc4l": {
+            "fields": {
+              "name": {
+                "source": "Shaman Lord",
+                "translation": "Верховный шаман"
+              }
+            },
+            "children": {}
+          }
+        }
+      }
+    },
+    "ReQuWXVSvzjJCwUE": {
+      "name": "Злое Солнце",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "ReQuWXVSvzjJCwUE",
+        "field": "system.description.value",
+        "source": "<p>Fuelled with vast power, the Shaman wills into existence a burning core of energy with great tusks and a leering face. Targets within the Area of Effect suffer 8+SL Damage every Round and must pass a <strong>Challenging (+0) Endurance</strong> Test or receive an @Condition[Ablaze] Condition every Round.</p><p>\n\n <b>Lore:</b> <p>Orc and some Hobgoblin Shamans know an array of crude Orc magic. A selection of their repertoire is provided here. Spells of the Big Waaagh! act as conduits for massive ammounts of Waaagh! energy, and its release emboldens the hearts of nearby Orcs, Goblins, and Hobgoblins. Whenever a Character casts a spell of the Big Waaagh! any Orcs, Hobgoblins, or Goblins within Willpower yards lose any @Condition[Broken] Conditions.</p><p>",
+        "translation": "<p>Шаман волевым усилием создаёт пылающий сгусток энергии с огромными клыками и ухмыляющейся мордой. Каждый раунд цели в области действия получают урон 8 + уровни успеха и должны пройти сложную (+0) проверку выносливости, иначе получают состояние @Condition[Ablaze].</p><p><strong>Традиция магии.</strong> Орки и некоторые хобгоблины-шаманы владеют грубой орочьей магией. Заклинания Большого Вааагха пропускают огромные потоки энергии Вааагха, высвобождение которой придаёт храбрости окрестным оркам, гоблинам и хобгоблинам. Когда персонаж творит заклинание Большого Вааагха, все орки, хобгоблины и гоблины в пределах числа ярдов, равного его силе воли, снимают все состояния @Condition[Broken].</p>"
+      },
+      "effects": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "ReQuWXVSvzjJCwUE",
+        "field": "effects",
+        "children": {
+          "aK9oaKWmkbSLkiyV": {
+            "fields": {
+              "name": {
+                "source": "The Evil Sun",
+                "translation": "Злое Солнце"
+              }
+            },
+            "children": {}
+          }
+        }
+      }
+    },
+    "TNHYq6zjtAJqKhR1": {
+      "name": "Отборный боец",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "TNHYq6zjtAJqKhR1",
+        "field": "system.description.value",
+        "source": "<p>Warbands often include small coteries of elite warriors who guard important individuals or lead less-experienced warriors. Orc elites are commonly termed ‘Big ‘Uns’.</p>",
+        "translation": "<p>В боевых отрядах часто есть небольшие группы отборных воинов. Они охраняют важных особ или командуют менее опытными бойцами. Орки называют своих отборных воинов «громилами».</p>"
+      }
+    },
+    "UUmlz6ckqw4RKwpI": {
+      "name": "Мстительный взгляд",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "UUmlz6ckqw4RKwpI",
+        "field": "system.description.value",
+        "source": "<p>The Shaman sends green bolts of purest spite to fizz and explode amidst the foe. This is a <em>magic missile</em> with Damage +4 that targets everyone in the Area of Effect. Any target who takes damage must pass a <strong>Challenging (+0) Cool</strong> Test or suffer from a @Condition[Stunned] Condition.</p><p>\n\n <b>Lore:</b> <p>The spells of Goblin (and some Hobgoblin) Shamans tend to manifest the Waaagh! as spiteful tricks and hexes. Goblin Shamans grow in confidence as their spells work. If they generate any SL on their Casting Tests, they may spend it on Overcasting or may use it to buy a single Fortune Point. Fortune Points earned in this way can take the Shaman’s normal Fortune above it’s maximum, but must be spent by the end of the encounter, or are lost. </p><p>",
+        "translation": "<p>Шаман выпускает зелёные разряды чистой злобы, которые шипят и взрываются среди врагов. Это магический снаряд с уроном +4, поражающий всех в области действия. Получившие урон должны пройти сложную (+0) проверку хладнокровия или получить состояние @Condition[Stunned].</p><p><strong>Традиция магии.</strong> Гоблинские и некоторые хобгоблинские шаманы обращают силу Вааагха в злобные проделки и проклятия. Успешные чары придают гоблинским шаманам уверенности. Положительные уровни успеха проверки сотворения можно потратить на усиление заклинания или на покупку одного очка удачи. Полученное очко может поднять удачу шамана выше максимума, но сгорает, если его не потратить до конца столкновения.</p>"
+      },
+      "effects": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "UUmlz6ckqw4RKwpI",
+        "field": "effects",
+        "children": {
+          "VmypWlaXci7DRxPA": {
+            "fields": {
+              "name": {
+                "source": "Vindictive Glare",
+                "translation": "Мстительный взгляд"
+              }
+            },
+            "children": {}
+          }
+        }
+      }
+    },
+    "VQYkOVCstBYEClJ7": {
+      "name": "Башкой!",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "VQYkOVCstBYEClJ7",
+        "field": "system.description.value",
+        "source": "<p>The Shaman thrusts his head forward, projecting a force of malign green energy to assail those sensitive to magic. ‘Eadbutt is a <em>magic missile</em> that always strikes its target in the head with a Damage of +1. If the target has the @UUID[Compendium.wfrp4e-core.items.Item.1IZWRr7BYOIcqPlQ]{Aethyric Attunement} or @UUID[Compendium.wfrp4e-core.items.Item.OEjUvJKi0xmBwbS2]{Second Sight} Talents, the spell strikes with a Damage of +6.</p><p>\n\n <b>Lore:</b> <p>Orc and some Hobgoblin Shamans know an array of crude Orc magic. A selection of their repertoire is provided here. Spells of the Big Waaagh! act as conduits for massive ammounts of Waaagh! energy, and its release emboldens the hearts of nearby Orcs, Goblins, and Hobgoblins. Whenever a Character casts a spell of the Big Waaagh! any Orcs, Hobgoblins, or Goblins within Willpower yards lose any @Condition[Broken] Conditions.</p><p>",
+        "translation": "<p>Шаман резко выбрасывает голову вперёд, посылая заряд зловещей зелёной энергии. Это магический снаряд с уроном +1, всегда попадающий в голову. Если у цели есть талант @UUID[Compendium.wfrp4e-core.items.Item.1IZWRr7BYOIcqPlQ]{«Эфирная чуткость»} или @UUID[Compendium.wfrp4e-core.items.Item.OEjUvJKi0xmBwbS2]{«Второе зрение»}, урон составляет +6.</p><p><strong>Традиция магии.</strong> Орки и некоторые хобгоблины-шаманы владеют грубой орочьей магией. Заклинания Большого Вааагха пропускают огромные потоки энергии Вааагха, высвобождение которой придаёт храбрости окрестным оркам, гоблинам и хобгоблинам. Когда персонаж творит заклинание Большого Вааагха, все орки, хобгоблины и гоблины в пределах числа ярдов, равного его силе воли, снимают все состояния @Condition[Broken].</p>"
+      },
+      "effects": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "VQYkOVCstBYEClJ7",
+        "field": "effects",
+        "children": {
+          "1iZ2FXEu1pzRdQOT": {
+            "fields": {
+              "name": {
+                "source": "‘Eadbutt!",
+                "translation": "Башкой!"
+              }
+            },
+            "children": {}
+          }
+        }
+      }
+    },
+    "WBzSVh2CZu6jNmxS": {
+      "name": "Военачальник",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "WBzSVh2CZu6jNmxS",
+        "field": "system.description.value",
+        "source": "<p>The Warlord may rule over a single tribe in a particular vicinity or may command a coalition of allied or vassalised bands over a wider region.</p>",
+        "translation": "<p>Военачальник может править одним племенем в округе или командовать союзом дружественных и покорённых отрядов на обширной территории.</p>"
+      }
+    },
+    "WOGVwIbuCZCsN2az": {
+      "name": "Взор Морка",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "WOGVwIbuCZCsN2az",
+        "field": "system.description.value",
+        "source": "<p>A destructive beam of coruscating energy bursts from the Shaman’s eyes, hitting all in its path. Any living creature on a straight line in the direction of the blast is hit by a Damage +4 <em>magic missile</em>. Structures with 65 Toughness or less also take damage.</p><p>\n\n <b>Lore:</b> <p>Orc and some Hobgoblin Shamans know an array of crude Orc magic. A selection of their repertoire is provided here. Spells of the Big Waaagh! act as conduits for massive ammounts of Waaagh! energy, and its release emboldens the hearts of nearby Orcs, Goblins, and Hobgoblins. Whenever a Character casts a spell of the Big Waaagh! any Orcs, Hobgoblins, or Goblins within Willpower yards lose any @Condition[Broken] Conditions.</p><p>",
+        "translation": "<p>Из глаз шамана вырывается разрушительный луч сверкающей энергии. Каждое живое существо на прямой по направлению луча поражается магическим снарядом с уроном +4. Сооружения со стойкостью 65 и ниже тоже получают урон.</p><p><strong>Традиция магии.</strong> Орки и некоторые хобгоблины-шаманы владеют грубой орочьей магией. Заклинания Большого Вааагха пропускают огромные потоки энергии Вааагха, высвобождение которой придаёт храбрости окрестным оркам, гоблинам и хобгоблинам. Когда персонаж творит заклинание Большого Вааагха, все орки, хобгоблины и гоблины в пределах числа ярдов, равного его силе воли, снимают все состояния @Condition[Broken].</p>"
+      }
+    },
+    "YnjSPOZ8uMnaZYMe": {
+      "name": "Шаман",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "YnjSPOZ8uMnaZYMe",
+        "field": "system.description.value",
+        "source": "<p>Petty magicians and mystics, a Shaman acts as the spiritual advisor of the warband, guiding their chiefs and assisting in warfare with their crude but powerful spells.</p>",
+        "translation": "<p>Шаманы, мелкие колдуны и мистики, служат духовными наставниками отряда. Они советуют вождям и помогают в бою своей грубой, но могучей магией.</p>"
+      },
+      "effects": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "YnjSPOZ8uMnaZYMe",
+        "field": "effects",
+        "children": {
+          "06MKMkNGQtvviCGN": {
+            "fields": {
+              "name": {
+                "source": "Shaman",
+                "translation": "Шаман"
+              }
+            },
+            "children": {}
+          }
+        }
+      }
+    },
+    "cAzG6TZEin3sgIbi": {
+      "name": "Застрельщик",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "cAzG6TZEin3sgIbi",
+        "field": "system.description.value",
+        "source": "<p>Lightly armed warriors practiced in sneak attacks, harassing enemies with missiles, and keeping lookout.</p>",
+        "translation": "<p>Легковооружённые бойцы, умеющие внезапно нападать, изводить врага обстрелом и нести дозор.</p>"
+      }
+    },
+    "chlb4LvQPPm2tP5n": {
+      "name": "Желчная бурда",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "chlb4LvQPPm2tP5n",
+        "field": "system.description.value",
+        "source": "<p>The Butcher knocks back an acrid concoction of spleen and gall, causing other Ogres nearby to attack their enemies with a cold fury and bitter determination. If the spell is cast, the Butcher and all friendly Ogres within the Area of Effect develop @UUID[Compendium.wfrp4e-core.items.Item.5hH73j2NgPdsLCZN]{Hatred} against a target (or group of targets) of the Butcher’s choice.</p><p><strong>Lore:</strong></p><p>Whenever an Ogre Butcher successfully casts a spell from the Lore of The Great Maw, the offering they consume may restore their health. Roll [[/r 1d10]]. If the result is a 10, or if it is equal to or higher than the CN of the spell being cast, the Butcher recovers Wounds equal to the CN.</p><p>When Butchers suffer a miscast they do not roll on the normal miscasts table. Instead, roll [[/r 1d100]] on the @Table[gutmiscast]{Gut Magic Miscast Table}. If the miscast is a Major Miscast, add 20 to the roll.</p><p></p>",
+        "translation": "<p>Мясник залпом выпивает едкое варево из селезёнки и желчи. Окружившие его огры с холодной яростью и ожесточённой решимостью бросаются на врагов. При успешном сотворении мясник и все союзные огры в области действия испытывают @UUID[Compendium.wfrp4e-core.items.Item.5hH73j2NgPdsLCZN]{ненависть} к цели или группе целей по его выбору.</p><p><strong>Традиция магии.</strong> Когда огр-мясник успешно творит заклинание Великой Пасти, съеденное подношение может исцелить его. Бросьте [[/r 1d10]]. При результате 10 или результате не ниже сложности сотворённого заклинания мясник восстанавливает столько ран, какова сложность заклинания. При магическом сбое мясник бросает [[/r 1d100]] по @Table[gutmiscast]{таблице сбоев магии брюха}. При серьёзном сбое прибавьте к результату 20.</p>"
+      },
+      "effects": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "chlb4LvQPPm2tP5n",
+        "field": "effects",
+        "children": {
+          "Lcln9BmxPulyJRfH": {
+            "fields": {
+              "name": {
+                "source": "Bilebrew",
+                "translation": "Желчная бурда"
+              }
+            },
+            "children": {}
+          }
+        }
+      }
+    },
+    "cmuynHrQm3yOcf1U": {
+      "name": "Шаманские грибы",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "cmuynHrQm3yOcf1U",
+        "field": "system.description.value",
+        "source": "<p>Shaman Shrooms are mushrooms that have sprouted from the bodies of Night Goblin Shamans. The process is self-sustaining, for the more Shaman Shrooms a Night Goblin Shaman consumes, the more likely he is to become infested with fungi, and then perish to produce more Shaman Shroom in turn.</p><p>Despite the risk, the consumption of Shaman Shrooms by Night Goblin Shamans is common practice, as they grant the Shaman a powerful infusion of Waaagh! energy. A Shaman may eat a piece of Shaman Shroom as an Action. For the next [[/r 2d10]] Rounds, they make Channelling Tests and Casting Tests as if there are [[/r 2d10]] additional Goblins within Willpower Bonus yards. However, they also must also add this number to any results they score on the @Table[waaagh-miscast]{Waaagh! Miscast Table}.</p><p>Shaman Shrooms may also influence the result of the @Table[waaagh-miscast]{Waaagh! Miscast Table} if the Shroom Spurt result is unfortunate enough to occur.</p>",
+        "translation": "<p>Шаманские грибы вырастают на телах шаманов ночных гоблинов. Чем больше грибов ест такой шаман, тем выше риск, что грибница поселится и в нём, а после его смерти даст новый урожай.</p><p>Несмотря на риск, ночные гоблины-шаманы регулярно едят эти грибы ради мощного притока энергии Вааагха. Шаман может съесть кусочек гриба за действие. Следующие [[/r 2d10]] раундов он проходит проверки концентрации и сотворения, как если бы в пределах числа ярдов, равного его бонусу силы воли, было ещё [[/r 2d10]] гоблинов. Столько же он прибавляет к своим результатам по @Table[waaagh-miscast]{таблице сбоев Вааагха}.</p><p>Грибы могут также повлиять на результат по @Table[waaagh-miscast]{таблице сбоев Вааагха}, если выпадет грибная поросль.</p>"
+      }
+    },
+    "dOAICAm7MZATH9Ay": {
+      "name": "Медный посох",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "dOAICAm7MZATH9Ay",
+        "field": "system.description.value",
+        "source": "<p>Some of the more cunning and cautious Shamans have discovered that copper provides a suitable vector for excess Waaagh! energy. Whilst holding the staff, they count as isolated from other Orcs and Goblins (with a –2 SL penalty to Channelling or Casting Tests) and they ignore the presence of Orcs, Hobgoblins, and Goblins when rolling on the @Table[waaagh-miscast]{Waaagh! Miscasts Table}.</p>",
+        "translation": "<p>Самые хитрые и осторожные шаманы обнаружили, что медь хорошо отводит избыточную энергию Вааагха. Пока шаман держит посох, он считается изолированным от орков и гоблинов и получает –2 уровня успеха к проверкам концентрации и сотворения. При бросках по @Table[waaagh-miscast]{таблице сбоев Вааагха} он игнорирует присутствие орков, хобгоблинов и гоблинов.</p>"
+      }
+    },
+    "dPZmgt3LtDhLl5cH": {
+      "name": "Хитрый тычок",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "dPZmgt3LtDhLl5cH",
+        "field": "system.description.value",
+        "source": "<p>The Shaman enchants his allies with mischievous power to find their enemies’ weak spots. Blows struck by affected Orc and Goblin targets possess the @Property[Impale] and @Property[Penetrating] Qualities.</p><p>\n\n <b>Lore:</b> <p>The spells of Goblin (and some Hobgoblin) Shamans tend to manifest the Waaagh! as spiteful tricks and hexes. Goblin Shamans grow in confidence as their spells work. If they generate any SL on their Casting Tests, they may spend it on Overcasting or may use it to buy a single Fortune Point. Fortune Points earned in this way can take the Shaman’s normal Fortune above it’s maximum, but must be spent by the end of the encounter, or are lost. </p><p>",
+        "translation": "<p>Шаман наделяет союзников лукавой магией, которая помогает им нащупать слабые места врагов. Удары орков и гоблинов, на которых подействовало заклинание, получают качества @Property[Impale] и @Property[Penetrating].</p><p><strong>Традиция магии.</strong> Гоблинские и некоторые хобгоблинские шаманы обращают силу Вааагха в злобные проделки и проклятия. Успешные чары придают гоблинским шаманам уверенности. Положительные уровни успеха проверки сотворения можно потратить на усиление заклинания или на покупку одного очка удачи. Полученное очко может поднять удачу шамана выше максимума, но сгорает, если его не потратить до конца столкновения.</p>"
+      },
+      "effects": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "dPZmgt3LtDhLl5cH",
+        "field": "effects",
+        "children": {
+          "pju2iJbYcHu1YfSx": {
+            "fields": {
+              "name": {
+                "source": "Sneaky Stabbin’",
+                "translation": "Хитрый тычок"
+              }
+            },
+            "children": {}
+          }
+        }
+      }
+    },
+    "dQH5cgVP13CRXOfy": {
+      "name": "Камень (катапульта)"
+    },
+    "e5efRwYSsXUWpeHV": {
+      "name": "Болт (баллиста)"
+    },
+    "e6uHsikqaIgLYrj3": {
+      "name": "Рука Горка",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "e6uHsikqaIgLYrj3",
+        "field": "system.description.value",
+        "source": "<p>The Shaman conjures an enormous ethereal green hand which scoops up [[/r 1d10]] targets and plonks them down somewhere within range. Targets must be within Willpower Bonus yards of one another. On landing, they gain +1 Advantage in combat if they enter Melee immediately. If using Group Advantage add Advantage points to the Orc and Goblin pool equal to the number of targets.</p><p>\n\n <b>Lore:</b> <p>Orc and some Hobgoblin Shamans know an array of crude Orc magic. A selection of their repertoire is provided here. Spells of the Big Waaagh! act as conduits for massive ammounts of Waaagh! energy, and its release emboldens the hearts of nearby Orcs, Goblins, and Hobgoblins. Whenever a Character casts a spell of the Big Waaagh! any Orcs, Hobgoblins, or Goblins within Willpower yards lose any @Condition[Broken] Conditions.</p><p>",
+        "translation": "<p>Шаман вызывает огромную призрачную зелёную руку. Она подхватывает [[/r 1d10]] целей и плюхает их в выбранное место в пределах дистанции. Цели должны находиться друг от друга не дальше числа ярдов, равного бонусу силы воли. Приземлившись, они получают +1 преимущество, если сразу вступают в ближний бой. При использовании группового преимущества добавьте к запасу орков и гоблинов число очков, равное числу целей.</p><p><strong>Традиция магии.</strong> Орки и некоторые хобгоблины-шаманы владеют грубой орочьей магией. Заклинания Большого Вааагха пропускают огромные потоки энергии Вааагха, высвобождение которой придаёт храбрости окрестным оркам, гоблинам и хобгоблинам. Когда персонаж творит заклинание Большого Вааагха, все орки, хобгоблины и гоблины в пределах числа ярдов, равного его силе воли, снимают все состояния @Condition[Broken].</p>"
+      }
+    },
+    "emoujAp3XkO2DWNV": {
+      "name": "Набей брюхо",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "emoujAp3XkO2DWNV",
+        "field": "system.description.value",
+        "source": "<p>The Butcher consumes the large intestine of a male @UUID[Compendium.wfrp4e-tribes.actors.Actor.Kuc55dZPepnalwjD]{Mournfang}. For the duration of the spell Ogres within AoE may ignore @Condition[Broken]{Broken} Conditions.</p><p>\n\n <b>Lore:</b> <p>Whenever an Ogre Butcher successfully casts a spell from the Lore of The Great Maw, the offering they consume may restore their health. Roll [[/r 1d10]]. If the result is a 10, or if it is equal to or higher than the CN of the spell being cast, the Butcher recovers Wounds equal to the CN.</p><p>When Butchers suffer a miscast they do not roll on the normal miscasts table. Instead, roll [[/r 1d100]] on the @Table[gutmiscast]{Gut Magic Miscast Table}. If the miscast is a Major Miscast, add 20 to the roll.</p><p>",
+        "translation": "<p>Мясник съедает толстую кишку самца @UUID[Compendium.wfrp4e-tribes.actors.Actor.Kuc55dZPepnalwjD]{скорбноклыка}. На время действия заклинания огры в области действия могут игнорировать состояния @Condition[Broken]{«Сломлен»}.</p><p><strong>Традиция магии.</strong> Когда огр-мясник успешно творит заклинание Великой Пасти, съеденное подношение может исцелить его. Бросьте [[/r 1d10]]. При результате 10 или результате не ниже сложности сотворённого заклинания мясник восстанавливает столько ран, какова сложность заклинания. При магическом сбое мясник бросает [[/r 1d100]] по @Table[gutmiscast]{таблице сбоев магии брюха}. При серьёзном сбое прибавьте к результату 20.</p>"
+      },
+      "effects": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "emoujAp3XkO2DWNV",
+        "field": "effects",
+        "children": {
+          "0TWOhmTF6Zow4sdt": {
+            "fields": {
+              "name": {
+                "source": "Get Some Guts",
+                "translation": "Набей брюхо"
+              }
+            },
+            "children": {}
+          }
+        }
+      }
+    },
+    "fGCKWdOVGmJojWZk": {
+      "name": "Зудная напасть",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "fGCKWdOVGmJojWZk",
+        "field": "system.description.value",
+        "source": "<p>The Shaman scratches his armpits and cackles, uttering nasty curses of poor hygiene and fungal mites. The target suffers –1 SL to all Tests for the duration of the spell as they try to scratch themselves. If they are wearing metal armour, the penalty is increased to –2 SL.</p><p>\n\n <b>Lore:</b> <p>The spells of Goblin (and some Hobgoblin) Shamans tend to manifest the Waaagh! as spiteful tricks and hexes. Goblin Shamans grow in confidence as their spells work. If they generate any SL on their Casting Tests, they may spend it on Overcasting or may use it to buy a single Fortune Point. Fortune Points earned in this way can take the Shaman’s normal Fortune above it’s maximum, but must be spent by the end of the encounter, or are lost. </p><p>",
+        "translation": "<p>Шаман чешет подмышки, хихикает и выкрикивает мерзкие проклятия, насылая грязь и грибных клещей. Пока действует заклинание, цель отвлекается на зуд и получает –1 уровень успеха ко всем проверкам. В металлическом доспехе штраф возрастает до –2 уровней успеха.</p><p><strong>Традиция магии.</strong> Гоблинские и некоторые хобгоблинские шаманы обращают силу Вааагха в злобные проделки и проклятия. Успешные чары придают гоблинским шаманам уверенности. Положительные уровни успеха проверки сотворения можно потратить на усиление заклинания или на покупку одного очка удачи. Полученное очко может поднять удачу шамана выше максимума, но сгорает, если его не потратить до конца столкновения.</p>"
+      },
+      "effects": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "fGCKWdOVGmJojWZk",
+        "field": "effects",
+        "children": {
+          "RWcPMU9aqFOq2FRP": {
+            "fields": {
+              "name": {
+                "source": "Itchy Nuisance",
+                "translation": "Зудная напасть"
+              }
+            },
+            "children": {}
+          }
+        }
+      }
+    },
+    "h8yXaKhE0lrf493g": {
+      "name": "Идол Горка и Морка",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "h8yXaKhE0lrf493g",
+        "field": "system.description.value",
+        "source": "<p>Orcs and Goblins are known for raising great idols to their gods to mark the edges of their territory and their bases of operations. These idols come in a variety of designs. Some are formed from piles of rocks with wooden masks, others are simple wattle-and-daub frames piled high with reeking dung, and others are formed from the defaced statues of Human heroes or Dwarf ancestors. These idols are all rough and crude in their construction, but all of them depict a titanic Orc, belligerent and mighty.</p><p>These idols draw in Waaagh! energy and act as a battery of magical power, in much the same way as certain @UUID[Compendium.wfrp4e-wom.journals.JournalEntry.BBMts94CJGZ3wRMi.JournalEntryPage.5Y6IrcCljT6TZx3Q]{waystones and ley lines}. An Orc or Goblin Shaman who is within Willpower Yards of an Idol of Gork or Mork may benefit from +1 SL to any Casting and Channelling Tests they make. If the idol is specifically of Mork, then spells cast from the Lore of the Little Waaagh! benefit from an additional +1 SL provided they are successfully cast, and if the idol is specifically of Gork, then spells cast from the Lore of the Big Waaagh! benefit from an additional +1 SL provided they are successfully cast.</p><p>On rare occasions, an Idol of Gork or Mork may become so infused with Waaagh! energy that it becomes animate and rampages around. The @UUID[Compendium.wfrp4e-wom.journals.JournalEntry.PFnvyXX7in5YvVbk.JournalEntryPage.OEHbk3qDTzTA2LUn]{rules for constructs} given in Winds of Magic could be used to create a Rogue Idol of this sort.</p>",
+        "translation": "<p>Орки и гоблины воздвигают огромные идолы своих богов на границах владений и у своих становищ. Одни идолы сложены из камней и увенчаны деревянными масками, другие слеплены из глины и прутьев и завалены вонючим навозом, третьи сделаны из обезображенных статуй людских героев или гномьих предков. Все они грубо изображают могучего, воинственного орка исполинских размеров.</p><p>Идолы притягивают и накапливают энергию Вааагха, напоминая в этом некоторые @UUID[Compendium.wfrp4e-wom.journals.JournalEntry.BBMts94CJGZ3wRMi.JournalEntryPage.5Y6IrcCljT6TZx3Q]{путевые камни и силовые линии}. Орочий или гоблинский шаман в пределах числа ярдов, равного его силе воли, от идола Горка или Морка получает +1 уровень успеха к проверкам сотворения и концентрации. Если идол посвящён Морку, успешные заклинания Малого Вааагха получают ещё +1 уровень успеха. У идола Горка такой же бонус действует на успешные заклинания Большого Вааагха.</p><p>Изредка идол поглощает столько энергии Вааагха, что оживает и крушит всё вокруг. Такого взбесившегося идола можно создать по @UUID[Compendium.wfrp4e-wom.journals.JournalEntry.PFnvyXX7in5YvVbk.JournalEntryPage.OEHbk3qDTzTA2LUn]{правилам создания конструктов} из «Ветров магии».</p>"
+      }
+    },
+    "hg8h8LlIgshmkU1j": {
+      "name": "Морк тебя хочет!",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "hg8h8LlIgshmkU1j",
+        "field": "system.description.value",
+        "source": "<p>The Shaman makes a pinching gesture with its clawed hand. Mirroring this action, a great green hand descends from the heavens to pinch a target between its huge fingers. They must win an <strong>Opposed Strength</strong> Test against a Strength of 80 in order to wriggle free in time. If the test is failed, they take a hit to the body of [[/r 10]] Damage and are then dropped from a height of [[/r 2d10]] yards.</p><p>\n\n <b>Lore:</b> <p>The spells of Goblin (and some Hobgoblin) Shamans tend to manifest the Waaagh! as spiteful tricks and hexes. Goblin Shamans grow in confidence as their spells work. If they generate any SL on their Casting Tests, they may spend it on Overcasting or may use it to buy a single Fortune Point. Fortune Points earned in this way can take the Shaman’s normal Fortune above it’s maximum, but must be spent by the end of the encounter, or are lost. </p><p>",
+        "translation": "<p>Шаман щиплет воздух когтистыми пальцами. С небес спускается огромная зелёная рука и зажимает цель между гигантскими пальцами. Чтобы вовремя вывернуться, цель должна выиграть встречную проверку силы против силы 80. При провале она получает удар в корпус с уроном [[/r 10]], и рука роняет её с высоты [[/r 2d10]] ярдов.</p><p><strong>Традиция магии.</strong> Гоблинские и некоторые хобгоблинские шаманы обращают силу Вааагха в злобные проделки и проклятия. Успешные чары придают гоблинским шаманам уверенности. Положительные уровни успеха проверки сотворения можно потратить на усиление заклинания или на покупку одного очка удачи. Полученное очко может поднять удачу шамана выше максимума, но сгорает, если его не потратить до конца столкновения.</p>"
+      }
+    },
+    "hur0eMcmdCZdUIyJ": {
+      "name": "Горк поправит",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "hur0eMcmdCZdUIyJ",
+        "field": "system.description.value",
+        "source": "<p>The Shaman points a bony finger at a nearby enemy and curses them in the name of Gork. For the duration of the spell, the target suffers from a @Condition[Fatigued] Condition.</p><p>\n\n <b>Lore:</b> <p>The spells of Goblin (and some Hobgoblin) Shamans tend to manifest the Waaagh! as spiteful tricks and hexes. Goblin Shamans grow in confidence as their spells work. If they generate any SL on their Casting Tests, they may spend it on Overcasting or may use it to buy a single Fortune Point. Fortune Points earned in this way can take the Shaman’s normal Fortune above it’s maximum, but must be spent by the end of the encounter, or are lost. </p><p>",
+        "translation": "<p>Шаман указывает костлявым пальцем на врага поблизости и проклинает его именем Горка. Цель получает состояние @Condition[Fatigued] на время действия заклинания.</p><p><strong>Традиция магии.</strong> Гоблинские и некоторые хобгоблинские шаманы обращают силу Вааагха в злобные проделки и проклятия. Успешные чары придают гоблинским шаманам уверенности. Положительные уровни успеха проверки сотворения можно потратить на усиление заклинания или на покупку одного очка удачи. Полученное очко может поднять удачу шамана выше максимума, но сгорает, если его не потратить до конца столкновения.</p>"
+      },
+      "effects": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "hur0eMcmdCZdUIyJ",
+        "field": "effects",
+        "children": {
+          "eZZK6KKlTr8LxkMD": {
+            "fields": {
+              "name": {
+                "source": "Gork’ll Fix It",
+                "translation": "Горк поправит"
+              }
+            },
+            "children": {}
+          }
+        }
+      }
+    },
+    "ijf1GeGuA61xuVDo": {
+      "name": "Каменный тролль",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "ijf1GeGuA61xuVDo",
+        "field": "system.description.value",
+        "source": "<p>Stone Trolls live in mountainous areas. In times of privation, they eat the stone itself and have absorbed its qualities. They have tough, rock-like hides and display a degree of resistance to magic.</p>",
+        "translation": "<p>Каменные тролли живут в горах. В голодную пору они грызут камень и со временем переняли его свойства. Их шкура тверда, как скала, и они в некоторой степени устойчивы к магии.</p>"
+      },
+      "effects": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "ijf1GeGuA61xuVDo",
+        "field": "effects",
+        "children": {
+          "yVPOwZjyTW9RQlqH": {
+            "fields": {
+              "name": {
+                "source": "Stone Troll",
+                "translation": "Каменный тролль"
+              }
+            },
+            "children": {}
+          }
+        }
+      }
+    },
+    "py2jOQYK7QAsEvzC": {
+      "name": "Мозголоп",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "py2jOQYK7QAsEvzC",
+        "field": "system.description.value",
+        "source": "<p>Projecting his belligerence forth in a mental wave, the Shaman glowers at his target and assaults it with brain-melting force. The target immediately suffers from the @Condition[Prone] and @Condition[Stunned] Conditions, and an additional +1 @Condition[Stunned] for every +1 SL the Shaman scored on the Casting Test. If the Target suffers more @Condition[Stunned] Conditions than their Toughness Bonus, they must pass an immediate <strong>Average (+20) Cool</strong> Test. If they fail the test, they take an immediate Critical Hit to their head.</p><p>\n\n <b>Lore:</b> <p>Orc and some Hobgoblin Shamans know an array of crude Orc magic. A selection of their repertoire is provided here. Spells of the Big Waaagh! act as conduits for massive ammounts of Waaagh! energy, and its release emboldens the hearts of nearby Orcs, Goblins, and Hobgoblins. Whenever a Character casts a spell of the Big Waaagh! any Orcs, Hobgoblins, or Goblins within Willpower yards lose any @Condition[Broken] Conditions.</p><p>",
+        "translation": "<p>Шаман сверлит цель взглядом и обрушивает на неё волну ярости, способную расплавить мозг. Цель сразу получает состояния @Condition[Prone] и @Condition[Stunned], а также +1 состояние @Condition[Stunned] за каждый положительный уровень успеха проверки сотворения. Если число состояний @Condition[Stunned] превышает бонус стойкости цели, она немедленно проходит обычную (+20) проверку хладнокровия. При провале она сразу получает критическое попадание в голову.</p><p><strong>Традиция магии.</strong> Орки и некоторые хобгоблины-шаманы владеют грубой орочьей магией. Заклинания Большого Вааагха пропускают огромные потоки энергии Вааагха, высвобождение которой придаёт храбрости окрестным оркам, гоблинам и хобгоблинам. Когда персонаж творит заклинание Большого Вааагха, все орки, хобгоблины и гоблины в пределах числа ярдов, равного его силе воли, снимают все состояния @Condition[Broken].</p>"
+      },
+      "effects": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "py2jOQYK7QAsEvzC",
+        "field": "effects",
+        "children": {
+          "qMgAcuWQJYJokkYu": {
+            "fields": {
+              "name": {
+                "source": "Brainbursta",
+                "translation": "Мозголоп"
+              }
+            },
+            "children": {}
+          }
+        }
+      }
+    },
+    "sbSFZOZsTAEE7tmU": {
+      "name": "Идол Морка",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "sbSFZOZsTAEE7tmU",
+        "field": "system.description.value",
+        "source": "<p>Formed from dried and enchanted Orc dung, the Effigy of Mork provides a Shaman with insights into how to avoid the blows of his enemies. A Shaman in possession of an Effigy of Mork may reroll any Dodge Tests or Melee Tests made to oppose an attack. The results of the rerolled test must stand as the final result, even if they produce worse consequences for the Shaman.</p>",
+        "translation": "<p>Фигурка Морка сделана из высушенного и зачарованного орочьего навоза. Она подсказывает шаману, как избежать вражеского удара. Владелец может перебросить любую проверку уклонения или рукопашного боя, сделанную, чтобы противостоять атаке. Второй результат обязателен, даже если он хуже первого.</p>"
+      }
+    },
+    "scRsJYRgqjAklDyG": {
+      "name": "Троллиха-ведьма",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "scRsJYRgqjAklDyG",
+        "field": "system.description.value",
+        "source": "<p>Giant @UUID[Compendium.wfrp4e-tribes.items.Item.ywuCRPOpxJmCcaBC]{River Troll} Hags are hateful and bitter creatures, far larger and more dangerous than their common kin and able to shape the Winds of Magic. They prey upon anything foolish to enter the brackish waters in which they dwell and are often used as warnings to teach children not to wander into swamps or close to riverbanks. Troll Hags savour the flesh of Human children over that of any other creature.</p><p>The sight of a Giant River Troll Hag shambling from the water in pursuit of her prey is truly terrifying. Her massive bulk glistens with stinking swamp slime as she hefts a huge, crudely wrought net stuffed with entrapped food. Like other Trolls, Troll Hags have a voracious appetite and will eat anything. All manner of things can be found in their nets, including writhing bog-octopi, recently captured soldiers, gleaming treasures hauled from the deeps, and other fermented morsels.</p><p>Orcs sometimes lure Troll Hags from their lairs, using live Goblins on the ends of long fishing lines as bait to draw them forth. With their bellies full, the Troll Hag can be convinced to join an Orc horde onto the field of battle, their fearsome nature, massive strength, and their ability to cast hexes and curses upon their foes making them terrible enemies indeed.</p>",
+        "translation": "<p>Гигантские ведьмы из числа @UUID[Compendium.wfrp4e-tribes.items.Item.ywuCRPOpxJmCcaBC]{речных троллей} злобны и желчны, намного крупнее и опаснее обычных сородичей и умеют управлять Ветрами магии. Они охотятся на всех, кому хватило глупости сунуться в их солоноватые воды. Ими пугают детей, чтобы те держались подальше от болот и речных берегов. Из всех лакомств троллихи-ведьмы больше всего любят мясо человеческих детей.</p><p>Страшно смотреть, как гигантская речная троллиха-ведьма бредёт из воды вслед за добычей. Её туша лоснится от вонючей болотной слизи, а на плече висит огромная грубая сеть с пойманной снедью. Аппетит у ведьм такой же ненасытный, как у прочих троллей. В их сетях попадается всякое, от извивающихся болотных осьминогов и недавно пойманных солдат до сверкающих сокровищ со дна и прочих подбродивших деликатесов.</p><p>Орки порой выманивают ведьм из логовищ, цепляя живых гоблинов на длинные лески. Сытую троллиху можно уговорить вступить в орочью орду. Жуткий вид, огромная сила и умение насылать порчу и проклятия делают её грозным врагом.</p>"
+      },
+      "effects": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "scRsJYRgqjAklDyG",
+        "field": "effects",
+        "children": {
+          "j62aZAAoO2ErnW7G": {
+            "fields": {
+              "name": {
+                "source": "Troll Hag",
+                "translation": "Троллиха-ведьма"
+              }
+            },
+            "children": {}
+          }
+        }
+      }
+    },
+    "t3WDBE2wMvjU7EPS": {
+      "name": "Солдат",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "t3WDBE2wMvjU7EPS",
+        "field": "system.description.value",
+        "source": "<p>The basic creature can represent soldiers in many cases, but many are more experienced fighters.</p>",
+        "translation": "<p>Во многих случаях обычный представитель этого вида уже годится на роль солдата, хотя среди них немало более опытных бойцов.</p>"
+      }
+    },
+    "tWKNIkkT8DQfIhy5": {
+      "name": "Крепкий как гвоздь",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "tWKNIkkT8DQfIhy5",
+        "field": "system.description.value",
+        "source": "<p>The Shaman imbues a target within range with Waaagh! energy, causing them to grow increasingly belligerent and resilient. The target becomes subject to @UUID[Compendium.wfrp4e-core.items.Item.5hH73j2NgPdsLCZN]{Hatred} of all enemies, may ignore the negative effects of any Conditions or Diseases they suffer from, and gains +2 SL to any Toughness based Tests they are called on to make.</p><p>\n\n <b>Lore:</b> <p>Orc and some Hobgoblin Shamans know an array of crude Orc magic. A selection of their repertoire is provided here. Spells of the Big Waaagh! act as conduits for massive ammounts of Waaagh! energy, and its release emboldens the hearts of nearby Orcs, Goblins, and Hobgoblins. Whenever a Character casts a spell of the Big Waaagh! any Orcs, Hobgoblins, or Goblins within Willpower yards lose any @Condition[Broken] Conditions.</p><p>",
+        "translation": "<p>Шаман наполняет выбранную цель в пределах дистанции энергией Вааагха! Цель становится всё агрессивнее и выносливее. Она испытывает @UUID[Compendium.wfrp4e-core.items.Item.5hH73j2NgPdsLCZN]{ненависть} ко всем врагам, игнорирует отрицательные эффекты состояний и болезней и получает +2 уровня успеха ко всем проверкам на основе стойкости.</p><p><strong>Традиция магии.</strong> Орки и некоторые хобгоблины-шаманы владеют грубой орочьей магией. Заклинания Большого Вааагха пропускают огромные потоки энергии Вааагха, высвобождение которой придаёт храбрости окрестным оркам, гоблинам и хобгоблинам. Когда персонаж творит заклинание Большого Вааагха, все орки, хобгоблины и гоблины в пределах числа ярдов, равного его силе воли, снимают все состояния @Condition[Broken].</p>"
+      },
+      "effects": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "tWKNIkkT8DQfIhy5",
+        "field": "effects",
+        "children": {
+          "L8uiz4XbLShLeumU": {
+            "fields": {
+              "name": {
+                "source": "‘Ard as Nails",
+                "translation": "Крепкий как гвоздь"
+              }
+            },
+            "children": {}
+          }
+        }
+      }
+    },
+    "uuzN6IH7TXmp0QYc": {
+      "name": "Дитя воды",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "uuzN6IH7TXmp0QYc",
+        "field": "system.description.value",
+        "source": "<p>Whilst it is within a body of water, a @UUID[Compendium.wfrp4e-tribes.items.Item.scRsJYRgqjAklDyG]{River Troll Hag} does not suffer from the @UUID[Compendium.wfrp4e-core.items.Item.9GNpAqgsKzxZKJpp]{Stupid} Trait.</p><blockquote class=\"foundry-note\"><p>Toggle this Trait disabled when River Troll Hag is out of water. Re-enable it when she is back in water.</p></blockquote>",
+        "translation": "<p>Пока @UUID[Compendium.wfrp4e-tribes.items.Item.scRsJYRgqjAklDyG]{речная троллиха-ведьма} находится в воде, на неё не действует черта @UUID[Compendium.wfrp4e-core.items.Item.9GNpAqgsKzxZKJpp]{«Глупый»}.</p><p>Отключите эту черту, когда речная троллиха-ведьма выйдет на сушу. Снова включите её, когда она вернётся в воду.</p>"
+      },
+      "effects": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "uuzN6IH7TXmp0QYc",
+        "field": "effects",
+        "children": {
+          "84WqSxGm65CmU0TF": {
+            "fields": {
+              "name": {
+                "source": "Water Wise",
+                "translation": "Дитя воды"
+              }
+            },
+            "children": {}
+          }
+        }
+      }
+    },
+    "vWvDjz1eH74SxLES": {
+      "name": "Изголодавшийся",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "vWvDjz1eH74SxLES",
+        "field": "system.description.value",
+        "source": "<p>A @UUID[Compendium.wfrp4e-tribes.items.Item.365kCkNEguGJGZce]{Hungry Troll} is close to starving, and if it does not eat within 24 hours, it will begin to suffer from @UUID[Compendium.wfrp4e-core.journals.JournalEntry.NS3YGlJQxwTggjRX.JournalEntryPage.WCivInLZrqEtZzF4#thirst-and-starvation]{Starvation}.</p>",
+        "translation": "<p>@UUID[Compendium.wfrp4e-tribes.items.Item.365kCkNEguGJGZce]{Голодный тролль} близок к истощению. Если он не поест в течение 24 часов, он начнёт страдать от @UUID[Compendium.wfrp4e-core.journals.JournalEntry.NS3YGlJQxwTggjRX.JournalEntryPage.WCivInLZrqEtZzF4#thirst-and-starvation]{голодания}.</p>"
+      }
+    },
+    "ywuCRPOpxJmCcaBC": {
+      "name": "Речной тролль",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "ywuCRPOpxJmCcaBC",
+        "field": "system.description.value",
+        "source": "<p>River Trolls lurk in stagnant swamps and overgrown river banks. To their rank body odour is added the fetid stink of a river bottom. The reeking stench is enough to overcome the hardiest constitutions.</p>",
+        "translation": "<p>Речные тролли прячутся в затхлых болотах и на заросших берегах рек. К их едкому телесному запаху примешивается смрад речного дна. Эта вонь способна свалить с ног даже самых стойких.</p>"
+      },
+      "effects": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "ywuCRPOpxJmCcaBC",
+        "field": "effects",
+        "children": {
+          "8kUCFOW0zK7hiDEV": {
+            "fields": {
+              "name": {
+                "source": "River Troll",
+                "translation": "Речной тролль"
+              }
+            },
+            "children": {}
+          }
+        }
+      }
+    },
+    "zE4iEMZdqF9W8lbd": {
+      "name": "Желчный тролль",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "zE4iEMZdqF9W8lbd",
+        "field": "system.description.value",
+        "source": "<p>Bile Trolls are the descendants of a Troll horde which challenged a Champion of Nurgle. After feeding on their enemies’ corpses, the Bile Trolls were cursed to a pain-wracked existence, infested with virulent disease.</p>",
+        "translation": "<p>Желчные тролли произошли от орды, которая бросила вызов воителю Нургла. Нажравшись трупов врагов, тролли навлекли на себя проклятие. С тех пор они живут в муках и кишат заразой.</p>"
+      },
+      "effects": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "zE4iEMZdqF9W8lbd",
+        "field": "effects",
+        "children": {
+          "rZeZQ59tNEeLtebg": {
+            "fields": {
+              "name": {
+                "source": "Bile Troll",
+                "translation": "Желчный тролль"
+              }
+            },
+            "children": {}
+          }
+        }
+      }
+    },
+    "zJ17JHDXzMNGmVb3": {
+      "name": "Старый тролль",
+      "description": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "zJ17JHDXzMNGmVb3",
+        "field": "system.description.value",
+        "source": "<p>As Trolls get older, they grow in size but their thoughts slow down. The earth grows up around them, until one might not even notice they were there.</p>",
+        "translation": "<p>С возрастом тролли растут, а мысли у них ворочаются всё медленнее. Земля наползает на них, пока они почти не сливаются с местностью.</p>"
+      },
+      "effects": {
+        "collection": "wfrp4e-tribes.items",
+        "documentId": "zJ17JHDXzMNGmVb3",
+        "field": "effects",
+        "children": {
+          "72MdjbZOn9Q4hZWu": {
+            "fields": {
+              "name": {
+                "source": "Old Troll",
+                "translation": "Старый тролль"
+              }
+            },
+            "children": {}
+          }
+        }
+      }
+    }
+  }
+}
