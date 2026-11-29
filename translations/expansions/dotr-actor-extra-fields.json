@@ -1,0 +1,3498 @@
+{
+  "status": "authoring-not-integrated",
+  "entries": {
+    "0aLc5yLyQhzzQ0Aj": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "0aLc5yLyQhzzQ0Aj",
+          "type": "creature",
+          "field": "species",
+          "source": "Eel",
+          "translation": "Угорь"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "0aLc5yLyQhzzQ0Aj",
+          "type": "creature",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "0fjPbArcl7uXDEnT": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "0fjPbArcl7uXDEnT",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "0fjPbArcl7uXDEnT",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "1rnx5OhLRhiUK29X": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "1rnx5OhLRhiUK29X",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "1rnx5OhLRhiUK29X",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "21NIcfvb7eXZqiIo": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "21NIcfvb7eXZqiIo",
+          "type": "npc",
+          "field": "species",
+          "source": "human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "21NIcfvb7eXZqiIo",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "2H4qR0ucLiZYxcDG": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "2H4qR0ucLiZYxcDG",
+          "type": "creature",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "2H4qR0ucLiZYxcDG",
+          "type": "creature",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "2IwkTzKIsxtjA4AG": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "2IwkTzKIsxtjA4AG",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "2IwkTzKIsxtjA4AG",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "2YjfKNdAtKcfdDq1": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "2YjfKNdAtKcfdDq1",
+          "type": "creature",
+          "field": "species",
+          "source": "???",
+          "translation": "???"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "2YjfKNdAtKcfdDq1",
+          "type": "creature",
+          "field": "gender",
+          "source": "???",
+          "translation": "???"
+        }
+      }
+    },
+    "2fsU3gUUNfv86mhk": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "2fsU3gUUNfv86mhk",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "2fsU3gUUNfv86mhk",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "2zSEEFf1JgTfQ0EM": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "2zSEEFf1JgTfQ0EM",
+          "type": "creature",
+          "field": "species",
+          "source": "Rat",
+          "translation": "Крыса"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "2zSEEFf1JgTfQ0EM",
+          "type": "creature",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "32A6e6Jf4SpKmASY": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "32A6e6Jf4SpKmASY",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "32A6e6Jf4SpKmASY",
+          "type": "npc",
+          "field": "gender",
+          "source": "Female",
+          "translation": "Женский"
+        }
+      }
+    },
+    "3FqEfKT0KpcN2cVB": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "3FqEfKT0KpcN2cVB",
+          "type": "creature",
+          "field": "species",
+          "source": "Mutant Bee",
+          "translation": "Пчела-мутант"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "3FqEfKT0KpcN2cVB",
+          "type": "creature",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "3K8n0EmzIvvO8CaK": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "3K8n0EmzIvvO8CaK",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "3K8n0EmzIvvO8CaK",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "3VsyPdeVxnTzUQPk": {
+      "fields": {}
+    },
+    "3zrEqowes3kjsbOP": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "3zrEqowes3kjsbOP",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "3zrEqowes3kjsbOP",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "4OxcJ5fd6Hy9sQfj": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "4OxcJ5fd6Hy9sQfj",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "4OxcJ5fd6Hy9sQfj",
+          "type": "npc",
+          "field": "gender",
+          "source": "Female",
+          "translation": "Женский"
+        }
+      }
+    },
+    "56PL8nepVxx51FC7": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "56PL8nepVxx51FC7",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "56PL8nepVxx51FC7",
+          "type": "npc",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "5EI89gq14N3aYdg3": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "5EI89gq14N3aYdg3",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "5EI89gq14N3aYdg3",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "5WdFdIexAZYHMCN0": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "5WdFdIexAZYHMCN0",
+          "type": "creature",
+          "field": "species",
+          "source": "Goblin",
+          "translation": "Гоблин"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "5WdFdIexAZYHMCN0",
+          "type": "creature",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "5y0HNZkm3anFiGY2": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "5y0HNZkm3anFiGY2",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "5y0HNZkm3anFiGY2",
+          "type": "npc",
+          "field": "gender",
+          "source": "Female",
+          "translation": "Женский"
+        }
+      }
+    },
+    "6455iMweyeMpYj9T": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "6455iMweyeMpYj9T",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "6455iMweyeMpYj9T",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "6ErSA0Dmya7Yt9Lk": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "6ErSA0Dmya7Yt9Lk",
+          "type": "creature",
+          "field": "species",
+          "source": "Mutant",
+          "translation": "Мутант"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "6ErSA0Dmya7Yt9Lk",
+          "type": "creature",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "6SQWHEzmXNuVfB8N": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "6SQWHEzmXNuVfB8N",
+          "type": "creature",
+          "field": "species",
+          "source": "Lashworm",
+          "translation": "Червь-плеть"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "6SQWHEzmXNuVfB8N",
+          "type": "creature",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "6o2DfWDmpdgu5mUX": {
+      "fields": {}
+    },
+    "711ez0jzjfbrb3HE": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "711ez0jzjfbrb3HE",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "711ez0jzjfbrb3HE",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "7BD2QUJGN6y51kat": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "7BD2QUJGN6y51kat",
+          "type": "creature",
+          "field": "species",
+          "source": "Birdfolk",
+          "translation": "Птицелюд"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "7BD2QUJGN6y51kat",
+          "type": "creature",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "7a5vHhRxCI7ZsI09": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "7a5vHhRxCI7ZsI09",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "7a5vHhRxCI7ZsI09",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "7mmA4GXfSyR5H6Lz": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "7mmA4GXfSyR5H6Lz",
+          "type": "creature",
+          "field": "species",
+          "source": "???",
+          "translation": "???"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "7mmA4GXfSyR5H6Lz",
+          "type": "creature",
+          "field": "gender",
+          "source": "???",
+          "translation": "???"
+        }
+      }
+    },
+    "7sMQmh6ECevj7KAl": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "7sMQmh6ECevj7KAl",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "7sMQmh6ECevj7KAl",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "8pGP8RfiG76nMJsC": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "8pGP8RfiG76nMJsC",
+          "type": "creature",
+          "field": "species",
+          "source": "Great Wolf",
+          "translation": "Большой волк"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "8pGP8RfiG76nMJsC",
+          "type": "creature",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "8qOHq9fNYatIn63r": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "8qOHq9fNYatIn63r",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "8qOHq9fNYatIn63r",
+          "type": "npc",
+          "field": "gender",
+          "source": "Female",
+          "translation": "Женский"
+        }
+      }
+    },
+    "8xYAPlRLgbNOq519": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "8xYAPlRLgbNOq519",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "8xYAPlRLgbNOq519",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "9VrWyL1JVLRtY8au": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "9VrWyL1JVLRtY8au",
+          "type": "creature",
+          "field": "species",
+          "source": "Mutant",
+          "translation": "Мутант"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "9VrWyL1JVLRtY8au",
+          "type": "creature",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "9gvp0PubHNk46yNf": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "9gvp0PubHNk46yNf",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "9gvp0PubHNk46yNf",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "9mZPLMfkYwwdO9z7": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "9mZPLMfkYwwdO9z7",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "9mZPLMfkYwwdO9z7",
+          "type": "npc",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "A40D3OX5hJKF2xuk": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "A40D3OX5hJKF2xuk",
+          "type": "creature",
+          "field": "species",
+          "source": "Mutant",
+          "translation": "Мутант"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "A40D3OX5hJKF2xuk",
+          "type": "creature",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "AUpwf9ZR5IMVgyHm": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "AUpwf9ZR5IMVgyHm",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "AUpwf9ZR5IMVgyHm",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "Az8G5vd6t6lQk1hU": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "Az8G5vd6t6lQk1hU",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "Az8G5vd6t6lQk1hU",
+          "type": "npc",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "BH888JnCTxvs6dV3": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "BH888JnCTxvs6dV3",
+          "type": "creature",
+          "field": "species",
+          "source": "Naiad",
+          "translation": "Наяда"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "BH888JnCTxvs6dV3",
+          "type": "creature",
+          "field": "gender",
+          "source": "???",
+          "translation": "???"
+        }
+      }
+    },
+    "BNaGZ8zGdxKgIGvf": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "BNaGZ8zGdxKgIGvf",
+          "type": "npc",
+          "field": "species",
+          "source": "Halfling",
+          "translation": "Полурослик"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "BNaGZ8zGdxKgIGvf",
+          "type": "npc",
+          "field": "gender",
+          "source": "Female",
+          "translation": "Женский"
+        }
+      }
+    },
+    "Bu4Cw65z1l7t4T0y": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "Bu4Cw65z1l7t4T0y",
+          "type": "creature",
+          "field": "species",
+          "source": "Mutant",
+          "translation": "Мутант"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "Bu4Cw65z1l7t4T0y",
+          "type": "creature",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "CCk4qz0jmWzCRwHM": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "CCk4qz0jmWzCRwHM",
+          "type": "npc",
+          "field": "species",
+          "source": "human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "CCk4qz0jmWzCRwHM",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "CYQmOXaBgNR1PvD9": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "CYQmOXaBgNR1PvD9",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "CYQmOXaBgNR1PvD9",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "CtTU5wISlfEESPXJ": {
+      "fields": {}
+    },
+    "DRlS1CNBxnVL4aim": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "DRlS1CNBxnVL4aim",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "DRlS1CNBxnVL4aim",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "DosEWIDMLtXPCMSo": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "DosEWIDMLtXPCMSo",
+          "type": "npc",
+          "field": "species",
+          "source": "Halfling",
+          "translation": "Полурослик"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "DosEWIDMLtXPCMSo",
+          "type": "npc",
+          "field": "gender",
+          "source": "Female",
+          "translation": "Женский"
+        }
+      }
+    },
+    "Ds6XjlKZSuu1AjpK": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "Ds6XjlKZSuu1AjpK",
+          "type": "creature",
+          "field": "species",
+          "source": "Plant",
+          "translation": "Растение"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "Ds6XjlKZSuu1AjpK",
+          "type": "creature",
+          "field": "gender",
+          "source": "None",
+          "translation": "Отсутствует"
+        }
+      }
+    },
+    "E7b6S4q7thsdgt59": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "E7b6S4q7thsdgt59",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "E7b6S4q7thsdgt59",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "Ee0M4M7ROmyzNhDl": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "Ee0M4M7ROmyzNhDl",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "Ee0M4M7ROmyzNhDl",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "FTT9hoFswIqAW9do": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "FTT9hoFswIqAW9do",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "FTT9hoFswIqAW9do",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "GRnpBS560hRuoOZd": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "GRnpBS560hRuoOZd",
+          "type": "creature",
+          "field": "species",
+          "source": "Skaven",
+          "translation": "Скавен"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "GRnpBS560hRuoOZd",
+          "type": "creature",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "GeRv4d2bJgr9H91m": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "GeRv4d2bJgr9H91m",
+          "type": "creature",
+          "field": "species",
+          "source": "Leech",
+          "translation": "Пиявка"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "GeRv4d2bJgr9H91m",
+          "type": "creature",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "HFBU4BWGtCS88beo": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "HFBU4BWGtCS88beo",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "HFBU4BWGtCS88beo",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "HFtAZZmdaSukdtkd": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "HFtAZZmdaSukdtkd",
+          "type": "creature",
+          "field": "species",
+          "source": "Undead",
+          "translation": "Нежить"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "HFtAZZmdaSukdtkd",
+          "type": "creature",
+          "field": "gender",
+          "source": "Female",
+          "translation": "Женский"
+        }
+      }
+    },
+    "HS6NMMKkoJhOmVAD": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "HS6NMMKkoJhOmVAD",
+          "type": "creature",
+          "field": "species",
+          "source": "Bat",
+          "translation": "Летучая мышь"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "HS6NMMKkoJhOmVAD",
+          "type": "creature",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "HoRIcFyhgSPLyrd0": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "HoRIcFyhgSPLyrd0",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "HoRIcFyhgSPLyrd0",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "I9jJAXajLasIuM2b": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "I9jJAXajLasIuM2b",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "I9jJAXajLasIuM2b",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "INWIvCzyaigunduj": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "INWIvCzyaigunduj",
+          "type": "creature",
+          "field": "species",
+          "source": "Goblin",
+          "translation": "Гоблин"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "INWIvCzyaigunduj",
+          "type": "creature",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "Igcx6uFlJrzMplWY": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "Igcx6uFlJrzMplWY",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "Igcx6uFlJrzMplWY",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "J2cgcgVT1mCOPKaQ": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "J2cgcgVT1mCOPKaQ",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "J2cgcgVT1mCOPKaQ",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "J2gcD0wui2vjEoLB": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "J2gcD0wui2vjEoLB",
+          "type": "character",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "J2gcD0wui2vjEoLB",
+          "type": "character",
+          "field": "gender",
+          "source": "Female",
+          "translation": "Женский"
+        }
+      }
+    },
+    "JPH3aDjaHPMg9sps": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "JPH3aDjaHPMg9sps",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "JPH3aDjaHPMg9sps",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "JgMiudqnXlYViAOG": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "JgMiudqnXlYViAOG",
+          "type": "npc",
+          "field": "species",
+          "source": "Halfling",
+          "translation": "Полурослик"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "JgMiudqnXlYViAOG",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "JhWLUo9i2TV6BRUG": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "JhWLUo9i2TV6BRUG",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "JhWLUo9i2TV6BRUG",
+          "type": "npc",
+          "field": "gender",
+          "source": "Female",
+          "translation": "Женский"
+        }
+      }
+    },
+    "Jlcjyb5lQKNExquT": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "Jlcjyb5lQKNExquT",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "Jlcjyb5lQKNExquT",
+          "type": "npc",
+          "field": "gender",
+          "source": "Female",
+          "translation": "Женский"
+        }
+      }
+    },
+    "Jt8EG8i0KLadHXju": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "Jt8EG8i0KLadHXju",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "Jt8EG8i0KLadHXju",
+          "type": "npc",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "JxoG6n49gRjNg6kR": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "JxoG6n49gRjNg6kR",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "JxoG6n49gRjNg6kR",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "KE2xU8UltLaCnulO": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "KE2xU8UltLaCnulO",
+          "type": "creature",
+          "field": "species",
+          "source": "Undead",
+          "translation": "Нежить"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "KE2xU8UltLaCnulO",
+          "type": "creature",
+          "field": "gender",
+          "source": "???",
+          "translation": "???"
+        }
+      }
+    },
+    "LMxMQ4wJqeoFmDhj": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "LMxMQ4wJqeoFmDhj",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "LMxMQ4wJqeoFmDhj",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "LU1GuIBsrcwGkNjR": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "LU1GuIBsrcwGkNjR",
+          "type": "creature",
+          "field": "species",
+          "source": "Varies",
+          "translation": "Различные"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "LU1GuIBsrcwGkNjR",
+          "type": "creature",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "LskCuTumSjA0zyDs": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "LskCuTumSjA0zyDs",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "LskCuTumSjA0zyDs",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "MZzOguXqybtVxIDy": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "MZzOguXqybtVxIDy",
+          "type": "npc",
+          "field": "species",
+          "source": "Dwarf",
+          "translation": "Гном"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "MZzOguXqybtVxIDy",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "McYjz3uPeqrIFE8a": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "McYjz3uPeqrIFE8a",
+          "type": "npc",
+          "field": "species",
+          "source": "High Elf",
+          "translation": "Высший эльф"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "McYjz3uPeqrIFE8a",
+          "type": "npc",
+          "field": "gender",
+          "source": "Female",
+          "translation": "Женский"
+        }
+      }
+    },
+    "MfPomxv4rLduRmsV": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "MfPomxv4rLduRmsV",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "MfPomxv4rLduRmsV",
+          "type": "npc",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "Mz3PWB0kZ8WlussY": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "Mz3PWB0kZ8WlussY",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "Mz3PWB0kZ8WlussY",
+          "type": "npc",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "NMka0BEZ7togXyi6": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "NMka0BEZ7togXyi6",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "NMka0BEZ7togXyi6",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "NSfa2kFiXH3Wwtwe": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "NSfa2kFiXH3Wwtwe",
+          "type": "creature",
+          "field": "species",
+          "source": "Undead",
+          "translation": "Нежить"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "NSfa2kFiXH3Wwtwe",
+          "type": "creature",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "NTvkBP3VP4dtBqM0": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "NTvkBP3VP4dtBqM0",
+          "type": "npc",
+          "field": "species",
+          "source": "human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "NTvkBP3VP4dtBqM0",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "NYxZVvgONdp6LbbP": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "NYxZVvgONdp6LbbP",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "NYxZVvgONdp6LbbP",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "NvVdp4mo6drBuE7M": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "NvVdp4mo6drBuE7M",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "NvVdp4mo6drBuE7M",
+          "type": "npc",
+          "field": "gender",
+          "source": "Female",
+          "translation": "Женский"
+        }
+      }
+    },
+    "O1PE3Ycum6EgmSiC": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "O1PE3Ycum6EgmSiC",
+          "type": "npc",
+          "field": "species",
+          "source": "Dwarf",
+          "translation": "Гном"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "O1PE3Ycum6EgmSiC",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "OF35NiRpF5Nmbl2z": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "OF35NiRpF5Nmbl2z",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "OF35NiRpF5Nmbl2z",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "OhZFJJ3YkKyvy4To": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "OhZFJJ3YkKyvy4To",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "OhZFJJ3YkKyvy4To",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "PYnvQPEqN5cWcDlo": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "PYnvQPEqN5cWcDlo",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "PYnvQPEqN5cWcDlo",
+          "type": "npc",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "Pa77IT9maJR1nU7M": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "Pa77IT9maJR1nU7M",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "Pa77IT9maJR1nU7M",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "Qmhw9ADBYj0XDs5f": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "Qmhw9ADBYj0XDs5f",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "Qmhw9ADBYj0XDs5f",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "QtGfWms9MAFQ8BvO": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "QtGfWms9MAFQ8BvO",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "QtGfWms9MAFQ8BvO",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "R1IWXaphx1LoMgkX": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "R1IWXaphx1LoMgkX",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "R1IWXaphx1LoMgkX",
+          "type": "npc",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "R47duWq7Qvtg00MV": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "R47duWq7Qvtg00MV",
+          "type": "creature",
+          "field": "species",
+          "source": "???",
+          "translation": "???"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "R47duWq7Qvtg00MV",
+          "type": "creature",
+          "field": "gender",
+          "source": "???",
+          "translation": "???"
+        }
+      }
+    },
+    "RFvY1DZtLCZVC1u0": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "RFvY1DZtLCZVC1u0",
+          "type": "creature",
+          "field": "species",
+          "source": "Varies",
+          "translation": "Различные"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "RFvY1DZtLCZVC1u0",
+          "type": "creature",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "RtDDue3g8fFFNPKT": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "RtDDue3g8fFFNPKT",
+          "type": "npc",
+          "field": "species",
+          "source": "Dwarf",
+          "translation": "Гном"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "RtDDue3g8fFFNPKT",
+          "type": "npc",
+          "field": "gender",
+          "source": "Miner",
+          "translation": "Шахтёр"
+        }
+      }
+    },
+    "SF8pUozAlQ7gFSbw": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "SF8pUozAlQ7gFSbw",
+          "type": "creature",
+          "field": "species",
+          "source": "Varies",
+          "translation": "Различные"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "SF8pUozAlQ7gFSbw",
+          "type": "creature",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "TqgaIwyTYxDr4Dbh": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "TqgaIwyTYxDr4Dbh",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "TqgaIwyTYxDr4Dbh",
+          "type": "npc",
+          "field": "gender",
+          "source": "Female",
+          "translation": "Женский"
+        }
+      }
+    },
+    "TwMIxQHXELK0cOnW": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "TwMIxQHXELK0cOnW",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "TwMIxQHXELK0cOnW",
+          "type": "npc",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "UQH4LgHVYsuRJNJs": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "UQH4LgHVYsuRJNJs",
+          "type": "creature",
+          "field": "species",
+          "source": "Undead",
+          "translation": "Нежить"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "UQH4LgHVYsuRJNJs",
+          "type": "creature",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "USyqhyNdCSObjPB4": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "USyqhyNdCSObjPB4",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "USyqhyNdCSObjPB4",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "UwiVxXsGAf3FqNtp": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "UwiVxXsGAf3FqNtp",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "UwiVxXsGAf3FqNtp",
+          "type": "npc",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "VdK2FAqQTqT0Y19Q": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "VdK2FAqQTqT0Y19Q",
+          "type": "creature",
+          "field": "species",
+          "source": "Skaven",
+          "translation": "Скавен"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "VdK2FAqQTqT0Y19Q",
+          "type": "creature",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "VrW95rsxRaz16SJK": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "VrW95rsxRaz16SJK",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "VrW95rsxRaz16SJK",
+          "type": "npc",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "WRadDGyMqHvgOBYv": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "WRadDGyMqHvgOBYv",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "WRadDGyMqHvgOBYv",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "WVl9WYluoFPfEh9Y": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "WVl9WYluoFPfEh9Y",
+          "type": "creature",
+          "field": "species",
+          "source": "Daemon",
+          "translation": "Демон"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "WVl9WYluoFPfEh9Y",
+          "type": "creature",
+          "field": "gender",
+          "source": "???",
+          "translation": "???"
+        }
+      }
+    },
+    "WfxapBOJ8gADyiNw": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "WfxapBOJ8gADyiNw",
+          "type": "creature",
+          "field": "species",
+          "source": "Cat",
+          "translation": "Кошка"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "WfxapBOJ8gADyiNw",
+          "type": "creature",
+          "field": "gender",
+          "source": "Female",
+          "translation": "Женский"
+        }
+      }
+    },
+    "WsWe8ZcQYJpa3NsE": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "WsWe8ZcQYJpa3NsE",
+          "type": "creature",
+          "field": "species",
+          "source": "Mutant",
+          "translation": "Мутант"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "WsWe8ZcQYJpa3NsE",
+          "type": "creature",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "WwacZBjM7X2WLkp2": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "WwacZBjM7X2WLkp2",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "WwacZBjM7X2WLkp2",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "XBQJexqsDA8sBzc0": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "XBQJexqsDA8sBzc0",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "XBQJexqsDA8sBzc0",
+          "type": "npc",
+          "field": "gender",
+          "source": "Female",
+          "translation": "Женский"
+        }
+      }
+    },
+    "XRQKQgOkJ3PZ8yiq": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "XRQKQgOkJ3PZ8yiq",
+          "type": "creature",
+          "field": "species",
+          "source": "???",
+          "translation": "???"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "XRQKQgOkJ3PZ8yiq",
+          "type": "creature",
+          "field": "gender",
+          "source": "???",
+          "translation": "???"
+        }
+      }
+    },
+    "XmHuHn4qcnPhbMni": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "XmHuHn4qcnPhbMni",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "XmHuHn4qcnPhbMni",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "XnbjVh5LNivuiSX6": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "XnbjVh5LNivuiSX6",
+          "type": "creature",
+          "field": "species",
+          "source": "Amoeba",
+          "translation": "Амёба"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "XnbjVh5LNivuiSX6",
+          "type": "creature",
+          "field": "gender",
+          "source": "???",
+          "translation": "???"
+        }
+      }
+    },
+    "XuxvUnVILyAvhDw1": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "XuxvUnVILyAvhDw1",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "XuxvUnVILyAvhDw1",
+          "type": "npc",
+          "field": "gender",
+          "source": "Female",
+          "translation": "Женский"
+        }
+      }
+    },
+    "Y6YXumQskhYNhT4c": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "Y6YXumQskhYNhT4c",
+          "type": "creature",
+          "field": "species",
+          "source": "Gor",
+          "translation": "Гор"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "Y6YXumQskhYNhT4c",
+          "type": "creature",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "YhsQVv2v2HLQ64rG": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "YhsQVv2v2HLQ64rG",
+          "type": "creature",
+          "field": "species",
+          "source": "Leech",
+          "translation": "Пиявка"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "YhsQVv2v2HLQ64rG",
+          "type": "creature",
+          "field": "gender",
+          "source": "???",
+          "translation": "???"
+        }
+      }
+    },
+    "YtXOCYBXgY0SHh3N": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "YtXOCYBXgY0SHh3N",
+          "type": "creature",
+          "field": "species",
+          "source": "Undead",
+          "translation": "Нежить"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "YtXOCYBXgY0SHh3N",
+          "type": "creature",
+          "field": "gender",
+          "source": "???",
+          "translation": "???"
+        }
+      }
+    },
+    "aGPAXAzBh5AnTWFl": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "aGPAXAzBh5AnTWFl",
+          "type": "npc",
+          "field": "species",
+          "source": "Dwarf",
+          "translation": "Гном"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "aGPAXAzBh5AnTWFl",
+          "type": "npc",
+          "field": "gender",
+          "source": "Female",
+          "translation": "Женский"
+        }
+      }
+    },
+    "aXFzRsefQ7YCXxOj": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "aXFzRsefQ7YCXxOj",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "aXFzRsefQ7YCXxOj",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "akXzwoLHUzChhRT0": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "akXzwoLHUzChhRT0",
+          "type": "creature",
+          "field": "species",
+          "source": "Undead",
+          "translation": "Нежить"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "akXzwoLHUzChhRT0",
+          "type": "creature",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "bUxA8zyayMarTXP7": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "bUxA8zyayMarTXP7",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "bUxA8zyayMarTXP7",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "bdIAKK02PKbvCLFu": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "bdIAKK02PKbvCLFu",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "bdIAKK02PKbvCLFu",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "coToMwKXdQLbuDVF": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "coToMwKXdQLbuDVF",
+          "type": "creature",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "coToMwKXdQLbuDVF",
+          "type": "creature",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "d27DUTrCLXj4o4gX": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "d27DUTrCLXj4o4gX",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "d27DUTrCLXj4o4gX",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "d5DOFEHcSsypKaNB": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "d5DOFEHcSsypKaNB",
+          "type": "npc",
+          "field": "species",
+          "source": "Halfling",
+          "translation": "Полурослик"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "d5DOFEHcSsypKaNB",
+          "type": "npc",
+          "field": "gender",
+          "source": "Female",
+          "translation": "Женский"
+        }
+      }
+    },
+    "dEVeJ9SMkWL55IHn": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "dEVeJ9SMkWL55IHn",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "dEVeJ9SMkWL55IHn",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "eOCJDasiygZbx7An": {
+      "fields": {}
+    },
+    "eTJhA0G9taNJ78hr": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "eTJhA0G9taNJ78hr",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "eTJhA0G9taNJ78hr",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "eXgTGfKnR4vhgZnQ": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "eXgTGfKnR4vhgZnQ",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "eXgTGfKnR4vhgZnQ",
+          "type": "npc",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "ev6i3B7kdmRXOdIu": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "ev6i3B7kdmRXOdIu",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "ev6i3B7kdmRXOdIu",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "fmUd7AtbJckbiWo6": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "fmUd7AtbJckbiWo6",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "fmUd7AtbJckbiWo6",
+          "type": "npc",
+          "field": "gender",
+          "source": "Female",
+          "translation": "Женский"
+        }
+      }
+    },
+    "fstf0N5z3RRwl9J2": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "fstf0N5z3RRwl9J2",
+          "type": "creature",
+          "field": "species",
+          "source": "Stirpike",
+          "translation": "Штирская щука"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "fstf0N5z3RRwl9J2",
+          "type": "creature",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "g16FaMiaWUfmpLZA": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "g16FaMiaWUfmpLZA",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "g16FaMiaWUfmpLZA",
+          "type": "npc",
+          "field": "gender",
+          "source": "Female",
+          "translation": "Женский"
+        }
+      }
+    },
+    "g1nyFfw4nqArxQXK": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "g1nyFfw4nqArxQXK",
+          "type": "creature",
+          "field": "species",
+          "source": "Rats",
+          "translation": "Крысы"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "g1nyFfw4nqArxQXK",
+          "type": "creature",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "gZciwzFWtZkP9AEH": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "gZciwzFWtZkP9AEH",
+          "type": "creature",
+          "field": "species",
+          "source": "Raven",
+          "translation": "Ворон"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "gZciwzFWtZkP9AEH",
+          "type": "creature",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "gjlMsoOEcSH8lNQs": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "gjlMsoOEcSH8lNQs",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "gjlMsoOEcSH8lNQs",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "gl8HCJtwlr8FdrLY": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "gl8HCJtwlr8FdrLY",
+          "type": "creature",
+          "field": "species",
+          "source": "Undead",
+          "translation": "Нежить"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "gl8HCJtwlr8FdrLY",
+          "type": "creature",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "hRwq4t2RXObUIk7K": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "hRwq4t2RXObUIk7K",
+          "type": "npc",
+          "field": "species",
+          "source": "Dwarf",
+          "translation": "Гном"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "hRwq4t2RXObUIk7K",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "hnyW0UNguefePWsi": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "hnyW0UNguefePWsi",
+          "type": "npc",
+          "field": "species",
+          "source": "Dwarf",
+          "translation": "Гном"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "hnyW0UNguefePWsi",
+          "type": "npc",
+          "field": "gender",
+          "source": "Female",
+          "translation": "Женский"
+        }
+      }
+    },
+    "ihG2gFIFF6Ai5Gik": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "ihG2gFIFF6Ai5Gik",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "ihG2gFIFF6Ai5Gik",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "j3XNhduYwpEeBcOk": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "j3XNhduYwpEeBcOk",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "j3XNhduYwpEeBcOk",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "je17I8EOzdG7s5lz": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "je17I8EOzdG7s5lz",
+          "type": "creature",
+          "field": "species",
+          "source": "Mutant",
+          "translation": "Мутант"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "je17I8EOzdG7s5lz",
+          "type": "creature",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "jxwUeDvGdm2xU4hG": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "jxwUeDvGdm2xU4hG",
+          "type": "npc",
+          "field": "species",
+          "source": "Dwarf",
+          "translation": "Гном"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "jxwUeDvGdm2xU4hG",
+          "type": "npc",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "kMZg1EbDjxYSQrWu": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "kMZg1EbDjxYSQrWu",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "kMZg1EbDjxYSQrWu",
+          "type": "npc",
+          "field": "gender",
+          "source": "Female",
+          "translation": "Женский"
+        }
+      }
+    },
+    "kyAFKxInnAxoqJfL": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "kyAFKxInnAxoqJfL",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "kyAFKxInnAxoqJfL",
+          "type": "npc",
+          "field": "gender",
+          "source": "Female",
+          "translation": "Женский"
+        }
+      }
+    },
+    "l4L2tkcw2A2ELU0F": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "l4L2tkcw2A2ELU0F",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "l4L2tkcw2A2ELU0F",
+          "type": "npc",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "lA6XlTfB9AyH8JVn": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "lA6XlTfB9AyH8JVn",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "lA6XlTfB9AyH8JVn",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "lYCFrEGSkken5SBz": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "lYCFrEGSkken5SBz",
+          "type": "creature",
+          "field": "species",
+          "source": "Varies",
+          "translation": "Различные"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "lYCFrEGSkken5SBz",
+          "type": "creature",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "lwV4qSJ0n31COQ0a": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "lwV4qSJ0n31COQ0a",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "lwV4qSJ0n31COQ0a",
+          "type": "npc",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "mgg2XiN562IP1e2J": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "mgg2XiN562IP1e2J",
+          "type": "creature",
+          "field": "species",
+          "source": "Undead",
+          "translation": "Нежить"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "mgg2XiN562IP1e2J",
+          "type": "creature",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "nhQTMg511YdopqJI": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "nhQTMg511YdopqJI",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "nhQTMg511YdopqJI",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "nlrew23beZAtLPNo": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "nlrew23beZAtLPNo",
+          "type": "creature",
+          "field": "species",
+          "source": "Mutant",
+          "translation": "Мутант"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "nlrew23beZAtLPNo",
+          "type": "creature",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "o4Tigb2IUzxySP16": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "o4Tigb2IUzxySP16",
+          "type": "creature",
+          "field": "species",
+          "source": "Minotaur",
+          "translation": "Минотавр"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "o4Tigb2IUzxySP16",
+          "type": "creature",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "o70nVj9zFugOHPoP": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "o70nVj9zFugOHPoP",
+          "type": "creature",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "o70nVj9zFugOHPoP",
+          "type": "creature",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "o7qH1nfVzjVKd3Tx": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "o7qH1nfVzjVKd3Tx",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "o7qH1nfVzjVKd3Tx",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "ohx4btGNaWPnb59A": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "ohx4btGNaWPnb59A",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "ohx4btGNaWPnb59A",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "ozlxWbUDtxFF8E9H": {
+      "fields": {}
+    },
+    "q7064fntFAgxGaYH": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "q7064fntFAgxGaYH",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "q7064fntFAgxGaYH",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "q7DYHbjxedEeX2WN": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "q7DYHbjxedEeX2WN",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "q7DYHbjxedEeX2WN",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "qmyTFgfbGqPl1cT9": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "qmyTFgfbGqPl1cT9",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "qmyTFgfbGqPl1cT9",
+          "type": "npc",
+          "field": "gender",
+          "source": "Female",
+          "translation": "Женский"
+        }
+      }
+    },
+    "rLcfjvyDNDxKViA0": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "rLcfjvyDNDxKViA0",
+          "type": "creature",
+          "field": "species",
+          "source": "Troll",
+          "translation": "Тролль"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "rLcfjvyDNDxKViA0",
+          "type": "creature",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "rctu3kXGjPB7fNSc": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "rctu3kXGjPB7fNSc",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "rctu3kXGjPB7fNSc",
+          "type": "npc",
+          "field": "gender",
+          "source": "Female",
+          "translation": "Женский"
+        }
+      }
+    },
+    "sTHKz6t9BrnGpDB3": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "sTHKz6t9BrnGpDB3",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "sTHKz6t9BrnGpDB3",
+          "type": "npc",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "tCDLCDRYyPyNkFzB": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "tCDLCDRYyPyNkFzB",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "tCDLCDRYyPyNkFzB",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "tJZor0Cob9PdPifY": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "tJZor0Cob9PdPifY",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "tJZor0Cob9PdPifY",
+          "type": "npc",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "tslFtQFPcFWc7XQ5": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "tslFtQFPcFWc7XQ5",
+          "type": "creature",
+          "field": "species",
+          "source": "Ogre",
+          "translation": "Огр"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "tslFtQFPcFWc7XQ5",
+          "type": "creature",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "twEyPCWxbSP0goe1": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "twEyPCWxbSP0goe1",
+          "type": "creature",
+          "field": "species",
+          "source": "Mutant",
+          "translation": "Мутант"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "twEyPCWxbSP0goe1",
+          "type": "creature",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "uqh51IC4Ijgjj8sy": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "uqh51IC4Ijgjj8sy",
+          "type": "npc",
+          "field": "species",
+          "source": "Dwarf",
+          "translation": "Гном"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "uqh51IC4Ijgjj8sy",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "vgazeY44kVGP4tmW": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "vgazeY44kVGP4tmW",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "vgazeY44kVGP4tmW",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "vnfWKFzR8bmAfrOo": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "vnfWKFzR8bmAfrOo",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "vnfWKFzR8bmAfrOo",
+          "type": "npc",
+          "field": "gender",
+          "source": "Female",
+          "translation": "Женский"
+        }
+      }
+    },
+    "vu4Z1dGlOE1xd3s6": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "vu4Z1dGlOE1xd3s6",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "vu4Z1dGlOE1xd3s6",
+          "type": "npc",
+          "field": "gender",
+          "source": "Male",
+          "translation": "Мужской"
+        }
+      }
+    },
+    "wEoJOAlqqXkWUYw4": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "wEoJOAlqqXkWUYw4",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "wEoJOAlqqXkWUYw4",
+          "type": "npc",
+          "field": "gender",
+          "source": "Female",
+          "translation": "Женский"
+        }
+      }
+    },
+    "wXB3Bam0z0kp45Ht": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "wXB3Bam0z0kp45Ht",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "wXB3Bam0z0kp45Ht",
+          "type": "npc",
+          "field": "gender",
+          "source": "Female",
+          "translation": "Женский"
+        }
+      }
+    },
+    "wwwoy9PIIDOQZdF8": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "wwwoy9PIIDOQZdF8",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "wwwoy9PIIDOQZdF8",
+          "type": "npc",
+          "field": "gender",
+          "source": "Female",
+          "translation": "Женский"
+        }
+      }
+    },
+    "xUFB9X37gs00Pe6e": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "xUFB9X37gs00Pe6e",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "xUFB9X37gs00Pe6e",
+          "type": "npc",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "xpL1PCjRpv8nWYea": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "xpL1PCjRpv8nWYea",
+          "type": "creature",
+          "field": "species",
+          "source": "Undead",
+          "translation": "Нежить"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "xpL1PCjRpv8nWYea",
+          "type": "creature",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "xsp8SRHEsbicn702": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "xsp8SRHEsbicn702",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "xsp8SRHEsbicn702",
+          "type": "npc",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    },
+    "yEV94KfBL3DZn6ex": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "yEV94KfBL3DZn6ex",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "yEV94KfBL3DZn6ex",
+          "type": "npc",
+          "field": "gender",
+          "source": "Female",
+          "translation": "Женский"
+        }
+      }
+    },
+    "ySbdLyidudlMwGhU": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "ySbdLyidudlMwGhU",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "ySbdLyidudlMwGhU",
+          "type": "npc",
+          "field": "gender",
+          "source": "Female",
+          "translation": "Женский"
+        }
+      }
+    },
+    "yfjOl7z34jNnAPnb": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "yfjOl7z34jNnAPnb",
+          "type": "creature",
+          "field": "species",
+          "source": "???",
+          "translation": "???"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "yfjOl7z34jNnAPnb",
+          "type": "creature",
+          "field": "gender",
+          "source": "???",
+          "translation": "???"
+        }
+      }
+    },
+    "zUj35ohhGobaxD3r": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "zUj35ohhGobaxD3r",
+          "type": "npc",
+          "field": "species",
+          "source": "Human",
+          "translation": "Человек"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "zUj35ohhGobaxD3r",
+          "type": "npc",
+          "field": "gender",
+          "source": "Female",
+          "translation": "Женский"
+        }
+      }
+    },
+    "zgoa3d7A1H0bpazr": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "zgoa3d7A1H0bpazr",
+          "type": "creature",
+          "field": "species",
+          "source": "???",
+          "translation": "???"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "zgoa3d7A1H0bpazr",
+          "type": "creature",
+          "field": "gender",
+          "source": "???",
+          "translation": "???"
+        }
+      }
+    },
+    "zjBMhpkrFsQcquL5": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "zjBMhpkrFsQcquL5",
+          "type": "creature",
+          "field": "species",
+          "source": "Undead",
+          "translation": "Нежить"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "zjBMhpkrFsQcquL5",
+          "type": "creature",
+          "field": "gender",
+          "source": "???",
+          "translation": "???"
+        }
+      }
+    },
+    "zlWevMBbZHQrAdZg": {
+      "fields": {
+        "species": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "zlWevMBbZHQrAdZg",
+          "type": "creature",
+          "field": "species",
+          "source": "Skaven",
+          "translation": "Скавен"
+        },
+        "gender": {
+          "collection": "wfrp4e-dotr.actors",
+          "actor": "zlWevMBbZHQrAdZg",
+          "type": "creature",
+          "field": "gender",
+          "source": "Varies",
+          "translation": "Различный"
+        }
+      }
+    }
+  },
+  "itemGMDescriptions": {
+    "5WdFdIexAZYHMCN0": {
+      "QomuiHMdqiue1OzU": {
+        "sourceName": "Key",
+        "sourceGmDescription": "<p>Key to the chest in area 12</p>",
+        "gmDescription": "<p>Ключ от сундука в области 12.</p>",
+        "sourceSha256": "1ee5263d8da5b623cd501693ce0272653633c85896920b2b284ba188d64151d0"
+      }
+    }
+  },
+  "sourceIssues": [
+    {
+      "actor": "RtDDue3g8fFFNPKT",
+      "field": "gender",
+      "source": "Miner",
+      "note": "Source places occupation in gender field; translated literally, not guessed."
+    }
+  ]
+}

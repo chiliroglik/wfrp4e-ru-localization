@@ -1,0 +1,897 @@
+{
+  "collection": "wfrp4e-dotr.actors",
+  "sourceVersion": "7.2.0",
+  "status": "authoring-not-integrated",
+  "entries": {
+    "0aLc5yLyQhzzQ0Aj": {
+      "sourceName": "Reik Eel",
+      "name": "Рейкский угорь",
+      "type": "creature"
+    },
+    "0fjPbArcl7uXDEnT": {
+      "sourceName": "Stefan",
+      "name": "Штефан",
+      "type": "npc"
+    },
+    "1rnx5OhLRhiUK29X": {
+      "sourceName": "Kratz, Sergeant Of The Guard",
+      "name": "Кратц, сержант стражи",
+      "type": "npc"
+    },
+    "21NIcfvb7eXZqiIo": {
+      "sourceName": "Maximillian Schnippmesser",
+      "name": "Максимилиан Шнипмессер",
+      "type": "npc"
+    },
+    "2H4qR0ucLiZYxcDG": {
+      "sourceName": "Cannibal",
+      "name": "Людоед",
+      "type": "creature"
+    },
+    "2IwkTzKIsxtjA4AG": {
+      "sourceName": "Carlo",
+      "name": "Карло",
+      "type": "npc"
+    },
+    "2YjfKNdAtKcfdDq1": {
+      "sourceName": "Ulfhednar The Destroyer",
+      "name": "Ульфхеднар Разрушитель",
+      "type": "creature"
+    },
+    "2fsU3gUUNfv86mhk": {
+      "sourceName": "Hans (Fellow Travellers)",
+      "name": "Ганс (Попутчики)",
+      "type": "npc"
+    },
+    "2zSEEFf1JgTfQ0EM": {
+      "sourceName": "Giant Rat (Wittgenstein)",
+      "name": "Гигантская крыса (Виттгенштейн)",
+      "type": "creature"
+    },
+    "32A6e6Jf4SpKmASY": {
+      "sourceName": "Johanna Schnee",
+      "name": "Йоханна Шнее",
+      "type": "npc"
+    },
+    "3FqEfKT0KpcN2cVB": {
+      "sourceName": "Mutant Bees",
+      "name": "Пчёлы-мутанты",
+      "type": "creature"
+    },
+    "3K8n0EmzIvvO8CaK": {
+      "sourceName": "Sigismund von der Bahr",
+      "name": "Сигизмунд фон дер Бар",
+      "type": "npc"
+    },
+    "3VsyPdeVxnTzUQPk": {
+      "sourceName": "Patrol Boat",
+      "name": "Патрульное судно",
+      "type": "vehicle"
+    },
+    "3zrEqowes3kjsbOP": {
+      "sourceName": "Reiner Petersen",
+      "name": "Райнер Петерсен",
+      "type": "npc"
+    },
+    "4OxcJ5fd6Hy9sQfj": {
+      "sourceName": "Sigfrida Junker",
+      "name": "Зигфрида Юнкер",
+      "type": "npc"
+    },
+    "56PL8nepVxx51FC7": {
+      "sourceName": "Grundar (Castle Wittgenstein)",
+      "name": "Грундар (замок Виттгенштейн)",
+      "type": "npc"
+    },
+    "5EI89gq14N3aYdg3": {
+      "sourceName": "Karl Dampfer",
+      "name": "Карл Дампфер",
+      "type": "npc"
+    },
+    "5WdFdIexAZYHMCN0": {
+      "sourceName": "Gutbag Stoat Throttler",
+      "name": "Гатбэг Душитель Горностаев",
+      "type": "creature"
+    },
+    "5y0HNZkm3anFiGY2": {
+      "sourceName": "Eusapia Balacañon",
+      "name": "Эусапия Балаканьон",
+      "type": "npc"
+    },
+    "6455iMweyeMpYj9T": {
+      "sourceName": "Hans Sauber",
+      "name": "Ганс Заубер",
+      "type": "npc"
+    },
+    "6ErSA0Dmya7Yt9Lk": {
+      "sourceName": "Pig Headed Mutant",
+      "name": "Свиновидный мутант",
+      "type": "creature"
+    },
+    "6SQWHEzmXNuVfB8N": {
+      "sourceName": "Lashworm",
+      "name": "Хлыстовый червь",
+      "type": "creature"
+    },
+    "6o2DfWDmpdgu5mUX": {
+      "sourceName": "Typical Barge",
+      "name": "Обычная баржа",
+      "type": "vehicle"
+    },
+    "711ez0jzjfbrb3HE": {
+      "sourceName": "Grugor Lustig",
+      "name": "Гругор Люстиг",
+      "type": "npc"
+    },
+    "7BD2QUJGN6y51kat": {
+      "sourceName": "Birdfolk",
+      "name": "Птицелюди",
+      "type": "creature"
+    },
+    "7a5vHhRxCI7ZsI09": {
+      "sourceName": "Roland ‘The Horse’ Bruckesel",
+      "name": "Роланд «Конь» Брукезель",
+      "type": "npc"
+    },
+    "7mmA4GXfSyR5H6Lz": {
+      "sourceName": "The Wittgenstein Monster",
+      "name": "Чудовище Виттгенштейнов",
+      "type": "creature"
+    },
+    "7sMQmh6ECevj7KAl": {
+      "sourceName": "Dederick Ritter",
+      "name": "Дедерик Риттер",
+      "type": "npc"
+    },
+    "8pGP8RfiG76nMJsC": {
+      "sourceName": "Great Wolf",
+      "name": "Огромный волк",
+      "type": "creature"
+    },
+    "8qOHq9fNYatIn63r": {
+      "sourceName": "Gurda",
+      "name": "Гурда",
+      "type": "npc"
+    },
+    "8xYAPlRLgbNOq519": {
+      "sourceName": "Brother Rolf",
+      "name": "Брат Рольф",
+      "type": "npc"
+    },
+    "9VrWyL1JVLRtY8au": {
+      "sourceName": "Green Furred Mutant",
+      "name": "Зеленомехий мутант",
+      "type": "creature"
+    },
+    "9gvp0PubHNk46yNf": {
+      "sourceName": "‘Wet’ Wilgryn Augenlos",
+      "name": "«Мокрый» Вильгрин Аугенлос",
+      "type": "npc"
+    },
+    "9mZPLMfkYwwdO9z7": {
+      "sourceName": "Watch Recruit",
+      "name": "Новобранец городской стражи",
+      "type": "npc"
+    },
+    "A40D3OX5hJKF2xuk": {
+      "sourceName": "Mutant Cat",
+      "name": "Кошка-мутант",
+      "type": "creature"
+    },
+    "AUpwf9ZR5IMVgyHm": {
+      "sourceName": "Ruairi Roddy",
+      "name": "Руари Родди",
+      "type": "npc"
+    },
+    "Az8G5vd6t6lQk1hU": {
+      "sourceName": "River Patrol Crew",
+      "name": "Команда речного патруля",
+      "type": "npc"
+    },
+    "BH888JnCTxvs6dV3": {
+      "sourceName": "Naiad",
+      "name": "Наяда",
+      "type": "creature"
+    },
+    "BNaGZ8zGdxKgIGvf": {
+      "sourceName": "Bella Hornwhistler",
+      "name": "Белла Хорнвистлер",
+      "type": "npc"
+    },
+    "Bu4Cw65z1l7t4T0y": {
+      "sourceName": "Goat Mutant",
+      "name": "Козлиный мутант",
+      "type": "creature"
+    },
+    "CCk4qz0jmWzCRwHM": {
+      "sourceName": "Sigrund Dopplewasser",
+      "name": "Зигрунд Доппельвассер",
+      "type": "npc"
+    },
+    "CYQmOXaBgNR1PvD9": {
+      "sourceName": "Kurt von Wittgenstein",
+      "name": "Курт фон Виттгенштейн",
+      "type": "npc"
+    },
+    "CtTU5wISlfEESPXJ": {
+      "sourceName": "Row Boat",
+      "name": "Гребная лодка",
+      "type": "vehicle"
+    },
+    "DRlS1CNBxnVL4aim": {
+      "sourceName": "Hannes (Fellow Travellers)",
+      "name": "Ганнес (Попутчики)",
+      "type": "npc"
+    },
+    "DosEWIDMLtXPCMSo": {
+      "sourceName": "Ella Greendale",
+      "name": "Элла Гриндейл",
+      "type": "npc"
+    },
+    "Ds6XjlKZSuu1AjpK": {
+      "sourceName": "Vine",
+      "name": "Лоза",
+      "type": "creature"
+    },
+    "E7b6S4q7thsdgt59": {
+      "sourceName": "Slurd The Butler",
+      "name": "Дворецкий Слурд",
+      "type": "npc"
+    },
+    "Ee0M4M7ROmyzNhDl": {
+      "sourceName": "Vorster the Elder",
+      "name": "Форстер Старший",
+      "type": "npc"
+    },
+    "FTT9hoFswIqAW9do": {
+      "sourceName": "Matthias Blucher",
+      "name": "Маттиас Блюхер",
+      "type": "npc"
+    },
+    "GRnpBS560hRuoOZd": {
+      "sourceName": "Skaven Warrior",
+      "name": "Воин-скавен",
+      "type": "creature"
+    },
+    "GeRv4d2bJgr9H91m": {
+      "sourceName": "Monstrous Leech",
+      "name": "Чудовищная пиявка",
+      "type": "creature"
+    },
+    "HFBU4BWGtCS88beo": {
+      "sourceName": "Fritz Carhingar (Alternative)",
+      "name": "Фриц Кархингар (альтернатива)",
+      "type": "npc"
+    },
+    "HFtAZZmdaSukdtkd": {
+      "sourceName": "Brunhilde Gratten",
+      "name": "Брунхильда Граттен",
+      "type": "creature"
+    },
+    "HS6NMMKkoJhOmVAD": {
+      "sourceName": "Giant Bat (Wittgenstein)",
+      "name": "Гигантская летучая мышь (Виттгенштейн)",
+      "type": "creature"
+    },
+    "HoRIcFyhgSPLyrd0": {
+      "sourceName": "Luigi Belladonna",
+      "name": "Луиджи Белладонна",
+      "type": "npc"
+    },
+    "I9jJAXajLasIuM2b": {
+      "sourceName": "Hans-Peter Schiller",
+      "name": "Ганс-Петер Шиллер",
+      "type": "npc"
+    },
+    "INWIvCzyaigunduj": {
+      "sourceName": "Goblin of the Twisted Maw",
+      "name": "Гоблин Кривой Пасти",
+      "type": "creature"
+    },
+    "Igcx6uFlJrzMplWY": {
+      "sourceName": "Hanse",
+      "name": "Ганзе",
+      "type": "npc"
+    },
+    "J2cgcgVT1mCOPKaQ": {
+      "sourceName": "Harold",
+      "name": "Гарольд",
+      "type": "npc"
+    },
+    "J2gcD0wui2vjEoLB": {
+      "sourceName": "Sigrid Sommerfeld",
+      "name": "Сигрид Зоммерфельд",
+      "type": "character"
+    },
+    "JPH3aDjaHPMg9sps": {
+      "sourceName": "Josef Quartjin",
+      "name": "Йозеф Квартжин",
+      "type": "npc"
+    },
+    "JgMiudqnXlYViAOG": {
+      "sourceName": "Maximillian ‘Max’ Berryhill",
+      "name": "Максимилиан «Макс» Беррихилл",
+      "type": "npc"
+    },
+    "JhWLUo9i2TV6BRUG": {
+      "sourceName": "Hilda Eysenck",
+      "name": "Хильда Айзенк",
+      "type": "npc"
+    },
+    "Jlcjyb5lQKNExquT": {
+      "sourceName": "Mia Answell",
+      "name": "Мия Энсвелл",
+      "type": "npc"
+    },
+    "Jt8EG8i0KLadHXju": {
+      "sourceName": "Sailing Crew",
+      "name": "Команда парусного судна",
+      "type": "npc"
+    },
+    "JxoG6n49gRjNg6kR": {
+      "sourceName": "Eberhardt Kleingeld",
+      "name": "Эберхардт Кляйнгельд",
+      "type": "npc"
+    },
+    "KE2xU8UltLaCnulO": {
+      "sourceName": "The Carrion",
+      "name": "Падальщики",
+      "type": "creature"
+    },
+    "LMxMQ4wJqeoFmDhj": {
+      "sourceName": "Uwe Wasserhund",
+      "name": "Уве Вассерхунд",
+      "type": "npc"
+    },
+    "LU1GuIBsrcwGkNjR": {
+      "sourceName": "Tentacled Mutant",
+      "name": "Щупальцевый мутант",
+      "type": "creature"
+    },
+    "LskCuTumSjA0zyDs": {
+      "sourceName": "Furio",
+      "name": "Фурио",
+      "type": "npc"
+    },
+    "MZzOguXqybtVxIDy": {
+      "sourceName": "Sven Stoutbeard",
+      "name": "Свен Крепкобород",
+      "type": "npc"
+    },
+    "McYjz3uPeqrIFE8a": {
+      "sourceName": "Avaloi Winesong",
+      "name": "Авалои Винная Песнь",
+      "type": "npc"
+    },
+    "MfPomxv4rLduRmsV": {
+      "sourceName": "Castle Servant",
+      "name": "Замковый слуга",
+      "type": "npc"
+    },
+    "Mz3PWB0kZ8WlussY": {
+      "sourceName": "Quick-witted Dealmaker",
+      "name": "Сообразительный делец",
+      "type": "npc"
+    },
+    "NMka0BEZ7togXyi6": {
+      "sourceName": "Watch Sergeant",
+      "name": "Сержант городской стражи",
+      "type": "npc"
+    },
+    "NSfa2kFiXH3Wwtwe": {
+      "sourceName": "Graf Orlok",
+      "name": "Граф Орлок",
+      "type": "creature"
+    },
+    "NTvkBP3VP4dtBqM0": {
+      "sourceName": "Ernst Heidlemann",
+      "name": "Эрнст Хайдлеманн",
+      "type": "npc"
+    },
+    "NYxZVvgONdp6LbbP": {
+      "sourceName": "Bernhardt Dampfer",
+      "name": "Бернхардт Дампфер",
+      "type": "npc"
+    },
+    "NvVdp4mo6drBuE7M": {
+      "sourceName": "Bathilda Fischer",
+      "name": "Батильда Фишер",
+      "type": "npc"
+    },
+    "O1PE3Ycum6EgmSiC": {
+      "sourceName": "Durak Dimholt",
+      "name": "Дурак Димхольт",
+      "type": "npc"
+    },
+    "OF35NiRpF5Nmbl2z": {
+      "sourceName": "Shif Doppler",
+      "name": "Шиф Допплер",
+      "type": "npc"
+    },
+    "OhZFJJ3YkKyvy4To": {
+      "sourceName": "Agrin Losburg",
+      "name": "Агрин Лосбург",
+      "type": "npc"
+    },
+    "PYnvQPEqN5cWcDlo": {
+      "sourceName": "Sentry",
+      "name": "Часовой",
+      "type": "npc"
+    },
+    "Pa77IT9maJR1nU7M": {
+      "sourceName": "Alex Eisen",
+      "name": "Алекс Айзен",
+      "type": "npc"
+    },
+    "Qmhw9ADBYj0XDs5f": {
+      "sourceName": "Reginhard Vieth",
+      "name": "Регинхард Фит",
+      "type": "npc"
+    },
+    "QtGfWms9MAFQ8BvO": {
+      "sourceName": "Thierry Ostend",
+      "name": "Тьерри Остенд",
+      "type": "npc"
+    },
+    "R1IWXaphx1LoMgkX": {
+      "sourceName": "Outlaw",
+      "name": "Разбойник",
+      "type": "npc"
+    },
+    "R47duWq7Qvtg00MV": {
+      "sourceName": "Chaotic Organ",
+      "name": "Орган Хаоса",
+      "type": "creature"
+    },
+    "RFvY1DZtLCZVC1u0": {
+      "sourceName": "Beak-Face Mutant",
+      "name": "Клюволицый мутант",
+      "type": "creature"
+    },
+    "RtDDue3g8fFFNPKT": {
+      "sourceName": "Dwarf Miner",
+      "name": "Гном-шахтёр",
+      "type": "npc"
+    },
+    "SF8pUozAlQ7gFSbw": {
+      "sourceName": "Winged Mutant",
+      "name": "Крылатый мутант",
+      "type": "creature"
+    },
+    "TqgaIwyTYxDr4Dbh": {
+      "sourceName": "Sophie van Haagen",
+      "name": "Софи ван Хааген",
+      "type": "npc"
+    },
+    "TwMIxQHXELK0cOnW": {
+      "sourceName": "Young Blood",
+      "name": "Горячая голова",
+      "type": "npc"
+    },
+    "UQH4LgHVYsuRJNJs": {
+      "sourceName": "Skeleton (Castle Wittgenstein)",
+      "name": "Скелет (замок Виттгенштейн)",
+      "type": "creature"
+    },
+    "USyqhyNdCSObjPB4": {
+      "sourceName": "Elias Answell",
+      "name": "Элиас Энсвелл",
+      "type": "npc"
+    },
+    "UwiVxXsGAf3FqNtp": {
+      "sourceName": "Self Made, Obnoxious Trader",
+      "name": "Самоуверенный выскочка-торговец",
+      "type": "npc"
+    },
+    "VdK2FAqQTqT0Y19Q": {
+      "sourceName": "Crot Scaback",
+      "name": "Крот Скабак",
+      "type": "creature"
+    },
+    "VrW95rsxRaz16SJK": {
+      "sourceName": "Grissenwald Villager",
+      "name": "Житель Гриссенвальда",
+      "type": "npc"
+    },
+    "WRadDGyMqHvgOBYv": {
+      "sourceName": "Herbert Marcuse",
+      "name": "Герберт Маркузе",
+      "type": "npc"
+    },
+    "WVl9WYluoFPfEh9Y": {
+      "sourceName": "Lesser Daemon Of Slaanesh",
+      "name": "Малый демон Слаанеш",
+      "type": "creature"
+    },
+    "WfxapBOJ8gADyiNw": {
+      "sourceName": "Shadow The Cat",
+      "name": "Кошка Тень",
+      "type": "creature"
+    },
+    "WsWe8ZcQYJpa3NsE": {
+      "sourceName": "Three Eyed Mutant",
+      "name": "Трёхглазый мутант",
+      "type": "creature"
+    },
+    "WwacZBjM7X2WLkp2": {
+      "sourceName": "August Hauser",
+      "name": "Август Хаузер",
+      "type": "npc"
+    },
+    "XBQJexqsDA8sBzc0": {
+      "sourceName": "Simone L’escalier",
+      "name": "Симона Лескалье",
+      "type": "npc"
+    },
+    "XRQKQgOkJ3PZ8yiq": {
+      "sourceName": "Organ Tentacles",
+      "name": "Щупальца органа",
+      "type": "creature"
+    },
+    "XmHuHn4qcnPhbMni": {
+      "sourceName": "Edgar ‘The Pike’ Ebrecht",
+      "name": "Эдгар «Щука» Эбрехт",
+      "type": "npc"
+    },
+    "XnbjVh5LNivuiSX6": {
+      "sourceName": "Amoeba",
+      "name": "Амёба",
+      "type": "creature"
+    },
+    "XuxvUnVILyAvhDw1": {
+      "sourceName": "Liza Sauber",
+      "name": "Лиза Заубер",
+      "type": "npc"
+    },
+    "Y6YXumQskhYNhT4c": {
+      "sourceName": "Beastman – Gor",
+      "name": "Зверолюд — гор",
+      "type": "creature"
+    },
+    "YhsQVv2v2HLQ64rG": {
+      "sourceName": "Giant Leech",
+      "name": "Гигантская пиявка",
+      "type": "creature"
+    },
+    "YtXOCYBXgY0SHh3N": {
+      "sourceName": "Ghoul Champion",
+      "name": "Предводитель упырей",
+      "type": "creature"
+    },
+    "aGPAXAzBh5AnTWFl": {
+      "sourceName": "Aynjulls Isembeard",
+      "name": "Эйнджуллс Айзембирд",
+      "type": "npc"
+    },
+    "aXFzRsefQ7YCXxOj": {
+      "sourceName": "Reiner Dampfer",
+      "name": "Райнер Дампфер",
+      "type": "npc"
+    },
+    "akXzwoLHUzChhRT0": {
+      "sourceName": "Georg Hegel",
+      "name": "Георг Гегель",
+      "type": "creature"
+    },
+    "bUxA8zyayMarTXP7": {
+      "sourceName": "Father Marcus",
+      "name": "Отец Маркус",
+      "type": "npc"
+    },
+    "bdIAKK02PKbvCLFu": {
+      "sourceName": "Frida Bismarck",
+      "name": "Фрида Бисмарк",
+      "type": "npc"
+    },
+    "coToMwKXdQLbuDVF": {
+      "sourceName": "Purple Hand Cultist",
+      "name": "Культист Пурпурной длани",
+      "type": "creature"
+    },
+    "d27DUTrCLXj4o4gX": {
+      "sourceName": "Klaus Jager",
+      "name": "Клаус Ягер",
+      "type": "npc"
+    },
+    "d5DOFEHcSsypKaNB": {
+      "sourceName": "Dumpling Hayfoot",
+      "name": "Дамплинг Хейфут",
+      "type": "npc"
+    },
+    "dEVeJ9SMkWL55IHn": {
+      "sourceName": "Corrobreth The Priest",
+      "name": "Жрец Корробрет",
+      "type": "npc"
+    },
+    "eOCJDasiygZbx7An": {
+      "sourceName": "Fishing Skiff",
+      "name": "Рыбацкий ялик",
+      "type": "vehicle"
+    },
+    "eTJhA0G9taNJ78hr": {
+      "sourceName": "Klaus",
+      "name": "Клаус",
+      "type": "npc"
+    },
+    "eXgTGfKnR4vhgZnQ": {
+      "sourceName": "Armchair General",
+      "name": "Диванный полководец",
+      "type": "npc"
+    },
+    "ev6i3B7kdmRXOdIu": {
+      "sourceName": "Boris Landsmaan",
+      "name": "Борис Ландсмаан",
+      "type": "npc"
+    },
+    "fmUd7AtbJckbiWo6": {
+      "sourceName": "Lady Margritte von Wittgenstein",
+      "name": "Леди Маргритта фон Виттгенштейн",
+      "type": "npc"
+    },
+    "fstf0N5z3RRwl9J2": {
+      "sourceName": "Stirpike",
+      "name": "Штирская щука",
+      "type": "creature"
+    },
+    "g16FaMiaWUfmpLZA": {
+      "sourceName": "Elderly Duchess",
+      "name": "Пожилая герцогиня",
+      "type": "npc"
+    },
+    "g1nyFfw4nqArxQXK": {
+      "sourceName": "Rat Swarm (Castle Wittgenstein)",
+      "name": "Крысиная стая (замок Виттгенштейн)",
+      "type": "creature"
+    },
+    "gZciwzFWtZkP9AEH": {
+      "sourceName": "Skysoarer",
+      "name": "Небесный паритель",
+      "type": "creature"
+    },
+    "gjlMsoOEcSH8lNQs": {
+      "sourceName": "Kurt Kutzmann",
+      "name": "Курт Куцман",
+      "type": "npc"
+    },
+    "gl8HCJtwlr8FdrLY": {
+      "sourceName": "Skeleton",
+      "name": "Скелет",
+      "type": "creature"
+    },
+    "hRwq4t2RXObUIk7K": {
+      "sourceName": "Dwarf Gambler",
+      "name": "Гном-игрок",
+      "type": "npc"
+    },
+    "hnyW0UNguefePWsi": {
+      "sourceName": "Krazold Ironhand",
+      "name": "Кразольд Железная Рука",
+      "type": "npc"
+    },
+    "ihG2gFIFF6Ai5Gik": {
+      "sourceName": "Ludwig von Wittgenstein",
+      "name": "Людвиг фон Виттгенштейн",
+      "type": "npc"
+    },
+    "j3XNhduYwpEeBcOk": {
+      "sourceName": "Heironymous Blitzen",
+      "name": "Иеронимус Блитцен",
+      "type": "npc"
+    },
+    "je17I8EOzdG7s5lz": {
+      "sourceName": "Emaciated Mutant",
+      "name": "Истощённый мутант",
+      "type": "creature"
+    },
+    "jxwUeDvGdm2xU4hG": {
+      "sourceName": "Dwarf Engineer",
+      "name": "Гном-инженер",
+      "type": "npc"
+    },
+    "kMZg1EbDjxYSQrWu": {
+      "sourceName": "Gertrud Schützenberger",
+      "name": "Гертруда Шютценбергер",
+      "type": "npc"
+    },
+    "kyAFKxInnAxoqJfL": {
+      "sourceName": "Elvyra Kleinestun",
+      "name": "Эльвира Кляйнштун",
+      "type": "npc"
+    },
+    "l4L2tkcw2A2ELU0F": {
+      "sourceName": "Frontier Commander",
+      "name": "Пограничный командир",
+      "type": "npc"
+    },
+    "lA6XlTfB9AyH8JVn": {
+      "sourceName": "Otto Gerber",
+      "name": "Отто Гербер",
+      "type": "npc"
+    },
+    "lYCFrEGSkken5SBz": {
+      "sourceName": "Furry Mutant",
+      "name": "Мохнатый мутант",
+      "type": "creature"
+    },
+    "lwV4qSJ0n31COQ0a": {
+      "sourceName": "Kitchen Staff",
+      "name": "Кухонная прислуга",
+      "type": "npc"
+    },
+    "mgg2XiN562IP1e2J": {
+      "sourceName": "Chaotic Corpse",
+      "name": "Труп Хаоса",
+      "type": "creature"
+    },
+    "nhQTMg511YdopqJI": {
+      "sourceName": "Fritz Carhingar",
+      "name": "Фриц Кархингар",
+      "type": "npc"
+    },
+    "nlrew23beZAtLPNo": {
+      "sourceName": "Brutagh The Mutant",
+      "name": "Мутант Брутаг",
+      "type": "creature"
+    },
+    "o4Tigb2IUzxySP16": {
+      "sourceName": "Crakatz",
+      "name": "Кракатц",
+      "type": "creature"
+    },
+    "o70nVj9zFugOHPoP": {
+      "sourceName": "The Beggars Of Wittgendorf",
+      "name": "Нищие Виттгендорфа",
+      "type": "creature"
+    },
+    "o7qH1nfVzjVKd3Tx": {
+      "sourceName": "Guard Sergeant",
+      "name": "Сержант стражи",
+      "type": "npc"
+    },
+    "ohx4btGNaWPnb59A": {
+      "sourceName": "Hans Vollrat",
+      "name": "Ганс Фольрат",
+      "type": "npc"
+    },
+    "ozlxWbUDtxFF8E9H": {
+      "sourceName": "Large Barge",
+      "name": "Большая баржа",
+      "type": "vehicle"
+    },
+    "q7064fntFAgxGaYH": {
+      "sourceName": "Otto Boormann",
+      "name": "Отто Боорман",
+      "type": "npc"
+    },
+    "q7DYHbjxedEeX2WN": {
+      "sourceName": "Max Wagner",
+      "name": "Макс Вагнер",
+      "type": "npc"
+    },
+    "qmyTFgfbGqPl1cT9": {
+      "sourceName": "Regina Willendorf",
+      "name": "Регина Виллендорф",
+      "type": "npc"
+    },
+    "rLcfjvyDNDxKViA0": {
+      "sourceName": "River Troll",
+      "name": "Речной тролль",
+      "type": "creature"
+    },
+    "rctu3kXGjPB7fNSc": {
+      "sourceName": "Adalia Eisen",
+      "name": "Адалия Айзен",
+      "type": "npc"
+    },
+    "sTHKz6t9BrnGpDB3": {
+      "sourceName": "Experienced Broker",
+      "name": "Опытный посредник",
+      "type": "npc"
+    },
+    "tCDLCDRYyPyNkFzB": {
+      "sourceName": "Brother Martin",
+      "name": "Брат Мартин",
+      "type": "npc"
+    },
+    "tJZor0Cob9PdPifY": {
+      "sourceName": "Stewards",
+      "name": "Стюарды",
+      "type": "npc"
+    },
+    "tslFtQFPcFWc7XQ5": {
+      "sourceName": "Slagdarg",
+      "name": "Слагдарг",
+      "type": "creature"
+    },
+    "twEyPCWxbSP0goe1": {
+      "sourceName": "Big Eared Mutant",
+      "name": "Ушастый мутант",
+      "type": "creature"
+    },
+    "uqh51IC4Ijgjj8sy": {
+      "sourceName": "Gorim Greathammer",
+      "name": "Горим Великий Молот",
+      "type": "npc"
+    },
+    "vgazeY44kVGP4tmW": {
+      "sourceName": "Jean Rousseaux",
+      "name": "Жан Руссо",
+      "type": "npc"
+    },
+    "vnfWKFzR8bmAfrOo": {
+      "sourceName": "Hilma Bootschlecht",
+      "name": "Хильма Бутшлехт",
+      "type": "npc"
+    },
+    "vu4Z1dGlOE1xd3s6": {
+      "sourceName": "Oarsmen",
+      "name": "Гребцы",
+      "type": "npc"
+    },
+    "wEoJOAlqqXkWUYw4": {
+      "sourceName": "Astrit",
+      "name": "Астрит",
+      "type": "npc"
+    },
+    "wXB3Bam0z0kp45Ht": {
+      "sourceName": "Etelka Herzen",
+      "name": "Этелька Херцен",
+      "type": "npc"
+    },
+    "wwwoy9PIIDOQZdF8": {
+      "sourceName": "Renate Hausier",
+      "name": "Рената Хаузир",
+      "type": "npc"
+    },
+    "xUFB9X37gs00Pe6e": {
+      "sourceName": "Kidnappers",
+      "name": "Похитители",
+      "type": "npc"
+    },
+    "xpL1PCjRpv8nWYea": {
+      "sourceName": "Zombie",
+      "name": "Зомби",
+      "type": "creature"
+    },
+    "xsp8SRHEsbicn702": {
+      "sourceName": "River Patrol Captain",
+      "name": "Капитан речного патруля",
+      "type": "npc"
+    },
+    "yEV94KfBL3DZn6ex": {
+      "sourceName": "Emelia Luneburg",
+      "name": "Эмелия Люнебург",
+      "type": "npc"
+    },
+    "ySbdLyidudlMwGhU": {
+      "sourceName": "Ingrid von Wittgenstein",
+      "name": "Ингрид фон Виттгенштейн",
+      "type": "npc"
+    },
+    "yfjOl7z34jNnAPnb": {
+      "sourceName": "Maw",
+      "name": "Пасть",
+      "type": "creature"
+    },
+    "zUj35ohhGobaxD3r": {
+      "sourceName": "Sofia Fischer",
+      "name": "София Фишер",
+      "type": "npc"
+    },
+    "zgoa3d7A1H0bpazr": {
+      "sourceName": "The Thing In The Pit",
+      "name": "Тварь в яме",
+      "type": "creature"
+    },
+    "zjBMhpkrFsQcquL5": {
+      "sourceName": "Unseen Ghost",
+      "name": "Незримый призрак",
+      "type": "creature"
+    },
+    "zlWevMBbZHQrAdZg": {
+      "sourceName": "Skaven Warrior",
+      "name": "Воин-скавен",
+      "type": "creature"
+    }
+  }
+}

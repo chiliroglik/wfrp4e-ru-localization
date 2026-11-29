@@ -1,0 +1,137 @@
+{
+  "source": "Observed in read-only CODEX runtime on Foundry 14.370, system 10.0.3",
+  "entries": {
+    "21NIcfvb7eXZqiIo": {
+      "items": {
+        "XQiiwS9m2Du1IMUz": {
+          "sourceName": "Language (Guilder)",
+          "type": "skill",
+          "sourceNames": [
+            "Язык (гильдейский арго)"
+          ]
+        }
+      }
+    },
+    "AUpwf9ZR5IMVgyHm": {
+      "items": {
+        "s9PzD6ktI1rIg1tg": {
+          "sourceName": "Language (Guilder)",
+          "type": "skill",
+          "sourceNames": [
+            "Язык (гильдейский арго)"
+          ]
+        }
+      }
+    },
+    "JgMiudqnXlYViAOG": {
+      "items": {
+        "XQiiwS9m2Du1IMUz": {
+          "sourceName": "Language (Guilder)",
+          "type": "skill",
+          "sourceNames": [
+            "Язык (гильдейский арго)"
+          ]
+        }
+      }
+    },
+    "Pa77IT9maJR1nU7M": {
+      "items": {
+        "s9PzD6ktI1rIg1tg": {
+          "sourceName": "Language (Guilder)",
+          "type": "skill",
+          "sourceNames": [
+            "Язык (гильдейский арго)"
+          ]
+        }
+      }
+    },
+    "QtGfWms9MAFQ8BvO": {
+      "items": {
+        "s9PzD6ktI1rIg1tg": {
+          "sourceName": "Language (Guilder)",
+          "type": "skill",
+          "sourceNames": [
+            "Язык (гильдейский арго)"
+          ]
+        }
+      }
+    },
+    "TqgaIwyTYxDr4Dbh": {
+      "items": {
+        "XQiiwS9m2Du1IMUz": {
+          "sourceName": "Language (Guilder)",
+          "type": "skill",
+          "sourceNames": [
+            "Язык (гильдейский арго)"
+          ]
+        }
+      }
+    },
+    "aGPAXAzBh5AnTWFl": {
+      "items": {
+        "vydjLkYUNG1JYYaq": {
+          "sourceName": "Language (Guilder)",
+          "type": "skill",
+          "sourceNames": [
+            "Язык (гильдейский арго)"
+          ]
+        }
+      }
+    },
+    "bdIAKK02PKbvCLFu": {
+      "items": {
+        "s9PzD6ktI1rIg1tg": {
+          "sourceName": "Language (Guilder)",
+          "type": "skill",
+          "sourceNames": [
+            "Язык (гильдейский арго)"
+          ]
+        }
+      }
+    },
+    "jxwUeDvGdm2xU4hG": {
+      "items": {
+        "XQiiwS9m2Du1IMUa": {
+          "sourceName": "Language (Guilder)",
+          "type": "skill",
+          "sourceNames": [
+            "Язык (гильдейский арго)"
+          ]
+        }
+      }
+    },
+    "kyAFKxInnAxoqJfL": {
+      "items": {
+        "58ZtZ8WE70aCgTLP": {
+          "sourceName": "Language (Guilder)",
+          "type": "skill",
+          "sourceNames": [
+            "Язык (гильдейский арго)"
+          ]
+        }
+      }
+    },
+    "lA6XlTfB9AyH8JVn": {
+      "items": {
+        "s9PzD6ktI1rIg1tg": {
+          "sourceName": "Language (Guilder)",
+          "type": "skill",
+          "sourceNames": [
+            "Язык (гильдейский арго)"
+          ]
+        }
+      }
+    },
+    "sTHKz6t9BrnGpDB3": {
+      "items": {
+        "XQiiwS9m2Du1IMUz": {
+          "sourceName": "Language (Guilder)",
+          "type": "skill",
+          "sourceNames": [
+            "Язык (гильдейский арго)"
+          ]
+        }
+      }
+    }
+  }
+}

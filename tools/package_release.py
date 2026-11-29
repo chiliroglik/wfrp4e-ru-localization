@@ -17,7 +17,7 @@ def validate():
   if p.suffix in ['.js','.mjs']:
    subprocess.run([node,'--check',str(p)],check=True)
    for relative in re.findall(r"(?:from\s*|import\s*)['\"](\./[^'\"]+)['\"]",p.read_text('utf-8-sig')):assert(p.parent/relative).is_file(),(rel,relative)
- baseline=load(ROOT/'docs/EXTRACTION.json')['translationHashes'];assert len(baseline)==30
+ baseline=load(ROOT/'docs/EXTRACTION.json')['translationHashes'];assert len(baseline)==35
  for name,h in baseline.items():assert hashlib.sha256((MODULE/'translations'/name).read_bytes()).hexdigest()==h,name
  for name,h in load(ROOT/'docs/EXTRACTION.json').get('displayBindingHashes',{}).items():assert hashlib.sha256((MODULE/name).read_bytes()).hexdigest()==h,name
  return m

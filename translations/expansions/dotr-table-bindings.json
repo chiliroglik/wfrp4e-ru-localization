@@ -1,0 +1,1261 @@
+{
+  "collection": "wfrp4e-dotr.tables",
+  "sourceVersion": "7.2.0",
+  "status": "authoring-not-integrated",
+  "entries": {
+    "2XTpPkXofo1Uk9lc": {
+      "sourceName": "Waterborne Diseases",
+      "name": "Болезни, передающиеся через воду",
+      "results": {
+        "Dobua9KvqMWVSmgc": {
+          "sourceSha256": "6b186bdf1cb34a44809295c59ee8c7d0649d087a0886bd5ed5e24a2a8444b421",
+          "description": "@UUID[Compendium.wfrp4e-core.items.txeLd7R13qxSvmsr]{Бешеная золотуха}",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            1,
+            40
+          ],
+          "documentUuid": null
+        },
+        "F0ZdWrwsGrIy9kqn": {
+          "sourceSha256": "ce13aa83571d599476a42fd0bce782a929e1f9a082bdbe74b4b5569964e8536d",
+          "description": "@UUID[Compendium.wfrp4e-dotr.items.fUYD3itr7AlZwQDI]{Резь в животе}",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            41,
+            60
+          ],
+          "documentUuid": null
+        },
+        "gTMUlqnMZxPLMGRl": {
+          "sourceSha256": "dbad97ceab4dfa9fa9544633201ee0fbf129a90dcb804b403a71aea618e01252",
+          "description": "<b>@UUID[Compendium.wfrp4e-core.items.1hQuVFZt9QnnbWzg]{Лёгкая инфекция}</b>: перебросьте, если персонаж не ранен",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            61,
+            70
+          ],
+          "documentUuid": null
+        },
+        "6RGQjmHmXcrFon0F": {
+          "sourceSha256": "6e06a0ac4bcc94e2e265d5d84953a93c337154b7c67b9a2a738bfa6d2322a01d",
+          "description": "<b>@UUID[Compendium.wfrp4e-core.items.kKccDTGzWzSXCBOb]{Нагноение}</b>: перебросьте, если персонаж не ранен",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            71,
+            75
+          ],
+          "documentUuid": null
+        },
+        "lxzN1ip5Z2gejWXQ": {
+          "sourceSha256": "3df7095a80ec23ba0b705f29452b5de26c3f073cb619d19c8f29b2f574c6141e",
+          "description": "@UUID[Compendium.wfrp4e-dotr.items.PIqixe4OQgrVQpFc]{Полостные черви}",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            76,
+            80
+          ],
+          "documentUuid": null
+        },
+        "90ETtDXrcNKxhA3u": {
+          "sourceSha256": "2b0e18032ad851a7010ac88c4cc5fb575d3965cc5b8737057b14563c3e861061",
+          "description": "@UUID[Compendium.wfrp4e-dotr.items.0JMqXbCFSYGvBLnE]{Рейкские черви}",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            81,
+            90
+          ],
+          "documentUuid": null
+        },
+        "nAy7z6TStsh7xKJP": {
+          "sourceSha256": "a08a9cc622ec1b5a50474b567810c3766fbdc79e5c870ead6ee36f31cf653960",
+          "description": "@UUID[Compendium.wfrp4e-core.items.herUmN51D9TiL2Vn]{Кровавый понос}",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            91,
+            100
+          ],
+          "documentUuid": null
+        }
+      }
+    },
+    "6MTEQtZDP59DAWZ0": {
+      "sourceName": "Hit Location - Rowing Boat",
+      "name": "Локация попадания — гребная лодка",
+      "results": {
+        "LN2Eyo6tVUgB7U6S": {
+          "sourceSha256": "5d285367ec5de396d937d06d0458799b4cc7c8bb030e4935bff36c84fec95782",
+          "description": "Команда",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            1,
+            30
+          ],
+          "documentUuid": null
+        },
+        "JoBfFq0D2pTs7uIe": {
+          "sourceSha256": "5d285367ec5de396d937d06d0458799b4cc7c8bb030e4935bff36c84fec95782",
+          "description": "Команда",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            31,
+            50
+          ],
+          "documentUuid": null
+        },
+        "mszaHbU8o2VE4Oqo": {
+          "sourceSha256": "68469e1c9744185c101604ebce14c96eeeac474133bcf07e7a2105c2d751ced2",
+          "description": "Вёсла",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            51,
+            60
+          ],
+          "documentUuid": null
+        },
+        "PjK1GmX79Wy4Vbm4": {
+          "sourceSha256": "d79fefdeefca74d296348f247b73ea4a1fc32d649106875de287e460f3841213",
+          "description": "Корпус",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            61,
+            80
+          ],
+          "documentUuid": null
+        },
+        "8ZDWzDFZ8AVdtk7K": {
+          "sourceSha256": "d79fefdeefca74d296348f247b73ea4a1fc32d649106875de287e460f3841213",
+          "description": "Корпус",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            81,
+            90
+          ],
+          "documentUuid": null
+        },
+        "bFl83JpxBWtRh8CS": {
+          "sourceSha256": "d79fefdeefca74d296348f247b73ea4a1fc32d649106875de287e460f3841213",
+          "description": "Корпус",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            91,
+            100
+          ],
+          "documentUuid": null
+        }
+      }
+    },
+    "8ECjAxE2VFmcGwa7": {
+      "sourceName": "Poisoned Wind",
+      "name": "Отравленный ветер",
+      "results": {
+        "IqI76NaooSjbmE8K": {
+          "sourceSha256": "5614fdda82dd45e2d39e896cbc41410e3a45874c3b3fa148015b51546552b978",
+          "description": "-10 к Инициативе на следующий час",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            1,
+            4
+          ],
+          "documentUuid": null
+        },
+        "xxM3W6cLJBf4Vw8K": {
+          "sourceSha256": "8ee9ec103e091760f992596f0b4ce57b1a62b20e665c064e522e596c5cb30d92",
+          "description": "Жертве мерещатся миллионы маленьких пауков; [[1d10]] раундов она может лишь топать, кричать и чесаться.",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            5,
+            5
+          ],
+          "documentUuid": null
+        },
+        "8rR8mirhbvCLZhZN": {
+          "sourceSha256": "57dd2df4447c8eef732d8a5e6ced1aa5e1558c60a331a1e650f7711da7b99a27",
+          "description": "Жертва считает ближайший камень ожившим враждебным куском варп-камня и должна атаковать его [[1d10]] раундов.",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            6,
+            6
+          ],
+          "documentUuid": null
+        },
+        "nbMZI76GPX8D0LEg": {
+          "sourceSha256": "4b87eb02727cf80becb30dce15660f187aef4f3aad4b4461ec371669064c1d86",
+          "description": "Жертва должна бежать [[1d10]] раундов.",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            7,
+            7
+          ],
+          "documentUuid": null
+        },
+        "XILlAx3qAlyGlYHl": {
+          "sourceSha256": "37f73efc7bea72348739342812d2886d6a305b55e472a8147ca25fb3d7cc9bfe",
+          "description": "Жертва считает себя птицей, бросает всё оружие и снаряжение и пытается летать [[1d10]] раундов.",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            8,
+            8
+          ],
+          "documentUuid": null
+        },
+        "TJ1091v0DTv1Yv5A": {
+          "sourceSha256": "46f8f5cc839bdda68470f7c0dcb6921c776112fa1fc4a1a00cd808657736d5a1",
+          "description": "Жертву охватывает острая паранойя; она атакует ближайшего персонажа [[1d10]] раундов.",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            9,
+            10
+          ],
+          "documentUuid": null
+        }
+      }
+    },
+    "JhNUbXhrXRCqOMzS": {
+      "sourceName": "Trade Rumour",
+      "name": "Торговые слухи",
+      "results": {
+        "BF2DoSKzqTKJfn3j": {
+          "sourceSha256": "8187e0b2d3ffc2715d6a4f02b1fa2188b990079357db907e21fbe58af33f3c10",
+          "description": "Ну и свадьбу задумали, а? Самые заносчивые господа Рейкланда приедут, а счастливые молодые, говорят, ни разу не встречались! Чудные эти дворяне.",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            1,
+            5
+          ],
+          "documentUuid": null
+        },
+        "NTQBagOWcIb6LqDs": {
+          "sourceSha256": "2dfcb31d0416c55a667f762fa26e59caa2c6e57e25e3f8f7f10261b36b8a8fed",
+          "description": "Говорят, у одного дворянина большие неприятности с соперником: тот явился с заверенной родословной королевского происхождения и дюжиной свидетелей! Наверное, ничем не кончится, но войска, слышал, всё равно муштруют…",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            6,
+            10
+          ],
+          "documentUuid": null
+        },
+        "IE6i8d7aYmxh9JBX": {
+          "sourceSha256": "f2a7b1524e22c0af2d6f2ccd786339dcef6b0c8c0cc3f2993a4e4a27ea7af51a",
+          "description": "Говорят, зерновой склад сгорел. Бушель за бушелем — всё в пепел. Голодный там будет сезон…",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            11,
+            15
+          ],
+          "documentUuid": null
+        },
+        "WVJHHGm4TLYlTjcZ": {
+          "sourceSha256": "fcb9cd622d9918690b71d4a8965f8f97d7e39f613ab43d7a18afcbd61e7afdd5",
+          "description": "Слыхали? Заказали новый храм Сигмара. Имперских денег уйма выделена, хотя, говорят, не все местные этому рады…",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            16,
+            20
+          ],
+          "documentUuid": null
+        },
+        "KQbKRO9BR1KBqdx4": {
+          "sourceSha256": "8b6887f028bac2f76c61ec14c5cad8b5345ad659cc8d89ab06cdf84faa821671",
+          "description": "В прошлом сезоне синяя оспа унесла целые стада. Скотоводы только-только приходят в себя.",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            21,
+            25
+          ],
+          "documentUuid": null
+        },
+        "l7VQANS3B1y7lZMp": {
+          "sourceSha256": "041694e86eae985a9d2cec9bca79c6664a444cce44b4e759c9fb54697a701bd2",
+          "description": "Слышали? Местный полурослик устраивает состязание по поеданию пирогов. Весело будет, особенно пекарям!",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            26,
+            30
+          ],
+          "documentUuid": null
+        },
+        "pmLdFH0zwCLlkHIl": {
+          "sourceSha256": "d97ac638e5f254372b44b54e2c4d92e4259de1a35c4c1b3de89158e70d072b11",
+          "description": "Какой-то фанатик убеждает местных отдать весь металл Гильдии инженеров. Уверяет, что Моррслиб упадёт, и Империи нужна огромная пушка, чтобы выстрелом вернуть его наверх! Смешно, только у местных уже и сковородки не осталось…",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            31,
+            35
+          ],
+          "documentUuid": null
+        },
+        "fPKOkroKZIJtY6I4": {
+          "sourceSha256": "bcf0f1cb83235c65a3a85b29000c620fe44debd9a9b0112d0f699f05f89dd2e4",
+          "description": "Слыхали? Выше по реке волшебник поселился! Из альтдорфской Коллегии, говорят. Странный, но золото есть. Полгорода нанял большую башню строить. А как же иначе? Магу нужна башня.",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            36,
+            40
+          ],
+          "documentUuid": null
+        },
+        "f1QIzUhVVMMelTxV": {
+          "sourceSha256": "459f9536574fb7c31c989f000cdb6a2641ffb8c4ce4d6d5e5b0ce28a402ec07d",
+          "description": "Говорят, бандиты воруют весь скот, что не прибит гвоздями. Властям плевать. Местные бы за оружие взялись — было бы оно…",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            41,
+            45
+          ],
+          "documentUuid": null
+        },
+        "xBiwR9dPrC2SB7Zd": {
+          "sourceSha256": "4daebc13f949e6b0976d2d875ba09bd47e4bce376fee131d7b272efaa74a4e23",
+          "description": "Говорят, в тех лесах привидения… Не смейтесь! Ни один лесник толком не работает, даже браконьеры за оленями туда не ходят.",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            46,
+            50
+          ],
+          "documentUuid": null
+        },
+        "g4bfLvD7KtIAz4Mg": {
+          "sourceSha256": "11dcc80ae9670fc02554289c48379dd207cac3ee82d7c350709a78587e1bd372",
+          "description": "Странные люди там селятся. Имена необычные, вкусы тоже. Голышом под Моррслибом пляшут, говорят! Зато крон хватает, чтобы всем платили не смотреть. Хороший охотник на ведьм их бы образумил…",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            51,
+            55
+          ],
+          "documentUuid": null
+        },
+        "9uPvjmweyA5rKTaS": {
+          "sourceSha256": "095de5b49a6a37c9a2053d861a218d0ebbbe0f05a420381e55014a3a4a82febb",
+          "description": "Слышали об эльфе поблизости? Будто бы прибыл с Ултуана, ищет старые эльфийские кости или руины и хорошо платит всем, кто крепок спиной и готов копать. Не понимаю, что там искать: это Империя, а не эльфийский лес!",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            56,
+            60
+          ],
+          "documentUuid": null
+        },
+        "H8d3A8QYIe5780on": {
+          "sourceSha256": "242bfeed1207fe78b3a5fdc7d0bf51aeed00b7b9fbcf9b0be306ce8d73fe4003",
+          "description": "Слыхали, охотник на ведьм объявился? Полгорода спалили, пытаясь сложить костёр для козла-предсказателя. Но оказалось, что козёл предсказал неправильно, так что всё хорошо.",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            61,
+            65
+          ],
+          "documentUuid": null
+        },
+        "8Xokq6aPDwL19cX0": {
+          "sourceSha256": "3e9d41d1003a67edcd4397cc0343f1be9dbf18b5f4d33baf2e689e17b6518709",
+          "description": "Говорят, там назревает голод. Неурожай, а в припасы забрались какие-то огромные крысы… Пришлось звать крысоловов аж за три города. Ну и крысы, должно быть!",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            66,
+            70
+          ],
+          "documentUuid": null
+        },
+        "vkAnsc5KgfkyKD24": {
+          "sourceSha256": "f699ebb1c40d5cedd4fad21043615bcf5ea703cfaa23f589fb16ea6436c395cd",
+          "description": "Некий «художник», говорят, выше по реке «уединение» устроил. Огромную выставку готовит, полпровинции пригласил! Но поговаривают, на посмотревших искусство странно действует. Хорошо, что у меня глаз всего один!",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            71,
+            75
+          ],
+          "documentUuid": null
+        },
+        "IyW3CNupo9KeJcbr": {
+          "sourceSha256": "bf8e9a6db633f637d405d698ec714462fdcf780777f37917d9e90ee8bbf7c5d8",
+          "description": "Ниже по реке поселилась компания гномов прямо из гор. Говорят, в первую же ночь подрались в кабаке и теперь должны хозяйке какую-то клятву жизни! В общем, переделывают ей весь постоялый двор в извинение. Хорошо будет, когда закончат.",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            76,
+            80
+          ],
+          "documentUuid": null
+        },
+        "ajcxXKumDtvO7GIl": {
+          "sourceSha256": "e2e0241ba0a514a229d4895c4ebe7144a7d5d2ce8af3958620f7d45cfc4ba4d1",
+          "description": "Там беда назревает! Слыхал, видели зверолюдов, а ополчение распустили из-за прошлогоднего неурожая! Скверные новости, говорю вам.",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            81,
+            85
+          ],
+          "documentUuid": null
+        },
+        "rax8IFe8O5Zzn4kC": {
+          "sourceSha256": "26a28f109b3922cccc5343f012c830f39452d6cab40c4f0d26f89c812b5a15b6",
+          "description": "Слышали, там стража огра наняла! Да-да. Едва прокормить могут, а честному преступнику не заработать — всё боится, как бы его не съели…",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            86,
+            90
+          ],
+          "documentUuid": null
+        },
+        "dPaANLWoGODU5E2l": {
+          "sourceSha256": "4afa08ba1f4eb305fd9b1907fc8cce2c435bbcabcfe347a0961d5bb3d7196d36",
+          "description": "Гномья кузнечиха поселилась — не знаю уж зачем именно там. С тех пор куёт как безумная и продаёт почти даром. Говорят, горшки проклятые, но я купил один: течёт совсем чуть-чуть!",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            91,
+            95
+          ],
+          "documentUuid": null
+        },
+        "5Cysx2x52bUgfzsE": {
+          "sourceSha256": "4d6edd3b4dc0078431166b8a1442b006a92665ab20aef862fe3284783bcf1249",
+          "description": "Слыхали? Компания младших сынков и лишённых наследства бездельников собирается в Пограничные княжества. Говорят, нагружают повозки товарами до небес.",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            96,
+            100
+          ],
+          "documentUuid": null
+        }
+      }
+    },
+    "MOErJn1TvPiAjaMT": {
+      "sourceName": "Castle Room Contents",
+      "name": "Содержимое комнат замка",
+      "results": {
+        "yVZOY9U6FHISqiMd": {
+          "sourceSha256": "3c7f86b6bc3721f402dc128766fe679655a9e140eae654f9267cacc853c0e5ad",
+          "description": "Доспехи/оружие (сломанные/ржавые)",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            1,
+            5
+          ],
+          "documentUuid": null
+        },
+        "VfCD4vgluEHsCzHf": {
+          "sourceSha256": "b4a422b538f339d0b87bbb3d981f7c91b9a4fdffb6a07bc26d524dbc47d32556",
+          "description": "Бочка — пиво, мука, бренди, масло, соль и прочее.",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            6,
+            10
+          ],
+          "documentUuid": null
+        },
+        "B2ZbM9Fb3fbCVkI0": {
+          "sourceSha256": "b1e95e6644ac08a291783d457f6bfab2627de0c490ecc68062456587f8388f79",
+          "description": "Постельные принадлежности — коврики, простыни, одеяла, солома и прочее.",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            11,
+            15
+          ],
+          "documentUuid": null
+        },
+        "2MMGxE5RPL1t2VTk": {
+          "sourceSha256": "729be9f30e367ec7316ec99a4a78c6b249365279543e3af7776794808612fa3c",
+          "description": "Ящик — посуда, столовые приборы, кастрюли и сковороды, инструменты и прочее.",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            16,
+            20
+          ],
+          "documentUuid": null
+        },
+        "qEZ7VbwOLaEEO62h": {
+          "sourceSha256": "cfdced0c8ff8ef4a2f9e867a80969c035dc35b360a7eb45270a8943b4d7291c6",
+          "description": "Метла",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            21,
+            25
+          ],
+          "documentUuid": null
+        },
+        "u8FvJ7KvDBRll50t": {
+          "sourceSha256": "bb2d27c8d2c75607e5ed1c4ccc41fc6e5f7f77c1bcdc34214e7c4df8f2d14759",
+          "description": "Ведро — вода, молоко, песок, кислота и прочее.",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            26,
+            30
+          ],
+          "documentUuid": null
+        },
+        "z3VgdcAqIDkyQo9P": {
+          "sourceSha256": "cf7f4e12d074bb349263da55df7e4f993fd3e63a7ffd9711b0ceebce0b4cf31f",
+          "description": "Свечи/лампы",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            31,
+            35
+          ],
+          "documentUuid": null
+        },
+        "DHkfG8q1trWBuRuH": {
+          "sourceSha256": "d32e4c1931cd975a59fea494ba323cc6b4754655a1e3978067042f9883b5b1ee",
+          "description": "Стул — кресло, кушетка, диван, табурет и прочее.",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            36,
+            40
+          ],
+          "documentUuid": null
+        },
+        "VCgb2cucFxACKxlV": {
+          "sourceSha256": "4aff401b71096b79f7cd39f151a5da0342cc761660dc0d8bd44037062d22f868",
+          "description": "Ночной горшок",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            41,
+            45
+          ],
+          "documentUuid": null
+        },
+        "o8R41c8DdlPxlEQv": {
+          "sourceSha256": "b84f8fbaddefda4b777f366c18659658d94ef5bbe925eb875b8d6160835510f2",
+          "description": "Сундук с одеждой",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            46,
+            50
+          ],
+          "documentUuid": null
+        },
+        "778G2DpGOvjvZIsS": {
+          "sourceSha256": "b5865631b6df3d3b96d99fb56bd5ff1308fb4631b4b9fe7bec405f5fd75008e2",
+          "description": "Светцы (держатели факелов)",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            51,
+            55
+          ],
+          "documentUuid": null
+        },
+        "SB98Q49CP1IRz8ri": {
+          "sourceSha256": "eb01bbe5929422ed03fad5dcbeb31e5747145913ce5635faaed73ff5293efc4e",
+          "description": "Дрова/камыш",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            56,
+            60
+          ],
+          "documentUuid": null
+        },
+        "oXrUpXHcoWrRDLRJ": {
+          "sourceSha256": "7437270a349fc043fa6d30423c10a3c02d7c2d58e2c2712d359b66e5a4cd8e6f",
+          "description": "Музыкальный инструмент — барабаны, дудки и прочее.",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            61,
+            65
+          ],
+          "documentUuid": null
+        },
+        "vega0v40rW6Mk3bk": {
+          "sourceSha256": "9c7d6e9cc2955715fcc7083bf0b1a0e0d9b7234d1aa868b82ccbd9322947bfd7",
+          "description": "Картина — исторические сцены, виды замка, портреты, пейзажи и прочее.",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            66,
+            70
+          ],
+          "documentUuid": null
+        },
+        "tX5MOMIqGAl1GaTz": {
+          "sourceSha256": "43e393dc6e50757cf25f0dd6eb6c19f4c87cc5d08b1d8b147e8650da804285b2",
+          "description": "Мешки — мука, зерно и прочее.",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            71,
+            75
+          ],
+          "documentUuid": null
+        },
+        "2QxMpuekm4xaWYwF": {
+          "sourceSha256": "49cd86b8137b48ddcef2fac3bb81a93ad900b2ee5ebbd57d7933d879cf4b053c",
+          "description": "Полки — книги, украшения и прочее.",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            76,
+            80
+          ],
+          "documentUuid": null
+        },
+        "x72b6KmcPHEd65ml": {
+          "sourceSha256": "b01e235a2869d5edfe1ad1402f38ffb795df8f6b439bc81ed27b712327e8f842",
+          "description": "Статуя",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            81,
+            85
+          ],
+          "documentUuid": null
+        },
+        "OCUkJLYUPFumbI3l": {
+          "sourceSha256": "7689a0cc96b5860ffb3f2d3e3d4d7faa8982cb37923156aec4de878df5b52fb7",
+          "description": "Стол — обеденный, письменный, прикроватный, карточный, верстак, окровавленный, сломанный и прочее.",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            86,
+            90
+          ],
+          "documentUuid": null
+        },
+        "uWI1fY8Zfnhmek2l": {
+          "sourceSha256": "1f57c37b7c9a48d04974ff1e58783b635fc5e243b930ac47a0f16f1baa1be37b",
+          "description": "Гобелен — см. «Картина»",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            91,
+            95
+          ],
+          "documentUuid": null
+        },
+        "Dsda6TYf3XpN4Xj7": {
+          "sourceSha256": "aa720dfa688dd41e33edea45c5c23dd485158491db4320f76970000708aa30a5",
+          "description": "Шкаф — с одеждой, обувью, бельём и прочим.",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            96,
+            100
+          ],
+          "documentUuid": null
+        }
+      }
+    },
+    "OXaBEjfsXt9FaeEm": {
+      "sourceName": "Gift of the Beast",
+      "name": "Дар зверя",
+      "results": {
+        "UDwl2LnW3oXebEaF": {
+          "sourceSha256": "93d1776b5fe6697c71efe9c9892af81446325dbbed3c0fc538a358b15f5fbf41",
+          "description": "<b>Звериные ноги</b><br /><b>Эффект</b>: @UUID[Compendium.wfrp4e-core.items.op4GKikIQee7JMXw]{+1 <b>Ск</b>}",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            1,
+            1
+          ],
+          "documentUuid": null
+        },
+        "L2Lf39FNat3ie7YR": {
+          "sourceSha256": "142c120bdf5f54dffb91ba61aa38dcfd8bde6743e8e17e00274ec0ebbdeb2c34",
+          "description": "<b>Клюв</b><br /><b>Эффект</b>: @UUID[Compendium.wfrp4e-core.items.pLW9SVX0TVTYPiPv]{Укус +3}",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            2,
+            2
+          ],
+          "documentUuid": null
+        },
+        "05s513PdDlDrsYEa": {
+          "sourceSha256": "702fb2897362527e24f788f03c3745b8d37437fd25f432d802249c4687fc41d7",
+          "description": "<b>Когти</b><br /><b>Эффект</b>: @UUID[Compendium.wfrp4e-core.items.AtpAudHA4ybXVlWM]{Когти +3}",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            3,
+            3
+          ],
+          "documentUuid": null
+        },
+        "6VDS73pLZfZfftmH": {
+          "sourceSha256": "662729b85ebf5381c811dd3fe064dfdaf26e5e1a2b3dd47935233ebd1b03684e",
+          "description": "<b>Мех</b><br /><b>Эффект</b>: @UUID[Compendium.wfrp4e-core.items.VUJUZVN3VYhOaPjj]{Броня 1}",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            4,
+            4
+          ],
+          "documentUuid": null
+        },
+        "gvHk1xwO00JZ3Cay": {
+          "sourceSha256": "535b36df7de73d491309673a5226c5fb3f7d0c5a25f8ce12d8c86d7407f198ed",
+          "description": "<b>Рога</b><br /><b>Эффект</b>: @UUID[Compendium.wfrp4e-core.items.BqPZn6q3VHn9HUrW]{Рога +4}",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            5,
+            5
+          ],
+          "documentUuid": null
+        },
+        "zKnhDRpgFQiik1XV": {
+          "sourceSha256": "5fd09972b13a48dd8333b68da5a83a00ec6f1206b67ba842c1c646c9040f0b73",
+          "description": "<b>Хвост</b><br /><b>Эффект</b>: @UUID[Compendium.wfrp4e-core.items.UnJ25lL8aUzem5JO]{Удар хвостом +3}",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            6,
+            6
+          ],
+          "documentUuid": null
+        },
+        "xXHjQqM3vOhSI0Qz": {
+          "sourceSha256": "5a93383d37718ee7c8ed4ad2cebb367a864b5f053ef1d89b28e459baa73c464b",
+          "description": "<b>Перепончатые ступни</b><br /><b>Эффект</b>: @UUID[Compendium.wfrp4e-core.items.sJ3yX1kvzu2hgNq5]{Земноводный}",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            7,
+            7
+          ],
+          "documentUuid": null
+        },
+        "OwrVPpKl660GejcE": {
+          "sourceSha256": "3dea6080f54c48f6231eadfaecc76f1cacb353e4bcf8bfdf2795ead104da2cf0",
+          "description": "<b>Крылья</b><br /><b>Эффект</b>: @UUID[Compendium.wfrp4e-core.items.EO05HX7jql0g605A]{Полёт 60}",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            8,
+            8
+          ],
+          "documentUuid": null
+        },
+        "9WoMOUncryol8y3V": {
+          "sourceSha256": "7370e0eb6e1e754cbbdb720069d6ff07ce8ffcf906b046c5e4a9043e0531b57d",
+          "description": "<b>Бросьте дважды</b>@Table[giftofthebeast]",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            9,
+            10
+          ],
+          "documentUuid": null
+        }
+      }
+    },
+    "PdMn91Cbf3s4v1FC": {
+      "sourceName": "Wind Table",
+      "name": "Таблица ветра",
+      "results": {
+        "ILWkg0Yc2YWpu5BS": {
+          "sourceSha256": "6be85abc80b36848f24f22c94ef53eebf9d8c1e9f962b82f8d10bc1098f43a5c",
+          "description": "<b>Штиль, попутное направление</b>: Судно дрейфует вниз по течению с 25% обычной Скорости; проверки <b>управления судном</b> со штрафом -10.",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            1,
+            3
+          ],
+          "documentUuid": null
+        },
+        "UD9nHCSROmkaYzoK": {
+          "sourceSha256": "d59ebef21e48d65a935dda88052f3315f2bf0c5f6dcccdd7ab084c90509f5796",
+          "description": "<b>Штиль, боковое направление</b>: Судно дрейфует вниз по течению с 25% обычной Скорости; проверки <b>управления судном</b> со штрафом -10.",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            4,
+            7
+          ],
+          "documentUuid": null
+        },
+        "xCFGRNyZfN0aitq7": {
+          "sourceSha256": "b294295da16952b7b8b3add9d8d8b7c8c498b7027c64b5dc327a7c6bde89ee5b",
+          "description": "<b>Штиль, встречное направление</b>: Судно дрейфует вниз по течению с 25% обычной Скорости; проверки <b>управления судном</b> со штрафом -10.",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            8,
+            10
+          ],
+          "documentUuid": null
+        },
+        "lQhvqrGDY8TEBfae": {
+          "sourceSha256": "76ef9bc0a51cf971ef14b0185fb84a994ed6fe7711837a54d42a33cf4cf009a1",
+          "description": "<b>Слабый попутный ветер</b>: Скорость: +5%",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            11,
+            13
+          ],
+          "documentUuid": null
+        },
+        "HUWf5G64NgVpzrdi": {
+          "sourceSha256": "bb9565935999e9bc54e8df76b32974e9cdab3e964d807dbed5d99c7d30cf404b",
+          "description": "<b>Слабый боковой ветер</b>: Без модификаторов",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            14,
+            17
+          ],
+          "documentUuid": null
+        },
+        "lXeIbQDhtmg8Aq4G": {
+          "sourceSha256": "0179cd0f9fa52088e02a1316efb1a115acbd05bf0f5f8cbd23de71654a36b5f3",
+          "description": "<b>Слабый встречный ветер</b>: Скорость: -5%",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            18,
+            20
+          ],
+          "documentUuid": null
+        },
+        "kUQrJOB6gJCzlbXw": {
+          "sourceSha256": "bcd2ca8515351b67d60d6c98ea3682f1c304fc3dc059acc421709448afe0d53b",
+          "description": "<b>Свежий попутный ветер</b>: Скорость: +10%",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            21,
+            23
+          ],
+          "documentUuid": null
+        },
+        "BucdQXxGLg9Pkns9": {
+          "sourceSha256": "03989e037f9291d934b8fef9d7826c757eaaee80e558d141db0447b5cd589bde",
+          "description": "<b>Свежий боковой ветер</b>: Скорость: +5%<b>Указанная прибавка достигается только лавированием, требующим успешной проверки <b>управления судном</b>.</b>",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            24,
+            27
+          ],
+          "documentUuid": null
+        },
+        "CaIPl8JOlgo8hlAo": {
+          "sourceSha256": "6e4c7bfc76a00d9a8d2adf9df6083eedf331eb59715c540133e1f6c36eebbafe",
+          "description": "<b>Свежий встречный ветер</b>: Скорость: -10%",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            28,
+            30
+          ],
+          "documentUuid": null
+        },
+        "ghQBp8Rj6jwYeGMI": {
+          "sourceSha256": "cf0502a750944f11f4dac1e13c093476636bd3f429b564c49377e7a7313db3cc",
+          "description": "<b>Сильный попутный ветер</b>: Скорость: +20%",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            31,
+            33
+          ],
+          "documentUuid": null
+        },
+        "5dNOkjWlF0CGYRzr": {
+          "sourceSha256": "c7c3d7d9b5c6067ddfd4e9070f0c87177127ce32755a20231e410f7d5692cce5",
+          "description": "<b>Сильный боковой ветер</b>: Скорость: +10%<b>Указанная прибавка достигается только лавированием, требующим успешной проверки <b>управления судном</b>.</b>",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            34,
+            37
+          ],
+          "documentUuid": null
+        },
+        "4MdDjQe8NCGM7sp4": {
+          "sourceSha256": "3ea01d82c9d6686ece062c0ec1cfe7007b13d32eab253ae4a5f55f52ea2baa45",
+          "description": "<b>Сильный встречный ветер</b>: Скорость: -20%",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            38,
+            40
+          ],
+          "documentUuid": null
+        },
+        "fRgvZBYQI6cqPgkY": {
+          "sourceSha256": "ce81a9412854ad0f7251b7d31b6e602b21c9e47e36334f220d86c1019317feed",
+          "description": "<b>Очень сильный попутный ветер</b>: Скорость: +25%",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            41,
+            43
+          ],
+          "documentUuid": null
+        },
+        "ESgKcYgfpWBXRN6V": {
+          "sourceSha256": "bc314726e4153954a91dfad7058b8d73b6b3ce1ba3bc3e9bceac773bb4740b4a",
+          "description": "<b>Очень сильный боковой ветер</b>: Чтобы убрать парус до опрокидывания, нужна успешная проверка <b>управления судном</b>. При провале парус и такелаж срывает, как описано выше, а судно набирает воду. В каждый ход можно пройти проверку <b>управления судном</b>, чтобы выровнять судно; каждый провал даёт накопительный штраф -5. Если не выровнять его вовремя, оно тонет за число раундов, равное бонусу Выносливости.",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            44,
+            47
+          ],
+          "documentUuid": null
+        },
+        "rV5MtpytviJHeTm7": {
+          "sourceSha256": "b846ceeff395bbeded8c4bb4d013244c238605eeb2ddfbacf19a22f755d17a6e",
+          "description": "<b>Очень сильный встречный ветер</b>: Скорость: -25%<br />Нужна успешная проверка <b>управления судном</b>, чтобы избежать повреждения паруса и такелажа. При провале считайте это критическим попаданием по такелажу (см. ниже). Судно бесконтрольно дрейфует с 25% обычной Скорости с учётом силы и направления ветра; проверки <b>управления судном</b> для изменения направления со штрафом -20.",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            48,
+            50
+          ],
+          "documentUuid": null
+        }
+      }
+    },
+    "VQTQb4Qlapf7Upuz": {
+      "sourceName": "Enrage Beast",
+      "name": "Взбесить зверя",
+      "results": {
+        "HojoBsSoGLgwUfTh": {
+          "sourceSha256": "84ed614d2e8e78a34faa09370590e7df05ac9c010894d5a9c5746d13c90ee3cc",
+          "description": "Животное получает число состояний @Condition[Broken], равное УУ проверки Сотворения.",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            1,
+            2
+          ],
+          "documentUuid": null
+        },
+        "7Npgl75QLd0CILJm": {
+          "sourceSha256": "f322b1c756fa7ff660f96003d3128d477a9fd21ed2a0bc92618f045c0302ba95",
+          "description": "Животное получает состояние @Condition[Unconscious].",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            3,
+            4
+          ],
+          "documentUuid": null
+        },
+        "WBPnj5dZeJhHDnAC": {
+          "sourceSha256": "94853468d7342871a12dbc9df0596d3121f2a9c495a96a569c86152a305f1ccf",
+          "description": "Животное впадает в @UUID[Compendium.wfrp4e-core.items.yRhhOlt18COq4e1q]{Бешенство} и атакует ближайшее другое существо.",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            5,
+            6
+          ],
+          "documentUuid": null
+        },
+        "k2iBK1Z1u6pWJC4w": {
+          "sourceSha256": "51d068f066c3e1ecb06d19d128fd09f699d870f5d08d7332a4e3ae50d43169e7",
+          "description": "Животное испускает чудовищный поток газов. Всем персонажам в пределах 4 ярдов нужна успешная проверка <b>Выносливости</b>, иначе они получают –10% ко всем проверкам, пока остаются в области. Облако рассеивается за [[1d5]] раундов. В следующем раунде бросьте ещё раз.",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            7,
+            8
+          ],
+          "documentUuid": null
+        },
+        "IaG5tJC72gQ84uMQ": {
+          "sourceSha256": "dbc4a0bcf873f26593787148bf6cf2d4e2954c79d2d453e38888c0ad00990c97",
+          "description": "Несчастный зверь пугается настолько, что сердце разрывается в груди; животное умирает.",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            9,
+            10
+          ],
+          "documentUuid": null
+        }
+      }
+    },
+    "ckGcUejmlIuOjQGZ": {
+      "sourceName": "Hit Location - Sailing Boat",
+      "name": "Локация попадания — парусное судно",
+      "results": {
+        "j2RWECY0bmoWlX32": {
+          "sourceSha256": "5d285367ec5de396d937d06d0458799b4cc7c8bb030e4935bff36c84fec95782",
+          "description": "Команда",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            1,
+            30
+          ],
+          "documentUuid": null
+        },
+        "XCkS6jenKNIlOUSJ": {
+          "sourceSha256": "ef3a17938d786df1afdeb66a4b69d10785c5e69b28891623539a00eb6cf831ec",
+          "description": "Такелаж",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            31,
+            50
+          ],
+          "documentUuid": null
+        },
+        "svKbjhVoz3rdMoy1": {
+          "sourceSha256": "d0271c9db7c81d89b88bd9a9f46d9292aeaace64a073a14fa8452a9f89fadc45",
+          "description": "Рулевое управление",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            51,
+            60
+          ],
+          "documentUuid": null
+        },
+        "VKhaC72ukKT2bWzI": {
+          "sourceSha256": "d79fefdeefca74d296348f247b73ea4a1fc32d649106875de287e460f3841213",
+          "description": "Корпус",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            61,
+            80
+          ],
+          "documentUuid": null
+        },
+        "pN2mk0HTzwG38wZF": {
+          "sourceSha256": "0b198c312a56e95ee79362ae035ce9063075a0f2cd46db60cf2f0596367af7af",
+          "description": "Надстройка",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            81,
+            90
+          ],
+          "documentUuid": null
+        },
+        "56aGkB5tLpK8oGT8": {
+          "sourceSha256": "0b198c312a56e95ee79362ae035ce9063075a0f2cd46db60cf2f0596367af7af",
+          "description": "Надстройка",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            91,
+            100
+          ],
+          "documentUuid": null
+        }
+      }
+    },
+    "fGCvJSGzF7mMhsv0": {
+      "sourceName": "Cavity Worms Effect",
+      "name": "Последствия полостных червей",
+      "results": {
+        "EjavChcfrOqZRFQV": {
+          "sourceSha256": "ec44412e0068d2d8d1457d1dc35370eb73630b4cd0eb5b3262dc88ec3e66bdc0",
+          "description": "-[[1d10]] к Инициативе",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            1,
+            2
+          ],
+          "documentUuid": null
+        },
+        "mxHb4glIGrs78n2D": {
+          "sourceSha256": "ca4061c6f0d1423338c9a645c4192c2e4ae2bd03602f1b703113f068db347be9",
+          "description": "-[[1d10]] к Интеллекту",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            3,
+            4
+          ],
+          "documentUuid": null
+        },
+        "lLQsAYpK9QWTW6dR": {
+          "sourceSha256": "4a04cf667ec2bb21f94b2888c2ddc98d404a5dd93f30e460b15356e7628d958a",
+          "description": "-[[1d10]] к Силе воли",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            5,
+            6
+          ],
+          "documentUuid": null
+        },
+        "43Kss5JFiV5uPMdo": {
+          "sourceSha256": "cf78b0a80c2e72f433b4fdfea53c1b9f30ca2704542e4fb70697eb99b6f6082a",
+          "description": "-[[1d10]] к Общительности",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            7,
+            8
+          ],
+          "documentUuid": null
+        },
+        "f6kOHmXTd2rfvPPa": {
+          "sourceSha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3",
+          "description": "Смерть",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            13,
+            13
+          ],
+          "documentUuid": null
+        },
+        "F0zvp3xZySW54WMz": {
+          "sourceSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "description": "",
+          "sourceName": "Skittish",
+          "name": "Пугливый",
+          "range": [
+            9,
+            9
+          ],
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.IPKRMGry6WotuS1G"
+        },
+        "G9kmiGOyrBVwHKNC": {
+          "sourceSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "description": "",
+          "sourceName": "Stupid",
+          "name": "Глупый",
+          "range": [
+            10,
+            10
+          ],
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.9GNpAqgsKzxZKJpp"
+        },
+        "0RgmOW6khBGnGe5b": {
+          "sourceSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "description": "",
+          "sourceName": "Bestial",
+          "name": "Звериный",
+          "range": [
+            11,
+            12
+          ],
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.AGcJl5rHjkyIQBPP"
+        }
+      }
+    },
+    "nY47oAlYtrukyhji": {
+      "sourceName": "Steam Engine Malfunctions",
+      "name": "Неисправности парового двигателя",
+      "results": {
+        "wKylK18Jtc2K38GB": {
+          "sourceSha256": "faf4a7cd7f45c088db2ebf72fb80918e020abcd97f205f3788c3e0300a83770d",
+          "description": "<p><strong>Перебой</strong>: Двигатель дёргается и теряет пар. Следующие [[1d10]] раундов судно дрейфует вниз по течению с 25% обычной Скорости.</p>",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            1,
+            40
+          ],
+          "documentUuid": null
+        },
+        "ZPVjA1PPOYqHWCrA": {
+          "sourceSha256": "490563d7d81ddeba40e19270f7aaa4ea1cf31b93d9d17848e11651a5bb8c24ec",
+          "description": "<p><strong>Утечка пара</strong>: Из котла бьёт струя пара. Обслуживающий двигатель должен пройти проверку Инициативы, иначе получает [[{1d10 - 5, 1}kh]] ран (не меньше 1) от ожога, независимо от брони.</p>",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            41,
+            60
+          ],
+          "documentUuid": null
+        },
+        "mP15zumTfQAWjEGZ": {
+          "sourceSha256": "070b0114cf25b80ff550cb4dce23025551923d6ecd0eea20b6dd1e8cd5a60e74",
+          "description": "<p><strong>Потеря давления</strong>: Двигатель останавливается. Судно дрейфует вниз по течению с 25% обычной Скорости до успешной <strong>серьёзной (+0) проверки Ремесла (инженерное дело)</strong> для перезапуска. Затем требуется 5 − УУ раундов, чтобы давление пара вновь стало достаточным для движения.</p>",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            61,
+            80
+          ],
+          "documentUuid": null
+        },
+        "Vi74bexVtoYTuhaP": {
+          "sourceSha256": "3cecaa0b2ab8ff436cbf87b3c48c1b0619c790d93ef7d6df6a5a6ed59807ea05",
+          "description": "<p><strong>Огонь погас</strong>: Вода проникает в топку, гасит огонь и останавливает двигатель. Требуется [[2d4]] раундов, чтобы выгребсти мокрые угли и заменить сухим топливом; затем успешная проверка <strong>Ремесла (инженерное дело)</strong> вновь запускает двигатель. После запуска нужно 5 − УУ раундов, чтобы давление пара вновь стало достаточным для движения.</p>",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            81,
+            90
+          ],
+          "documentUuid": null
+        },
+        "L65PZn8quLDoFCze": {
+          "sourceSha256": "6f9084c26257522ff67a7622e922b1a15a01f4d73b37a69e837040ba0ab103d5",
+          "description": "<p><strong>Разрыв бака</strong>: Важная пластина в механизме отскакивает, выпуская весь пар. До остывания двигатель не починить: нужно выгребсти угли (см. выше) и подождать [[20 + d10]] минут. Затем для ремонта необходима успешная <strong>непростая (−10) проверка Ремесла (инженерное дело)</strong>, а для запуска — ещё одна, <strong>серьёзная (+0)</strong>. После запуска нужно 5 − УУ раундов, чтобы давление пара вновь стало достаточным для движения.</p>",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            91,
+            95
+          ],
+          "documentUuid": null
+        },
+        "EM1xJRMA2vvniOau": {
+          "sourceSha256": "07d54cba61b8482abe2007ec9bd87806c4f5f7e1a05d0dcb13217e609330ce52",
+          "description": "<p><strong>Взрыв</strong>: Котёл взрывается, уничтожая двигатель и причиняя критические попадания по @UUID[Compendium.wfrp4e-dotr.items.zaGFH3FVJGcFTRfM]{корпусу} и @UUID[Compendium.wfrp4e-dotr.items.6QkWKBguXzpwd9Ac]{надстройке}. Все в одном отсеке с двигателем получают [[/r 12]] урона со свойствами Взрывное и Ударное.</p>",
+          "sourceName": "",
+          "name": "",
+          "range": [
+            96,
+            100
+          ],
+          "documentUuid": null
+        }
+      }
+    }
+  }
+}

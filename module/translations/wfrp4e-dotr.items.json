@@ -1,0 +1,3238 @@
+{
+  "label": "Предметы (Смерть на Рейке)",
+  "mapping": {
+    "effects": {
+      "path": "effects",
+      "converter": "ruOverlayDotrEffects"
+    },
+    "description": "system.description.value",
+    "dotr_contraction": {
+      "path": "system.contraction.value",
+      "converter": "ruOverlayDotrField"
+    },
+    "dotr_symptoms": {
+      "path": "system.symptoms.value",
+      "converter": "ruOverlayDotrField"
+    },
+    "gmDescription": "system.gmdescription.value",
+    "dotr_range": {
+      "path": "system.range.value",
+      "converter": "ruOverlayDotrField"
+    },
+    "dotr_target": {
+      "path": "system.target.value",
+      "converter": "ruOverlayDotrField"
+    },
+    "dotr_duration": {
+      "path": "system.duration.value",
+      "converter": "ruOverlayDotrField"
+    },
+    "dotr_skills": {
+      "path": "system.skills",
+      "converter": "ruOverlayDotrField"
+    },
+    "dotr_talents": {
+      "path": "system.talents",
+      "converter": "ruOverlayDotrField"
+    },
+    "dotr_trappings": {
+      "path": "system.trappings",
+      "converter": "ruOverlayDotrField"
+    },
+    "dotr_class_value": {
+      "path": "system.class.value",
+      "converter": "ruOverlayDotrField"
+    },
+    "dotr_careergroup_value": {
+      "path": "system.careergroup.value",
+      "converter": "ruOverlayDotrField"
+    }
+  },
+  "entries": {
+    "0JMqXbCFSYGvBLnE": {
+      "name": "Рейкские черви",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "0JMqXbCFSYGvBLnE",
+        "effects": {
+          "h79fESNPRL8J4ocS": {
+            "sourceName": "Agility Penalty",
+            "name": "Штраф Проворства",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Agility Penalty",
+                "label": "Штраф Проворства",
+                "trigger": "dialog",
+                "scriptSha256": "c9c8b2fbb4ea706e0105e1ddea70d93d9d42d5950c3ecc0c20ac5caea9644fe1",
+                "optionsSha256": "89c683df40164b5f705596f3bcf904ae8a3f971bf3a324e6275dd53939c82c49",
+                "trimmedScriptSha256": "c9c8b2fbb4ea706e0105e1ddea70d93d9d42d5950c3ecc0c20ac5caea9644fe1"
+              }
+            ],
+            "nativeEffectSha256": "70cfa37b30009dc3c267c4c184d70c45b2fc7f99d10707e21b5d342c06d46518"
+          }
+        }
+      },
+      "description": "<p>Рейкский червь может жить в любой воде. Целители предлагают самые причудливые способы защиты: например, шестикратное полоскание рта водой перед глотком, распространённое суеверие Остермарка, или запрет пить непроверенную воду, когда виден Моррслиб, в Нордланде.</p><p>Крошечная личинка рейкского червя, попав в тело, зарывается глубоко в кишки носителя, где питается и растёт. Вскоре иммунная система ослабевает, снижая сопротивляемость другим болезням.</p><p>Через три месяца червь достигает четырёх футов и готов к следующей стадии жизни. Первый видимый признак — огромный волдырь на коже. Через неделю он лопается, вызывая сильное жжение. Обычно больной опускает горячую рану в прохладную воду. Тогда зрелый рейкский червь выходит наружу и выплёвывает потомство в виде болезненно-жёлтой жидкости. Молодь быстро расходится в воде, готовая заражать новых носителей. Затем червь умирает.</p><h4>Последствия рейкских червей</h4><p>За каждые полные 30 дней заражения персонаж получает –5 ко всем проверкам Стойкости для сопротивления болезням. После смерти червя штраф уменьшается на 1 пункт в день.</p><p>Чтобы узнать, где червь выходит наружу, определите @Table[hitloc]{локацию попадания}, как в обычном бою. Когда появляется волдырь, постоянное раздражение даёт –5% ко всем проверкам Проворства; если волдырь виден окружающим, персонаж также получает –10 к проверкам Общительности.</p><p>На седьмой день после появления волдыря больной каждый час проходит проверку Стойкости. При первом провале — или в последний час дня, если все проверки успешны, — волдырь влажно лопается, отнимая 1 рану и накладывая одно состояние @Condition[Stunned] из-за почти невыносимого жжения. Оно сохраняется до медицинской помощи, но временно облегчается погружением раны в воду.</p><p>Лечение от рейкских червей неизвестно: остаётся дождаться завершения их жизненного цикла. Некоторые врачи пытались вырезать червя после появления волдыря, когда его место стало очевидно, но обычно вреда больше, чем пользы, и восстановление затягивается.</p>",
+      "dotr_contraction": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "0JMqXbCFSYGvBLnE",
+        "type": "disease",
+        "field": "contraction",
+        "source": "Exposure to dirty water; Test as in description.",
+        "translation": "Воздействие грязной воды; Проверка, как указано в описании"
+      },
+      "dotr_symptoms": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "0JMqXbCFSYGvBLnE",
+        "type": "disease",
+        "field": "symptoms",
+        "source": "Special (see description)",
+        "translation": "Особые (смотри описание)"
+      }
+    },
+    "0inOtgUwG9rVL5Ng": {
+      "name": "Поглощение",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "0inOtgUwG9rVL5Ng",
+        "effects": {
+          "NLDsJVFl5LFz4zkE": {
+            "sourceName": "Engulfed",
+            "name": "Поглощён",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Engulfed",
+                "label": "Поглощён",
+                "trigger": "endRound",
+                "scriptSha256": "67b09a91ad6f2976d8b9634694cfd0bb7ee608fdd86a7185874ec3e89b080a9c",
+                "optionsSha256": "35ee50a44a10ba8c2604ae7e7432890ed51f95eb11f6c04fdd16b3d3db498821",
+                "trimmedScriptSha256": "67b09a91ad6f2976d8b9634694cfd0bb7ee608fdd86a7185874ec3e89b080a9c"
+              },
+              {
+                "index": 1,
+                "sourceLabel": "Entangled",
+                "label": "Опутывание",
+                "trigger": "immediate",
+                "scriptSha256": "27b74c5cbe2e1b3b640a0fdd0e25141029039ebb36239fd132ef947842c9a3ab",
+                "optionsSha256": "35ee50a44a10ba8c2604ae7e7432890ed51f95eb11f6c04fdd16b3d3db498821",
+                "trimmedScriptSha256": "27b74c5cbe2e1b3b640a0fdd0e25141029039ebb36239fd132ef947842c9a3ab"
+              }
+            ],
+            "nativeEffectSha256": "f7cd440070386e3a8e00c9139923464df9f49a79681903346576c970cdad24d4"
+          },
+          "yJ7lJX5iScKJR0N2": {
+            "sourceName": "Engulf",
+            "name": "Поглощение",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Engulf",
+                "label": "Поглощение",
+                "trigger": "applyDamage",
+                "scriptSha256": "9020a7016a6792b3ec5360d12e0c9709f1bde3b06dfd6789f2d4f6c884b157fa",
+                "optionsSha256": "35ee50a44a10ba8c2604ae7e7432890ed51f95eb11f6c04fdd16b3d3db498821",
+                "trimmedScriptSha256": "9020a7016a6792b3ec5360d12e0c9709f1bde3b06dfd6789f2d4f6c884b157fa"
+              }
+            ],
+            "nativeEffectSha256": "29d6e39ebea0abfe0a636112603fdde28ea2433d4aa30ad7cd2d3851d9484d0f"
+          }
+        }
+      },
+      "description": "<p>Если существо достаточно велико, любая успешная атака поглощает жертву даже без урона, накладывая одно состояние @Condition[Entangled] с Силой существа. В начале каждого раунда поглощённый получает ещё одно состояние @Condition[Entangled] и автоматически теряет 1 рану: мощные ферменты начинают пищеварение. Если целиком поглотить жертву нельзя, существо может хотя бы обездвижить поражённую локацию. Полностью поглощённую жертву атаковать больше нельзя, но можно нападать на других, оказавшихся рядом.</p>"
+    },
+    "10DNDv9cpd3dA2hw": {
+      "name": "Пятнистая ржавница",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "10DNDv9cpd3dA2hw",
+        "effects": {}
+      },
+      "description": "<h3>Средство от оспы</h3>\n<p>Среди средств против оспы эта трава необычна: её нужно есть, тогда как большинство наносят на сыпь в виде мази или припарки. Многие пытались так же применять пятнистую ржавницу, но наружно она совсем не действует.</p>\n<p>Некоторым вкус листьев кажется горьким; к дозе допустимо добавлять ложку мёда, особенно для детей. Но избегайте передозировки: она может вызвать запор.</p>",
+      "gmDescription": "<p><strong>Местность</strong>: Холмы</p>\n<p><strong>Сезон</strong>: Весна</p>\n<p><strong>Приготовление</strong>: @UUID[Compendium.wfrp4e-dotr.journals.JhZ4qkEf569rEcsY.JournalEntryPage.uxIVUGe1gSkqbo8m#raw]{В сыром виде}, @UUID[Compendium.wfrp4e-dotr.journals.JhZ4qkEf569rEcsY.JournalEntryPage.uxIVUGe1gSkqbo8m#draughts]{Снадобье}</p>\n<p>Траву принимают внутрь против @UUID[Compendium.wfrp4e-core.items.BC4QyBeYAiw8cRuM]{Оспы грузчиков}. Если ежедневно принимать по одной дозе пятнистой ржавницы, все проверки, связанные с болезнью, получают +10.</p>\n<p>Снадобье ржавницы не даёт этой защиты, но лечит уже развившуюся Оспу грузчиков. Каждая доза сокращает болезнь на [[/r 1d10]] дней. Однако более одной дозы за день вызывает тошноту на следующие [[/r 1d10]] часов.</p>"
+    },
+    "1D3EAxQ6SKld08Xm": {
+      "name": "Без надстроек (обычная баржа или патрульное судно)",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "1D3EAxQ6SKld08Xm",
+        "effects": {
+          "VlvmB4YrPgYO7s7K": {
+            "sourceName": "Stripped",
+            "name": "Без надстроек",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Stripped",
+                "label": "Без надстроек",
+                "trigger": "dialog",
+                "scriptSha256": "120abf752cd674737231741e9081ecb312501b2a5871c5cae189ea06ceec3955",
+                "optionsSha256": "89c683df40164b5f705596f3bcf904ae8a3f971bf3a324e6275dd53939c82c49",
+                "trimmedScriptSha256": "120abf752cd674737231741e9081ecb312501b2a5871c5cae189ea06ceec3955"
+              }
+            ],
+            "nativeEffectSha256": "c24e66d22718a6159bb801e3043962fd08c639b0bd0a23a2e312d3738d5f80c3"
+          }
+        }
+      },
+      "description": "<p>С судна можно снять все каюты и надстройки ради облегчения или увеличения места под груз. Разборка обычного судна стоит указанную сумму; строительство судна без надстроек обходится в 75% обычной цены. Вес снижается согласно указанному выше, а место для груза увеличивается на 75% относительно обычной вместимости.</p>"
+    },
+    "27zh83ZWBmeqmyB3": {
+      "name": "Широкий руль (обычная баржа или патрульное судно)",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "27zh83ZWBmeqmyB3",
+        "effects": {}
+      },
+      "description": "<p>Большой руль улучшает управление, но из-за возросшего сопротивления воды требует более сильного рулевого. Каждая проверка <strong>управления судном</strong> должна сопровождаться также проверкой <strong>Силы </strong>проверку. Если проверка <strong>Силы </strong>успешна, её УУ можно прибавить к УУ проверки управления судном. Обычный провал дополнительной проверки <strong>Силы </strong>не влечёт штрафа. Но поразительный провал или критический промах приводит к резкому повороту руля, отправляющему несчастного персонажа головой вперёд в воду!</p>"
+    },
+    "4Hmmn0wHW8XOiWvp": {
+      "name": "Звериная ярость",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "4Hmmn0wHW8XOiWvp",
+        "effects": {
+          "aaF5Vcr4IxkWEczI": {
+            "sourceName": "Bestial Rage",
+            "name": "Звериная ярость",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Bestial Rage",
+                "label": "Звериная ярость",
+                "trigger": "addItems",
+                "scriptSha256": "275f5b90a853f169217d7290bf0c10ecadffceac7cd9a7c8975382808af261e8",
+                "optionsSha256": "35ee50a44a10ba8c2604ae7e7432890ed51f95eb11f6c04fdd16b3d3db498821",
+                "trimmedScriptSha256": "275f5b90a853f169217d7290bf0c10ecadffceac7cd9a7c8975382808af261e8"
+              }
+            ],
+            "nativeEffectSha256": "ce790ccbf61c0188b188b46b9df2aa41b510ea35561343c33fc78954114abca6"
+          }
+        }
+      },
+      "description": "<p>Вы призываете звериную ярость и временно получаете черту @UUID[Compendium.wfrp4e-core.items.fjd1u9VAgiYzhBRp]{Ярость}.</p><p>\n\n <b>Школа:</b> Преобразующая магия Хаоса терзает цели заклинаний Школы Тзинча. Поражённая таким заклинанием цель должна пройти серьёзную (+0) проверку Стойкости, иначе получает +1 очко скверны. При успехе она вместо этого получает +1 очко удачи, используемое обычным образом. Таковы прихоти Тзинча.<p>",
+      "dotr_range": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "4Hmmn0wHW8XOiWvp",
+        "type": "spell",
+        "field": "range",
+        "source": "You",
+        "translation": "персонаж"
+      },
+      "dotr_target": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "4Hmmn0wHW8XOiWvp",
+        "type": "spell",
+        "field": "target",
+        "source": "You",
+        "translation": "Персонаж"
+      },
+      "dotr_duration": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "4Hmmn0wHW8XOiWvp",
+        "type": "spell",
+        "field": "duration",
+        "source": "Willpower Bonus Rounds",
+        "translation": "Рейтинг силы воли раундов"
+      }
+    },
+    "50lomqxMkIIx5jZm": {
+      "name": "Кливер (рыбацкий ялик)",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "50lomqxMkIIx5jZm",
+        "effects": {
+          "CrWwBezVQbKRATxa": {
+            "sourceName": "Flying Jib",
+            "name": "Кливер",
+            "scripts": [],
+            "nativeEffectSha256": "fd751d9d2d3b235b646e00c017908af4381bbf4c838b79c95d2f4bae46907f75"
+          }
+        }
+      },
+      "description": "<p>Кливер — дополнительный передний парус, требующий бушприта: это увеличивает длину судна на 10%. При попутном ветре он даёт +5% Скорости сверх значения @Table[wind]{таблицы ветра}. При боковом ветре он бесполезен, а штраф Скорости за встречный ветер удваивается.</p>"
+    },
+    "5InlrPpTE5DEntu7": {
+      "name": "Высокие борта (гребная лодка)",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "5InlrPpTE5DEntu7",
+        "effects": {}
+      },
+      "description": "<p>Корпус наращивают примерно до пояса человека. Борта не только защищают от высоких волн, способных залить палубу и потопить судно, но и дают @UUID[Compendium.wfrp4e-core.journals.NS3YGlJQxwTggjRX.JournalEntryPage.wmA76Q2zJJ9HrkvA#combat-difficulty]{среднее укрытие} любому пригнувшемуся на палубе; дальнобойные атаки по нему трудны.</p>"
+    },
+    "6FvtnN4IRavHfpmK": {
+      "name": "Воин Тзинча",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "6FvtnN4IRavHfpmK",
+        "effects": {}
+      },
+      "description": "<p>@UUID[Compendium.wfrp4e-dotr.journals.uHClvCto8icrUp9P.JournalEntryPage.m3m8NR3fUQjVyGOJ]{Воин Тзинча}</p>",
+      "dotr_skills": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "6FvtnN4IRavHfpmK",
+        "type": "career",
+        "field": "skills",
+        "source": [
+          "Athletics",
+          "Charm",
+          "Gossip",
+          "Consume Alcohol",
+          "Language (Magick)",
+          "Melee (Basic)",
+          "Perception",
+          "Stealth (Rural)",
+          "Bribery",
+          "Dodge",
+          "Endurance",
+          "Intimidate",
+          "Intuition",
+          "Language (Dark Tounge)",
+          "Channelling",
+          "Leadership",
+          "Melee (Any)",
+          "Lore (Any)"
+        ],
+        "translation": [
+          "Атлетика",
+          "Обаяние",
+          "Сплетничество",
+          "Кутёж",
+          "Язык (магический)",
+          "Рукопашный бой (основное)",
+          "Наблюдательность",
+          "Скрытность (сельская местность)",
+          "Подкуп",
+          "Уклонение",
+          "Стойкость",
+          "Запугивание",
+          "Интуиция",
+          "Язык (тёмный язык)",
+          "Концентрация",
+          "Лидерство",
+          "Рукопашный бой (любой)",
+          "Знание (любое)"
+        ]
+      },
+      "dotr_talents": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "6FvtnN4IRavHfpmK",
+        "type": "career",
+        "field": "talents",
+        "source": [
+          "Arcane Lore (Tzeentch)",
+          "Furious Assault",
+          "Strike to Injure",
+          "War Wizard"
+        ],
+        "translation": [
+          "Школа магии (Тзинч)",
+          "Яростный натиск",
+          "Безжалостный удар",
+          "Боевой маг"
+        ]
+      },
+      "dotr_trappings": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "6FvtnN4IRavHfpmK",
+        "type": "career",
+        "field": "trappings",
+        "source": [
+          "Grimoire of Dark Magicks",
+          "Plate Armour and Helm",
+          "Spell ingredients for 5 spells"
+        ],
+        "translation": [
+          "Гримуар тёмной магии",
+          "Латный доспех и шлем",
+          "Ингредиенты для 5 заклинаний"
+        ]
+      },
+      "dotr_class_value": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "6FvtnN4IRavHfpmK",
+        "type": "career",
+        "field": "class.value",
+        "source": "Warriors",
+        "translation": "Воины"
+      },
+      "dotr_careergroup_value": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "6FvtnN4IRavHfpmK",
+        "type": "career",
+        "field": "careergroup.value",
+        "source": "Warrior of Tzeentch",
+        "translation": "Воин Тзинча"
+      }
+    },
+    "6QkWKBguXzpwd9Ac": {
+      "name": "Надстройка",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "6QkWKBguXzpwd9Ac",
+        "effects": {}
+      },
+      "description": "<p>Попадание приходится в каюту, если она есть. Все находящиеся внутри персонажи должны пройти проверку <strong>Инициативы</strong> проверку, иначе получает одно попадание с уроном +5 от летящих щепок. Иных последствий для судна нет.</p>"
+    },
+    "6iYnyYuqI4fyfXaW": {
+      "name": "Знак зверя",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "6iYnyYuqI4fyfXaW",
+        "effects": {
+          "DVlWOHniTk477KE3": {
+            "sourceName": "Sign of the Beast",
+            "name": "Знак зверя",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Fellowship when dealing with Beastmen",
+                "label": "Общительность при общении со зверолюдами",
+                "trigger": "dialog",
+                "scriptSha256": "8564673a3fb3623008f1474ab9d392ba92d248db18eeb6b7c903d7db50797179",
+                "optionsSha256": "239a40b764dc4ffd52cc4cfcfc50553215bcb5d78ca8888da17b5720b1692ac1",
+                "trimmedScriptSha256": "8564673a3fb3623008f1474ab9d392ba92d248db18eeb6b7c903d7db50797179"
+              }
+            ],
+            "nativeEffectSha256": "7066e1875d71e77083fc0ab973ecc51214a1de3db60ecc193178d991d362ecba"
+          }
+        }
+      },
+      "description": "<p>Ваше лицо слегка меняется, являя знак Тзинча и признаки звериной природы; зверолюды Тзинча узнают в вас друга и союзника. Получите +20 ко всем проверкам <strong>Общительности </strong>при общении с такими созданиями. Все последователи или создания Кхорна и Слаанеш испытывают к вам @UUID[Compendium.wfrp4e-core.items.0VpT5yubw4UL7j6f]{Враждебность}, а Нургла — @UUID[Compendium.wfrp4e-core.items.aE3pyW20Orvdjzj0]{Ненависть}.</p><p>\n\n <b>Школа:</b> Никого<p>",
+      "dotr_range": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "6iYnyYuqI4fyfXaW",
+        "type": "spell",
+        "field": "range",
+        "source": "You",
+        "translation": "персонаж"
+      },
+      "dotr_target": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "6iYnyYuqI4fyfXaW",
+        "type": "spell",
+        "field": "target",
+        "source": "You",
+        "translation": "Персонаж"
+      },
+      "dotr_duration": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "6iYnyYuqI4fyfXaW",
+        "type": "spell",
+        "field": "duration",
+        "source": "Willpower Bonus Rounds",
+        "translation": "Рейтинг силы воли раундов"
+      }
+    },
+    "6oqnyS4OYQv2DdPM": {
+      "name": "Гоночное парусное вооружение (обычная баржа или патрульное судно)",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "6oqnyS4OYQv2DdPM",
+        "effects": {
+          "7b8H8U3wR5a7aFaM": {
+            "sourceName": "Racing Rig",
+            "name": "Гоночное парусное вооружение",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Racing Rig",
+                "label": "Гоночное парусное вооружение",
+                "trigger": "dialog",
+                "scriptSha256": "41420f79a83b34bc3ad09345dff2af4f0084517a292f2c551b8c11609b063f7e",
+                "optionsSha256": "89c683df40164b5f705596f3bcf904ae8a3f971bf3a324e6275dd53939c82c49",
+                "trimmedScriptSha256": "41420f79a83b34bc3ad09345dff2af4f0084517a292f2c551b8c11609b063f7e"
+              }
+            ],
+            "nativeEffectSha256": "9c615542432a717f8656dead6e0973e43785db8198702bdb93314f1583e1393f"
+          }
+        }
+      },
+      "description": "<p>Помимо гоночных корпусов, описанных выше, богатые судовладельцы Империи — точнее, нанятые ими талантливые судостроители — разработали парусное вооружение ради скорости в ущерб прочности. Оно даёт +10% Скорости сверх значения @Table[wind]{таблицы ветра}, но только при попутном или боковом ветре. При встречном штраф Скорости уменьшается на -5%.</p><p>Гоночное парусное вооружение включает @UUID[Compendium.wfrp4e-dotr.items.tzzrt9PB8SD2MATV]{кливер}; их преимущества не складываются.</p><p>За скорость приходится платить. Сложное гоночное парусное вооружение требует опытной команды и даёт штраф −10 ко всем проверкам <strong>управления судном</strong> . Кроме того, все попадания по такелажу причиняют удвоенный обычный урон.</p>"
+    },
+    "6uvrIOfUgYG77IaG": {
+      "name": "Бодрянка",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "6uvrIOfUgYG77IaG",
+        "effects": {
+          "WQQZwXoSkxn7BYbK": {
+            "sourceName": "Vigwort Infusion",
+            "name": "Настой бодрянки",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Fatigued",
+                "label": "Усталость",
+                "trigger": "deleteEffect",
+                "scriptSha256": "06fd3d7e59e0829ccc3cbfda909737dadb5eeab9648376bc517e255880ffabbd",
+                "optionsSha256": "35ee50a44a10ba8c2604ae7e7432890ed51f95eb11f6c04fdd16b3d3db498821",
+                "trimmedScriptSha256": "06fd3d7e59e0829ccc3cbfda909737dadb5eeab9648376bc517e255880ffabbd"
+              }
+            ],
+            "nativeEffectSha256": "bf2866541b1de710030987e496772334430ac9a6d86251701fc0c43307063639"
+          },
+          "zXqO96sUZE5DsVOM": {
+            "sourceName": "Apply Infusion",
+            "name": "Применить настой",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "@effect.name",
+                "label": "@effect.name",
+                "trigger": "manual",
+                "scriptSha256": "ea4c7cc8afa0acbed608bfd213c8c84a8f293d46eaf773a9a26eb0012cc28831",
+                "optionsSha256": "35ee50a44a10ba8c2604ae7e7432890ed51f95eb11f6c04fdd16b3d3db498821",
+                "trimmedScriptSha256": "ea4c7cc8afa0acbed608bfd213c8c84a8f293d46eaf773a9a26eb0012cc28831"
+              }
+            ],
+            "nativeEffectSha256": "b1a919b7c82320a00c8b513b5345dc864b5cf083cce17cd855f3d2e940e9d7ed"
+          }
+        }
+      },
+      "description": "<h3>Личный фаворит</h3>\n<p>Также известное как Непоседа, Прыгун-трава и <em>Folia Vitae</em>, растёт на солнечных открытых участках, особенно на земле, оставленной под паром после прошлогоднего выпаса. Корень сушат, натирают и десять дней настаивают в разбавленном уксусе. Затем смесь кипятят, процеживают и выдерживают ещё четыре дня в прохладной тёмной комнате. Подслащённая мёдом и добавленная в горячий чай или подогретое вино, она временно облегчает головную боль, сонливость и вялость. Но это кратковременная помощь: после окончания действия больному нередко хуже, чем прежде.</p>",
+      "gmDescription": "<p><strong>Местность</strong>: Луга</p><p><strong>Сезон</strong>: Лето</p><p><strong>Приготовление</strong>: @UUID[Compendium.wfrp4e-dotr.journals.JhZ4qkEf569rEcsY.JournalEntryPage.uxIVUGe1gSkqbo8m#infusions]{Настой}</p><p>Трава — слабый стимулятор: чашка чая из бодрянки повышает Инициативу персонажа на +10 на [[/r 1d10 +4]] минут. После этого персонаж должен пройти <strong>заурядную (+20) проверку Стойкости </strong>проверку, иначе получает одно состояние @Condition[Fatigued] за каждый уровень провала. Обладатели черты @UUID[Compendium.wfrp4e-core.items.3wCtgMDNnu8MFmyk]{Иммунитет (яд)} получают пользу от бодрянки, но никогда не испытывают вызванной ею Усталости.</p>"
+    },
+    "7UntMNNLpHTquCxi": {
+      "name": "Область святилища",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "7UntMNNLpHTquCxi",
+        "effects": {
+          "tRiwzUUHwm4lsLTo": {
+            "sourceName": "Zone of Sanctuary",
+            "name": "Область святилища",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Zone of Sanctuary",
+                "label": "Область святилища",
+                "trigger": "dialog",
+                "scriptSha256": "8564673a3fb3623008f1474ab9d392ba92d248db18eeb6b7c903d7db50797179",
+                "optionsSha256": "d97b5ffe53dbae7bbff0a367b5e4cbc04b83168aa648b86f65a073c922553a1a",
+                "trimmedScriptSha256": "8564673a3fb3623008f1474ab9d392ba92d248db18eeb6b7c903d7db50797179"
+              },
+              {
+                "index": 1,
+                "sourceLabel": "Cannot Enter",
+                "label": "Вход запрещён",
+                "trigger": "immediate",
+                "scriptSha256": "90ac9a6730d79964ae04dbee661cc15a4cd12cbac299e22b68db5cff962bac76",
+                "optionsSha256": "35ee50a44a10ba8c2604ae7e7432890ed51f95eb11f6c04fdd16b3d3db498821",
+                "trimmedScriptSha256": "90ac9a6730d79964ae04dbee661cc15a4cd12cbac299e22b68db5cff962bac76"
+              }
+            ],
+            "nativeEffectSha256": "2061029a0766ea5ca3d5e6d4353cb5750593a1475b49ecfb9492dec15173ea2e"
+          }
+        }
+      },
+      "description": "<p>Вы взываете к праведной мощи Сигмара, чтобы он судил нечестивых и не подпускал их. Персонажи в области чуда получают +20 для сопротивления Страху и Ужасу. Нежить и демонические создания не могут войти в область или атаковать находящихся внутри. Такие создания, оказавшиеся в пределах дальности в момент сотворения, должны попытаться покинуть её. Чудо сосредоточено на призвавшем его персонаже, который до конца действия не может двигаться или выполнять никаких действий, кроме яростного обличения нечестивых во имя Сигмара.</p>",
+      "dotr_range": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "7UntMNNLpHTquCxi",
+        "type": "prayer",
+        "field": "range",
+        "source": "Self",
+        "translation": "Персонаж"
+      },
+      "dotr_target": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "7UntMNNLpHTquCxi",
+        "type": "prayer",
+        "field": "target",
+        "source": "Fellowship yards",
+        "translation": "Харизма ярдов"
+      },
+      "dotr_duration": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "7UntMNNLpHTquCxi",
+        "type": "prayer",
+        "field": "duration",
+        "source": "Fellowship Bonus Rounds",
+        "translation": "Рейтинг харизмы раундов"
+      }
+    },
+    "8Bww6MVjtVsbq0Ss": {
+      "name": "Глаза зверя",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "8Bww6MVjtVsbq0Ss",
+        "effects": {
+          "3GYWHCcRLpgfMg7h": {
+            "sourceName": "Eyes of the Beast",
+            "name": "Глаза зверя",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Eyes of the Beast",
+                "label": "Глаза зверя",
+                "trigger": "addItems",
+                "scriptSha256": "68367042d9d32c324ed1654c53b24a17af11c282e4c1f9651924a77380af856f",
+                "optionsSha256": "35ee50a44a10ba8c2604ae7e7432890ed51f95eb11f6c04fdd16b3d3db498821",
+                "trimmedScriptSha256": "68367042d9d32c324ed1654c53b24a17af11c282e4c1f9651924a77380af856f"
+              }
+            ],
+            "nativeEffectSha256": "2519a4ba2ed101ec3c320eff4cd613d10852ce05f545021698ab41b6d0a7a02f"
+          }
+        }
+      },
+      "description": "<p>Глаза сияют нечестивым зелёным светом, позволяя видеть словно с чертой @UUID[Compendium.wfrp4e-core.items.FmHDbCOy3pH8yKhm]{Ночное зрение}. Если @UUID[Compendium.wfrp4e-core.items.FmHDbCOy3pH8yKhm]{Ночное зрение} уже есть, дальность удваивается. Вы можете говорить на зверином языке зверолюдов и понимать его даже без соответствующего навыка.</p><p>\n\n <b>Школа:</b> Никого<p>",
+      "dotr_range": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "8Bww6MVjtVsbq0Ss",
+        "type": "spell",
+        "field": "range",
+        "source": "You",
+        "translation": "персонаж"
+      },
+      "dotr_target": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "8Bww6MVjtVsbq0Ss",
+        "type": "spell",
+        "field": "target",
+        "source": "You",
+        "translation": "Персонаж"
+      },
+      "dotr_duration": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "8Bww6MVjtVsbq0Ss",
+        "type": "spell",
+        "field": "duration",
+        "source": "Willpower Bonus Rounds",
+        "translation": "Рейтинг силы воли раундов"
+      }
+    },
+    "8q6JqGkz243apv9T": {
+      "name": "Пушка (малая)",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "8q6JqGkz243apv9T",
+        "effects": {}
+      },
+      "description": "<p>Пушки трудно достать, опасно применять и страшно видеть направленными на себя. Крупнейшие остаются в крепостях, но малые и средние можно ставить на суда. Речной патруль косо смотрит на вооружённые пушками суда без явной принадлежности к военным силам; искателям приключений придётся немало потрудиться, доказывая, что они не пираты.</p>\n<p>Пушки могут использовать три вида зарядов:</p>\n<p>@UUID[Compendium.wfrp4e-dotr.items.i2ypssXrNcphXgDr]{Ядро}</p>\n<p>@UUID[Compendium.wfrp4e-dotr.items.Cz7jdAngs0CLwDJ9]{Книппель}</p>\n<p>@UUID[Compendium.wfrp4e-dotr.items.QlTA200PdF52ZDJL]{Картечь}</p>\n<p>Пушки можно ставить на носу, корме или по одному либо обоим бортам. В отличие от @UUID[Compendium.wfrp4e-dotr.items.pzvq6nN3KquVqZki]{баллисты}, пушка не поворачивается и стреляет только прямо вперёд, назад или вбок, смотря по месту установки.</p>"
+    },
+    "9GvZlgtnivrwXS6Y": {
+      "name": "Без надстроек (рыбацкий ялик)",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "9GvZlgtnivrwXS6Y",
+        "effects": {
+          "Z8XNgA4roxGcFDyk": {
+            "sourceName": "Stripped",
+            "name": "Без надстроек",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Stripped",
+                "label": "Без надстроек",
+                "trigger": "prePrepareData",
+                "scriptSha256": "120abf752cd674737231741e9081ecb312501b2a5871c5cae189ea06ceec3955",
+                "optionsSha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+                "trimmedScriptSha256": "120abf752cd674737231741e9081ecb312501b2a5871c5cae189ea06ceec3955"
+              }
+            ],
+            "nativeEffectSha256": "78f9955f83168c2c98aa793309d4c732bb5c620da1d14d6f598828e2eaf09b20"
+          }
+        }
+      },
+      "description": "<p>С судна можно снять все каюты и надстройки ради облегчения или увеличения места под груз. Разборка обычного судна стоит указанную сумму; строительство судна без надстроек обходится в 75% обычной цены. Вес снижается согласно указанному выше, а место для груза увеличивается на 75% относительно обычной вместимости.</p>"
+    },
+    "9WIdtena4dRBBghq": {
+      "name": "Гезундхайт",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "9WIdtena4dRBBghq",
+        "effects": {
+          "lJQOKyUjZbh7HYjU": {
+            "sourceName": "Gesundheit Poultice",
+            "name": "Припарка гезундхайта",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Reduce Festering Wound",
+                "label": "Сократить Нагноение",
+                "trigger": "immediate",
+                "scriptSha256": "5085d577a7651d8b77b9f878d7eb63bbe5ac8b016d11071fa5a44d8e483f0515",
+                "optionsSha256": "6506db2ec1590a6cc9e790f2abb4370d73dea6a4d1170b851aed7db350720348",
+                "trimmedScriptSha256": "5085d577a7651d8b77b9f878d7eb63bbe5ac8b016d11071fa5a44d8e483f0515"
+              }
+            ],
+            "nativeEffectSha256": "9e2cdb0955b1dbca99a71033bcc3205e217d1d55b6b2cc57ba3f6e3a3d358881"
+          },
+          "jMETKVAy9FLTA2It": {
+            "sourceName": "Apply Poultice",
+            "name": "Применить припарку",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "@effect.name",
+                "label": "@effect.name",
+                "trigger": "manual",
+                "scriptSha256": "ea4c7cc8afa0acbed608bfd213c8c84a8f293d46eaf773a9a26eb0012cc28831",
+                "optionsSha256": "35ee50a44a10ba8c2604ae7e7432890ed51f95eb11f6c04fdd16b3d3db498821",
+                "trimmedScriptSha256": "ea4c7cc8afa0acbed608bfd213c8c84a8f293d46eaf773a9a26eb0012cc28831"
+              }
+            ],
+            "nativeEffectSha256": "c57249ada844a3d2bfc36b9c66d0ffaa1cb1d3b5034964a53641bfa3ba3b5363"
+          }
+        }
+      },
+      "description": "<h3>Средство от нагноения</h3>\n<p>Как всем известно, «гезундхайт» на рейкшпиле означает «доброе здоровье»; столь простое имя заставляет меня считать знания об этом растении очень древними. Эльфы называют его <em>Leoleghas</em>, а в Бретонии его называют <em>Feuille de Blessure</em>. В Мутланде мы зовём его «Всеисцеляющим».</p>\n<p>Трава очень проста в применении: достаточно размять листья, выпустить сок и сделать припарку. Некоторые любят добавлять другие целебные травы по характеру раны или источнику заражения, но я никогда не находила в этом нужды.</p>",
+      "gmDescription": "<p><strong>Местность: </strong>Смешанный лес</p>\n<p><strong>Сезон: </strong>Зима, весна</p>\n<p><strong>Приготовление:</strong>@UUID[Compendium.wfrp4e-dotr.journals.JhZ4qkEf569rEcsY.JournalEntryPage.uxIVUGe1gSkqbo8m#poultices]{Припарка}</p>\n<p>Припарка из листьев гезундхайта, наложенная на @UUID[Compendium.wfrp4e-core.items.kKccDTGzWzSXCBOb]{Нагноение}, позволяет пациенту пройти <strong>заурядную (+20) проверку Стойкости </strong>проверку; каждый УУ сокращает длительность Нагноения на один день. Свежую припарку можно накладывать не чаще раза в день, пока нагноение не исчезнет.</p>"
+    },
+    "BAlHdsEJs1QX5g7A": {
+      "name": "Водяные тормоза (гребная лодка)",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "BAlHdsEJs1QX5g7A",
+        "effects": {}
+      },
+      "description": "<p>Устройство состоит из двух широких деревянных щитков, раскладывающихся с бортов. При движении вверх по течению тормоза увеличивают сопротивление и снижают Скорость на 1&ndash;2 пункта при половинном либо полном раскрытии. Вниз по течению они ловят поток и повышают Скорость на столько же.</p>"
+    },
+    "BUwqY7CdN1eK7C4j": {
+      "name": "Закрытая уключина",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "BUwqY7CdN1eK7C4j",
+        "effects": {}
+      },
+      "description": "<p>Уключина — приспособление, удерживающее весло на гребном судне. Обычно это С-образный деревянный упор в борту или U-образная железная деталь, поворачивающаяся вместе с веслом. В обоих случаях весло может выскочить при провале <strong>Гребли </strong>проверки. Чтобы вернуть весло на место и продолжить греблю, нужно одно действие. Закрытые уключины решают проблему: весло продевают в отверстие в борту или прикрепляют к обычной уключине кожаными ремнями, так что выскочить оно физически не может.</p>"
+    },
+    "CG6l2uQ5in0bWx8S": {
+      "name": "Магические чары",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "CG6l2uQ5in0bWx8S",
+        "effects": {}
+      },
+      "description": "<p>За плату некоторые волшебники зачаруют судно, чтобы постоянный ветер дул в паруса или вода двигалась под корпусом, повышая Скорость до 3 пунктов и/или защищая от погоды и других обычных помех движению. Такие чары обычно временны и всегда баснословно дороги; доступность их персонажам в любой момент определяете вы.</p>\n<p>В крайне редких случаях, обычно связанных с основным сюжетом, эльфийский или гномий правитель либо глава Коллегии магии может одолжить персонажам магическое судно, но никогда не продаст и не подарит его насовсем.</p>\n<p>Тем не менее игрокам бывает интересно экспериментировать с заклинаниями, улучшая скорость, прочность и другие качества судна. Это стоит поощрять, особенно между приключениями. Успех может дать небольшие временные преимущества, а провал должен быть одновременно занятным и досадным.</p>"
+    },
+    "Cglbo7THNwrPHnuD": {
+      "name": "Катапульта (средняя)",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "Cglbo7THNwrPHnuD",
+        "effects": {}
+      },
+      "description": "<p>Катапульты ведут навесной огонь, метая камни, бомбы или зажигательные заряды по высокой дуге на головы целей. Их просто строить, но трудно наводить, особенно на движущуюся цель. Для перемещения катапульты нужны 2&ndash;3 действия в зависимости от размера, что затрудняет прицеливание.</p>"
+    },
+    "CrXHlfit3BGhcMzf": {
+      "name": "Высокие борта (рыбацкий ялик)",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "CrXHlfit3BGhcMzf",
+        "effects": {}
+      },
+      "description": "<p>Корпус наращивают примерно до пояса человека. Борта не только защищают от высоких волн, способных залить палубу и потопить судно, но и дают @UUID[Compendium.wfrp4e-core.journals.NS3YGlJQxwTggjRX.JournalEntryPage.wmA76Q2zJJ9HrkvA#combat-difficulty]{среднее укрытие} любому пригнувшемуся на палубе; дальнобойные атаки по нему трудны.</p>"
+    },
+    "Cz7jdAngs0CLwDJ9": {
+      "name": "Книппель (пушка)",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "Cz7jdAngs0CLwDJ9",
+        "effects": {}
+      }
+    },
+    "DWvKt84eYi8uesC3": {
+      "name": "Избранник Тзинча",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "DWvKt84eYi8uesC3",
+        "effects": {}
+      },
+      "description": "<p>@UUID[Compendium.wfrp4e-dotr.journals.uHClvCto8icrUp9P.JournalEntryPage.m3m8NR3fUQjVyGOJ]{Воин Тзинча}</p>",
+      "dotr_skills": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "DWvKt84eYi8uesC3",
+        "type": "career",
+        "field": "skills",
+        "source": [
+          "Athletics",
+          "Charm",
+          "Gossip",
+          "Consume Alcohol",
+          "Language (Magick)",
+          "Melee (Basic)",
+          "Perception",
+          "Stealth (Rural)",
+          "Bribery",
+          "Dodge",
+          "Endurance",
+          "Intimidate",
+          "Intuition",
+          "Language (Dark Tounge)",
+          "Channelling",
+          "Leadership",
+          "Melee (Any)",
+          "Lore (Any)",
+          "Cool",
+          "Lore (Any)"
+        ],
+        "translation": [
+          "Атлетика",
+          "Обаяние",
+          "Сплетничество",
+          "Кутёж",
+          "Язык (магический)",
+          "Рукопашный бой (основное)",
+          "Наблюдательность",
+          "Скрытность (сельская местность)",
+          "Подкуп",
+          "Уклонение",
+          "Стойкость",
+          "Запугивание",
+          "Интуиция",
+          "Язык (тёмный язык)",
+          "Концентрация",
+          "Лидерство",
+          "Рукопашный бой (любой)",
+          "Знание (любое)",
+          "Хладнокровие",
+          "Знание (любое)"
+        ]
+      },
+      "dotr_talents": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "DWvKt84eYi8uesC3",
+        "type": "career",
+        "field": "talents",
+        "source": [
+          "Cat-tongued",
+          "Instinctive Diction",
+          "Slayer",
+          "War Leader"
+        ],
+        "translation": [
+          "Кошачий язык",
+          "Инстинктивная дикция",
+          "Убийца",
+          "Военачальник"
+        ]
+      },
+      "dotr_trappings": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "DWvKt84eYi8uesC3",
+        "type": "career",
+        "field": "trappings",
+        "source": [
+          "Cohort of Chaos Warriors",
+          "Daemon-bound Weapon",
+          "Daemonic Familiar",
+          "Severed heads of two or more enemy commanders"
+        ],
+        "translation": [
+          "Отряд воинов Хаоса",
+          "Оружие со связанным демоном",
+          "Демонический фамильяр",
+          "Отрубленные головы двух или более вражеских военачальников"
+        ]
+      },
+      "dotr_class_value": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "DWvKt84eYi8uesC3",
+        "type": "career",
+        "field": "class.value",
+        "source": "Warriors",
+        "translation": "Воины"
+      },
+      "dotr_careergroup_value": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "DWvKt84eYi8uesC3",
+        "type": "career",
+        "field": "careergroup.value",
+        "source": "Warrior of Tzeentch",
+        "translation": "Воин Тзинча"
+      }
+    },
+    "DhbLoPOnEbK4kdc9": {
+      "name": "Водяные тормоза (большая баржа)",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "DhbLoPOnEbK4kdc9",
+        "effects": {}
+      },
+      "description": "<p>Устройство состоит из двух широких деревянных щитков, раскладывающихся с бортов. При движении вверх по течению тормоза увеличивают сопротивление и снижают Скорость на 1&ndash;2 пункта при половинном либо полном раскрытии. Вниз по течению они ловят поток и повышают Скорость на столько же.</p>"
+    },
+    "DiQ3oiXBunxToCiz": {
+      "name": "Бронированные стены (гребная лодка)",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "DiQ3oiXBunxToCiz",
+        "effects": {}
+      },
+      "description": "<p>Стены кают и других надстроек укреплены железными пластинами. Любой за такой стеной находится за @UUID[Compendium.wfrp4e-core.journals.NS3YGlJQxwTggjRX.JournalEntryPage.wmA76Q2zJJ9HrkvA#combat-difficulty]{полным укрытием}; дальнобойные атаки по нему очень трудны.</p>"
+    },
+    "DrRxzoz3eydKUbcG": {
+      "name": "Ложкообразные вёсла",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "DrRxzoz3eydKUbcG",
+        "effects": {}
+      },
+      "description": "<p>У обычных вёсел длинные узкие лопасти, подходящие для большинства задач. У ложкообразных вёсел лопасть короче, шире и изогнута: она сильнее давит на воду, но требует силы. При необходимости скорости гребец с такими вёслами может пройти <strong>Силы </strong>при необходимости развить скорость. При успехе можно добавить свой бонус Силы в ярдах к Скорости судна на этот раунд.</p>"
+    },
+    "EImPMcvAAsqes7mK": {
+      "name": "Высокие борта (обычная баржа или патрульное судно)",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "EImPMcvAAsqes7mK",
+        "effects": {}
+      },
+      "description": "<p>Корпус наращивают примерно до пояса человека. Борта не только защищают от высоких волн, способных залить палубу и потопить судно, но и дают @UUID[Compendium.wfrp4e-core.journals.NS3YGlJQxwTggjRX.JournalEntryPage.wmA76Q2zJJ9HrkvA#combat-difficulty]{среднее укрытие} любому пригнувшемуся на палубе; дальнобойные атаки по нему трудны.</p>"
+    },
+    "EsGV80YVlHWMuyjt": {
+      "name": "Бронированные стены (большая баржа)",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "EsGV80YVlHWMuyjt",
+        "effects": {}
+      },
+      "description": "<p>Стены кают и других надстроек укреплены железными пластинами. Любой за такой стеной находится за @UUID[Compendium.wfrp4e-core.journals.NS3YGlJQxwTggjRX.JournalEntryPage.wmA76Q2zJJ9HrkvA#combat-difficulty]{полным укрытием}; дальнобойные атаки по нему очень трудны.</p>"
+    },
+    "G6mQ55StLMbwK40h": {
+      "name": "Ползучий",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "G6mQ55StLMbwK40h",
+        "effects": {
+          "FdCVG6bQSBFkJeg9": {
+            "sourceName": "Creeping",
+            "name": "Ползучий",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Creeping",
+                "label": "Ползучий",
+                "trigger": "prepareData",
+                "scriptSha256": "fe373557cc24354f342386a0dbfef0471ff1b24a745cfacaae26d6f94a576e52",
+                "optionsSha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+                "trimmedScriptSha256": "fe373557cc24354f342386a0dbfef0471ff1b24a745cfacaae26d6f94a576e52"
+              }
+            ],
+            "nativeEffectSha256": "7cc6941be7b5a08b08c7b4f0c19b453a087072c7a36dea32a6c168d817e234a2"
+          }
+        }
+      },
+      "description": "<p>Существо неутомимо, но медлительно. Оно не может выполнять действия Бега.</p>"
+    },
+    "GTsxRqltZkK9Ltx0": {
+      "name": "Вши",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "GTsxRqltZkK9Ltx0",
+        "effects": {}
+      },
+      "description": "<p>Вши — обычная и не слишком серьёзная напасть Старого Света, но сильно отвлекают. Мелкие насекомые живут в человеческих волосах и вокруг них, раздражая кожу головы и верхней части шеи. Если неделями не менять одежду, появляются и платяные вши. Помогают очень частый гребень для удаления насекомых и гнид, бритьё головы или очень едкое щёлочное мыло.</p>",
+      "dotr_duration": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "GTsxRqltZkK9Ltx0",
+        "type": "disease",
+        "field": "duration",
+        "source": "Until Treated",
+        "translation": "До лечения"
+      },
+      "dotr_contraction": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "GTsxRqltZkK9Ltx0",
+        "type": "disease",
+        "field": "contraction",
+        "source": "If you fail an Average (+20) Endurance Test after close contact with an infected person.",
+        "translation": "Если вы провалите Заурядную (+20) проверку стойкости после близкого контакта с инфицированным существом."
+      },
+      "dotr_symptoms": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "GTsxRqltZkK9Ltx0",
+        "type": "disease",
+        "field": "symptoms",
+        "source": "Frequent Itching, Shame",
+        "translation": "Постоянный зуд, стыд"
+      }
+    },
+    "GYkqqFzrDLaBvKux": {
+      "name": "Маголист",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "GYkqqFzrDLaBvKux",
+        "effects": {
+          "BgZWtdDAwE7Lzh3U": {
+            "sourceName": "Raw Mage-Leaf",
+            "name": "Сырой маголист",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Raw Mage–Leaf",
+                "label": "Сырой маголист",
+                "trigger": "dialog",
+                "scriptSha256": "4d55ed8c9ae7b17212e456d3855088db262332de911f901e8b54ae579c8da08a",
+                "optionsSha256": "7a961cec95dfc851307e56d8effa97aed5bd062353e48a878e92ed6500a58558",
+                "trimmedScriptSha256": "4d55ed8c9ae7b17212e456d3855088db262332de911f901e8b54ae579c8da08a"
+              }
+            ],
+            "nativeEffectSha256": "af6123272c136fe44c95ab9aa0029434ed12f592112e477062aaef2fc4fc0fb1"
+          },
+          "Eh4UtROeLm4YyFae": {
+            "sourceName": "Apply Raw",
+            "name": "Применить сырую траву",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "@effect.name",
+                "label": "@effect.name",
+                "trigger": "manual",
+                "scriptSha256": "ea4c7cc8afa0acbed608bfd213c8c84a8f293d46eaf773a9a26eb0012cc28831",
+                "optionsSha256": "35ee50a44a10ba8c2604ae7e7432890ed51f95eb11f6c04fdd16b3d3db498821",
+                "trimmedScriptSha256": "ea4c7cc8afa0acbed608bfd213c8c84a8f293d46eaf773a9a26eb0012cc28831"
+              }
+            ],
+            "nativeEffectSha256": "0cf04b83dadc42cd54eb02c6922570e4168a7cc702053fdd7fbd20213b66d00d"
+          }
+        }
+      },
+      "description": "<h3>Благо волшебника</h3>\n<p>Сначала я сомневалась, стоит ли включать траву, поскольку её лечебная ценность неизвестна. Но магические свойства достаточно знамениты, чтобы хотя бы перечислить названия и не дать принять её за несколько растений со сходными свойствами. Эльфийское название маголиста — <em>Daionillyseiwyn</em>, что, как мне сказали, означает «доброе растение». В Норске его называют <em>Troldblat</em>, в Бретонии — <em>Feuille Sorceiere</em>, в Тилее — <em>Folimaggi </em>&mdash; искажённое классическое <em>Folia Magii</em> &mdash; а в Альбионе — <em>Draodill</em>, что, как мне сказали, означает «лист друидов».</p>",
+      "gmDescription": "<p><strong>Местность</strong>:<strong> </strong>Холмы</p><p><strong>Сезон</strong>: Весна</p><p><strong>Приготовление: </strong>@UUID[Compendium.wfrp4e-dotr.journals.JhZ4qkEf569rEcsY.JournalEntryPage.uxIVUGe1gSkqbo8m#raw]{В сыром виде}</p><p>Маголист едят сырым; листья сохраняют силу неделю после сбора. Как видно из названия, его применяют исключительно заклинатели. Одна доза даёт магу +10 к следующей проверке <strong>сотворения </strong>проверку; однако при приёме каждой дозы бросьте [[/r d10]]. Если результат не превышает числа доз, уже принятых за день, эта доза не действует.</p>"
+    },
+    "GoykR79bNKIeAQAv": {
+      "name": "Альфунас",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "GoykR79bNKIeAQAv",
+        "effects": {}
+      },
+      "description": "<h3>Радость костоправа</h3>\n<p><em>Альфунас </em>— эльфийское название растения; оно стало самым распространённым в Империи, поскольку лесные эльфы почти полностью контролируют поставки. В Мутланде мы зовём его «Костяной травой»; бретонцы называют <em>Ossefeuille </em>а тилейцы называют его <em>Ossoripa</em>; некоторые учёные именуют его <em>Folium Emendata</em>.</p>\n<p>Чтобы паста обрела полную силу, рекомендуется выдержать её в закрытой банке в прохладном сухом месте, например погребе, не менее двух недель. Но не давайте ей слишком высохнуть: когда поверхность начнёт трескаться, запечатайте банку воском или пробкой.</p>",
+      "gmDescription": "<p><strong>Местность: </strong>Хвойный лес</p>\n<p><strong>Сезон: </strong>Лето, осень</p>\n<p><strong>Приготовление:</strong>@UUID[Compendium.wfrp4e-dotr.journals.JhZ4qkEf569rEcsY.JournalEntryPage.uxIVUGe1gSkqbo8m#poultices]{Припарка}</p>\n<p>Растёртые в пасту мясистые листья вдвое сокращают обычное время лечения вывиха или перелома, если каждый день до полного заживления смазывать место травмы одной дозой.</p>"
+    },
+    "HcODeEfQaFzLloKS": {
+      "name": "Широкий руль (рыбацкий ялик)",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "HcODeEfQaFzLloKS",
+        "effects": {}
+      },
+      "description": "<p>Большой руль улучшает управление, но из-за возросшего сопротивления воды требует более сильного рулевого. Каждая проверка <strong>управления судном</strong> должна сопровождаться также проверкой <strong>Силы </strong>проверку. Если проверка <strong>Силы </strong>успешна, её УУ можно прибавить к УУ проверки управления судном. Обычный провал дополнительной проверки <strong>Силы </strong>не влечёт штрафа. Но поразительный провал или критический промах приводит к резкому повороту руля, отправляющему несчастного персонажа головой вперёд в воду!</p>"
+    },
+    "HdjNUR4cEVgsqoQG": {
+      "name": "Таран (малое речное судно)",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "HdjNUR4cEVgsqoQG",
+        "effects": {}
+      },
+      "description": "<p>Металлический таран на носу судна гарантирует, что при лобовом столкновении весь урон получит другое судно. Он также даёт 5 ОБ спереди. Патруль и прочие власти считают таран свидетельством намерения таранить и топить чужие суда. Чтобы не прослыть пиратами, команде лучше предъявить разрешение местного дворянина или иной власти.</p>"
+    },
+    "I6k7WflAYaN6iACJ": {
+      "name": "Гоночное парусное вооружение (гребная лодка)",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "I6k7WflAYaN6iACJ",
+        "effects": {
+          "dKXQwT1c2nKSySTC": {
+            "sourceName": "Racing Rig",
+            "name": "Гоночное парусное вооружение",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Racing Rig",
+                "label": "Гоночное парусное вооружение",
+                "trigger": "dialog",
+                "scriptSha256": "41420f79a83b34bc3ad09345dff2af4f0084517a292f2c551b8c11609b063f7e",
+                "optionsSha256": "89c683df40164b5f705596f3bcf904ae8a3f971bf3a324e6275dd53939c82c49",
+                "trimmedScriptSha256": "41420f79a83b34bc3ad09345dff2af4f0084517a292f2c551b8c11609b063f7e"
+              }
+            ],
+            "nativeEffectSha256": "2e901dc53afac5b77ea08cc2eff78a9eb2e4cf7d76b5293c17927b9504e69a14"
+          }
+        }
+      },
+      "description": "<p>Помимо гоночных корпусов, описанных выше, богатые судовладельцы Империи — точнее, нанятые ими талантливые судостроители — разработали парусное вооружение ради скорости в ущерб прочности. Оно даёт +10% Скорости сверх значения @Table[wind]{таблицы ветра}, но только при попутном или боковом ветре. При встречном штраф Скорости уменьшается на -5%.</p><p>Гоночное парусное вооружение включает @UUID[Compendium.wfrp4e-dotr.items.gDpv99107lzypFi9]{кливер}; их преимущества не складываются.</p><p>За скорость приходится платить. Сложное гоночное парусное вооружение требует опытной команды и даёт штраф −10 ко всем проверкам <strong>управления судном</strong> . Кроме того, все попадания по такелажу причиняют удвоенный обычный урон.</p>"
+    },
+    "J0huJ6NTBd4tCQcW": {
+      "name": "Орудийные порты (малые)",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "J0huJ6NTBd4tCQcW",
+        "effects": {}
+      },
+      "description": "<p>Прорезанные в @UUID[Compendium.wfrp4e-dotr.items.CrXHlfit3BGhcMzf]{высоких бортах рыбацкого ялика} или стенах надстроек орудийные порты — закрываемые люки, позволяющие стрелять из укрытия. Большие подходят для пушек, баллист и другого оружия с расчётом, малые — для личных ружей, луков и арбалетов.</p>\n<p>Открыть или закрыть орудийный порт можно одним действием.</p>"
+    },
+    "Ltd7F8PiSEzy6eNl": {
+      "name": "Ониксовая палочка",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "Ltd7F8PiSEzy6eNl",
+        "effects": {}
+      },
+      "description": "<p>Эта палочка из полированного чёрного минерала служит источником силы. Раз в день владелец при сотворении заклинания с ПС до 5 может считать его критически сотворённым с @UUID[Compendium.wfrp4e-core.journals.YBVrpUHEjohB1H4f.JournalEntryPage.BU7yhLmMdEyvbfkR#critical-casting]{Полной силой}. После этого бросьте [[/r 1d100]]. Если результат не превышает ПС заклинания, палочка разлетается и уничтожается, нанося [[/r 1d10]] ран каждому персонажу в пределах 2 ярдов.</p>"
+    },
+    "MZFpQCvZLtjBDNlX": {
+      "name": "Кольцо защиты от огня",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "MZFpQCvZLtjBDNlX",
+        "effects": {
+          "syRXiBX6eqQVFkG6": {
+            "sourceName": "Ring of Protection from Fire",
+            "name": "Кольцо защиты от огня",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Fire Damage Protection",
+                "label": "Защита от урона огнём",
+                "trigger": "takeDamage",
+                "scriptSha256": "2f9f6cb8b11023e12509f36fa857210ed2cb079b459e5e4a09b63a9919852d9e",
+                "optionsSha256": "35ee50a44a10ba8c2604ae7e7432890ed51f95eb11f6c04fdd16b3d3db498821",
+                "trimmedScriptSha256": "2f9f6cb8b11023e12509f36fa857210ed2cb079b459e5e4a09b63a9919852d9e"
+              },
+              {
+                "index": 1,
+                "sourceLabel": "Involves Fire",
+                "label": "Связано с огнём",
+                "trigger": "dialog",
+                "scriptSha256": "f92c67e4db7d9100647cb1901a2dde40944454dd3cd9be8bbe99a2b059e78a67",
+                "optionsSha256": "35ee50a44a10ba8c2604ae7e7432890ed51f95eb11f6c04fdd16b3d3db498821",
+                "trimmedScriptSha256": "f92c67e4db7d9100647cb1901a2dde40944454dd3cd9be8bbe99a2b059e78a67"
+              }
+            ],
+            "nativeEffectSha256": "e88bb01fda60a73d33b8e22694334a7594a9d0b34a49124f93b08ccfebf5c25e"
+          }
+        }
+      },
+      "description": "<p>+10 ко всем проверкам, связанным с огнём; половина обычного урона от любых видов огня</p>"
+    },
+    "Me4sRLgUkY95C1zi": {
+      "name": "Вертлюжная пушка",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "Me4sRLgUkY95C1zi",
+        "effects": {}
+      },
+      "description": "<p>Вертлюжная пушка похожа на мушкетон, но крупнее. Из-за веса её обычно ставят на вертлюг или треногу, хотя некоторые наёмники-огры используют её с рук.</p>"
+    },
+    "NXtKXJV95JWy73L0": {
+      "name": "Рулевое управление",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "NXtKXJV95JWy73L0",
+        "effects": {}
+      },
+      "description": "<p>Руль разлетается на щепки; рулевой получает одно попадание с уроном +5 от летящих обломков. До починки руля все проверки управления направлением судна становятся <strong>очень трудными (&ndash;30)</strong>.</p>"
+    },
+    "Nh3NiZPL6dpdSo1n": {
+      "name": "Зуд",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "Nh3NiZPL6dpdSo1n",
+        "effects": {
+          "BgZWtdDAwE7Lzh3U": {
+            "sourceName": "Raw Juck",
+            "name": "Сырой зуд",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Raw Juck",
+                "label": "Сырой зуд",
+                "trigger": "dialog",
+                "scriptSha256": "21f16e721d59e5bac4d05cf4aa57cce799ca37925211bd931147d7fce991be96",
+                "optionsSha256": "0ad022e42838b2c98e824c877d285f9f81403b9083564db111b85a6a7532ecf8",
+                "trimmedScriptSha256": "21f16e721d59e5bac4d05cf4aa57cce799ca37925211bd931147d7fce991be96"
+              }
+            ],
+            "nativeEffectSha256": "2ea3406555d648c9fcf77fe856e3a50e90f2a90038e664965d2acc80d5fb7985"
+          },
+          "zpL8ZiQ4uzYYKxIR": {
+            "sourceName": "Apply Raw",
+            "name": "Применить сырую траву",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "@effect.name",
+                "label": "@effect.name",
+                "trigger": "manual",
+                "scriptSha256": "ea4c7cc8afa0acbed608bfd213c8c84a8f293d46eaf773a9a26eb0012cc28831",
+                "optionsSha256": "35ee50a44a10ba8c2604ae7e7432890ed51f95eb11f6c04fdd16b3d3db498821",
+                "trimmedScriptSha256": "ea4c7cc8afa0acbed608bfd213c8c84a8f293d46eaf773a9a26eb0012cc28831"
+              }
+            ],
+            "nativeEffectSha256": "933b87311cacc1b1d843c7d2ec13bac8559acd485f563cf510bd9468cc83c740"
+          }
+        }
+      },
+      "description": "<h3>Вот в чём зуд</h3>\n<p>Также известны названия Крапивный сок, Клозафт, Зуд-трава и другие с похожим смыслом. Растение хорошо знакомо деревенским детям, использующим его для розыгрышей. Оно растёт в лесу и цветёт до того, как листва затенит землю. Сок помогает вернуть чувствительность коже после холода или травмы. Однажды я уварила его до густоты горячего заварного крема для лечения обморожения и вернула чувствительность стопе, которую иначе могли ампутировать. Из-за зуда иногда нужно лёгкое успокоительное, особенно при повторном применении или обработке большой области вроде целой ноги.</p>",
+      "gmDescription": "<p><strong>Местность</strong>:<strong> </strong>Лес</p><p><strong>Сезон</strong>: Весна</p><p><strong>Приготовление: </strong>@UUID[Compendium.wfrp4e-dotr.journals.JhZ4qkEf569rEcsY.JournalEntryPage.uxIVUGe1gSkqbo8m#raw]{В сыром виде}, @UUID[Compendium.wfrp4e-dotr.journals.JhZ4qkEf569rEcsY.JournalEntryPage.uxIVUGe1gSkqbo8m#poultices]{Припарка}</p><p>Трава служит главным образом для розыгрышей и особенно любима деревенскими детьми. Через [[/r 1d10]] минут после втирания сока листьев место начинает ужасно чесаться; персонаж получает -20 ко всем проверкам на [[/r 2d10 + 40]] минут, отвлекаясь на нестерпимый зуд и желание почесаться. Проверку <strong>серьёзную (+0) проверку Силы воли</strong> можно пройти, чтобы не замечать зуд 10 минут: каждый УУ уменьшает штраф на 10, полностью снимая его при 2 УУ или больше.</p><p>Менее известное, но более полезное применение зуда — лечение обморожений. Припарка на повреждённой конечности ускоряет заживление. Одна доза зуда исцеляет [[/r 1d10]] ран, потерянных от @UUID[Compendium.wfrp4e-core.journals.NS3YGlJQxwTggjRX.JournalEntryPage.WCivInLZrqEtZzF4#exposure]{воздействия холода}. Лечение можно повторять ежедневно.</p>"
+    },
+    "NtiilaD1JmEnMlzR": {
+      "name": "Водяные тормоза (рыбацкий ялик)",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "NtiilaD1JmEnMlzR",
+        "effects": {}
+      },
+      "description": "<p>Устройство состоит из двух широких деревянных щитков, раскладывающихся с бортов. При движении вверх по течению тормоза увеличивают сопротивление и снижают Скорость на 1&ndash;2 пункта при половинном либо полном раскрытии. Вниз по течению они ловят поток и повышают Скорость на столько же.</p>"
+    },
+    "O2pVvDiY0IAhCDNd": {
+      "name": "Орудийные порты (большие)",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "O2pVvDiY0IAhCDNd",
+        "effects": {}
+      },
+      "description": "<p>Прорезанные в @UUID[Compendium.wfrp4e-dotr.items.cgUYHI62x0m2iPFH]{высоких бортах большой баржи} или стенах надстроек орудийные порты — закрываемые люки, позволяющие стрелять из укрытия. Большие подходят для пушек, баллист и другого оружия с расчётом, малые — для личных ружей, луков и арбалетов.</p>\n<p>Открыть или закрыть орудийный порт можно одним действием.</p>"
+    },
+    "O3ztwIxZGx0xuts7": {
+      "name": "Посвящённый в тайны",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "O3ztwIxZGx0xuts7",
+        "effects": {}
+      },
+      "description": "<p>@UUID[Compendium.wfrp4e-dotr.journals.uHClvCto8icrUp9P.JournalEntryPage.m3m8NR3fUQjVyGOJ]{Воин Тзинча}</p>",
+      "dotr_skills": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "O3ztwIxZGx0xuts7",
+        "type": "career",
+        "field": "skills",
+        "source": [
+          "Athletics",
+          "Charm",
+          "Gossip",
+          "Consume Alcohol",
+          "Language (Magick)",
+          "Melee (Basic)",
+          "Perception",
+          "Stealth (Rural)"
+        ],
+        "translation": [
+          "Атлетика",
+          "Обаяние",
+          "Сплетничество",
+          "Кутёж",
+          "Язык (магический)",
+          "Рукопашный бой (основное)",
+          "Наблюдательность",
+          "Скрытность (сельская местность)"
+        ]
+      },
+      "dotr_talents": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "O3ztwIxZGx0xuts7",
+        "type": "career",
+        "field": "talents",
+        "source": [
+          "Dual Wielder or Shieldsman",
+          "Strike Mighty Blow",
+          "Etiquette (Beastmen)",
+          "Wilful Corruption"
+        ],
+        "translation": [
+          "Бой двумя оружиями или Щитоносец",
+          "Сильный удар",
+          "Этикет (зверолюды)",
+          "Намеренная порча"
+        ]
+      },
+      "dotr_trappings": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "O3ztwIxZGx0xuts7",
+        "type": "career",
+        "field": "trappings",
+        "source": [
+          "Crude Hand Weapon",
+          "Leather Jack",
+          "Religious Symbol (Talisman of Tzeentch)"
+        ],
+        "translation": [
+          "Грубое ручное оружие",
+          "Кожаная куртка",
+          "Религиозный символ (талисман Тзинча)"
+        ]
+      },
+      "dotr_class_value": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "O3ztwIxZGx0xuts7",
+        "type": "career",
+        "field": "class.value",
+        "source": "Warriors",
+        "translation": "Воины"
+      },
+      "dotr_careergroup_value": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "O3ztwIxZGx0xuts7",
+        "type": "career",
+        "field": "careergroup.value",
+        "source": "Warrior of Tzeentch",
+        "translation": "Воин Тзинча"
+      }
+    },
+    "PBFUw5ON4iwGJyo2": {
+      "name": "Обезболивающая слюна",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "PBFUw5ON4iwGJyo2",
+        "effects": {}
+      },
+      "description": "<p>Укусы существа безболезненны, позволяя незаметно присасываться к спящим жертвам. Воздействие прекращается через 10 – бонус Выносливости раундов после того, как существо отцепится.</p>"
+    },
+    "PIqixe4OQgrVQpFc": {
+      "name": "Полостные черви",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "PIqixe4OQgrVQpFc",
+        "effects": {}
+      },
+      "description": "<p>Полостной червь — тревожный паразит грязной воды и испорченной еды. Длиной около дюйма и шириной четверть дюйма, он покрыт пятнистой зелёно-коричневой кожей с узором, напоминающим череп у головы. Матери пугают им детей, приучая чистить рот, поэтому большинство жителей Старого Света считают его лишь назидательной выдумкой. И совершенно напрасно.</p><h4>Последствия полостных червей</h4><p>Попав внутрь, полостной червь вгрызается в мягкие ткани рта или горла. Он выделяет обезболивающую жидкость, мгновенно лишающую поражённую область чувствительности. Каждый день жертва может пройти <strong>серьёзную (+0) проверку Наблюдательности</strong> проверку, чтобы заметить растущего червя. При успехе присутствие червя обнаружено. Врач или другой сведущий персонаж может пройти <strong>заурядной (+10) проверкой Лечения</strong> проверку, чтобы удалить червя; необученные персонажи проходят обычную <strong>Ловкости </strong>проверку. Лечащему себя нужны зеркало и штраф –10. При провале больной получает одно состояние @Condition[Bleeding].</p><p>Обосновавшись во рту жертвы, полостной червь питается дыханием — сущностью духа. Пока паразит остаётся, носитель получает –10 ко всем проверкам.</p><p>Через неделю паразит начинает путь к мозгу жертвы. Каждый день жертва может пройти <strong>заурядную (+20) проверку Наблюдательности</strong> проверку, чтобы заметить немного крови, вытекающей изо рта. Для удаления полостного червя на этой стадии нужна <strong>непростую (–10) проверку Хирургии</strong> .</p><p>Если полостного червя не удалить в следующие три дня, избавиться от него, не убив носителя, уже невозможно. Пока он вгрызается в мозг и готовится отложить яйца, жертва должна проходить <strong>Выносливости </strong>каждый день. При каждом провале бросьте [[/r 1d10]], прибавьте число уровней провала и сверьтесь с таблицей @Table[cavityworms]{«Полостные черви»}</p><p>Яйца полостного червя вылупляются через [[/r 1d10]] дней после кладки; личинки выползают из ноздрей жертвы в поисках нового носителя. У переживших это все штрафы постоянны и могут быть сняты лишь магией или чудом.</p>",
+      "dotr_contraction": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "PIqixe4OQgrVQpFc",
+        "type": "disease",
+        "field": "contraction",
+        "source": "Exposure to dirty water or spoiled food; Test as in description.",
+        "translation": "Воздействие грязной воды или порченой еды; Проверки по описанию."
+      },
+      "dotr_symptoms": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "PIqixe4OQgrVQpFc",
+        "type": "disease",
+        "field": "symptoms",
+        "source": "Special (see description)",
+        "translation": "Особые (смотри описание)"
+      }
+    },
+    "PPRgubR8oXZkbsYk": {
+      "name": "Бронированные стены (обычная баржа или патрульное судно)",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "PPRgubR8oXZkbsYk",
+        "effects": {}
+      },
+      "description": "<p>Стены кают и других надстроек укреплены железными пластинами. Любой за такой стеной находится за @UUID[Compendium.wfrp4e-core.journals.NS3YGlJQxwTggjRX.JournalEntryPage.wmA76Q2zJJ9HrkvA#combat-difficulty]{полным укрытием}; дальнобойные атаки по нему очень трудны.</p>"
+    },
+    "PUlGl2qfOFgPrNaP": {
+      "name": "Таран (среднее речное судно)",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "PUlGl2qfOFgPrNaP",
+        "effects": {}
+      },
+      "description": "<p>Металлический таран на носу судна гарантирует, что при лобовом столкновении весь урон получит другое судно. Он также даёт 5 ОБ спереди. Патруль и прочие власти считают таран свидетельством намерения таранить и топить чужие суда. Чтобы не прослыть пиратами, команде лучше предъявить разрешение местного дворянина или иной власти.</p>"
+    },
+    "PwIXruJojwEzaIUf": {
+      "name": "Зелье полёта",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "PwIXruJojwEzaIUf",
+        "effects": {
+          "5TiNnr51ZsUc65t7": {
+            "sourceName": "Potion of Flight",
+            "name": "Зелье полёта",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Potion of Flight",
+                "label": "Зелье полёта",
+                "trigger": "addItems",
+                "scriptSha256": "9f39f62e457812ac372b0fd811f293cebba022f46ac108b92af06be4106ef02c",
+                "optionsSha256": "35ee50a44a10ba8c2604ae7e7432890ed51f95eb11f6c04fdd16b3d3db498821",
+                "trimmedScriptSha256": "9f39f62e457812ac372b0fd811f293cebba022f46ac108b92af06be4106ef02c"
+              }
+            ],
+            "nativeEffectSha256": "56545ee16a9a872f546e4cbdadecf4d7f673bc50bee368269208e6fa6805aaef"
+          },
+          "6aHIil8UAU0R9gXU": {
+            "sourceName": "Apply Potion of Flight",
+            "name": "Применить зелье полёта",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "@effect.name",
+                "label": "@effect.name",
+                "trigger": "manual",
+                "scriptSha256": "ea4c7cc8afa0acbed608bfd213c8c84a8f293d46eaf773a9a26eb0012cc28831",
+                "optionsSha256": "35ee50a44a10ba8c2604ae7e7432890ed51f95eb11f6c04fdd16b3d3db498821",
+                "trimmedScriptSha256": "ea4c7cc8afa0acbed608bfd213c8c84a8f293d46eaf773a9a26eb0012cc28831"
+              }
+            ],
+            "nativeEffectSha256": "75c3478cd90df3f3cf72c5deff1ca055ee1dab507f2281caa55a076069f7bf6e"
+          }
+        }
+      },
+      "description": "<p>Это зелье действует на выпившего как заклинание <a class=\"entity-link content-link\" draggable=\"true\" data-pack=\"wfrp4e-core.items\" data-id=\"9wmmln3DunIqGXM2\"><i class=\"fas fa-suitcase\"></i> Полёт</a> . Эффект длится 20 раундов минус бонус Выносливости выпившего.</p>"
+    },
+    "QJLC9bbFnW5raZ1J": {
+      "name": "Без надстроек (большая баржа)",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "QJLC9bbFnW5raZ1J",
+        "effects": {
+          "Rgy0xxvHTPN7kPDe": {
+            "sourceName": "Stripped",
+            "name": "Без надстроек",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Stripped",
+                "label": "Без надстроек",
+                "trigger": "prePrepareData",
+                "scriptSha256": "120abf752cd674737231741e9081ecb312501b2a5871c5cae189ea06ceec3955",
+                "optionsSha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+                "trimmedScriptSha256": "120abf752cd674737231741e9081ecb312501b2a5871c5cae189ea06ceec3955"
+              }
+            ],
+            "nativeEffectSha256": "1447c15caa0ed6580ee19eb9cbc7cd40c9baed113ab017873ef2c280a8b6f3dd"
+          }
+        }
+      },
+      "description": "<p>С судна можно снять все каюты и надстройки ради облегчения или увеличения места под груз. Разборка обычного судна стоит указанную сумму; строительство судна без надстроек обходится в 75% обычной цены. Вес снижается согласно указанному выше, а место для груза увеличивается на 75% относительно обычной вместимости.</p>"
+    },
+    "QLu6gjombWxMtw4q": {
+      "name": "Гниющая плоть",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "QLu6gjombWxMtw4q",
+        "effects": {
+          "XXCIpwVfdcffNhwz": {
+            "sourceName": "WS Penalty",
+            "name": "Штраф Ближнего боя",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "WS Penalty",
+                "label": "Штраф Ближнего боя",
+                "trigger": "immediate",
+                "scriptSha256": "e42d51a9b519b94497771715e4f7a5a9e726ecb60018793cb57cfdecac8be881",
+                "optionsSha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+                "trimmedScriptSha256": "e42d51a9b519b94497771715e4f7a5a9e726ecb60018793cb57cfdecac8be881"
+              }
+            ],
+            "nativeEffectSha256": "33e7d0d170398eeed4409157feab578d229b70ada2961e1759aca2273f2bbc49"
+          }
+        }
+      },
+      "description": "<p>Увидев неприкрытое лицо или тело стражника, нужно пройти проверку Страха, иначе человек застывает на месте. Кроме того, все стражники смердят гниением и нечистотами: любой в пределах 2 ярдов должен пройти <strong>серьёзную (+0) проверку Стойкости</strong>проверку, иначе он сражается со штрафом -10 к ББ.</p>"
+    },
+    "QfDKO1yea9miQVM2": {
+      "name": "Раб Хаоса",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "QfDKO1yea9miQVM2",
+        "effects": {
+          "A3UgVrBH1oeutY4Z": {
+            "sourceName": "Slave to Chaos",
+            "name": "Раб Хаоса",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Resist Slave to Chaos",
+                "label": "Сопротивление Рабу Хаоса",
+                "trigger": "manual",
+                "scriptSha256": "982dea2ae20f255916cabd6199e29e551dda0a1b472ac895f0a24cdf4ad53d2b",
+                "optionsSha256": "35ee50a44a10ba8c2604ae7e7432890ed51f95eb11f6c04fdd16b3d3db498821",
+                "trimmedScriptSha256": "982dea2ae20f255916cabd6199e29e551dda0a1b472ac895f0a24cdf4ad53d2b"
+              },
+              {
+                "index": 1,
+                "sourceLabel": "Mutation",
+                "label": "Мутация",
+                "trigger": "deleteEffect",
+                "scriptSha256": "5ded0a7c86b484aea3b268e10233cc15657276c41678b59b27f943079edba3b3",
+                "optionsSha256": "35ee50a44a10ba8c2604ae7e7432890ed51f95eb11f6c04fdd16b3d3db498821",
+                "trimmedScriptSha256": "5ded0a7c86b484aea3b268e10233cc15657276c41678b59b27f943079edba3b3"
+              }
+            ],
+            "nativeEffectSha256": "e12d8a2e9bccfa4d5c3e628764b8af1cfd80af7c67aa492aefa48b9059eb5042"
+          }
+        }
+      },
+      "description": "<p>Вы переносите сознание в другое живое существо. Оно может пройти <strong>Силы воли </strong>проверку против вашего вторжения. При провале вы управляете действиями цели до конца заклинания. Если приказываете самоубийственный поступок, цель получает ещё одну <strong>Силы воли </strong>проверку, чтобы освободиться. Пока вы владеете чужим телом, собственное лежит в глубоком сне. Когда заклинание завершается, цель должна пройти <strong>серьёзную (–10%) проверку Силы воли</strong> проверку, иначе получает одну мутацию из столбца Тзинча таблицы @Table[mutatephys]</p><p><strong>Школа:</strong> Преобразующая магия Хаоса терзает цели заклинаний Школы Тзинча. Поражённая таким заклинанием цель должна пройти серьёзную (+0) проверку Стойкости, иначе получает +1 очко скверны. При успехе она вместо этого получает +1 очко удачи, используемое обычным образом. Таковы прихоти Тзинча.</p><p></p>",
+      "dotr_range": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "QfDKO1yea9miQVM2",
+        "type": "spell",
+        "field": "range",
+        "source": "Willpower yards",
+        "translation": "Сила воли ярдов"
+      },
+      "dotr_duration": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "QfDKO1yea9miQVM2",
+        "type": "spell",
+        "field": "duration",
+        "source": "Willpower Bonus Rounds",
+        "translation": "Рейтинг силы воли раундов"
+      }
+    },
+    "QlTA200PdF52ZDJL": {
+      "name": "Картечь (пушка)",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "QlTA200PdF52ZDJL",
+        "effects": {}
+      }
+    },
+    "ROzJeAQVk3EshRuN": {
+      "name": "Агурк",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "ROzJeAQVk3EshRuN",
+        "effects": {
+          "jjpMGm8xXBmABtK1": {
+            "sourceName": "Agurk Infusion",
+            "name": "Настой агурка",
+            "scripts": [],
+            "nativeEffectSha256": "7ae3b673ab8428594c6189701e30bd2f8f090978d8b9c29afb9b192125c6a7cd"
+          },
+          "WY3oD6VOLvKQTpTc": {
+            "sourceName": "Agurk Draught",
+            "name": "Снадобье агурка",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Agurk Draught",
+                "label": "Снадобье агурка",
+                "trigger": "immediate",
+                "scriptSha256": "dc1e69b34c1e165065dd4c645625a5d4d58cb766e787f912026ca0572f8578c7",
+                "optionsSha256": "6506db2ec1590a6cc9e790f2abb4370d73dea6a4d1170b851aed7db350720348",
+                "trimmedScriptSha256": "dc1e69b34c1e165065dd4c645625a5d4d58cb766e787f912026ca0572f8578c7"
+              }
+            ],
+            "nativeEffectSha256": "8895c26ba74b5a2a0ee231b3241eb6b9aec1a442097d5183e6bb0a06e0bdb6ee"
+          },
+          "oZCfCxlulobMaCCO": {
+            "sourceName": "Apply Infusion",
+            "name": "Применить настой",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "@effect.name",
+                "label": "@effect.name",
+                "trigger": "manual",
+                "scriptSha256": "ea4c7cc8afa0acbed608bfd213c8c84a8f293d46eaf773a9a26eb0012cc28831",
+                "optionsSha256": "35ee50a44a10ba8c2604ae7e7432890ed51f95eb11f6c04fdd16b3d3db498821",
+                "trimmedScriptSha256": "ea4c7cc8afa0acbed608bfd213c8c84a8f293d46eaf773a9a26eb0012cc28831"
+              }
+            ],
+            "nativeEffectSha256": "b56fde543c464f6a78ef4551adfcb2fa77bc8999909273d153e842612d952b59"
+          },
+          "BBY42i2E0gvoCPUX": {
+            "sourceName": "Apply Draught",
+            "name": "Применить снадобье",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "@effect.name",
+                "label": "@effect.name",
+                "trigger": "manual",
+                "scriptSha256": "99301bb54f974141ecd3da8f103d3b817626e27c162eaf1ffd9dd344adfa2412",
+                "optionsSha256": "35ee50a44a10ba8c2604ae7e7432890ed51f95eb11f6c04fdd16b3d3db498821",
+                "trimmedScriptSha256": "99301bb54f974141ecd3da8f103d3b817626e27c162eaf1ffd9dd344adfa2412"
+              }
+            ],
+            "nativeEffectSha256": "feda9452c9ec5d23e322a38906a8b7d502459ebf88c1c5bf38a50de4cf6fd946"
+          }
+        }
+      },
+      "description": "<h3>Эльфийский бальзам</h3>\n<p>Хотя обычно растение называют агурком, в Мутланде мы зовём его <em>Shiverweed</em>. Также известно название <em>Zitterwort </em>в Империи, <em>Trema </em>в Тилее и <em>Gysenblat </em>в Норске. Эльфы называют его <em>Echryddeillen</em>. Растёт на открытых лугах с хорошо дренированной, но не слишком песчаной почвой. Листья собирают, отделяют и выбрасывают стебли, затем сушат у очага хотя бы неделю. Трава улучшает кровообращение и помогает пропотеть при сильной простуде. Никогда не применяйте при жаре: она повышает температуру больного. Листья заливают кипятком, ждут минуту-другую до лёгкого окрашивания воды, а затем дают больному вдыхать пары три-четыре минуты. Он начнёт дрожать; устройте его удобнее и наблюдайте три-четыре часа. Если дрожь не прошла, можно безопасно дать лёгкое успокоительное. Осторожно избавьтесь от настоя и никогда не давайте его пить: при приёме внутрь возможны смертельные судороги.</p>",
+      "gmDescription": "<p><strong>Местность:</strong>Луга</p>\n<p><strong>Сезон: </strong>Осень</p>\n<p><strong>Приготовление: </strong>@UUID[Compendium.wfrp4e-dotr.journals.JhZ4qkEf569rEcsY.JournalEntryPage.uxIVUGe1gSkqbo8m#infusions]{Настой}, @UUID[Compendium.wfrp4e-dotr.journals.JhZ4qkEf569rEcsY.JournalEntryPage.uxIVUGe1gSkqbo8m#draughts]{Снадобье}</p>\n<p>Вдыхание паров настоя агурка вызывает лёгкую дрожь (<strong>Ловкости &ndash;20</strong>) на три часа, если персонаж не пройдёт<strong>серьёзную (+0) проверку Стойкости</strong>проверку или обладает иммунитетом к ядам.</p>\n<p>Напротив, снадобье из агурка — потенциально смертельный яд. Оно накладывает 2 состояния @Condition[Poisoned], сопротивление —<strong>непростую (&ndash;10) проверку Стойкости</strong>проверку.</p>"
+    },
+    "RV8wWSvxMOPQvcYQ": {
+      "name": "Звериный язык",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "RV8wWSvxMOPQvcYQ",
+        "effects": {}
+      },
+      "description": "<p>Вы можете говорить на зверином языке зверолюдов и понимать его даже без соответствующего навыка.</p><p>\n\n <b>Школа:</b> Никого<p>",
+      "dotr_range": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "RV8wWSvxMOPQvcYQ",
+        "type": "spell",
+        "field": "range",
+        "source": "You",
+        "translation": "персонаж"
+      },
+      "dotr_target": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "RV8wWSvxMOPQvcYQ",
+        "type": "spell",
+        "field": "target",
+        "source": "You",
+        "translation": "Персонаж"
+      },
+      "dotr_duration": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "RV8wWSvxMOPQvcYQ",
+        "type": "spell",
+        "field": "duration",
+        "source": "Willpower minutes",
+        "translation": "Сила воли минут"
+      }
+    },
+    "RVb0E7MFSUijx61x": {
+      "name": "Такелаж",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "RVb0E7MFSUijx61x",
+        "effects": {}
+      },
+      "description": "<p>Парус падает, увлекая канаты и блоки. Все находящиеся на палубе должны пройти проверку <strong>Инициативы </strong>проверку, иначе получают по одному попаданию с уроном +5 и состоянию @Condition[Entangled]. До починки такелажа судно может лишь дрейфовать.</p>"
+    },
+    "Rd7Na5foKxSVNvKS": {
+      "name": "Невидимый",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "Rd7Na5foKxSVNvKS",
+        "effects": {
+          "Ws5IUAbw7OEVh4v3": {
+            "sourceName": "Invisible",
+            "name": "Невидимый",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Invisible",
+                "label": "Невидимый",
+                "trigger": "dialog",
+                "scriptSha256": "67627680e47669c86236c24ae70b9158fc58448b49b680134659ac99d44d3c9a",
+                "optionsSha256": "098e4805b5eabee3d78696997f005ec29b5bd34caec3331be5b47ac9a86dd67d",
+                "trimmedScriptSha256": "67627680e47669c86236c24ae70b9158fc58448b49b680134659ac99d44d3c9a"
+              }
+            ],
+            "nativeEffectSha256": "58e5a6addfe5e181b51a8956bb0fc74a812d440bb38fa1a9d6ac383b04005aaf"
+          }
+        }
+      },
+      "description": "<p>Персонаж с талантом @UUID[Compendium.wfrp4e-core.items.OEjUvJKi0xmBwbS2]{Второе зрение} видит призрака как слабый дымчатый вихрь в воздухе и атакует без штрафов к попаданию. Другие персонажи получают -40 к попаданию; если обладатель Второго зрения направляет атаки, штраф снижается до -30.</p>"
+    },
+    "Rfwo40mg8VSQEWyx": {
+      "name": "Водяные тормоза (обычная баржа или патрульное судно)",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "Rfwo40mg8VSQEWyx",
+        "effects": {}
+      },
+      "description": "<p>Устройство состоит из двух широких деревянных щитков, раскладывающихся с бортов. При движении вверх по течению тормоза увеличивают сопротивление и снижают Скорость на 1&ndash;2 пункта при половинном либо полном раскрытии. Вниз по течению они ловят поток и повышают Скорость на столько же.</p>"
+    },
+    "SSLhdMqpmL3xBYmQ": {
+      "name": "Залповое ружьё",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "SSLhdMqpmL3xBYmQ",
+        "effects": {}
+      },
+      "description": "<p>Залповое ружьё похоже на многозарядное, но все стволы стреляют одновременно. Обычно их семь: один посередине и ещё шесть вокруг него шестиугольником. Оружие смертоносно для стоящих перед ним, но опасно и для неопытного стрелка. При каждом выстреле он должен пройти <strong>заурядную (+20) проверку Стойкости</strong> проверку; сильная отдача в плечо отнимает 1 рану за каждый уровень провала. При поразительном провале стрелок получает критическое попадание в плечо: используйте @Table[critarm]{таблицу критических ранений руки}, при необходимости изменяя подробности под попадание в плечо.</p>"
+    },
+    "TJQC4f6mGiFMxS5V": {
+      "name": "Присасывание и питание",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "TJQC4f6mGiFMxS5V",
+        "effects": {
+          "XaqalZle2E7NV3vb": {
+            "sourceName": "Attach and Feed",
+            "name": "Присасывание и питание",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Attach and Feed",
+                "label": "Присасывание и питание",
+                "trigger": "applyDamage",
+                "scriptSha256": "95df6483a97708f8018906087d33f58a4f3d39a916db8b19c9525d245d82efec",
+                "optionsSha256": "35ee50a44a10ba8c2604ae7e7432890ed51f95eb11f6c04fdd16b3d3db498821",
+                "trimmedScriptSha256": "95df6483a97708f8018906087d33f58a4f3d39a916db8b19c9525d245d82efec"
+              }
+            ],
+            "nativeEffectSha256": "991a9cedeeb8481bfac271ead1a9dca17c57f5d79d4e654d5e16ddeb4fae1c4c"
+          },
+          "7Amhi75wLv0PvGjd": {
+            "sourceName": "Attached",
+            "name": "Присосался",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Attached Wound Loss",
+                "label": "Потеря ран от присасывания",
+                "trigger": "endRound",
+                "scriptSha256": "297d316db47b1e7320459b19dd5aa4f43d0753237b8e5f8d9de822019f5e6439",
+                "optionsSha256": "35ee50a44a10ba8c2604ae7e7432890ed51f95eb11f6c04fdd16b3d3db498821",
+                "trimmedScriptSha256": "297d316db47b1e7320459b19dd5aa4f43d0753237b8e5f8d9de822019f5e6439"
+              }
+            ],
+            "nativeEffectSha256": "2197a82442dccac2771d5fbad33afd113ee849ee1a82f5193fe986f0dab97f7b"
+          }
+        }
+      },
+      "description": "<p>При успешной атаке Укусом существо присасывается, сжимая жертву с неожиданной силой. Затем оно высасывает кровь, автоматически отнимая 1 рану за каждый раунд удержания. Жертва, лишившаяся всех ран, получает состояние @Condition[Unconscious], теряя сознание от кровопотери.</p>\n<p>Существо отпускает жертву только насытившись: для этого оно должно высосать число ран, равное своему БВ; затем оно отступает переваривать пищу.</p>\n<p>Существо можно оторвать <strong>противопоставленную проверку Силы</strong> проверкой, но жертва теряет 1 рану. Если у существа есть соответствующая черта, всё, чего оно боится, немедленно заставляет его отпустить жертву.</p>"
+    },
+    "TfM6LAHIQiFLpWBc": {
+      "name": "Бронеобшивка (железо)",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "TfM6LAHIQiFLpWBc",
+        "effects": {
+          "Fu77Aeac76FGefTn": {
+            "sourceName": "Iron Armour Plating",
+            "name": "Железная бронеобшивка",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Iron Armour Plating",
+                "label": "Железная бронеобшивка",
+                "trigger": "prepareData",
+                "scriptSha256": "b5c73976465cfe8a7ebde729440647a5abeb0cdb7704a5ba730f91e968ccac62",
+                "optionsSha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+                "trimmedScriptSha256": "b5c73976465cfe8a7ebde729440647a5abeb0cdb7704a5ba730f91e968ccac62"
+              }
+            ],
+            "nativeEffectSha256": "8c731129841d81b0ff9ddf6351032958b9fc39e4475cd33db781409c3feb5eba"
+          }
+        }
+      },
+      "description": "<p>Тонкий лист бронзы или железа добавляет корпусу 1–2 очка брони, но увеличивает вес судна и требует регулярного ухода: судно нужно полностью вытаскивать из воды и скоблить корпус.</p><p><strong>Железо: </strong>2 ОБ; корпус нужно скоблить не реже раза в месяц, иначе разрастается ржавчина, усиливая сопротивление и ухудшая манёвренность (Ск -1, <strong>управления судном</strong> &ndash;10). Провал означает, что железные пластины проржавели и потеряли всю защиту брони.</p><blockquote class=\"foundry-note\"><p>Это участок брони длиной 10 футов. Измените цену и нагрузку предмета в соответствии с количеством используемых участков по 10 футов.</p></blockquote>"
+    },
+    "UGFmwAU94TRmdTZ9": {
+      "name": "Благословение Тзинча",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "UGFmwAU94TRmdTZ9",
+        "effects": {
+          "DgLV1VamZoe2oXyT": {
+            "sourceName": "Bension of Tzeentch",
+            "name": "Благословение Тзинча",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Choose Characteristic",
+                "label": "Выбрать характеристику",
+                "trigger": "immediate",
+                "scriptSha256": "f4e311fb6d7cd84d40ec1c30d84c9a7598aa31803f5cfb5cc9691226db5a590f",
+                "optionsSha256": "35ee50a44a10ba8c2604ae7e7432890ed51f95eb11f6c04fdd16b3d3db498821",
+                "trimmedScriptSha256": "f4e311fb6d7cd84d40ec1c30d84c9a7598aa31803f5cfb5cc9691226db5a590f"
+              },
+              {
+                "index": 1,
+                "sourceLabel": "Bonus",
+                "label": "Бонус",
+                "trigger": "prePrepareData",
+                "scriptSha256": "ba97fed0da1020680a553e23e7623273eb2cf4c0565cbdbc422943c93ba158fa",
+                "optionsSha256": "35ee50a44a10ba8c2604ae7e7432890ed51f95eb11f6c04fdd16b3d3db498821",
+                "trimmedScriptSha256": "ba97fed0da1020680a553e23e7623273eb2cf4c0565cbdbc422943c93ba158fa"
+              }
+            ],
+            "nativeEffectSha256": "c3693c0eb6f0908c4b448c7c9865b97f40b9ffd501335e85530eee7b784f192b"
+          }
+        }
+      },
+      "description": "<p>Вы взываете к благосклонности Тзинча и временно получаете +10 к одной из следующих характеристик: Ближний бой, Выносливость, Проворство или Сила воли.</p><p>\n\n <b>Школа:</b> Преобразующая магия Хаоса терзает цели заклинаний Школы Тзинча. Поражённая таким заклинанием цель должна пройти серьёзную (+0) проверку Стойкости, иначе получает +1 очко скверны. При успехе она вместо этого получает +1 очко удачи, используемое обычным образом. Таковы прихоти Тзинча.<p>",
+      "dotr_range": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "UGFmwAU94TRmdTZ9",
+        "type": "spell",
+        "field": "range",
+        "source": "You",
+        "translation": "персонаж"
+      },
+      "dotr_target": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "UGFmwAU94TRmdTZ9",
+        "type": "spell",
+        "field": "target",
+        "source": "You",
+        "translation": "Персонаж"
+      },
+      "dotr_duration": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "UGFmwAU94TRmdTZ9",
+        "type": "spell",
+        "field": "duration",
+        "source": "Willpower Bonus minutes",
+        "translation": "Рейтинг силы воли минут"
+      }
+    },
+    "USYIGWygB03fwvMl": {
+      "name": "Валериана",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "USYIGWygB03fwvMl",
+        "effects": {
+          "Hveh99XxZCQYNT89": {
+            "sourceName": "Valerian Infusion",
+            "name": "Настой валерианы",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Valerian Infusion",
+                "label": "Настой валерианы",
+                "trigger": "immediate",
+                "scriptSha256": "b13696b3705852fcdbc5f18fa776f8058b5b79cf615d2e7c53131fc1997c2c04",
+                "optionsSha256": "6506db2ec1590a6cc9e790f2abb4370d73dea6a4d1170b851aed7db350720348",
+                "trimmedScriptSha256": "b13696b3705852fcdbc5f18fa776f8058b5b79cf615d2e7c53131fc1997c2c04"
+              }
+            ],
+            "nativeEffectSha256": "cb618b0c880a6ad138643b57ffd2ee4cf2ff7c329a964af0086988e5075d8bcf"
+          },
+          "iotRZ38ISBc9WA5G": {
+            "sourceName": "Apply Infusion",
+            "name": "Применить настой",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "@effect.name",
+                "label": "@effect.name",
+                "trigger": "manual",
+                "scriptSha256": "ea4c7cc8afa0acbed608bfd213c8c84a8f293d46eaf773a9a26eb0012cc28831",
+                "optionsSha256": "35ee50a44a10ba8c2604ae7e7432890ed51f95eb11f6c04fdd16b3d3db498821",
+                "trimmedScriptSha256": "ea4c7cc8afa0acbed608bfd213c8c84a8f293d46eaf773a9a26eb0012cc28831"
+              }
+            ],
+            "nativeEffectSha256": "76153ab60114bd459b15d5553d9b905c1242374d003d4b953c973fbe5f4b6935"
+          }
+        }
+      },
+      "description": "<h3>Крепкий чай</h3>\n<p>Валериану в Мутланде зовут Крепким чаем. Приезжих это порой смущает, но любой полурослик по разговору понимает, об этом чае речь или о другом. Эльфы называют её <em>Taillegas </em>а бретонцы — <em>Th&eacute; de M&eacute;decin</em>.</p>\n<p>Важно сушить листья на воздухе в прохладном сухом месте. Перед завариванием нужно тщательно искать признаки увядной гнили — грибка, особенно любящего эти листья. Даже слабое заражение делает чай бесполезным, сильное — ядовитым.</p>",
+      "gmDescription": "<p><strong>Местность</strong>: Смешанный лес</p><p><strong>Сезон</strong>: Весна</p><p><strong>Приготовление</strong>: @UUID[Compendium.wfrp4e-dotr.journals.JhZ4qkEf569rEcsY.JournalEntryPage.uxIVUGe1gSkqbo8m#infusion]{Настой}</p><p>Чашка настоя валерианы восстанавливает выпившему 1 рану. Дозу можно повторять раз в день, но на критические ранения валериана не действует.</p>"
+    },
+    "V6e12LkGpJPxuzWO": {
+      "name": "Кольцо защиты от нежити",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "V6e12LkGpJPxuzWO",
+        "effects": {
+          "syRXiBX6eqQVFkG6": {
+            "sourceName": "Protection Against Undead",
+            "name": "Защита от нежити",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Protection Against Undead",
+                "label": "Защита от нежити",
+                "trigger": "takeDamage",
+                "scriptSha256": "7f4ee61d108acfec277a8b6960b26144a2b3342f6a7afd9cf5fa5d68f36e4af6",
+                "optionsSha256": "35ee50a44a10ba8c2604ae7e7432890ed51f95eb11f6c04fdd16b3d3db498821",
+                "trimmedScriptSha256": "7f4ee61d108acfec277a8b6960b26144a2b3342f6a7afd9cf5fa5d68f36e4af6"
+              },
+              {
+                "index": 1,
+                "sourceLabel": "Pertains to Undead without Ethereal",
+                "label": "Связано с небесплотной нежитью",
+                "trigger": "dialog",
+                "scriptSha256": "f92c67e4db7d9100647cb1901a2dde40944454dd3cd9be8bbe99a2b059e78a67",
+                "optionsSha256": "35ee50a44a10ba8c2604ae7e7432890ed51f95eb11f6c04fdd16b3d3db498821",
+                "trimmedScriptSha256": "f92c67e4db7d9100647cb1901a2dde40944454dd3cd9be8bbe99a2b059e78a67"
+              }
+            ],
+            "nativeEffectSha256": "b852c693a162d45660353700b504dcf6b7f6788fc26a46143ff227fe4d489e3b"
+          }
+        }
+      },
+      "description": "<p>Носитель кольца защиты от нежити получает половину обычного урона от всех атак врагов с чертой @UUID[Compendium.wfrp4e-core.items.PFTD9gDvRWW9uh5g]{Нежить}, не обладающих также чертой @UUID[Compendium.wfrp4e-core.items.tNWrJUOArwfWXsPw]{Бесплотный}, и бонус + 10 ко всем проверкам заклинаний, навыков и черт, связанных с такими созданиями.</p>"
+    },
+    "VJTkUCC8RQfWUMgW": {
+      "name": "Панцирь",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "VJTkUCC8RQfWUMgW",
+        "effects": {
+          "XD5nvUX6d4lRjzoK": {
+            "sourceName": "Carapace",
+            "name": "Панцирь",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Location",
+                "label": "Локация",
+                "trigger": "immediate",
+                "scriptSha256": "ef8497aa380a483240aa80ff8d464f975e4a670fd32dad68b5c6a2de3ce6be1f",
+                "optionsSha256": "35ee50a44a10ba8c2604ae7e7432890ed51f95eb11f6c04fdd16b3d3db498821",
+                "trimmedScriptSha256": "ef8497aa380a483240aa80ff8d464f975e4a670fd32dad68b5c6a2de3ce6be1f"
+              },
+              {
+                "index": 1,
+                "sourceLabel": "AP",
+                "label": "ОБ",
+                "trigger": "APCalc",
+                "scriptSha256": "fb9139f9526540aa35cba81e1a0e4bd56b27602c218996aef8aeafa933b8a46b",
+                "optionsSha256": "35ee50a44a10ba8c2604ae7e7432890ed51f95eb11f6c04fdd16b3d3db498821",
+                "trimmedScriptSha256": "fb9139f9526540aa35cba81e1a0e4bd56b27602c218996aef8aeafa933b8a46b"
+              }
+            ],
+            "nativeEffectSha256": "d2d7169ad55e34bb05689897d7eed2c37ee496d27e9b2c79e1c2cc741af6410d"
+          }
+        }
+      },
+      "description": "<p>+1 очко брони на двух случайных локациях попадания; скрыть эту мутацию можно только одеждой</p>"
+    },
+    "XAFtDlv6ZF7ZKhsU": {
+      "name": "Роскошная каюта",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "XAFtDlv6ZF7ZKhsU",
+        "effects": {}
+      },
+      "description": "<p>Имперские богачи любят удобства, и каюта дворянской баржи сильно отличается от каюты торгового или пассажирского судна. За указанную цену, заняв место двух обычных кают, путешественник может идти по рекам с комфортом и шиком. По вашему усмотрению любые проверки <strong>Общительности </strong>владельца роскошной каюты получают +10, если совершаются внутри самой каюты.</p>"
+    },
+    "XJCQGKwZOnzCKxl7": {
+      "name": "Пушка (средняя)",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "XJCQGKwZOnzCKxl7",
+        "effects": {}
+      },
+      "description": "<p>Пушки трудно достать, опасно применять и страшно видеть направленными на себя. Крупнейшие остаются в крепостях, но малые и средние можно ставить на суда. Речной патруль косо смотрит на вооружённые пушками суда без явной принадлежности к военным силам; искателям приключений придётся немало потрудиться, доказывая, что они не пираты.</p>\n<p>Пушки могут использовать три вида зарядов:</p>\n<p>@UUID[Compendium.wfrp4e-dotr.items.i2ypssXrNcphXgDr]{Ядро}</p>\n<p>@UUID[Compendium.wfrp4e-dotr.items.Cz7jdAngs0CLwDJ9]{Книппель}</p>\n<p>@UUID[Compendium.wfrp4e-dotr.items.QlTA200PdF52ZDJL]{Картечь}</p>\n<p>Пушки можно ставить на носу, корме или по одному либо обоим бортам. В отличие от @UUID[Compendium.wfrp4e-dotr.items.pzvq6nN3KquVqZki]{баллисты}, пушка не поворачивается и стреляет только прямо вперёд, назад или вбок, смотря по месту установки.</p>"
+    },
+    "XMijIrB6PFOKMPFa": {
+      "name": "Гоночное парусное вооружение (большая баржа)",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "XMijIrB6PFOKMPFa",
+        "effects": {
+          "NrWxJGdS7KkYJb5J": {
+            "sourceName": "Racing Rig",
+            "name": "Гоночное парусное вооружение",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Racing Rig",
+                "label": "Гоночное парусное вооружение",
+                "trigger": "dialog",
+                "scriptSha256": "41420f79a83b34bc3ad09345dff2af4f0084517a292f2c551b8c11609b063f7e",
+                "optionsSha256": "89c683df40164b5f705596f3bcf904ae8a3f971bf3a324e6275dd53939c82c49",
+                "trimmedScriptSha256": "41420f79a83b34bc3ad09345dff2af4f0084517a292f2c551b8c11609b063f7e"
+              }
+            ],
+            "nativeEffectSha256": "1737c8f8073e1a2ae754353952b975579ab6a1281b7c937a83d9ed94981c625e"
+          }
+        }
+      },
+      "description": "<p>Помимо гоночных корпусов, описанных выше, богатые судовладельцы Империи — точнее, нанятые ими талантливые судостроители — разработали парусное вооружение ради скорости в ущерб прочности. Оно даёт +10% Скорости сверх значения @Table[wind]{таблицы ветра}, но только при попутном или боковом ветре. При встречном штраф Скорости уменьшается на -5%.</p><p>Гоночное парусное вооружение включает @UUID[Compendium.wfrp4e-dotr.items.rT9rbkHt09kxr2cR]{кливер}; их преимущества не складываются.</p><p>За скорость приходится платить. Сложное гоночное парусное вооружение требует опытной команды и даёт штраф −10 ко всем проверкам <strong>управления судном</strong> . Кроме того, все попадания по такелажу причиняют удвоенный обычный урон.</p>"
+    },
+    "XcQpzJG9aCD4cND8": {
+      "name": "Гагатовая палочка",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "XcQpzJG9aCD4cND8",
+        "effects": {
+          "nHSkfHnpTQMIxDib": {
+            "sourceName": "Wand of Jet",
+            "name": "Гагатовая палочка",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Wand of Jet",
+                "label": "Гагатовая палочка",
+                "trigger": "prePrepareItem",
+                "scriptSha256": "043fd6dbcdaf14f35b391c37089aa684cf9a37118f2706d18d242732c1427a5b",
+                "optionsSha256": "35ee50a44a10ba8c2604ae7e7432890ed51f95eb11f6c04fdd16b3d3db498821",
+                "trimmedScriptSha256": "043fd6dbcdaf14f35b391c37089aa684cf9a37118f2706d18d242732c1427a5b"
+              }
+            ],
+            "nativeEffectSha256": "bf84c92496d04cdc292d44dc1da81b64db94607b593c91ecf4ea2a61138e651a"
+          }
+        }
+      },
+      "description": "<p>Снижает ПС любого сотворённого с его помощью заклинания на 2, до минимума 0.</p>"
+    },
+    "XhzxqkiSTuOFaLJN": {
+      "name": "Шлафенкраут",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "XhzxqkiSTuOFaLJN",
+        "effects": {}
+      },
+      "description": "<h3>Успокаивающее снадобье</h3>\n<p>В Мутланде его называют Листом сновидений, в Тилее — <em>Dormifolio</em>, а у эльфов — <em>Paraudiel</em>, растёт на открытых лугах, особенно обильно при таянии последнего зимнего снега. Встречается и на открытых болотах, и у ручьёв с невысокими берегами. Это хорошее успокоительное и снотворное, безопасно сочетающееся с другими средствами. Сухие листья кладут в воду, вскипевшую и постоявшую около минуты. В кипятке листья обвариваются, делая настой неприятно горьким и менее действенным. Их можно добавлять в чай или подогретое вино; немного мёда смягчит резкость вкуса.</p>",
+      "gmDescription": "<p><strong>Местность</strong>: Луга</p>\n<p><strong>Сезон</strong>: Весна</p>\n<p><strong>Приготовление</strong>: @UUID[Compendium.wfrp4e-dotr.journals.JhZ4qkEf569rEcsY.JournalEntryPage.uxIVUGe1gSkqbo8m#infusions]{Настой}, @UUID[Compendium.wfrp4e-dotr.journals.JhZ4qkEf569rEcsY.JournalEntryPage.uxIVUGe1gSkqbo8m#draughts]{Снадобье}</p>\n<p>Настой шлафенкраута действует через [[/r 2d10 + 10]] минут после приёма, вызывая обычный сон; в первые четыре часа вероятность пробуждения от шума вдвое ниже. Разбуженный в это время пациент должен пройти<strong>серьёзную (+0) проверку Стойкости</strong>проверку, иначе получает три состояния @Condition[Fatigued]. Через четыре часа действие травы заканчивается, и пациент спит обычно.</p>\n<p>Снадобье шлафенкраута действует похоже, но чуть быстрее и обычно менее продолжительно. Обычный сон наступает через [[/r 1d10]] минут, а вероятность пробуждения снижена вдвое только первые два часа сна.</p>\n<p>Персонаж может сопротивляться сну от шлафенкраута, пройдя<strong>серьёзную (+0) проверку Хладнокровия</strong>проверку. Даже при успехе нужна проверка Стойкости, чтобы избежать Усталости. Черта @UUID[Compendium.wfrp4e-core.items.3wCtgMDNnu8MFmyk]{Иммунитет (яд)} делает шлафенкраут совершенно неэффективным.</p>"
+    },
+    "XwXrTpz1xZbhD2Lj": {
+      "name": "Чароцвет",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "XwXrTpz1xZbhD2Lj",
+        "effects": {
+          "j7UOlPgkZVzFbGSH": {
+            "sourceName": "Spellwort",
+            "name": "Чароцвет",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Spellcasting Penalty",
+                "label": "Штраф сотворения",
+                "trigger": "dialog",
+                "scriptSha256": "802099fd30c2376f779cf06f563924ca370d27eec1694ff16ebc85fa04dbf741",
+                "optionsSha256": "1467ede522b251030d74f1b1f7225d776085e793bb762aec3c407961c1fc792e",
+                "trimmedScriptSha256": "802099fd30c2376f779cf06f563924ca370d27eec1694ff16ebc85fa04dbf741"
+              },
+              {
+                "index": 1,
+                "sourceLabel": "Resist Magic Bonus",
+                "label": "Бонус сопротивления магии",
+                "trigger": "dialog",
+                "scriptSha256": "f92c67e4db7d9100647cb1901a2dde40944454dd3cd9be8bbe99a2b059e78a67",
+                "optionsSha256": "35ee50a44a10ba8c2604ae7e7432890ed51f95eb11f6c04fdd16b3d3db498821",
+                "trimmedScriptSha256": "f92c67e4db7d9100647cb1901a2dde40944454dd3cd9be8bbe99a2b059e78a67"
+              }
+            ],
+            "nativeEffectSha256": "efc4e1541bdd179ebd4408fbcb3c44731a8bf8135dfca247fbaf2d7d57e063e9"
+          },
+          "NfyxXyjbDXMa8C7u": {
+            "sourceName": "Apply Spellwort",
+            "name": "Применить чароцвет",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "@effect.name",
+                "label": "@effect.name",
+                "trigger": "manual",
+                "scriptSha256": "ea4c7cc8afa0acbed608bfd213c8c84a8f293d46eaf773a9a26eb0012cc28831",
+                "optionsSha256": "35ee50a44a10ba8c2604ae7e7432890ed51f95eb11f6c04fdd16b3d3db498821",
+                "trimmedScriptSha256": "ea4c7cc8afa0acbed608bfd213c8c84a8f293d46eaf773a9a26eb0012cc28831"
+              }
+            ],
+            "nativeEffectSha256": "7589da67830f3e29ac975c5301d24d440fa882bfb05153a21dfc5cb099a0a7b5"
+          }
+        }
+      },
+      "description": "<h3>Друг охотника на ведьм</h3><p>Чароцвет — название растения в Мутланде. Другие названия включают <em>Unzauber</em>, <em>Погибель волшебника</em>, <em>Feuille Contraire</em> и Друг охотника на ведьм. Растение похоже на маголист, и без подготовки травника их легко перепутать. Чай из сухих листьев помогает сопротивляться недугам магического происхождения. Лучше хранить сушёный чароцвет отдельно от таких ингредиентов, как @UUID[Compendium.wfrp4e-dotr.items.tWLwV2bXuyr3sV4R]{могильный корень} и @UUID[Compendium.wfrp4e-dotr.items.GYkqqFzrDLaBvKux]{маголист}: я заметила, что соседство с чароцветом порой ослабляет их магические свойства.</p>",
+      "gmDescription": "<p><strong>Местность</strong>: Лес</p><p><strong>Сезон</strong>: Лето</p><p><strong>Приготовление</strong>: @UUID[Compendium.wfrp4e-dotr.journals.JhZ4qkEf569rEcsY.JournalEntryPage.uxIVUGe1gSkqbo8m#infusions]{Настой}, @UUID[Compendium.wfrp4e-dotr.journals.JhZ4qkEf569rEcsY.JournalEntryPage.uxIVUGe1gSkqbo8m#draughts]{Снадобье}</p><p>Чароцвет родственен @UUID[Compendium.wfrp4e-dotr.items.GYkqqFzrDLaBvKux]{маголисту}, но действует немного иначе. Вместо усиления магической энергии он мешает ей. Выпивший настой маг получает –10 ко всем проверкам, связанным с сотворением, на число часов, равное 10 минус бонус Выносливости, но на это время получает +10 ко всем проверкам сопротивления магии.</p><p>Снадобье чароцвета имеет почти те же недостатки и преимущества, что настой, но действует лишь час. Однако в этот час выпивший выглядит совершенно немагическим для @UUID[Compendium.wfrp4e-core.items.OEjUvJKi0xmBwbS2]{Второго зрения}, и все остаточные следы магии на нём исчезают. Эффект теряется при использовании любой магии в это время. Охотники на ведьм по всей Империи с переменным успехом пытаются подавить знания об этом применении травы.</p>"
+    },
+    "YQ0zWATM0W6lfP5n": {
+      "name": "Высасывание крови",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "YQ0zWATM0W6lfP5n",
+        "effects": {
+          "NaJwMnmBtpU5wGfO": {
+            "sourceName": "Blood Drain",
+            "name": "Высасывание крови",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Blood Drain",
+                "label": "Высасывание крови",
+                "trigger": "applyDamage",
+                "scriptSha256": "5eeffde811bc9e444907ce06dbab88efdf56ac259ba37cef123234a36cf5b850",
+                "optionsSha256": "35ee50a44a10ba8c2604ae7e7432890ed51f95eb11f6c04fdd16b3d3db498821",
+                "trimmedScriptSha256": "5eeffde811bc9e444907ce06dbab88efdf56ac259ba37cef123234a36cf5b850"
+              },
+              {
+                "index": 1,
+                "sourceLabel": "Gorge Check",
+                "label": "Проверка насыщения",
+                "trigger": "endRound",
+                "scriptSha256": "160bf489472503857e72d70270d6d756a73e31ad5cd335568cc9f2439ba70f6e",
+                "optionsSha256": "35ee50a44a10ba8c2604ae7e7432890ed51f95eb11f6c04fdd16b3d3db498821",
+                "trimmedScriptSha256": "160bf489472503857e72d70270d6d756a73e31ad5cd335568cc9f2439ba70f6e"
+              }
+            ],
+            "nativeEffectSha256": "2423650750aa4279e2b8265220820b3db2ad2ca321705246c623ee059d49e2d8"
+          }
+        }
+      },
+      "description": "<p>Если пиявка наносит ранящий удар, она присасывается, накладывая 1 состояние @Condition[Bleeding] до гибели или насыщения. Для проверки насыщения бросайте [[/r 1d10]] каждый раунд: при 9 или 10 она отваливается, иначе продолжает питаться. Огонь и некоторые раздражители, например соль или кислота, заставляют её отцепиться и бежать. Простое отрывание накладывает 1 состояние @Condition[Bleeding].</p>"
+    },
+    "a99o5nuo0f2QHfub": {
+      "name": "Таран (большое речное судно)",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "a99o5nuo0f2QHfub",
+        "effects": {}
+      },
+      "description": "<p>Металлический таран на носу судна гарантирует, что при лобовом столкновении весь урон получит другое судно. Он также даёт 5 ОБ спереди. Патруль и прочие власти считают таран свидетельством намерения таранить и топить чужие суда. Чтобы не прослыть пиратами, команде лучше предъявить разрешение местного дворянина или иной власти.</p>"
+    },
+    "b9pHfs2BwjJkGJKK": {
+      "name": "Широкий руль (большая баржа)",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "b9pHfs2BwjJkGJKK",
+        "effects": {}
+      },
+      "description": "<p>Большой руль улучшает управление, но из-за возросшего сопротивления воды требует более сильного рулевого. Каждая проверка <strong>управления судном</strong> должна сопровождаться также проверкой <strong>Силы </strong>проверку. Если проверка <strong>Силы </strong>успешна, её УУ можно прибавить к УУ проверки управления судном. Обычный провал дополнительной проверки <strong>Силы </strong>не влечёт штрафа. Но поразительный провал или критический промах приводит к резкому повороту руля, отправляющему несчастного персонажа головой вперёд в воду!</p>"
+    },
+    "cgUYHI62x0m2iPFH": {
+      "name": "Высокие борта (большая баржа)",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "cgUYHI62x0m2iPFH",
+        "effects": {}
+      },
+      "description": "<p>Корпус наращивают примерно до пояса человека. Борта не только защищают от высоких волн, способных залить палубу и потопить судно, но и дают @UUID[Compendium.wfrp4e-core.journals.NS3YGlJQxwTggjRX.JournalEntryPage.wmA76Q2zJJ9HrkvA#combat-difficulty]{среднее укрытие} любому пригнувшемуся на палубе; дальнобойные атаки по нему трудны.</p>"
+    },
+    "dFmFqI0lRDSZ8PJe": {
+      "name": "Бронеобшивка (бронза)",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "dFmFqI0lRDSZ8PJe",
+        "effects": {
+          "Fu77Aeac76FGefTn": {
+            "sourceName": "Bronze Armour Plating",
+            "name": "Бронзовая бронеобшивка",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Bronze Armour Plating",
+                "label": "Бронзовая бронеобшивка",
+                "trigger": "prepareData",
+                "scriptSha256": "ed2212355d2fcb68a3f82f0ad8b71ac1a735ac35ce5a9d3049be39cf0ad0d610",
+                "optionsSha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+                "trimmedScriptSha256": "ed2212355d2fcb68a3f82f0ad8b71ac1a735ac35ce5a9d3049be39cf0ad0d610"
+              }
+            ],
+            "nativeEffectSha256": "9a43a0a22ac8da6149d162cb8496d96ba95327ab2c4aa2b6f5a0c87ad85f013f"
+          }
+        }
+      },
+      "description": "<p>Тонкий лист бронзы или железа добавляет корпусу 1–2 очка брони, но увеличивает вес судна и требует регулярного ухода: судно нужно полностью вытаскивать из воды и скоблить корпус.</p><p><strong>Бронза</strong>: 1 ОБ; корпус нужно скоблить не реже раза в три месяца, иначе окисление покрывает поверхность выбоинами и речными водорослями, усиливая сопротивление и ухудшая манёвренность (Ск −1, <strong>управления судном</strong> &ndash;10). На защиту брони это не влияет.</p><blockquote class=\"foundry-note\"><p>Это участок брони длиной 10 футов. Измените цену и нагрузку предмета в соответствии с количеством используемых участков по 10 футов.</p></blockquote>"
+    },
+    "dYOXohhmCATxiOAz": {
+      "name": "Антикоагулянтная слюна",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "dYOXohhmCATxiOAz",
+        "effects": {
+          "YP5RUy6iTZZdrug4": {
+            "sourceName": "Anticoagulant Saliva",
+            "name": "Антикоагулянтная слюна",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Anticoagulant Saliva",
+                "label": "Антикоагулянтная слюна",
+                "trigger": "applyDamage",
+                "scriptSha256": "5010809267b3beb5ce2f4ff2df052b4e88c2189d450130f9c100da618babd665",
+                "optionsSha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+                "trimmedScriptSha256": "5010809267b3beb5ce2f4ff2df052b4e88c2189d450130f9c100da618babd665"
+              }
+            ],
+            "nativeEffectSha256": "55aa07f897359e89b553c962734e68ee62f6abc26b017f5bbba4dbe167d16f01"
+          }
+        }
+      },
+      "description": "<p>Жертва укуса существа получает одно состояние @Condition[Bleeding].</p>"
+    },
+    "dsxPXQuh4XHwslTL": {
+      "name": "Гоночное парусное вооружение (рыбацкий ялик)",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "dsxPXQuh4XHwslTL",
+        "effects": {
+          "wEMLvnUbPNNi2iX2": {
+            "sourceName": "Racing Rig",
+            "name": "Гоночное парусное вооружение",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Racing Rig",
+                "label": "Гоночное парусное вооружение",
+                "trigger": "dialog",
+                "scriptSha256": "41420f79a83b34bc3ad09345dff2af4f0084517a292f2c551b8c11609b063f7e",
+                "optionsSha256": "89c683df40164b5f705596f3bcf904ae8a3f971bf3a324e6275dd53939c82c49",
+                "trimmedScriptSha256": "41420f79a83b34bc3ad09345dff2af4f0084517a292f2c551b8c11609b063f7e"
+              }
+            ],
+            "nativeEffectSha256": "7fc6ca4facc05861dcb20c2d7d4c7a7cc739be3bd2ae557a4010dc0ec5d7b80f"
+          }
+        }
+      },
+      "description": "<p>Помимо гоночных корпусов, описанных выше, богатые судовладельцы Империи — точнее, нанятые ими талантливые судостроители — разработали парусное вооружение ради скорости в ущерб прочности. Оно даёт +10% Скорости сверх значения @Table[wind]{таблицы ветра}, но только при попутном или боковом ветре. При встречном штраф Скорости уменьшается на -5%.</p><p>Гоночное парусное вооружение включает @UUID[Compendium.wfrp4e-dotr.items.50lomqxMkIIx5jZm]{кливер}; их преимущества не складываются.</p><p>За скорость приходится платить. Сложное гоночное парусное вооружение требует опытной команды и даёт штраф −10 ко всем проверкам <strong>управления судном</strong> . Кроме того, все попадания по такелажу причиняют удвоенный обычный урон.</p>"
+    },
+    "fUYD3itr7AlZwQDI": {
+      "name": "Резь в животе",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "fUYD3itr7AlZwQDI",
+        "effects": {
+          "NQ9k8Au9L6RlkI0n": {
+            "sourceName": "Gripes",
+            "name": "Резь в животе",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "The Gripes",
+                "label": "Резь в животе",
+                "trigger": "dialog",
+                "scriptSha256": "e00f62258735049e124f0fd2319e5ca774360c24d10fd97a5755e5ca7794d9db",
+                "optionsSha256": "856f20984c4afb5ae9092907a90faa553fc1a818fa3e7af3832326120a812daf",
+                "trimmedScriptSha256": "e00f62258735049e124f0fd2319e5ca774360c24d10fd97a5755e5ca7794d9db"
+              },
+              {
+                "index": 1,
+                "sourceLabel": "Test Failed",
+                "label": "Проверка провалена",
+                "trigger": "rollTest",
+                "scriptSha256": "c2ce5ccca47fed1700516abed7e05ad01ad8133d2501832fdc5cf68d9742e414",
+                "optionsSha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+                "trimmedScriptSha256": "c2ce5ccca47fed1700516abed7e05ad01ad8133d2501832fdc5cf68d9742e414"
+              }
+            ],
+            "nativeEffectSha256": "f860598a96435fb984dbf3fdfb940306009f3fb85bdd76c0194bacaf17e96308"
+          },
+          "BeIbaZVrl1HD4miH": {
+            "sourceName": "Gripes",
+            "name": "Резь в животе",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "The Gripes",
+                "label": "Резь в животе",
+                "trigger": "dialog",
+                "scriptSha256": "e00f62258735049e124f0fd2319e5ca774360c24d10fd97a5755e5ca7794d9db",
+                "optionsSha256": "6fc788881233a6e48bdafc2ef071dd48fd6c1303d767c82a1ad789e1d04b28d7",
+                "trimmedScriptSha256": "e00f62258735049e124f0fd2319e5ca774360c24d10fd97a5755e5ca7794d9db"
+              },
+              {
+                "index": 1,
+                "sourceLabel": "Test Failed",
+                "label": "Проверка провалена",
+                "trigger": "rollTest",
+                "scriptSha256": "c2ce5ccca47fed1700516abed7e05ad01ad8133d2501832fdc5cf68d9742e414",
+                "optionsSha256": "f2a76b0b12b5166714b3eeff37035438885ca843ec821d810422178e64881432",
+                "trimmedScriptSha256": "c2ce5ccca47fed1700516abed7e05ad01ad8133d2501832fdc5cf68d9742e414"
+              }
+            ],
+            "nativeEffectSha256": "c3db82dd594ff6c1f4d6f8e6e55e1b1307f9bec7139bbc31df96b6392b3bf4c4"
+          }
+        }
+      },
+      "description": "<p>Больного терзают острые боли в животе, давшие болезни её название. Они возникают без закономерности и предупреждения и могут сопровождаться жаром, поносом и рвотой.</p>\n<p>Почти каждый травник и деревенская знахарка Империи утверждает, что знает безотказное средство. Все они — бульоны или чаи; состав различен, но ни один не выглядит эффективнее прочих. По-настоящему помогают лишь время и жидкость, возмещающая потери.</p>",
+      "dotr_contraction": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "fUYD3itr7AlZwQDI",
+        "type": "disease",
+        "field": "contraction",
+        "source": "Exposure to dirty water; Test as in description",
+        "translation": "Воздействие грязной воды; Проверка, как указано в описании"
+      },
+      "dotr_symptoms": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "fUYD3itr7AlZwQDI",
+        "type": "disease",
+        "field": "symptoms",
+        "source": "Gripes",
+        "translation": "Резь в животе"
+      }
+    },
+    "fav1xVeiw6dIhCLu": {
+      "name": "Без надстроек (гребная лодка)",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "fav1xVeiw6dIhCLu",
+        "effects": {
+          "bok9UNlRZd8iB1i5": {
+            "sourceName": "Stripped",
+            "name": "Без надстроек",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Stripped",
+                "label": "Без надстроек",
+                "trigger": "prePrepareData",
+                "scriptSha256": "120abf752cd674737231741e9081ecb312501b2a5871c5cae189ea06ceec3955",
+                "optionsSha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+                "trimmedScriptSha256": "120abf752cd674737231741e9081ecb312501b2a5871c5cae189ea06ceec3955"
+              }
+            ],
+            "nativeEffectSha256": "a30e22c07a67a051a5ab165bdea62cf269152d9b093b1c2d05286d23ee2fbdc9"
+          }
+        }
+      },
+      "description": "<p>С судна можно снять все каюты и надстройки ради облегчения или увеличения места под груз. Разборка обычного судна стоит указанную сумму; строительство судна без надстроек обходится в 75% обычной цены. Вес снижается согласно указанному выше, а место для груза увеличивается на 75% относительно обычной вместимости.</p>"
+    },
+    "gDpv99107lzypFi9": {
+      "name": "Кливер (гребная лодка)",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "gDpv99107lzypFi9",
+        "effects": {
+          "CrWwBezVQbKRATxa": {
+            "sourceName": "Flying Jib",
+            "name": "Кливер",
+            "scripts": [],
+            "nativeEffectSha256": "fd751d9d2d3b235b646e00c017908af4381bbf4c838b79c95d2f4bae46907f75"
+          }
+        }
+      },
+      "description": "<p>Кливер — дополнительный передний парус, требующий бушприта: это увеличивает длину судна на 10%. При попутном ветре он даёт +5% Скорости сверх значения @Table[wind]{таблицы ветра}. При боковом ветре он бесполезен, а штраф Скорости за встречный ветер удваивается.</p>"
+    },
+    "gKVXroddFeA0GOl1": {
+      "name": "Паровой двигатель",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "gKVXroddFeA0GOl1",
+        "effects": {}
+      },
+      "description": "<p>Гильдия гномьих инженеров и Имперская инженерная школа разрабатывают паровые двигатели; один можно приспособить для судна. Он велик и тяжёл и занимает место, которое могло бы отводиться грузу или пассажирам: примерно половину грузоподъёмности. Сюда входит запас угля на неделю непрерывной работы либо дров на два дня.</p>\n<p>Судно с паровым двигателем поддерживает обычную Скорость, пока хватает топлива, независимо от направления ветра. За двигателем должен следить квалифицированный инженер, каждый час проходящий <strong>Ремесла (инженерное дело) </strong>проверок, заменяющих <strong>управления судном</strong> . Однако паровые двигатели бывают ненадёжны: несмотря на размер и вес, их механизм легко расстроить. При выпадении дубля на проваленной проверке <strong>Ремесла (инженерное дело)</strong> или выпадении поразительного провала либо получении судном критического попадания в корпус бросьте по таблице @Table[steam-engine]</p>"
+    },
+    "gbMFFBVssneltfcF": {
+      "name": "Любимец Тзинча",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "gbMFFBVssneltfcF",
+        "effects": {}
+      },
+      "description": "<p>@UUID[Compendium.wfrp4e-dotr.journals.uHClvCto8icrUp9P.JournalEntryPage.m3m8NR3fUQjVyGOJ]{Воин Тзинча}</p>",
+      "dotr_skills": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "gbMFFBVssneltfcF",
+        "type": "career",
+        "field": "skills",
+        "source": [
+          "Athletics",
+          "Charm",
+          "Gossip",
+          "Consume Alcohol",
+          "Language (Magick)",
+          "Melee (Basic)",
+          "Perception",
+          "Stealth (Rural)",
+          "Bribery",
+          "Dodge",
+          "Endurance",
+          "Intimidate",
+          "Intuition",
+          "Language (Dark Tounge)"
+        ],
+        "translation": [
+          "Атлетика",
+          "Обаяние",
+          "Сплетничество",
+          "Кутёж",
+          "Язык (магический)",
+          "Рукопашный бой (основное)",
+          "Наблюдательность",
+          "Скрытность (сельская местность)",
+          "Подкуп",
+          "Уклонение",
+          "Стойкость",
+          "Запугивание",
+          "Интуиция",
+          "Язык (тёмный язык)"
+        ]
+      },
+      "dotr_talents": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "gbMFFBVssneltfcF",
+        "type": "career",
+        "field": "talents",
+        "source": [
+          "Menacing",
+          "Petty Magic",
+          "Schemer",
+          "Reversal"
+        ],
+        "translation": [
+          "Угрожающий",
+          "Простейшая магия",
+          "Интриган",
+          "Ответный приём"
+        ]
+      },
+      "dotr_trappings": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "gbMFFBVssneltfcF",
+        "type": "career",
+        "field": "trappings",
+        "source": [
+          "Mail Shirt",
+          "Tome of Forbidden Knowledge"
+        ],
+        "translation": [
+          "Кольчужная рубаха",
+          "Том запретных знаний"
+        ]
+      },
+      "dotr_class_value": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "gbMFFBVssneltfcF",
+        "type": "career",
+        "field": "class.value",
+        "source": "Warriors",
+        "translation": "Воины"
+      },
+      "dotr_careergroup_value": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "gbMFFBVssneltfcF",
+        "type": "career",
+        "field": "careergroup.value",
+        "source": "Warrior of Tzeentch",
+        "translation": "Воин Тзинча"
+      }
+    },
+    "gi7WgQ5XiD3zpTHw": {
+      "name": "Ванера",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "gi7WgQ5XiD3zpTHw",
+        "effects": {}
+      },
+      "description": "<h3>Дар богини</h3>\n<p>Некоторые травники Империи и Тилеи связывают название с человеческой богиней Вереной. Сама я не верю: так же его называют в Норске и Кислеве, где Ульрик гораздо популярнее Верены. Растёт на южных склонах меловых холмов, с обилием солнца и небольшим ветром. Листья собирают, чистят, две недели вымачивают в солёной воде, варят и подают как шпинат. Немного масла и чёрного перца сильно улучшает вкус. Я не даю её выздоравливающим: последующая головная боль часто сводит на нет пользу стимулятора. Но назначаю дозорным, ищущим всю ночь пропавших путников и любым другим, кому нужно бодрствовать вместо сна и кто готов позднее расплатиться.</p>",
+      "gmDescription": "<p><strong>Местность</strong>: Холмы</p>\n<p><strong>Сезон</strong>: Весна</p>\n<p><strong>Приготовление</strong>: @UUID[Compendium.wfrp4e-dotr.journals.JhZ4qkEf569rEcsY.JournalEntryPage.uxIVUGe1gSkqbo8m#raw]{В сыром виде}</p>\n<p>Ванера — стимулятор, устраняющий нужду в отдыхе. Чаще её применяют при выздоровлении, когда пациент почему-либо не может отдыхать. На [[/r 1d10]] часов после дозы персонаж считается отдыхающим, хотя вправе заниматься чем угодно. Если он действительно отдыхает, польза отдыха удваивается. После окончания действия начинается раскалывающая головная боль: одно состояние @Condition[Fatigued], длящееся час.</p>"
+    },
+    "i2ypssXrNcphXgDr": {
+      "name": "Ядро (пушка)",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "i2ypssXrNcphXgDr",
+        "effects": {}
+      }
+    },
+    "iEQQPCyGEJc1hgMw": {
+      "name": "Капризный",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "iEQQPCyGEJc1hgMw",
+        "effects": {}
+      },
+      "description": "<p>Настроение существа меняется от одной крайности к другой. Когда любое существо проходит <strong>Общительности </strong>при взаимодействии с существом бросьте по следующей таблице:</p>\n<table style=\"width: 77.0354%; height: 95px;\" border=\"1\">\n<tbody>\n<tr style=\"height: 16px;\">\n<td style=\"width: 14.1285%; text-align: center; height: 15px;\"><strong>[[/r 1d10]]</strong></td>\n<td style=\"width: 84.5762%; text-align: center; height: 15px;\"><strong>Результат</strong></td>\n</tr>\n<tr style=\"height: 16px;\">\n<td style=\"width: 14.1285%; height: 16px;\">1</td>\n<td style=\"width: 84.5762%; height: 16px;\">Вычтите 2 из УУ</td>\n</tr>\n<tr style=\"height: 16px;\">\n<td style=\"width: 14.1285%; height: 16px;\">2-3</td>\n<td style=\"width: 84.5762%; height: 16px;\">Вычтите 1 из УУ</td>\n</tr>\n<tr style=\"height: 16px;\">\n<td style=\"width: 14.1285%; height: 16px;\">4-7</td>\n<td style=\"width: 84.5762%; height: 16px;\">Используйте указанные УУ</td>\n</tr>\n<tr style=\"height: 16px;\">\n<td style=\"width: 14.1285%; height: 16px;\">8-9</td>\n<td style=\"width: 84.5762%; height: 16px;\">Прибавьте 1 к УУ</td>\n</tr>\n<tr style=\"height: 16px;\">\n<td style=\"width: 14.1285%; height: 16px;\">10</td>\n<td style=\"width: 84.5762%; height: 16px;\">Прибавьте 2 к УУ</td>\n</tr>\n</tbody>\n</table>"
+    },
+    "kC3V7qRZiIU6LKNK": {
+      "name": "Мортира",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "kC3V7qRZiIU6LKNK",
+        "effects": {}
+      },
+      "description": "<p>Мортира — пороховой аналог катапульты, стреляющий тяжёлым ядром или бомбой по высокой дуге. На войне её используют главным образом при осадах, перебрасывая взрывчатку через стены во двор замка. На судах они редки, кроме плавучих осадных батарей флотов богатейших стран Старого Света. Как и пушка, мортира сама по себе вызывает глубокие подозрения властей.</p><p>Как и @UUID[Compendium.wfrp4e-dotr.items.Cglbo7THNwrPHnuD]{средние катапульты}, мортиры требуют 3 действия для перемещения, что мешает точно целиться.</p>"
+    },
+    "kJhItGzP3GfRsjuL": {
+      "name": "Водный",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "kJhItGzP3GfRsjuL",
+        "effects": {}
+      },
+      "description": "<p>Существо дышит под водой и перемещается в воде с полной Скоростью. По суше двигаться не может.</p>"
+    },
+    "kTRVWXs9H5K4Zfir": {
+      "name": "Дурман",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "kTRVWXs9H5K4Zfir",
+        "effects": {
+          "39z1QsAuzrYUG6jA": {
+            "sourceName": "Slowmind Infusion",
+            "name": "Настой дурмана",
+            "scripts": [],
+            "nativeEffectSha256": "82ed5d6c3ad76d478faa1f21492656be223081d8e56f7f66af34362a0a0c63d5"
+          },
+          "HaST3FRBjwVvB7MW": {
+            "sourceName": "Slowmind Poultice",
+            "name": "Припарка дурмана",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Slowmind",
+                "label": "Дурман",
+                "trigger": "immediate",
+                "scriptSha256": "2cedf820f4439e67d3818813a8f78244f3879218af98317b2c71d8b34e451f42",
+                "optionsSha256": "6506db2ec1590a6cc9e790f2abb4370d73dea6a4d1170b851aed7db350720348",
+                "trimmedScriptSha256": "2cedf820f4439e67d3818813a8f78244f3879218af98317b2c71d8b34e451f42"
+              }
+            ],
+            "nativeEffectSha256": "02dcf9a244f3976116a2b9685291ffd9d0be3ce08ebe021c7a2257b32285ef3f"
+          },
+          "PD8SSZTrSlsCuNwx": {
+            "sourceName": "Apply Infusion",
+            "name": "Применить настой",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "@effect.name",
+                "label": "@effect.name",
+                "trigger": "manual",
+                "scriptSha256": "ea4c7cc8afa0acbed608bfd213c8c84a8f293d46eaf773a9a26eb0012cc28831",
+                "optionsSha256": "35ee50a44a10ba8c2604ae7e7432890ed51f95eb11f6c04fdd16b3d3db498821",
+                "trimmedScriptSha256": "ea4c7cc8afa0acbed608bfd213c8c84a8f293d46eaf773a9a26eb0012cc28831"
+              }
+            ],
+            "nativeEffectSha256": "882a17a8a5c8158fbcd6d6354255c2010964bd3639f1bd553c6bb372ee909b64"
+          },
+          "WwVorjGpVDmsdmad": {
+            "sourceName": "Apply Poultice",
+            "name": "Применить припарку",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "@effect.name",
+                "label": "@effect.name",
+                "trigger": "manual",
+                "scriptSha256": "99301bb54f974141ecd3da8f103d3b817626e27c162eaf1ffd9dd344adfa2412",
+                "optionsSha256": "35ee50a44a10ba8c2604ae7e7432890ed51f95eb11f6c04fdd16b3d3db498821",
+                "trimmedScriptSha256": "99301bb54f974141ecd3da8f103d3b817626e27c162eaf1ffd9dd344adfa2412"
+              }
+            ],
+            "nativeEffectSha256": "7a26e2d32ea04cda4da61eb68765e7b25aac2859b93cc7f575657629e25ec3da"
+          }
+        }
+      },
+      "description": "<h3>Дурман</h3>\n<p>Некоторые считают растение просто ядом, но я нахожу его полезным при крайней нервной истерии, когда больному нельзя двигаться, чтобы не повредить себе, а также если боль от раны или инфекции мешает целебному сну. При строгом контроле дозы и постоянном наблюдении за температурой и дыханием, по моему мнению, серьёзного риска нет. Корень болотного растения, часто растущего вместе с кувшинками, сначала трое суток вымачивают в солёной воде от примесей. Затем два дня сушат на сковороде у огня, пока при постукивании вилкой он не зазвучит как дерево. Мелко натирают, по возможности добавляют мускатный орех, завязывают в тканевый мешочек и две недели коптят в дымоходе. Затем порошок два дня варят в воде с небольшим количеством уксуса, процеживают и понемногу добавляют в сладкий чай или подогретое вино.</p>",
+      "gmDescription": "<p><strong>Местность</strong>: Болото</p>\n<p><strong>Сезон</strong>: Осень</p>\n<p><strong>Приготовление</strong>: @UUID[Compendium.wfrp4e-dotr.journals.JhZ4qkEf569rEcsY.JournalEntryPage.uxIVUGe1gSkqbo8m#infusions]{Настой}, @UUID[Compendium.wfrp4e-dotr.journals.JhZ4qkEf569rEcsY.JournalEntryPage.uxIVUGe1gSkqbo8m#poultices]{Припарка}</p>\n<p>Дурман — очень слабый нервный яд. Настой горек; если добавить его в питьё, персонаж может заметить неладное, пройдя <strong>непростую (&ndash;10) проверку Наблюдательности</strong> проверку. Выпивший настой дурмана должен пройти <strong>серьёзную (+0) проверку Стойкости</strong> проверку, иначе получает &ndash;10 к Интеллекту и Силе воли на [[/r 2d10 + 4]] часов. Одновременно действует лишь одна доза; дополнительные бесполезны. Черта @UUID[Compendium.wfrp4e-core.items.3wCtgMDNnu8MFmyk]{Иммунитет (яд)} полностью нейтрализует это действие дурмана.</p>\n<p>У припарки из этого растения совсем иное действие: наложенная на свежую рану доза немедленно снимает одно состояние @Condition[Bleeding]. Но при применении более одной дозы требуется <strong>серьёзную (+0) проверку Стойкости</strong> проверку, чтобы избежать тех же вредных последствий, что у описанного выше настоя дурмана.</p>"
+    },
+    "lBRwFjQtmUD7hXTe": {
+      "name": "Взбесить зверя",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "lBRwFjQtmUD7hXTe",
+        "effects": {
+          "HjJQPSxAg2BrIhLy": {
+            "sourceName": "Enrage Beast",
+            "name": "Взбесить зверя",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Enrage Beast",
+                "label": "Взбесить зверя",
+                "trigger": "immediate",
+                "scriptSha256": "785bd7a62fe55bdee7b1ae18130faa9d9e851d513eeec6a144e5812a39b7cc2c",
+                "optionsSha256": "6506db2ec1590a6cc9e790f2abb4370d73dea6a4d1170b851aed7db350720348",
+                "trimmedScriptSha256": "785bd7a62fe55bdee7b1ae18130faa9d9e851d513eeec6a144e5812a39b7cc2c"
+              }
+            ],
+            "nativeEffectSha256": "991a705ee1e5483223e64fab785c051d8ce4f3eecc30b1eb68c138819ccf01cf"
+          }
+        }
+      },
+      "description": "<p>Ваши глаза вспыхивают нездоровым светом, внушая страх одному обычному животному в пределах 12 ярдов (6 клеток). Животное может пройти <strong>Силы воли </strong>проверку для сопротивления заклинанию. При провале животное ведёт себя странно. Бросьте [[/r 1d10]] по таблице @UUID[Compendium.wfrp4e-dotr.tables.VQTQb4Qlapf7Upuz]{«Взбесить зверя»}, чтобы узнать его действия.</p><p><strong>Школа:</strong> Преобразующая магия Хаоса терзает цели заклинаний Школы Тзинча. Поражённая таким заклинанием цель должна пройти серьёзную (+0) проверку Стойкости, иначе получает +1 очко скверны. При успехе она вместо этого получает +1 очко удачи, используемое обычным образом. Таковы прихоти Тзинча.</p><p></p>",
+      "dotr_range": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "lBRwFjQtmUD7hXTe",
+        "type": "spell",
+        "field": "range",
+        "source": "Willpower yards",
+        "translation": "Сила воли ярдов"
+      },
+      "dotr_duration": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "lBRwFjQtmUD7hXTe",
+        "type": "spell",
+        "field": "duration",
+        "source": "Willpower Bonus Rounds",
+        "translation": "Рейтинг силы воли раундов"
+      }
+    },
+    "lwdM4Jt9iUwLNfq0": {
+      "name": "Намеренная порча",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "lwdM4Jt9iUwLNfq0",
+        "effects": {}
+      },
+      "description": "<p>Любимцы Тзинча — мастера магии, обретающие толику понимания и власти над ужасными дарами покровителя. Получая мутацию, бросьте все нужные кости дважды и выберите желаемый результат.</p>"
+    },
+    "m0eJlsVuBagJzTxK": {
+      "name": "Широкий руль (гребная лодка)",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "m0eJlsVuBagJzTxK",
+        "effects": {}
+      },
+      "description": "<p>Большой руль улучшает управление, но из-за возросшего сопротивления воды требует более сильного рулевого. Каждая проверка <strong>управления судном</strong> должна сопровождаться также проверкой <strong>Силы </strong>проверку. Если проверка <strong>Силы </strong>успешна, её УУ можно прибавить к УУ проверки управления судном. Обычный провал дополнительной проверки <strong>Силы </strong>не влечёт штрафа. Но поразительный провал или критический промах приводит к резкому повороту руля, отправляющему несчастного персонажа головой вперёд в воду!</p>"
+    },
+    "mqdPFau0fgu2aUrB": {
+      "name": "Сглаживание корпуса",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "mqdPFau0fgu2aUrB",
+        "effects": {
+          "YM9LffFUMjn9bLYq": {
+            "sourceName": "Smoothing",
+            "name": "Сглаживание корпуса",
+            "scripts": [],
+            "nativeEffectSha256": "b7c3548b3ee636fbde53cb1d8dfd1711b1fef9dec77ab0ced73b5e1962a45d04"
+          }
+        }
+      },
+      "description": "<p>Менее радикальная альтернатива гоночному корпусу — сглаживание корпуса песком и абразивным камнем, устраняющее неровности, создающие лишнее сопротивление. Первичная обработка на верфи занимает не меньше недели и даёт судну Ск +1.</p><p>@UUID[Compendium.wfrp4e-dotr.journals.WR8ZAD6yw9lYgzeY.JournalEntryPage.qpdadmEFPBzFcklt]{Ремонт} сглаженного корпуса стоит на 50% дороже обычного; дешёвый ремонт лишает его всех преимуществ сглаживания.</p><blockquote class=\"foundry-note\"><p>Нагрузка и цена указаны за 10 футов длины. Измените предмет согласно судну, к которому он применяется.</p></blockquote>"
+    },
+    "nWK4gUHzQftRHcSQ": {
+      "name": "Лазание",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "nWK4gUHzQftRHcSQ",
+        "effects": {
+          "uNTZQoQEQlZfPrdK": {
+            "sourceName": "Climb",
+            "name": "Лазание",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Climb",
+                "label": "Лазание",
+                "trigger": "addItems",
+                "scriptSha256": "e4cb704983cb9a2e1d016ca7f39c7018c09d768cb1e773040d213f733666bcce",
+                "optionsSha256": "35ee50a44a10ba8c2604ae7e7432890ed51f95eb11f6c04fdd16b3d3db498821",
+                "trimmedScriptSha256": "e4cb704983cb9a2e1d016ca7f39c7018c09d768cb1e773040d213f733666bcce"
+              }
+            ],
+            "nativeEffectSha256": "d91568df1c6d5f556c7e2658a9e74daf1bdba415058ecf9ebc089bcb113ec805"
+          }
+        }
+      },
+      "description": "<p>Ногти рук и ног превращаются в короткие когти: для оружия они малы, но сильно облегчают лазание. Босиком и без перчаток вы получаете талант @UUID[Compendium.wfrp4e-core.items.MGEPI4jNhymNIRVz]{Скалолаз} до конца заклинания.</p><p>\n\n <b>Школа:</b> Преобразующая магия Хаоса терзает цели заклинаний Школы Тзинча. Поражённая таким заклинанием цель должна пройти серьёзную (+0) проверку Стойкости, иначе получает +1 очко скверны. При успехе она вместо этого получает +1 очко удачи, используемое обычным образом. Таковы прихоти Тзинча.<p>",
+      "dotr_range": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "nWK4gUHzQftRHcSQ",
+        "type": "spell",
+        "field": "range",
+        "source": "You",
+        "translation": "персонаж"
+      },
+      "dotr_target": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "nWK4gUHzQftRHcSQ",
+        "type": "spell",
+        "field": "target",
+        "source": "You",
+        "translation": "Персонаж"
+      },
+      "dotr_duration": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "nWK4gUHzQftRHcSQ",
+        "type": "spell",
+        "field": "duration",
+        "source": "Willpower Bonus minutes",
+        "translation": "Рейтинг силы воли минут"
+      }
+    },
+    "oPNqOvWaRguJMiAr": {
+      "name": "Носовой и кормовой рули (обычная баржа или патрульное судно)",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "oPNqOvWaRguJMiAr",
+        "effects": {
+          "qplGSo2QoZxC7I9K": {
+            "sourceName": "Fore-and-Aft Rudder",
+            "name": "Носовой и кормовой рули",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Fore-and-Aft Rudder",
+                "label": "Носовой и кормовой рули",
+                "trigger": "dialog",
+                "scriptSha256": "6857307e47ef46f014dfe4d052fd59ba2675cac3ea320868f948cc121203b070",
+                "optionsSha256": "89c683df40164b5f705596f3bcf904ae8a3f971bf3a324e6275dd53939c82c49",
+                "trimmedScriptSha256": "6857307e47ef46f014dfe4d052fd59ba2675cac3ea320868f948cc121203b070"
+              }
+            ],
+            "nativeEffectSha256": "96e3ec845437607ba6a75998b5092e400ede40027540f9c05f7e8dd250a622cc"
+          }
+        }
+      },
+      "description": "<p>Ради максимальной манёвренности на носу можно установить второй руль. Скорость судна снижается на &ndash;1, но если у обоих рулей стоят обученные члены команды, все проверки <strong>управления судном</strong> , связанные с управлением направлением, получают +20.</p>"
+    },
+    "ozsU7yv8O6CRQ8gN": {
+      "name": "Опоры для мушкетов",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "ozsU7yv8O6CRQ8gN",
+        "effects": {}
+      },
+      "description": "<p>Раздвоенные шесты вдоль судового борта поддерживают ствол длинного порохового оружия: мушкетона, хохландской длинной винтовки, многозарядного ружья или залпового ружья. Это облегчает прицеливание (+10 к попаданию), но после перезарядки требуется действие, чтобы вновь положить оружие на опору.</p><blockquote class=\"foundry-note\"><p>В книге они отнесены к оружию, но здесь классифицированы как надстройка, поскольку сами по себе оружием не являются.</p></blockquote>"
+    },
+    "p1qX1EbXYMngyOGr": {
+      "name": "Сотрясение",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "p1qX1EbXYMngyOGr",
+        "effects": {
+          "Bd3uJygSlp0GVFwr": {
+            "sourceName": "Tremor",
+            "name": "Сотрясение",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Tremor",
+                "label": "Сотрясение",
+                "trigger": "immediate",
+                "scriptSha256": "22ca66f51284468a6e3c68d4ba4fe440e69ee946313deade0b8fcfb1ed03f6a9",
+                "optionsSha256": "6506db2ec1590a6cc9e790f2abb4370d73dea6a4d1170b851aed7db350720348",
+                "trimmedScriptSha256": "22ca66f51284468a6e3c68d4ba4fe440e69ee946313deade0b8fcfb1ed03f6a9"
+              }
+            ],
+            "nativeEffectSha256": "3c4e485235985e5cd5aadde203d9cbdc0e6fee3ce3e92e881ffdb3af9e148056"
+          }
+        }
+      },
+      "description": "<p>Ваша ступня ненадолго превращается в огромное копыто, окутанное лиловым пламенем. Когда вы топаете, земля дрожит; все существа в радиусе вашего бонуса Силы воли в ярдах, кроме вас, должны пройти проверку <strong>Проворство </strong>проверку, иначе падают, получая состояние @Condition[Prone].</p><p>\n\n <b>Школа:</b> Преобразующая магия Хаоса терзает цели заклинаний Школы Тзинча. Поражённая таким заклинанием цель должна пройти серьёзную (+0) проверку Стойкости, иначе получает +1 очко скверны. При успехе она вместо этого получает +1 очко удачи, используемое обычным образом. Таковы прихоти Тзинча.<p>",
+      "dotr_range": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "p1qX1EbXYMngyOGr",
+        "type": "spell",
+        "field": "range",
+        "source": "You",
+        "translation": "персонаж"
+      },
+      "dotr_target": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "p1qX1EbXYMngyOGr",
+        "type": "spell",
+        "field": "target",
+        "source": "Willpower Bonus yards",
+        "translation": "Рейтинг силы воли ярдов"
+      },
+      "dotr_duration": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "p1qX1EbXYMngyOGr",
+        "type": "spell",
+        "field": "duration",
+        "source": "Instant",
+        "translation": "мгновенная"
+      }
+    },
+    "p2koJMixjjVp1PjV": {
+      "name": "Гоночный корпус",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "p2koJMixjjVp1PjV",
+        "effects": {
+          "YM9LffFUMjn9bLYq": {
+            "sourceName": "Racing Hull",
+            "name": "Гоночный корпус",
+            "scripts": [],
+            "nativeEffectSha256": "f9e1d99dcee791b58daeaf7ed7084e16b4b646cf3ac1a625c31b90b901fc406c"
+          }
+        }
+      },
+      "description": "<p>Как всем известно, богатые дворяне обожают состязания и пари. Стремясь превзойти соперников, некоторые владельцы судов вложили огромные суммы в исследования и мастерство ради идеального скоростного корпуса. Гоночный корпус гладок как стекло, а его хитроумная форма сводит сопротивление к минимуму, позволяя двигаться со Скоростью до удвоенной обычной.</p><p>Однако судном с гоночным корпусом трудно управлять, и каждый час требуется <strong>непростую (−10) проверку управления судном</strong> каждый час. При пограничном (−1 УУ) или обычном провале Скорость не превышает обычную; при впечатляющем провале (−4 УУ) она вдвое ниже; при поразительном провале (−6 УУ или меньше) корпус повреждён, и до ремонта за половину стоимости корпуса, указанной выше, Скорость не превышает половины обычной.</p><p>Обычный @UUID[Compendium.wfrp4e-dotr.journals.WR8ZAD6yw9lYgzeY.JournalEntryPage.qpdadmEFPBzFcklt]{ремонт} гоночного корпуса обходится вдвое дороже указанной цены и требует более тонкой работы: все соответствующие проверки на ступень труднее обычного.</p><blockquote class=\"foundry-note\"><p>Нагрузка и цена указаны за 10 футов длины. Измените предмет согласно судну, к которому он применяется.</p></blockquote>"
+    },
+    "pzvq6nN3KquVqZki": {
+      "name": "Баллиста",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "pzvq6nN3KquVqZki",
+        "effects": {}
+      },
+      "description": "<p>Баллисты — огромные арбалеты, стреляющие окованными железом болтами размером с оградный столб. Они способны нанизать человека или существо, как курицу, либо пробить аккуратную дыру в корпусе. Обычно их устанавливают на вертлюгах, дающих широкий сектор огня.</p>"
+    },
+    "qArWUfjBUf41zK9A": {
+      "name": "Носовой и кормовой рули (большая баржа)",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "qArWUfjBUf41zK9A",
+        "effects": {
+          "agOHQZyiSBRc8CO5": {
+            "sourceName": "Fore-and-Aft Rudder",
+            "name": "Носовой и кормовой рули",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Fore-and-Aft Rudder",
+                "label": "Носовой и кормовой рули",
+                "trigger": "dialog",
+                "scriptSha256": "6857307e47ef46f014dfe4d052fd59ba2675cac3ea320868f948cc121203b070",
+                "optionsSha256": "89c683df40164b5f705596f3bcf904ae8a3f971bf3a324e6275dd53939c82c49",
+                "trimmedScriptSha256": "6857307e47ef46f014dfe4d052fd59ba2675cac3ea320868f948cc121203b070"
+              }
+            ],
+            "nativeEffectSha256": "6ff1bf6200f6c256cf1c3204aa7ff2208200542287da3b035204c41e4404bdd9"
+          }
+        }
+      },
+      "description": "<p>Ради максимальной манёвренности на носу можно установить второй руль. Скорость судна снижается на &ndash;1, но если у обоих рулей стоят обученные члены команды, все проверки <strong>управления судном</strong> , связанные с управлением направлением, получают +20.</p>"
+    },
+    "qNlSHPWXM5oO5Wh4": {
+      "name": "Ослабить прочность",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "qNlSHPWXM5oO5Wh4",
+        "effects": {}
+      },
+      "description": "<p>Ладонь покрывается странными светящимися синими пятнами. Следующий немагический неодушевлённый предмет, которого вы коснётесь, теряет твёрдость, становясь мягким и податливым. Сталь гнётся, стекло складывается, камень превращается в замазку. Зачарованное оружие гнётся или ломается в бою. Доспех перестаёт защищать: теряет все очки брони на затронутой локации и разрушается там при попадании. Размер предмета — до двух кубических ярдов. Материалу можно придать любую форму, хотя ведущий может потребовать подходящую <strong>Ремесла </strong>.</p><p>\n\n <b>Школа:</b> Преобразующая магия Хаоса терзает цели заклинаний Школы Тзинча. Поражённая таким заклинанием цель должна пройти серьёзную (+0) проверку Стойкости, иначе получает +1 очко скверны. При успехе она вместо этого получает +1 очко удачи, используемое обычным образом. Таковы прихоти Тзинча.<p>",
+      "dotr_range": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "qNlSHPWXM5oO5Wh4",
+        "type": "spell",
+        "field": "range",
+        "source": "Willpower Bonus yards",
+        "translation": "Рейтинг силы воли ярдов"
+      },
+      "dotr_target": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "qNlSHPWXM5oO5Wh4",
+        "type": "spell",
+        "field": "target",
+        "source": "You",
+        "translation": "Персонаж"
+      },
+      "dotr_duration": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "qNlSHPWXM5oO5Wh4",
+        "type": "spell",
+        "field": "duration",
+        "source": "Willpower Bonus Rounds",
+        "translation": "Рейтинг силы воли раундов"
+      }
+    },
+    "r7oMrS2j5enyQ4V0": {
+      "name": "Вёсла",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "r7oMrS2j5enyQ4V0",
+        "effects": {}
+      },
+      "description": "<p>Вёсла разлетаются на щепки; гребцы получают по одному попаданию с уроном +5 от обломков. До замены вёсел судно может лишь дрейфовать. По желанию критическое попадание уничтожает только одно весло, смотря по направлению атаки. Потратив пару ходов на крепление — требуется <strong>непростую (&ndash;10) проверку Ремесла (судостроительство </strong>или<strong> плотничество)</strong> проверка — уцелевшее весло можно закрепить на корме и грести им с половинной обычной скоростью. Для управления направлением при такой гребле требуется успешная <strong>серьёзную (+0) проверку управления судном</strong> .</p>"
+    },
+    "rO3d16KikVqfoqwn": {
+      "name": "Таррабет",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "rO3d16KikVqfoqwn",
+        "effects": {
+          "ZnBdg94gOqa1yN8b": {
+            "sourceName": "Apply Tarrabath (to Weapon)",
+            "name": "Применить таррабет (к оружию)",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "@effect.name",
+                "label": "@effect.name",
+                "trigger": "manual",
+                "scriptSha256": "8b7ce3e26986b11853446bb1c22f5187684eddfda4b0c3458b7877843f2bebdd",
+                "optionsSha256": "35ee50a44a10ba8c2604ae7e7432890ed51f95eb11f6c04fdd16b3d3db498821",
+                "trimmedScriptSha256": "8b7ce3e26986b11853446bb1c22f5187684eddfda4b0c3458b7877843f2bebdd"
+              }
+            ],
+            "nativeEffectSha256": "6b1f87be8ec95a6788556258e03003e298a8d89589edd496760e6bc40fe3047d"
+          },
+          "zO23ov3AZhlLKSXI": {
+            "sourceName": "Tarrabeth",
+            "name": "Таррабет",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Tarrabeth",
+                "label": "Таррабет",
+                "trigger": "applyDamage",
+                "scriptSha256": "c0af9385db4d9cd4c5b1cdaf76a80e53be72fca0f3e00c59875e4bb640233fbf",
+                "optionsSha256": "35ee50a44a10ba8c2604ae7e7432890ed51f95eb11f6c04fdd16b3d3db498821",
+                "trimmedScriptSha256": "c0af9385db4d9cd4c5b1cdaf76a80e53be72fca0f3e00c59875e4bb640233fbf"
+              }
+            ],
+            "nativeEffectSha256": "b6ad152a524b7c79e94ce126460f3f24340822a1b6d14c0a592a5fe8364d3b15"
+          }
+        }
+      },
+      "description": "<h3>Таррабет</h3>\n<p>Таррабет — эльфийское название; трава растёт главным образом в глухих лесах лесных эльфов. Других имён мало, хотя в некоторых городах я слышала «Императорская трава», обычно от людей, добывших её нечестно и пользующихся людским именем, чтобы не навлечь гнев властей. Для лучшего действия листья варят до полного распада, процеживают, уваривают до густоты расплавленного сыра и остужают.</p>",
+      "gmDescription": "<p><strong>Местность</strong>: Смешанный лес</p><p><strong>Сезон</strong>: Лето</p><p><strong>Приготовление</strong>: @UUID[Compendium.wfrp4e-dotr.journals.JhZ4qkEf569rEcsY.JournalEntryPage.uxIVUGe1gSkqbo8m#poultices]{Припарка}</p><p>Наложенная на рану припарка из таррабета погружает пациента в глубокий сон на 24 часа. Проверка Стойкости для @UUID[Compendium.wfrp4e-core.journals.NS3YGlJQxwTggjRX.JournalEntryPage.WCivInLZrqEtZzF4#healing]{восстановления ран} в этот день становится <strong>очень лёгкой (+60).</strong></p><p>При нанесении на клинок или, чаще, наконечник стрелы в тело попадает слишком мало травы, чтобы вызвать знаменитый глубокий сон таррабета. Но раненый таким оружием всё же ощущает страшную усталость и должен пройти <strong>серьёзную (+0) проверку Стойкости</strong> проверку, иначе получает одно состояние @Condition[Fatigued]. Одной дозы таррабета хватает на одно оружие или три стрелы либо болта.</p>"
+    },
+    "rT9rbkHt09kxr2cR": {
+      "name": "Кливер (большая баржа)",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "rT9rbkHt09kxr2cR",
+        "effects": {
+          "CrWwBezVQbKRATxa": {
+            "sourceName": "Flying Jib",
+            "name": "Кливер",
+            "scripts": [],
+            "nativeEffectSha256": "fd751d9d2d3b235b646e00c017908af4381bbf4c838b79c95d2f4bae46907f75"
+          }
+        }
+      },
+      "description": "<p>Кливер — дополнительный передний парус, требующий бушприта: это увеличивает длину судна на 10%. При попутном ветре он даёт +5% Скорости сверх значения @Table[wind]{таблицы ветра}. При боковом ветре он бесполезен, а штраф Скорости за встречный ветер удваивается.</p>"
+    },
+    "rYgOZSGFwF3a7GBu": {
+      "name": "Галлюциногенный мускус",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "rYgOZSGFwF3a7GBu",
+        "effects": {
+          "LmpWdumiDha7ieF3": {
+            "sourceName": "Hallucinogen",
+            "name": "Галлюциногенный мускус",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Hallucinogen",
+                "label": "Галлюциногенный мускус",
+                "trigger": "immediate",
+                "scriptSha256": "9a4a11b5b0f10a2124ffcb7ae26303ef1f15684d954753474d26423f7cd8ade0",
+                "optionsSha256": "35ee50a44a10ba8c2604ae7e7432890ed51f95eb11f6c04fdd16b3d3db498821",
+                "trimmedScriptSha256": "9a4a11b5b0f10a2124ffcb7ae26303ef1f15684d954753474d26423f7cd8ade0"
+              }
+            ],
+            "nativeEffectSha256": "63c07d2139287147883953df0cc0a0291f90d0c7d63cfea17bf423bc616065c1"
+          }
+        }
+      },
+      "description": "<p>Существо выделяет галлюциногенный мускус. Жертвы в пределах 2 ярдов (или дальше, по решению ведущего, если находятся с подветренной стороны) должны пройти <strong>заурядную (+20) проверку Силы воли</strong> проверку, иначе поддаётся воздействию и получает одно состояние @Condition[Stunned] за каждый уровень провала.</p>"
+    },
+    "svilwYqG1icWDxhm": {
+      "name": "Носовой и кормовой рули (рыбацкий ялик)",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "svilwYqG1icWDxhm",
+        "effects": {
+          "ejubKGZykT4mj1jP": {
+            "sourceName": "Fore-and-Aft Rudder",
+            "name": "Носовой и кормовой рули",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Fore-and-Aft Rudder",
+                "label": "Носовой и кормовой рули",
+                "trigger": "dialog",
+                "scriptSha256": "6857307e47ef46f014dfe4d052fd59ba2675cac3ea320868f948cc121203b070",
+                "optionsSha256": "89c683df40164b5f705596f3bcf904ae8a3f971bf3a324e6275dd53939c82c49",
+                "trimmedScriptSha256": "6857307e47ef46f014dfe4d052fd59ba2675cac3ea320868f948cc121203b070"
+              }
+            ],
+            "nativeEffectSha256": "17ea4bc10751381ca775793a6138fbdde2dd50db6ac13dd1165d59cb94f33c00"
+          }
+        }
+      },
+      "description": "<p>Ради максимальной манёвренности на носу можно установить второй руль. Скорость судна снижается на &ndash;1, но если у обоих рулей стоят обученные члены команды, все проверки <strong>управления судном</strong> , связанные с управлением направлением, получают +20.</p>"
+    },
+    "tWLwV2bXuyr3sV4R": {
+      "name": "Могильный корень",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "tWLwV2bXuyr3sV4R",
+        "effects": {}
+      },
+      "description": "<h3>Могильные дела</h3>\n<p>Могильный корень, также известный как Грабворт, Палец мертвеца, Погибель призраков и Корень Морра, любит тенистые защищённые места с чуть влажной почвой. Особенно пышно растёт на кладбищах; это и известные магические свойства заставляют некоторых считать, что он питается магией погребённых тел. Сухой тёртый корень применяют в средствах и заклинаниях против нежити: на неё он действительно действует как яд на живых. Настой корня почти не действует на живого пациента, разве что вызывает рвоту при высокой концентрации. Менее известно, что горячая припарка из листьев и корня ускоряет заживление заражённых ран, нанесённых нежитью.</p>",
+      "gmDescription": "<p><strong>Местность:</strong>Лесные поляны, кладбища</p>\n<p><strong>Сезон: </strong>Осень, зима</p>\n<p><strong>Приготовление: </strong>@UUID[Compendium.wfrp4e-dotr.journals.JhZ4qkEf569rEcsY.JournalEntryPage.uxIVUGe1gSkqbo8m#raw]{В сыром виде}, @UUID[Compendium.wfrp4e-dotr.journals.JhZ4qkEf569rEcsY.JournalEntryPage.uxIVUGe1gSkqbo8m#poultices]{Припарка}, @UUID[Compendium.wfrp4e-dotr.journals.JhZ4qkEf569rEcsY.JournalEntryPage.uxIVUGe1gSkqbo8m#draughts]{Снадобье}</p>\n<p>Припарка могильного корня на @UUID[Compendium.wfrp4e-core.items.kKccDTGzWzSXCBOb], вызванное @UUID[Compendium.wfrp4e-core.items.PFTD9gDvRWW9uh5g]{Нежитью} с чертой @UUID[Compendium.wfrp4e-core.items.V0c3qBU1CMm8bmsW]{Заразный}, даёт пациенту +20 ко всем проверкам против Нагноения в этот день. Она не влияет на нагноения, вызванные не нежитью.</p>\n<p>Как ни странно, правильно приготовленное снадобье могильного корня вызывает мертвенную бледность, а плоть выпившего становится холодной на ощупь на [[/r 1d10+2]] часов. Если у таких снадобий есть полезное применение, большинству оно неизвестно.</p>"
+    },
+    "tdIhEFVidKYKxx9F": {
+      "name": "Бронированные стены (рыбацкий ялик)",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "tdIhEFVidKYKxx9F",
+        "effects": {}
+      },
+      "description": "<p>Стены кают и других надстроек укреплены железными пластинами. Любой за такой стеной находится за @UUID[Compendium.wfrp4e-core.journals.NS3YGlJQxwTggjRX.JournalEntryPage.wmA76Q2zJJ9HrkvA#combat-difficulty]{полным укрытием}; дальнобойные атаки по нему очень трудны.</p>"
+    },
+    "tn5hATBSXiIaNKBW": {
+      "name": "Дар зверя",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "tn5hATBSXiIaNKBW",
+        "effects": {
+          "aXhDuRebkyTWPfUl": {
+            "sourceName": "Gift of the Beast",
+            "name": "Дар зверя",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Gift of the Beast",
+                "label": "Дар зверя",
+                "trigger": "immediate",
+                "scriptSha256": "09c0d7b9b2e75a0b9afe13a2c43447313539c305f97641ddf1c68ca3f236db87",
+                "optionsSha256": "6506db2ec1590a6cc9e790f2abb4370d73dea6a4d1170b851aed7db350720348",
+                "trimmedScriptSha256": "09c0d7b9b2e75a0b9afe13a2c43447313539c305f97641ddf1c68ca3f236db87"
+              }
+            ],
+            "nativeEffectSha256": "a1cc82a138612d5fea928d5e36f0dc18e1710ba4d92e2e70f4d1d74b34702057"
+          }
+        }
+      },
+      "description": "<p>Вы взываете к благосклонности Тзинча и получаете временную мутацию: обратитесь к таблице @Table[giftofthebeast].</p><p>\n\n <b>Школа:</b> Преобразующая магия Хаоса терзает цели заклинаний Школы Тзинча. Поражённая таким заклинанием цель должна пройти серьёзную (+0) проверку Стойкости, иначе получает +1 очко скверны. При успехе она вместо этого получает +1 очко удачи, используемое обычным образом. Таковы прихоти Тзинча.<p>",
+      "dotr_range": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "tn5hATBSXiIaNKBW",
+        "type": "spell",
+        "field": "range",
+        "source": "You",
+        "translation": "персонаж"
+      },
+      "dotr_target": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "tn5hATBSXiIaNKBW",
+        "type": "spell",
+        "field": "target",
+        "source": "You",
+        "translation": "Персонаж"
+      },
+      "dotr_duration": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "tn5hATBSXiIaNKBW",
+        "type": "spell",
+        "field": "duration",
+        "source": "Willpower Bonus minutes",
+        "translation": "Рейтинг силы воли минут"
+      }
+    },
+    "tzzrt9PB8SD2MATV": {
+      "name": "Кливер (обычная баржа или патрульное судно)",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "tzzrt9PB8SD2MATV",
+        "effects": {
+          "CrWwBezVQbKRATxa": {
+            "sourceName": "Flying Jib",
+            "name": "Кливер",
+            "scripts": [],
+            "nativeEffectSha256": "fd751d9d2d3b235b646e00c017908af4381bbf4c838b79c95d2f4bae46907f75"
+          }
+        }
+      },
+      "description": "<p>Кливер — дополнительный передний парус, требующий бушприта: это увеличивает длину судна на 10%. При попутном ветре он даёт +5% Скорости сверх значения @Table[wind]{таблицы ветра}. При боковом ветре он бесполезен, а штраф Скорости за встречный ветер удваивается.</p>"
+    },
+    "vO1xjPySdXfrxgY6": {
+      "name": "Превращение зверя",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "vO1xjPySdXfrxgY6",
+        "effects": {
+          "n2wuyH4xO3fXg4qo": {
+            "sourceName": "Transformation of the Beast",
+            "name": "Превращение зверя",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Gor Traits",
+                "label": "Черты гора",
+                "trigger": "addItems",
+                "scriptSha256": "801451167706d18c6721161929225ba79315882203b4bbd8e704aeded3226a11",
+                "optionsSha256": "35ee50a44a10ba8c2604ae7e7432890ed51f95eb11f6c04fdd16b3d3db498821",
+                "trimmedScriptSha256": "801451167706d18c6721161929225ba79315882203b4bbd8e704aeded3226a11"
+              },
+              {
+                "index": 1,
+                "sourceLabel": "Gor Characteristics",
+                "label": "Характеристики гора",
+                "trigger": "prePrepareData",
+                "scriptSha256": "6cac29d9b0a2afd3cbfc70d963b230341f7d6133cfc7427ade7ca29044df2247",
+                "optionsSha256": "35ee50a44a10ba8c2604ae7e7432890ed51f95eb11f6c04fdd16b3d3db498821",
+                "trimmedScriptSha256": "6cac29d9b0a2afd3cbfc70d963b230341f7d6133cfc7427ade7ca29044df2247"
+              },
+              {
+                "index": 2,
+                "sourceLabel": "Token",
+                "label": "Токен",
+                "trigger": "createToken",
+                "scriptSha256": "0c8cdc7114d12af46aa8a794617d0b8ec88afb50f1d1583e73df57095be9ac71",
+                "optionsSha256": "35ee50a44a10ba8c2604ae7e7432890ed51f95eb11f6c04fdd16b3d3db498821",
+                "trimmedScriptSha256": "0c8cdc7114d12af46aa8a794617d0b8ec88afb50f1d1583e73df57095be9ac71"
+              },
+              {
+                "index": 3,
+                "sourceLabel": "Active Tokens",
+                "label": "Активные токены",
+                "trigger": "immediate",
+                "scriptSha256": "32dd07fa402740e677ffc85be56c55ade0402e51b5ff674afaf721a6e9a32dbe",
+                "optionsSha256": "35ee50a44a10ba8c2604ae7e7432890ed51f95eb11f6c04fdd16b3d3db498821",
+                "trimmedScriptSha256": "32dd07fa402740e677ffc85be56c55ade0402e51b5ff674afaf721a6e9a32dbe"
+              },
+              {
+                "index": 4,
+                "sourceLabel": "Revert",
+                "label": "Вернуть прежний вид",
+                "trigger": "deleteEffect",
+                "scriptSha256": "56fc792012c3fb2da0f81a5ca14cef68b00f483452b45a48b39eeb0d0f5afd1b",
+                "optionsSha256": "35ee50a44a10ba8c2604ae7e7432890ed51f95eb11f6c04fdd16b3d3db498821",
+                "trimmedScriptSha256": "56fc792012c3fb2da0f81a5ca14cef68b00f483452b45a48b39eeb0d0f5afd1b"
+              }
+            ],
+            "nativeEffectSha256": "980b7096ced8fc658a5f23d28b00d71a790bf52fbecdbfda3840a6c92f74cf78"
+          }
+        }
+      },
+      "description": "<p>Вы направляете силу Тзинча, превращая своё тело в тело @UUID[Compendium.wfrp4e-core.actors.R37OtN5gmPWCYOP3]{гора}. Временно получаете следующие преимущества:</p>\n<p><strong>Характеристики</strong>: используйте собственное значение характеристики или значение гора — что выше.</p>\n<p><strong>Черты</strong>: получаете @UUID[Compendium.wfrp4e-core.items.VUJUZVN3VYhOaPjj]{Броню 1}, @UUID[Compendium.wfrp4e-core.items.fjd1u9VAgiYzhBRp]{Ярость} и @UUID[Compendium.wfrp4e-core.items.BqPZn6q3VHn9HUrW]{Рога +6}</p>\n<p><strong>Навыки</strong>: получаете звериный язык, но утрачиваете способность разборчиво говорить на любом другом языке.</p><p>\n\n <b>Школа:</b> Преобразующая магия Хаоса терзает цели заклинаний Школы Тзинча. Поражённая таким заклинанием цель должна пройти серьёзную (+0) проверку Стойкости, иначе получает +1 очко скверны. При успехе она вместо этого получает +1 очко удачи, используемое обычным образом. Таковы прихоти Тзинча.<p>",
+      "dotr_range": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "vO1xjPySdXfrxgY6",
+        "type": "spell",
+        "field": "range",
+        "source": "You",
+        "translation": "персонаж"
+      },
+      "dotr_target": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "vO1xjPySdXfrxgY6",
+        "type": "spell",
+        "field": "target",
+        "source": "You",
+        "translation": "Персонаж"
+      },
+      "dotr_duration": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "vO1xjPySdXfrxgY6",
+        "type": "spell",
+        "field": "duration",
+        "source": "Willpower Bonus Rounds",
+        "translation": "Рейтинг силы воли раундов"
+      }
+    },
+    "w3IO3Z15wffAB64T": {
+      "name": "Трезвокорень",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "w3IO3Z15wffAB64T",
+        "effects": {
+          "Hveh99XxZCQYNT89": {
+            "sourceName": "Raw Trinkwort",
+            "name": "Сырой трезвокорень",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Raw Trinkwort",
+                "label": "Сырой трезвокорень",
+                "trigger": "dialog",
+                "scriptSha256": "8564673a3fb3623008f1474ab9d392ba92d248db18eeb6b7c903d7db50797179",
+                "optionsSha256": "a5cb50d4370375962ef7124c512b8e2475c106f72679124b911b74b156d4f7f9",
+                "trimmedScriptSha256": "8564673a3fb3623008f1474ab9d392ba92d248db18eeb6b7c903d7db50797179"
+              }
+            ],
+            "nativeEffectSha256": "f914f6f5903f7968d6943cda263eaa73f4528a048e55c49593f0c9540571ee5b"
+          },
+          "OWohlslBzBFWz9Bm": {
+            "sourceName": "Apply Raw",
+            "name": "Применить сырую траву",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "@effect.name",
+                "label": "@effect.name",
+                "trigger": "manual",
+                "scriptSha256": "ea4c7cc8afa0acbed608bfd213c8c84a8f293d46eaf773a9a26eb0012cc28831",
+                "optionsSha256": "35ee50a44a10ba8c2604ae7e7432890ed51f95eb11f6c04fdd16b3d3db498821",
+                "trimmedScriptSha256": "ea4c7cc8afa0acbed608bfd213c8c84a8f293d46eaf773a9a26eb0012cc28831"
+              }
+            ],
+            "nativeEffectSha256": "77fbcf36d233c78dd7020f5965513da0e46a0ba1566ead0d47298ece31d83469"
+          }
+        }
+      },
+      "description": "<h3>Трезвокорень</h3>\n<p>По преданию полуросликов, знания об этом растении даровала нам сама богиня Эсмеральда после того, как её первый муж Бибогенитус принёс в Мутланд пивоварение и виноделие. Мы знаем его как Трезвокорень, а эльфы называют <em>Corrylliamid</em>. Его находят в самой чаще, часто между корнями лорналима или возле древних дубов. Корень очищают и запекают в нежаркой печи, пока он не станет мягким, как хорошо приготовленный пастернак, а затем едят.</p>",
+      "gmDescription": "<p><strong>Местность</strong>: Лес</p>\n<p><strong>Сезон</strong>: Осень</p>\n<p><strong>Приготовление</strong>: @UUID[Compendium.wfrp4e-dotr.journals.JhZ4qkEf569rEcsY.JournalEntryPage.uxIVUGe1gSkqbo8m#raw]{В сыром виде}</p>\n<p>Трезвокорень — горький клубень, обладающий странным свойством нейтрализовать алкоголь. Съевший один клубень персонаж получает +20 ко всем проверкам <strong>Кутежа</strong> на следующие 24 часа.</p>"
+    },
+    "wSovijP0QcRKq9Vi": {
+      "name": "Боеприпасы",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "wSovijP0QcRKq9Vi",
+        "effects": {}
+      },
+      "description": "<p>Обозначает стандартные боеприпасы для установленного на транспорте оружия</p>"
+    },
+    "wzTfpkxbwvwovaDE": {
+      "name": "Носовой и кормовой рули (гребная лодка)",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "wzTfpkxbwvwovaDE",
+        "effects": {
+          "D29IFFwNUmcprn91": {
+            "sourceName": "Fore-and-Aft Rudder",
+            "name": "Носовой и кормовой рули",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Fore-and-Aft Rudder",
+                "label": "Носовой и кормовой рули",
+                "trigger": "dialog",
+                "scriptSha256": "6857307e47ef46f014dfe4d052fd59ba2675cac3ea320868f948cc121203b070",
+                "optionsSha256": "89c683df40164b5f705596f3bcf904ae8a3f971bf3a324e6275dd53939c82c49",
+                "trimmedScriptSha256": "6857307e47ef46f014dfe4d052fd59ba2675cac3ea320868f948cc121203b070"
+              }
+            ],
+            "nativeEffectSha256": "051c463ebf42256b543d9275bcd7e812f8b4408c2f802a8c8fb5ac4ea1131448"
+          }
+        }
+      },
+      "description": "<p>Ради максимальной манёвренности на носу можно установить второй руль. Скорость судна снижается на &ndash;1, но если у обоих рулей стоят обученные члены команды, все проверки <strong>управления судном</strong> , связанные с управлением направлением, получают +20.</p>"
+    },
+    "xxSKdVTXKfdihFwO": {
+      "name": "Паучий лист",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "xxSKdVTXKfdihFwO",
+        "effects": {}
+      },
+      "description": "<h3>Паучий лист</h3>\n<p>Трава названа за расположение длинных узких листьев: словно паук насажен на стебель лапами вверх. Во всём Старом Свете её называют так же на местных языках. Некоторые целители, главным образом люди из глуши, перед наложением на рану обматывают листья паутиной, полагая, что магическое сродство растения-паука и настоящей паутины усилит лечение. Похоже, это не так.</p>",
+      "gmDescription": "<p><strong>Местность</strong>: Хвойный лес</p><p><strong>Сезон</strong>: Осень</p><p><strong>Приготовление</strong>: @UUID[Compendium.wfrp4e-dotr.journals.JhZ4qkEf569rEcsY.JournalEntryPage.uxIVUGe1gSkqbo8m#poultices]{Припарка}, @UUID[Compendium.wfrp4e-dotr.journals.JhZ4qkEf569rEcsY.JournalEntryPage.uxIVUGe1gSkqbo8m#raw]{В сыром виде}</p><p>Тугая повязка с припаркой из паучьего листа снимает одно дополнительное состояние @Condition[Bleeding] за каждый УУ проверки Лечения персонажа, наложившего её.</p><p>В сыром виде паучий лист несколько менее эффективен. При успешной проверке Лечения для наложения повязки комок паучьего листа снимает одно дополнительное состояние @Condition[Bleeding].</p>"
+    },
+    "yaCccGBqyJFWyFH1": {
+      "name": "Катапульта (малая)",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "yaCccGBqyJFWyFH1",
+        "effects": {}
+      },
+      "description": "<p>Катапульты ведут навесной огонь, метая камни, бомбы или зажигательные заряды по высокой дуге на головы целей. Их просто строить, но трудно наводить, особенно на движущуюся цель. Для перемещения катапульты нужны 2&ndash;3 действия в зависимости от размера, что затрудняет прицеливание.</p>"
+    },
+    "yemDa1zhc4OPBvmZ": {
+      "name": "Барракул",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "yemDa1zhc4OPBvmZ",
+        "effects": {
+          "Ke7hTRo1y7f0c0lC": {
+            "sourceName": "Barrakul",
+            "name": "Барракул",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Undamaging",
+                "label": "Безвредное",
+                "trigger": "preApplyDamage",
+                "scriptSha256": "e00cc4508719cb0ccf52aa4cd6ae7eb75bf68e2b11275b6d623b121c96f1c7b4",
+                "optionsSha256": "35ee50a44a10ba8c2604ae7e7432890ed51f95eb11f6c04fdd16b3d3db498821",
+                "trimmedScriptSha256": "e00cc4508719cb0ccf52aa4cd6ae7eb75bf68e2b11275b6d623b121c96f1c7b4"
+              },
+              {
+                "index": 1,
+                "sourceLabel": "Ignore Non-magical AP",
+                "label": "Игнорировать немагические ОБ",
+                "trigger": "computeApplyDamageModifiers",
+                "scriptSha256": "a9f70c605a699c70146b1dc360101c5085bf61801b9c5216aa4dd43a4879dfa8",
+                "optionsSha256": "35ee50a44a10ba8c2604ae7e7432890ed51f95eb11f6c04fdd16b3d3db498821",
+                "trimmedScriptSha256": "a9f70c605a699c70146b1dc360101c5085bf61801b9c5216aa4dd43a4879dfa8"
+              }
+            ],
+            "nativeEffectSha256": "4b16f9b021d07f1f9e945dc0f6fac389306e70105702989a71dcb26a4b1fc899"
+          }
+        }
+      },
+      "description": "<p><img style=\"border: none;\" src=\"modules/wfrp4e-dotr/assets/items/barrakul.webp\" alt=\"\" width=\"119\" height=\"368\" /></p>",
+      "gmDescription": "<p>Меч в идеальном состоянии; по решению ведущего считается ручным оружием или цвайхендером в зависимости от навыков группы. Имя Барракул — «Надежда гор» — начертано гномьими рунами вдоль лезвия. Несомненно, это работа весьма искусного кузнеца рун. В бою клинок мерцает, то появляясь, то исчезая; постоянно лишь красное свечение рун. Немагическая броня против него бесполезна: игнорируйте ОБ всех немагических доспехов и щитов. Он Неразрушим, но против гнома получает изъян Безвредное.</p>"
+    },
+    "zQBh7HQBBaTL9rRb": {
+      "name": "Отравленная выпивка",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "zQBh7HQBBaTL9rRb",
+        "effects": {
+          "Ilskc1YSVjck6Ned": {
+            "sourceName": "Apply Rotgut",
+            "name": "Применить отравленную выпивку",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "@effect.name",
+                "label": "@effect.name",
+                "trigger": "manual",
+                "scriptSha256": "27ffdc36dc133b42c08d219959cfb28b18021c749874eb1753956d18b3471949",
+                "optionsSha256": "35ee50a44a10ba8c2604ae7e7432890ed51f95eb11f6c04fdd16b3d3db498821",
+                "trimmedScriptSha256": "27ffdc36dc133b42c08d219959cfb28b18021c749874eb1753956d18b3471949"
+              }
+            ],
+            "nativeEffectSha256": "11bd957c59b08cbe9660ed40420b66dfe8a4335fc3f955b5f3861908ed686c1d"
+          },
+          "pznXSNgMLy8oCJF2": {
+            "sourceName": "Rotgut",
+            "name": "Отравленная выпивка",
+            "scripts": [
+              {
+                "index": 0,
+                "sourceLabel": "Penalty to all Tests",
+                "label": "Штраф ко всем проверкам",
+                "trigger": "dialog",
+                "scriptSha256": "cc04d7eb1d935e2498ede6a837774945b0113211bdc59625333127055bb96966",
+                "optionsSha256": "0ad022e42838b2c98e824c877d285f9f81403b9083564db111b85a6a7532ecf8",
+                "trimmedScriptSha256": "cc04d7eb1d935e2498ede6a837774945b0113211bdc59625333127055bb96966"
+              }
+            ],
+            "nativeEffectSha256": "88547b21a2347fc9bf0f903d56a447876b733262381cccaf344198c02b29e9a7"
+          }
+        }
+      },
+      "gmDescription": "<p>Отравленная выпивка Жана Руссо содержит пыль варп-камня во взвеси спирта и перебродивших можжевеловых ягод. Он продаёт её по @Pay[6bp]{6 медных пенни} за бутылку. Даже немного вызывает болезненные спазмы живота на пять минут (-30 ко всем проверкам), если выпивший не пройдёт <strong>серьёзную (+0) проверку Стойкости</strong> проверку. Любой успех предотвращает дальнейшие вредные последствия, но при провале нужно повторять проверку после каждой порции выпивки до успеха.</p>\n<p>Каждая порция считается @Corruption[minor]{слабым воздействием скверны}. Бутылка вмещает 16 порций.</p>"
+    },
+    "zaGFH3FVJGcFTRfM": {
+      "name": "Корпус",
+      "effects": {
+        "collection": "wfrp4e-dotr.items",
+        "item": "zaGFH3FVJGcFTRfM",
+        "effects": {}
+      },
+      "description": "<p>В корпусе пробоина, судно набирает воду. Оно тонет за число минут, равное Выносливости судна (см. @UUID[Compendium.wfrp4e-dotr.journals.WR8ZAD6yw9lYgzeY.JournalEntryPage.8RsPoCyE5UELCb1s#holed]{«Пробоина»}). Вода может испортить груз.</p>"
+    }
+  }
+}

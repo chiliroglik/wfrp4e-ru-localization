@@ -1,0 +1,2537 @@
+{
+  "collection": "wfrp4e-dotr.scenes",
+  "sourceVersion": "7.2.0",
+  "status": "authoring-not-integrated",
+  "entries": {
+    "2XY07nWnDivWc75C": {
+      "sourceName": "Unterbaum and Surrounds",
+      "name": "Унтербаум и окрестности",
+      "children": {
+        "levels": {
+          "defaultLevel0000": {
+            "field": "name",
+            "source": "Unterbaum and Surrounds",
+            "translation": "Унтербаум и окрестности",
+            "nativeRecordSha256": "d497561aeb14aeec4b67869ebde39b321f188587202433f31814573ae1afadee"
+          }
+        }
+      }
+    },
+    "63UFc99pFAjNYeUH": {
+      "sourceName": "Typical River Lock & Lock Keeper's House",
+      "name": "Обычный речной шлюз и дом смотрителя",
+      "children": {
+        "drawings": {
+          "0MqDxQuHicynDmSd": {
+            "field": "text",
+            "source": "5",
+            "translation": "5",
+            "nativeRecordSha256": "11d7bd0d87b56bb0a6f3eb0d8fd3c64eddfe83fa3ffc3a9bd8d268d0fa17bea0"
+          },
+          "1GXkwyyL2pFT98Eg": {
+            "field": "text",
+            "source": "7",
+            "translation": "7",
+            "nativeRecordSha256": "93263fc8b45a9aa0a26c9b68bd996462a75ac5d20906d09cb58902f1bd6d6ebe"
+          },
+          "6SfpQpezEmUcR9TX": {
+            "field": "text",
+            "source": "Ground Floor",
+            "translation": "Первый этаж",
+            "nativeRecordSha256": "b3ad73fdad7a64d0e6e6a90305cee11646ca3035a025df95d16625d841a8e9cf"
+          },
+          "9unLOz8lh1SYoXgt": {
+            "field": "text",
+            "source": "Office",
+            "translation": "Кабинет",
+            "nativeRecordSha256": "564fbadf60379fa10ffbb9b12e70713a03a82940850963cccfea39a38a041133"
+          },
+          "Cs5zNUvfGgan5JRh": {
+            "field": "text",
+            "source": "8",
+            "translation": "8",
+            "nativeRecordSha256": "a855e06af9c8fed737a829b2ff7064ec830e9598d29563f4d15a8bbc8d132030"
+          },
+          "F8ehkWXv5zj3kaFb": {
+            "field": "text",
+            "source": "Bedroom",
+            "translation": "Спальня",
+            "nativeRecordSha256": "f6c4353c1274ed0ece90d20b232fab024c9253c6d75f54ac559799abd33086dd"
+          },
+          "GLFLZrIZvf5SyUwC": {
+            "field": "text",
+            "source": "First Floor",
+            "translation": "Второй этаж",
+            "nativeRecordSha256": "92a25d1889c499546678ab7a75431f90f65de806ca3190f4f75d836b134f251b"
+          },
+          "M0PkNLFKtD3R8dy7": {
+            "field": "text",
+            "source": "1",
+            "translation": "1",
+            "nativeRecordSha256": "7798657d092fe5ceb238d3f1139216dade762d175b02e0b4c12bb70811dcacfa"
+          },
+          "Mfk3t9VERDLvm7C1": {
+            "field": "text",
+            "source": "Strong Room",
+            "translation": "Защищённая комната",
+            "nativeRecordSha256": "2528066c2f78cbe9940f47517492bfab983713f0d3ebd02241e3c9b78289b6f9"
+          },
+          "MgzRgtvl70AHSvG1": {
+            "field": "text",
+            "source": "4",
+            "translation": "4",
+            "nativeRecordSha256": "cd5c5b3e24a237428253d485f725f6e3bde699377d19ddd7927e946494cf592b"
+          },
+          "OU2hBfmpygOdTp3o": {
+            "field": "text",
+            "source": "Lock Gate",
+            "translation": "Ворота шлюза",
+            "nativeRecordSha256": "d4d8f8e5b350271e133f7abe5ca66a8e60272369c99ad5b5cd2d2dcfdec667ac"
+          },
+          "VahhJfSttsCCdPFY": {
+            "field": "text",
+            "source": "6",
+            "translation": "6",
+            "nativeRecordSha256": "68ebf4e312997fe7160e632685349841d3dee7c1e678d730da26298d782f77e7"
+          },
+          "WdeMalpX7ropcqsS": {
+            "field": "text",
+            "source": "2",
+            "translation": "2",
+            "nativeRecordSha256": "f724244246acb5f0486cc0e02700edc03e2e9ecb2466d26c327364d11f98cdae"
+          },
+          "aicAILQtVCStscSm": {
+            "field": "text",
+            "source": "Kitchen",
+            "translation": "Кухня",
+            "nativeRecordSha256": "48ffd21db447922e799242bc61b0d38893e57fcb23bd642efc32b755c6268235"
+          },
+          "kshRXQCYv7x3lVwe": {
+            "field": "text",
+            "source": "1",
+            "translation": "1",
+            "nativeRecordSha256": "f5680f608dc190d88752d163cd1b86c95eb1b8ad0534b2e9a01fa15aa7e0a6df"
+          },
+          "ky9SCRJXStdOUOjo": {
+            "field": "text",
+            "source": "River",
+            "translation": "Река",
+            "nativeRecordSha256": "9b025f31b7c52fe42415b7e9584ffa3ac9c69c8f5d3d15aa4e21a587b1c4f757"
+          },
+          "mdTcgrkI0M3eOo1Q": {
+            "field": "text",
+            "source": "Yard",
+            "translation": "Двор",
+            "nativeRecordSha256": "785d6b0f458480ff2906cf129f3342e1871c078cdf9d1887a2fd40f3e10eca85"
+          },
+          "oL2i0vMaMF0UeJ8b": {
+            "field": "text",
+            "source": "3",
+            "translation": "3",
+            "nativeRecordSha256": "facbdc8c51e865fd990ff2a799905f2d21696faea53eb694f0657973446d2944"
+          },
+          "pEdDaWz8Yq6YZluX": {
+            "field": "text",
+            "source": "9",
+            "translation": "9",
+            "nativeRecordSha256": "63c5c12c8259d93f440da895ea30b729dc151afa97e8599c06ef18c1f927cd0a"
+          },
+          "r3NTeQYmXUUQ9Iu1": {
+            "field": "text",
+            "source": "Lock Gate",
+            "translation": "Ворота шлюза",
+            "nativeRecordSha256": "29a01a77bd2e50e88ba4616788b851ee7010cf506f073a69e6de2331fbe132dc"
+          },
+          "sse9DJktnHGkoVR6": {
+            "field": "text",
+            "source": "Living Room",
+            "translation": "Гостиная",
+            "nativeRecordSha256": "f2a611ab2a35785107ba1a9d71395010ef07d36051ccfe8da115407e5cb37e88"
+          },
+          "xngFVIZit8Mm5NMz": {
+            "field": "text",
+            "source": "Stores",
+            "translation": "Кладовые",
+            "nativeRecordSha256": "50a690bc8c438edaf678ec08a8443f32fe451bc44fb43316bb201318dabc903e"
+          }
+        },
+        "levels": {
+          "defaultLevel0000": {
+            "field": "name",
+            "source": "Typical River Lock & Lock Keeper's House",
+            "translation": "Обычный речной шлюз и дом смотрителя",
+            "nativeRecordSha256": "73901a512880bf24733750ca2fd81ffee8472b4f8854eef3e7f9451a94de904c"
+          }
+        }
+      }
+    },
+    "8MQkKCUMV45D08D2": {
+      "sourceName": "The Signal Tower",
+      "name": "Сигнальная башня",
+      "children": {
+        "drawings": {
+          "1dXBhek5RT6Ak6RX": {
+            "field": "text",
+            "source": "2",
+            "translation": "2",
+            "nativeRecordSha256": "90d89f3fde09f54d0a1e91d3df262f6a9920464cf542ec86f1cc2d5ced6c54ca"
+          },
+          "5yJocye0b5lCJxA5": {
+            "field": "text",
+            "source": "A",
+            "translation": "A",
+            "nativeRecordSha256": "aae5d8d71f910a292dbff33a7489a4d621016a57250df6346d068e4bd04edcb9"
+          },
+          "8EYhq3ufoIBepSHm": {
+            "field": "text",
+            "source": "Trapdoor",
+            "translation": "Люк",
+            "nativeRecordSha256": "f5654821e0e32d88e7fd8f5b270edc365afdd50cb2934d61f368b9c1238a8267"
+          },
+          "BTe11QXxtqNTYjLT": {
+            "field": "text",
+            "source": "D",
+            "translation": "D",
+            "nativeRecordSha256": "cb4f295dc53a37091730168063a25f262a8f92d51c4acd02ccc7f83c843584ee"
+          },
+          "DJ609CQf3inlOKRF": {
+            "field": "text",
+            "source": "B",
+            "translation": "B",
+            "nativeRecordSha256": "42d4ca0988945c8b4bebf6b7dd748562797057c69015a3207e01e496870ae609"
+          },
+          "IRahad9pUnKPRSs2": {
+            "field": "text",
+            "source": "G",
+            "translation": "G",
+            "nativeRecordSha256": "576a167191a829873d65e75eb3f00c51691d88297f9f751841f049ef1e5572db"
+          },
+          "JaUlO7A7NYCuHADP": {
+            "field": "text",
+            "source": "Ladder Up",
+            "translation": "Лестница наверх",
+            "nativeRecordSha256": "7901a70e955fb494f6ce6455af7cbac22ce53c3432194af6b5e067738d6ecc69"
+          },
+          "MmwXaC0sFkEtWNJY": {
+            "field": "text",
+            "source": "Ladder Up",
+            "translation": "Лестница наверх",
+            "nativeRecordSha256": "be36500eb736f141fb0653dfe0a082306fd338b2b2802b3645f256b2d9cdc6ef"
+          },
+          "P5vcRHlSd7ZVu7GD": {
+            "field": "text",
+            "source": "C",
+            "translation": "C",
+            "nativeRecordSha256": "d6c58169d954d302652c443860838e731f62506c4386e1c6dc9dfffe81f3a3f5"
+          },
+          "PJ0TV82lqgW3eefb": {
+            "field": "text",
+            "source": "Signal Mirror",
+            "translation": "Сигнальное зеркало",
+            "nativeRecordSha256": "fee350981f4e315897d26fe8772e3b3e8bc1671d9906bb97cd02aae07b0c03c6"
+          },
+          "VmNlwLaZR9715NaB": {
+            "field": "text",
+            "source": "Iron Shutter",
+            "translation": "Железная ставня",
+            "nativeRecordSha256": "e5e6678a3cb90ce48763244d3d589b58bf948a5da9d5f95b543e23e4dd543671"
+          },
+          "Zf6xOynMolShMGad": {
+            "field": "text",
+            "source": "F",
+            "translation": "F",
+            "nativeRecordSha256": "6308228d950557a0477328bcd9e3a4dbe265f64f2b3f0a6bf3cf2ded8953e6ec"
+          },
+          "ZiB049fQxGxvRVCu": {
+            "field": "text",
+            "source": "E",
+            "translation": "E",
+            "nativeRecordSha256": "72e9a65c6cf1a2a116b3352e2e7a0e11b08f04422f44e386d9d1b3fb01fefc8e"
+          },
+          "ahjD8pfzlZOuvJn7": {
+            "field": "text",
+            "source": "1",
+            "translation": "1",
+            "nativeRecordSha256": "d27abc0510852321758873301c529ae6212a4a0acfef1cf5d8467d198696c7c7"
+          },
+          "carsjebR6XO8rOkU": {
+            "field": "text",
+            "source": "3",
+            "translation": "3",
+            "nativeRecordSha256": "0a6a21bf6c7986272604303d162c4d4d26826316c9778b8578e8918d766a4b2d"
+          },
+          "r6EiesU9wfNsld9M": {
+            "field": "text",
+            "source": "Dwarf Scaffolding",
+            "translation": "Гномьи строительные леса",
+            "nativeRecordSha256": "7d78c2a23a47c3d3c61954c6f50c4751762b8293ff154d59baace9b7524f6a2d"
+          },
+          "swoitWa9mPzZvkog": {
+            "field": "text",
+            "source": "Stone Hearth",
+            "translation": "Каменный очаг",
+            "nativeRecordSha256": "12fd40f02f7cbd73feae11fc53718837b6fa2201f39da302e14d67e5534bf41c"
+          },
+          "tU3fBUBViOOfCvNF": {
+            "field": "text",
+            "source": "H",
+            "translation": "H",
+            "nativeRecordSha256": "1da0290548eac6811379a67e8ff6ac65be0aedf4f7609196fa824461e3522154"
+          }
+        },
+        "levels": {
+          "defaultLevel0000": {
+            "field": "name",
+            "source": "The Signal Tower",
+            "translation": "Сигнальная башня",
+            "nativeRecordSha256": "e6e15f142e534d01eb8065942d1fd606ad247645171e0c39ef8adbf8f74e099d"
+          }
+        },
+        "notes": {
+          "0hpcK87ROTyxzccj": {
+            "field": "text",
+            "source": "Secret Accessway",
+            "translation": "Тайный проход",
+            "nativeRecordSha256": "34868662a380d794f2dd154ebb4de1be15d9b2058949d776304cdac1609454b1"
+          },
+          "5hvHAbviNq7gvJaO": {
+            "field": "text",
+            "source": "Inner Corridor",
+            "translation": "Внутренний коридор",
+            "nativeRecordSha256": "8aed455bd60ce7e078a8d42a208d78537fae7f9fdd6a89fe44ed24b2ce9acd91"
+          },
+          "6BgLLuPIw8z1CqPs": {
+            "field": "text",
+            "source": "Alchemist's Laboratory",
+            "translation": "Лаборатория алхимика",
+            "nativeRecordSha256": "ddb0b9c5716c825f1882528a791b1db673fca161cb35588d8c53de50ee36e807"
+          },
+          "8QFnZjqDvlmsYdVS": {
+            "field": "text",
+            "source": "The Signal Tower",
+            "translation": "Сигнальная башня",
+            "nativeRecordSha256": "a0dca9bd41ceb3d338dce314ec91b6a0f548c17c6e3944df8e5adaaaf0b00e55"
+          },
+          "DmpN3DzripDV1uwZ": {
+            "field": "text",
+            "source": "Study",
+            "translation": "Кабинет",
+            "nativeRecordSha256": "9457c813ce153704fd2eeeeeda99702c240ac4817ba15ca58d1fec1ec785dce9"
+          },
+          "k5TZXo0Uufz6vJdt": {
+            "field": "text",
+            "source": "Entrance Hall",
+            "translation": "Входной зал",
+            "nativeRecordSha256": "cd11ae26cdd80d1ebcab74d3c3e449715b1cc2c54979b0243732a474bceabb34"
+          },
+          "pfJP8eY3jWbiXw0D": {
+            "field": "text",
+            "source": "Secret Library",
+            "translation": "Тайная библиотека",
+            "nativeRecordSha256": "f62cfc24bdbd623d63b752d7d532caad99bb09167832b1ca78622b033d41f297"
+          },
+          "yAn52AjcbmVMdZJv": {
+            "field": "text",
+            "source": "Library",
+            "translation": "Библиотека",
+            "nativeRecordSha256": "8f769f9fcede46a373046b4f31e8909c55a371c2d74e53893c8f7f8c3a31ea29"
+          }
+        },
+        "tokens": {
+          "And1sj7450dDYRKT": {
+            "field": "name",
+            "source": "Zombie",
+            "translation": "Зомби",
+            "nativeRecordSha256": "d0289e77d1d53d5bc98182ce4dca670198cf4a6177fb5362cd91bd3651cda598"
+          },
+          "FNO9kCG6pa9KW2fD": {
+            "field": "name",
+            "source": "Zombie",
+            "translation": "Зомби",
+            "nativeRecordSha256": "45bd23e755c879b308475e8d2a10760cb2531859037426997e0ffb1504e5faab"
+          },
+          "HC9ORjr3ccJCqyyo": {
+            "field": "name",
+            "source": "Zombie",
+            "translation": "Зомби",
+            "nativeRecordSha256": "75edd051589908ccfa47f0bd47d44f39fb4c386f9db945cbbcc5d7550a34177e"
+          },
+          "MGwoj24qjZXUhQst": {
+            "field": "name",
+            "source": "Zombie",
+            "translation": "Зомби",
+            "nativeRecordSha256": "15b2b6a864dc151ba2379e26b5140510a4b75ae300afd52978b06ee2abbad575"
+          },
+          "bI0tBiX81ZPdWfVm": {
+            "field": "name",
+            "source": "Zombie",
+            "translation": "Зомби",
+            "nativeRecordSha256": "fbfb69fb436a549178d6328b3ab83cc5c5c760687a326c2f6e10a9d544ab4d29"
+          },
+          "k6SrtaV1MuRZbgtV": {
+            "field": "name",
+            "source": "Ghoul Champion",
+            "translation": "Предводитель упырей",
+            "nativeRecordSha256": "e70667424094ef87a78e716d6156d61d318341e73c256c516341658a6144a650"
+          }
+        }
+      }
+    },
+    "Br5TE5W34ZInuB8F": {
+      "sourceName": "Etelka's Tower",
+      "name": "Башня Этельки",
+      "children": {
+        "drawings": {
+          "4Lmlg456xLX9BHDi": {
+            "field": "text",
+            "source": "9",
+            "translation": "9",
+            "nativeRecordSha256": "6f776d24648f8592a18a0b3b15f94dd5625a1437bd0291c6d459767fb73193a5"
+          },
+          "C0DgNAvCAj0GAj4w": {
+            "field": "text",
+            "source": "15",
+            "translation": "15",
+            "nativeRecordSha256": "ffd8adba647204a57302d2ab1e8b7d3d88f0d7a289e4c0f3b45a1f6d88b2a5dc"
+          },
+          "FhuXwWKt3JrgAZxB": {
+            "field": "text",
+            "source": "7",
+            "translation": "7",
+            "nativeRecordSha256": "614bd6187693ef9991079e86b1d2e721d0583b5da83bc11b52a192f37dcbdab9"
+          },
+          "G2xq67P30sxaWfwS": {
+            "field": "text",
+            "source": "Down to Ground Floor",
+            "translation": "Вниз на первый этаж",
+            "nativeRecordSha256": "d768bb109d8e9ad54e36c535338d9357c8146d67300d757a9f1598277c174509"
+          },
+          "Gg6cYC5YkCo2dj11": {
+            "field": "text",
+            "source": "8",
+            "translation": "8",
+            "nativeRecordSha256": "f4dae5c30154ee315c68d706f9c230886b8a5fe23145e1cd743f94b38373fc87"
+          },
+          "HKeljtQbr65NglIe": {
+            "field": "text",
+            "source": "11",
+            "translation": "11",
+            "nativeRecordSha256": "a87f39d2f3ee01c381d28d4e8b045b8366ce970939e53f97f9b02c45f2a60137"
+          },
+          "M2yCWoyVX8b0sKPE": {
+            "field": "text",
+            "source": "2",
+            "translation": "2",
+            "nativeRecordSha256": "a9a6090a8b2a2410f2aeb5865510ac6e9a8facbe910700fc95add3137c11cb99"
+          },
+          "XPPcwA1zWw7GILQQ": {
+            "field": "text",
+            "source": "5",
+            "translation": "5",
+            "nativeRecordSha256": "f6f92c4d312c38619effaf8357f28b1bee700e03069f6f4c453540bfa7a831b2"
+          },
+          "ap3XiKEsvDzrdWef": {
+            "field": "text",
+            "source": "3",
+            "translation": "3",
+            "nativeRecordSha256": "2fd5c5e17400f353f020cb57b8ed7129e8c3fd26521c1143e85f5b79a223cff1"
+          },
+          "eVp8CGzc8QS9o7m2": {
+            "field": "text",
+            "source": "1",
+            "translation": "1",
+            "nativeRecordSha256": "7fbdcc19695a346bc40bf31428197e6d81dcde3f399683f832c07eef0ec22f18"
+          },
+          "iSwzuqU0qqxQzTih": {
+            "field": "text",
+            "source": "13",
+            "translation": "13",
+            "nativeRecordSha256": "04443ab911ae02a55c9a5ca245c31a4c8146c5f90c610293fa6a256959ad51c8"
+          },
+          "mk59ZOSvzbB78iG3": {
+            "field": "text",
+            "source": "4",
+            "translation": "4",
+            "nativeRecordSha256": "30ead41fffcc54e64bfe70c708654a8dcf4d416c25f8bc3a27efde9c2926efd4"
+          },
+          "qSl7on87tctrfkrb": {
+            "field": "text",
+            "source": "14",
+            "translation": "14",
+            "nativeRecordSha256": "d2bf57517097097eb5d7fd0940b63e93e27b5957188f44d4b2dd33e3f8a39c57"
+          },
+          "sdSn6wN1nCLjkAHJ": {
+            "field": "text",
+            "source": "Up To Mirrors",
+            "translation": "Наверх к зеркалам",
+            "nativeRecordSha256": "53144e95d319629035207769ed986116d516fd371cf0b00d301b7e06afb7df3c"
+          },
+          "wOnP7XbqbhiAr4Mk": {
+            "field": "text",
+            "source": "12",
+            "translation": "12",
+            "nativeRecordSha256": "51145ef0af8903e83964d49e1e1c0b0e1347d79d75fbed48f21cb43ec4c919de"
+          },
+          "yjBzNpNguYj9mAn3": {
+            "field": "text",
+            "source": "10",
+            "translation": "10",
+            "nativeRecordSha256": "cec6e9f6063431fc36c93bf77db24e2df6e04dd88216dfaebf19ac1ddda02fc7"
+          },
+          "zREum30EJh1ePDOa": {
+            "field": "text",
+            "source": "6",
+            "translation": "6",
+            "nativeRecordSha256": "d834dc61e035da5f505ec8d2cf4d833498089d886538b9d616ee3172f6c6d69e"
+          }
+        },
+        "levels": {
+          "defaultLevel0000": {
+            "field": "name",
+            "source": "Etelka's Tower",
+            "translation": "Башня Этельки",
+            "nativeRecordSha256": "962b9e339589118bb42d233c6160473306d0db23f416d4854923598b9154655a"
+          }
+        },
+        "tokens": {
+          "1PZp7ac8M6l9I2BD": {
+            "field": "name",
+            "source": "Goblin",
+            "translation": "Гоблин",
+            "nativeRecordSha256": "49e2ce95be358871af7913b24f6ea280a7adfe08c19fffe7938a682166b73be3"
+          },
+          "35MocuA1lBguTFDe": {
+            "field": "name",
+            "source": "Goblin",
+            "translation": "Гоблин",
+            "nativeRecordSha256": "69605bffa0da95090deb86440b4512d668b09bbfe802a7fc30c0382c203ef9ee"
+          },
+          "6Txrmb5QBgmiabiw": {
+            "field": "name",
+            "source": "Goblin",
+            "translation": "Гоблин",
+            "nativeRecordSha256": "040c0f0cbdb0a9127ef7a9a5838ce4dd604f52f9bf9ba2c5bd07fc0bf76fae13"
+          },
+          "7W93Y6NWOI20Z6Cd": {
+            "field": "name",
+            "source": "Goblin",
+            "translation": "Гоблин",
+            "nativeRecordSha256": "432b22907d9b75f2fb30a20b5510cf529a2276b804d1a7b29f958bc368ad6a7a"
+          },
+          "7wS5hlbk7v09Yo7V": {
+            "field": "name",
+            "source": "Goblin",
+            "translation": "Гоблин",
+            "nativeRecordSha256": "ee1e7739af7a057a9dc43870b762333426e044652031543d570963d49f3fad26"
+          },
+          "ARaYOmYGQGMpCG4j": {
+            "field": "name",
+            "source": "Goblin",
+            "translation": "Гоблин",
+            "nativeRecordSha256": "82a981ea87bbe32830797c1397fbdb32af51816b3326d75b0911354a941deebc"
+          },
+          "H5nBrNyDnXAc9adv": {
+            "field": "name",
+            "source": "Hanse",
+            "translation": "Ганзе",
+            "nativeRecordSha256": "5020fd0e03cd537ce28c22d3b35bdb2d447af0e69c97f2040cac1ae7ecf70b9e"
+          },
+          "SkwY5tGK0JXb0RSk": {
+            "field": "name",
+            "source": "Goblin",
+            "translation": "Гоблин",
+            "nativeRecordSha256": "0a6c886d4f66d90e89c08dbfdc931bd5d29870d56ad2579f4e45f33370e721ef"
+          },
+          "brsL2id9yvVv6WwB": {
+            "field": "name",
+            "source": "Goblin",
+            "translation": "Гоблин",
+            "nativeRecordSha256": "abcf4ce00ff5c5f00fbb7bc4a0c19a186b70186b2ae8cf9531b577d659f365c6"
+          },
+          "dIio5mOCFA4Jj98k": {
+            "field": "name",
+            "source": "Goblin",
+            "translation": "Гоблин",
+            "nativeRecordSha256": "00fcc178d7639f6f50b33c77f333f1d99ca77c5ad10e817947d8ace8d3d20d79"
+          },
+          "eMGh7raD1Etrgyiz": {
+            "field": "name",
+            "source": "Goblin",
+            "translation": "Гоблин",
+            "nativeRecordSha256": "781cd1c9092a376c1612f3156e364a61a8d69d61660a6b9e4568dfc67fcf77e5"
+          },
+          "hIeNXkN73NuJW7az": {
+            "field": "name",
+            "source": "Goblin",
+            "translation": "Гоблин",
+            "nativeRecordSha256": "873fcd8f257f2f37c431b8c1f56bb5cf19af982f42d1a6318ce88156c3bfcc8b"
+          },
+          "jNWbSAVdDZcMarFC": {
+            "field": "name",
+            "source": "Gurda",
+            "translation": "Гурда",
+            "nativeRecordSha256": "9c65dfe5015d5dc3cb34232c44269bedbc85d2690c9d18de4b10cdfd2448f083"
+          },
+          "kN9lVNyhrbd9LnqP": {
+            "field": "name",
+            "source": "Goblin",
+            "translation": "Гоблин",
+            "nativeRecordSha256": "65b3c3cde5df91758068a60fba0e24b8b2cb91d77c2058a3871870653f3b99ae"
+          },
+          "oIwJHmuV9gYJJl9g": {
+            "field": "name",
+            "source": "Dumpling",
+            "translation": "Дамплинг",
+            "nativeRecordSha256": "c3c7cfd5b77e806e310acea3fb67cfed940c5c07c3224d10e9611c48a95f7d85"
+          },
+          "ot4zMQ8OxCY3sFvI": {
+            "field": "name",
+            "source": "Goblin",
+            "translation": "Гоблин",
+            "nativeRecordSha256": "9b6edc595a1d09f20daca7e46b51fb97f2c4f08a8c1dc02953d6ed3bc9bf5ebf"
+          },
+          "s71GCr44HMRozHWP": {
+            "field": "name",
+            "source": "Gutbag",
+            "translation": "Гатбэг",
+            "nativeRecordSha256": "b33801eeca8b7955d78ab8a3bc67ebb3a080f3e841038964b2d72d3e93b0190d"
+          },
+          "uldJhaECbvHBa8H5": {
+            "field": "name",
+            "source": "Goblin",
+            "translation": "Гоблин",
+            "nativeRecordSha256": "b13e1892f622a470045d5338fc1ba61c246926b3f96a26ec8ce1bdedf30e2bc6"
+          }
+        }
+      }
+    },
+    "GmWdDK0RMUzB6oOk": {
+      "sourceName": "On The Trail of the Red Crown",
+      "name": "По следу Красной Короны",
+      "children": {
+        "levels": {
+          "defaultLevel0000": {
+            "field": "name",
+            "source": "On The Trail of the Red Crown",
+            "translation": "По следу Красной Короны",
+            "nativeRecordSha256": "5884593f8550e33430a4f3f44cfd5e52d07a2425a579f6c113e82a4509a30df4"
+          }
+        }
+      }
+    },
+    "OCvSWZfksYaYg2z2": {
+      "sourceName": "The Physician's House",
+      "name": "Дом врача",
+      "children": {
+        "drawings": {
+          "3ewn6hOJvnLMlQJY": {
+            "field": "text",
+            "source": "B",
+            "translation": "B",
+            "nativeRecordSha256": "e282164ff19a31c3849112d7130b01559095cf47a91b6642a78673194cfeda43"
+          },
+          "9qcf2rQ4NxRroyzo": {
+            "field": "text",
+            "source": "H",
+            "translation": "H",
+            "nativeRecordSha256": "285882c41641214c51587d73c961f8b764576d80f7d907a68a53392a848690e3"
+          },
+          "JCwMJkf5ivZaQ1Rr": {
+            "field": "text",
+            "source": "J",
+            "translation": "J",
+            "nativeRecordSha256": "ed2db501312902a7842f8f90954f706d09a840d364eb25892db07aebd71e1bc9"
+          },
+          "MyrSNUthcgK1xPys": {
+            "field": "text",
+            "source": "F",
+            "translation": "F",
+            "nativeRecordSha256": "02388230eeaed55aa9f4cd6edf9739b305cea7448a74dc407161262eecf40d0a"
+          },
+          "QayhcJYS4iaiBSnL": {
+            "field": "text",
+            "source": "G",
+            "translation": "G",
+            "nativeRecordSha256": "e15f723f8dac974a5ecbd7cc30037e49696f52a89a85b3a31c22d13a77a209ee"
+          },
+          "RkKjkdTf6mMjiExG": {
+            "field": "text",
+            "source": "B",
+            "translation": "B",
+            "nativeRecordSha256": "5e55a2c3881defceb3c67ce043ec3e399308d384d4b8915f2701f8074aa685cc"
+          },
+          "Win9WC3YbqFQXw1E": {
+            "field": "text",
+            "source": "C",
+            "translation": "C",
+            "nativeRecordSha256": "3fae6de9298e67dff641aaf3c9a3e23cbf5a20a611b0ed3dd707dbe2caf37d5d"
+          },
+          "XPUrOZS86PzRXmd6": {
+            "field": "text",
+            "source": "I",
+            "translation": "I",
+            "nativeRecordSha256": "62ccbcef2a25e98df0791ccf2fbc1e9b148265713c3cf46a4686f53dc96542a7"
+          },
+          "aGMqjh7WwWUhNyh1": {
+            "field": "text",
+            "source": "E",
+            "translation": "E",
+            "nativeRecordSha256": "81f8b0f5ab94db01ebf5b701c66d5b39c5b3752ccc30c0db4d9f1daffd4fb394"
+          },
+          "dxxEwnOR9WnrZn8r": {
+            "field": "text",
+            "source": "D",
+            "translation": "D",
+            "nativeRecordSha256": "176e0547cca6ac6b280cdb0390c80e525a2bc46b65a3b5796b318a111018aef7"
+          },
+          "mU2Vqdmg6BMVNRN3": {
+            "field": "text",
+            "source": "A",
+            "translation": "A",
+            "nativeRecordSha256": "34c05bdf9a92c6011fe33510114805b520975420244a76cb7b3680f662d8e938"
+          }
+        },
+        "levels": {
+          "defaultLevel0000": {
+            "field": "name",
+            "source": "The Physician's House",
+            "translation": "Дом врача",
+            "nativeRecordSha256": "838fa54ec8145efb1e3c56abb7d839c50b3009610e5d4a1b6089687870200600"
+          }
+        },
+        "notes": {
+          "4P8HTdsbDAUpJhc1": {
+            "field": "text",
+            "source": "Dining Room",
+            "translation": "Обеденный зал",
+            "nativeRecordSha256": "dfbc9a85a2598d03ff3f52bece6505c449fab7791b3820cf59c46a1180cf3d70"
+          },
+          "6sIkle8QWoEJ6xEZ": {
+            "field": "text",
+            "source": "Bedroom",
+            "translation": "Спальня",
+            "nativeRecordSha256": "6d5a2626a6adf76803370fa75262058b703086af58a9bc6fab2f846381423904"
+          },
+          "ANqDzkMqXNn1R59M": {
+            "field": "text",
+            "source": "Bedroom",
+            "translation": "Спальня",
+            "nativeRecordSha256": "ccc2015d6a572e64130a569628b69a5ecb5ebd6707318cb12c23ce26d54a55b1"
+          },
+          "MNBPR8GNYiBArRc0": {
+            "field": "text",
+            "source": "Cellar",
+            "translation": "Подвал",
+            "nativeRecordSha256": "520db2fe484a134c6fb9711d3a1e48236e299db737aa87fa4323530cc540b32c"
+          },
+          "SEBE1Sb59o3xFl4u": {
+            "field": "text",
+            "source": "Kitchens",
+            "translation": "Кухни",
+            "nativeRecordSha256": "1ebef854073ebef5055d14f02b88b6858b94f5e9fb22423949c6fa00a2e52eb2"
+          },
+          "SOVHBfmVMUH0pcor": {
+            "field": "text",
+            "source": "The Hallway",
+            "translation": "Коридор",
+            "nativeRecordSha256": "8a2ab3b762d7065018dbfc584920bf7c68a68147cead177c2f91e015718118d0"
+          },
+          "WBUEK6Dct6pCirqS": {
+            "field": "text",
+            "source": "Study",
+            "translation": "Кабинет",
+            "nativeRecordSha256": "91d0253e8f8c797e189cee8598c9ea411e19c5408acc47e77932213cf962faad"
+          },
+          "bIPEVSmS51W1IUjf": {
+            "field": "text",
+            "source": "Yard",
+            "translation": "Двор",
+            "nativeRecordSha256": "79d85a02bf48ecdaddd8ceeca4c22ccc8728c5cbc31ffc20d35da895b57499bc"
+          },
+          "nlDDT9D8JtKcePcH": {
+            "field": "text",
+            "source": "Brew House",
+            "translation": "Пивоварня",
+            "nativeRecordSha256": "58a9a3a507cd77683783fcd5feca642c03aeaabab596c93152f83b4794164753"
+          },
+          "yubOTrVEYi96D9hH": {
+            "field": "text",
+            "source": "Bedroom",
+            "translation": "Спальня",
+            "nativeRecordSha256": "c938e81ff8f53f3999e6353cee68ee7f226545d00c302f04a58bb592c938a093"
+          },
+          "zd8ZnKXeSpsIB10X": {
+            "field": "text",
+            "source": "Surgery",
+            "translation": "Врачебный кабинет",
+            "nativeRecordSha256": "69a2a845db9775401d6a8495afed13117157232e15d04ae7632780f57e6602f0"
+          }
+        }
+      }
+    },
+    "QVD1wpKItEHoith6": {
+      "sourceName": "Grissenwald Farmhouse",
+      "name": "Ферма в Гриссенвальде",
+      "children": {
+        "levels": {
+          "defaultLevel0000": {
+            "field": "name",
+            "source": "Grissenwald Farmhouse",
+            "translation": "Ферма в Гриссенвальде",
+            "nativeRecordSha256": "0e4f80aca1c640b965b771896554248493678c5358e9abb4cc6f5a8900286531"
+          }
+        }
+      }
+    },
+    "S8AsUDOrkSu5TC5M": {
+      "sourceName": "Wittgendorf Village",
+      "name": "Деревня Виттгендорф",
+      "children": {
+        "levels": {
+          "defaultLevel0000": {
+            "field": "name",
+            "source": "Wittgendorf Village",
+            "translation": "Деревня Виттгендорф",
+            "nativeRecordSha256": "3e0a98b12f7b5b974cf2dae41f31304aca198c39fc5f475f3ed7e99d39d4d95e"
+          }
+        },
+        "notes": {
+          "0pdKtuFpkjLgroNO": {
+            "field": "text",
+            "source": "The Temple of Sigmar",
+            "translation": "Храм Сигмара",
+            "nativeRecordSha256": "f120544045387c5a31fc78d6d43c55d617640afb682430b49956df169971d50b"
+          },
+          "16kEGg9gvhWVGbvU": {
+            "field": "text",
+            "source": "The Physicians' House",
+            "translation": "Дом врача",
+            "nativeRecordSha256": "c8169d26c67dec83558fe494b653c5732d6801c0b701f07a7c91a61c5ffa04b0"
+          },
+          "ABzbiVlsGYioShuf": {
+            "field": "text",
+            "source": "The Mill",
+            "translation": "Мельница",
+            "nativeRecordSha256": "9a3b04bbaf2c1e0247c26353219b7943a3dda278164354060a01ff9b0975e36c"
+          },
+          "ANY5hgUEiUIYH3SU": {
+            "field": "text",
+            "source": "The Shooting Star Inn",
+            "translation": "Постоялый двор «Падающая звезда»",
+            "nativeRecordSha256": "954718254ac98b36fc9250e5e35059bfaa086811a25dcf8fc9c726e8c908077c"
+          },
+          "OWFj5VU8usyExnga": {
+            "field": "text",
+            "source": "Ferry House",
+            "translation": "Дом паромщика",
+            "nativeRecordSha256": "5c99194218b7533d0c38bf497e0b887113b2cb691ed5fe83f29ff3fc9295cde6"
+          },
+          "YSqAfM2P4ds8sSIj": {
+            "field": "text",
+            "source": "The Shop",
+            "translation": "Лавка",
+            "nativeRecordSha256": "0790bc118d9cc1c97ae8b23278f98064105941944f9e024c2c6f3db238196cf1"
+          },
+          "y39foQxf6I1YF8ON": {
+            "field": "text",
+            "source": "Wharf",
+            "translation": "Пристань",
+            "nativeRecordSha256": "7713ddbe7185b88357ed4e15a69955f14a6e281bf177cf99fc1ac7cc6b4f7377"
+          }
+        }
+      }
+    },
+    "SwoRKvcT6tXiEAyg": {
+      "sourceName": "Castle Dungeons",
+      "name": "Подземелья замка",
+      "children": {
+        "drawings": {
+          "3Qrrm1TYNfpoYm0e": {
+            "field": "text",
+            "source": "c",
+            "translation": "c",
+            "nativeRecordSha256": "2a3ab0cd59e114eb0e7cd64a92bd0ea3152abd13b5ce002cacec9a3b3257555f"
+          },
+          "5nk1ASruDuuYJlXr": {
+            "field": "text",
+            "source": "To The Great Hall",
+            "translation": "В большой зал",
+            "nativeRecordSha256": "2041dd60b0e21f32a471ba4941ac2401ab5cc6629723641d7db12d68a861029f"
+          },
+          "BVIzNR31awhSKCGG": {
+            "field": "text",
+            "source": "d",
+            "translation": "d",
+            "nativeRecordSha256": "17c68dc84fe8f4200b97bd191f259e606c84fd6f8d7867fa036dd01c19108211"
+          },
+          "GcpB9W55WNEF8ogS": {
+            "field": "text",
+            "source": "b",
+            "translation": "b",
+            "nativeRecordSha256": "77b22ba60b2d3624afe2d0ba7fa336a7990b4906609122898420d3ba4375dbd1"
+          },
+          "ISoDwBp6E1x3IX7V": {
+            "field": "text",
+            "source": "a",
+            "translation": "a",
+            "nativeRecordSha256": "714a442617f18734a07d8f66d5d059ccbb5cf950647a3cfa979f26f5f30cea8d"
+          },
+          "PAbqLZrksp55TL3o": {
+            "field": "text",
+            "source": "To The Temple",
+            "translation": "В храм",
+            "nativeRecordSha256": "5cc19d3767b58b64419cf2179c634f0afdf1f44d20a6dc9a47b27d6ae395f434"
+          }
+        },
+        "levels": {
+          "defaultLevel0000": {
+            "field": "name",
+            "source": "Castle Dungeons",
+            "translation": "Подземелья замка",
+            "nativeRecordSha256": "d0b78e0abc65c722359c3a84a8649203785f9e04e157857deedb6bef8aa770af"
+          }
+        },
+        "tokens": {
+          "EoBr3DXRYZnqTScq": {
+            "field": "name",
+            "source": "Fritz",
+            "translation": "Фриц",
+            "nativeRecordSha256": "4627601f982f2828ebd19bec37a31b23775527824bfce0db9b60983564909dd2"
+          },
+          "JQn4OfSD2LZUBfSn": {
+            "field": "name",
+            "source": "Skaven Warrior",
+            "translation": "Воин-скавен",
+            "nativeRecordSha256": "c28ca3b60918057df120ff267fc3919341a40258c383776d4a1c20e3537be06a"
+          },
+          "d6HkaifSk8C5p52v": {
+            "field": "name",
+            "source": "Slagdarg",
+            "translation": "Слагдарг",
+            "nativeRecordSha256": "8c58a610cb5531be50dad38ebc97b2834e0f0bf5e762c22703bdaf3ad6362148"
+          },
+          "n9MAyNRcID4Wkkat": {
+            "field": "name",
+            "source": "Skaven Warrior",
+            "translation": "Воин-скавен",
+            "nativeRecordSha256": "07639ff29179aab3dc4c3fbde0662b0d187227126237edcd3ed9ca985b3757b9"
+          },
+          "xj7RrmhVVUIuRVUZ": {
+            "field": "name",
+            "source": "Skaven Warrior",
+            "translation": "Воин-скавен",
+            "nativeRecordSha256": "3fff21138b7e93d2cdd5af21183a8788b4f67b788af0e13141919a3e3e49b4fb"
+          }
+        }
+      }
+    },
+    "XeqaGwPkcvKcnPLd": {
+      "sourceName": "Elvyra's House",
+      "name": "Дом Эльвиры",
+      "children": {
+        "drawings": {
+          "2c1N2LB55AHJfDjF": {
+            "field": "text",
+            "source": "E",
+            "translation": "E",
+            "nativeRecordSha256": "95f66e3b1032460b93c6579d8556c79bc49220b5b12bd26b67c636e32f80f682"
+          },
+          "48VRHHTFYy5BY55x": {
+            "field": "text",
+            "source": "B",
+            "translation": "B",
+            "nativeRecordSha256": "aa92c49397417326c938582146e71f1db434140c3479f0eace5d8eb67a121e22"
+          },
+          "8nnVWqffY42isxbK": {
+            "field": "text",
+            "source": "Kitchen/Storeroom",
+            "translation": "Кухня/кладовая",
+            "nativeRecordSha256": "b150d532b20377fa03f6220b68778b37a761548598f92c626aef3b0309a5565a"
+          },
+          "UzgXruvvqMPpSYiW": {
+            "field": "text",
+            "source": "Bedrooms",
+            "translation": "Спальни",
+            "nativeRecordSha256": "b74f93c5c5ed3f365ee4c7bae128ef164b9d2e58e6c7c91deac99d169cabccc5"
+          },
+          "Z0AcBiv3sMupOZvs": {
+            "field": "text",
+            "source": "C",
+            "translation": "C",
+            "nativeRecordSha256": "d54d3bc2dffe00ea7a4c82372eb7a0c6a0ce1d4c06c4829e583bcc0557ac9fb4"
+          },
+          "cCvhAZNruFmSpoIS": {
+            "field": "text",
+            "source": "Bedrooms",
+            "translation": "Спальни",
+            "nativeRecordSha256": "fbe65749ae44f790a7b702c3fa383b99c01562c3ef3ea3b5de65cbd1e11cc0d3"
+          },
+          "fsg5cZoqjQEMFiRM": {
+            "field": "text",
+            "source": "A",
+            "translation": "A",
+            "nativeRecordSha256": "f956073fb3496065cd9edd25869ae7e0807da1751e8ffa13ef889840c6eb5cdc"
+          },
+          "jt2I97FihPbdLGrs": {
+            "field": "text",
+            "source": "Parlour",
+            "translation": "Гостиная",
+            "nativeRecordSha256": "966d83667f4b0b0bb5680b56e18e69747abefa1cad09688413e26e2cfdd24f7e"
+          },
+          "tGjCa2qhOYVBY3TO": {
+            "field": "text",
+            "source": "Cellar",
+            "translation": "Подвал",
+            "nativeRecordSha256": "a54c1f3e54c81999ccfcc21d5ef67ba4f95b2e0e1c2892449b437e25791715c4"
+          },
+          "wcJPXuE25zTufZd8": {
+            "field": "text",
+            "source": "D",
+            "translation": "D",
+            "nativeRecordSha256": "abe4a3d16c87af425abf1e88d3875308d34f1463df714b2fb2e763903b5b49fd"
+          }
+        },
+        "levels": {
+          "defaultLevel0000": {
+            "field": "name",
+            "source": "Elvyra's House",
+            "translation": "Дом Эльвиры",
+            "nativeRecordSha256": "2ce0fd0eae41a1c9f36337aa9fc0f410bf51a2f5c7c76de496d462bcdba6cfed"
+          }
+        },
+        "tokens": {
+          "qFRiCXxriW0yi8cU": {
+            "field": "name",
+            "source": "Liza",
+            "translation": "Лиза",
+            "nativeRecordSha256": "e09cd055e515c63873f5c828deeee24a2cd97f8831015c5957ff7d88070b2f9e"
+          }
+        }
+      }
+    },
+    "Z7vy3UE3enAizm0L": {
+      "sourceName": "Temple of Sigmar",
+      "name": "Храм Сигмара",
+      "children": {
+        "drawings": {
+          "0eXJs2TjMtq7ss7u": {
+            "field": "text",
+            "source": "F",
+            "translation": "F",
+            "nativeRecordSha256": "fe44f4729543ebd3f8a0dea49d0cdc65922cb4d156ba90d79f653eeef74b556e"
+          },
+          "6JXvtP52NtHsmYKe": {
+            "field": "text",
+            "source": "Altar",
+            "translation": "Алтарь",
+            "nativeRecordSha256": "49a7a15a151af4f8d262cbd68c954d3cae7068a67707f8280fc37bf60062eac3"
+          },
+          "8rIEMtmQPe1LHpv6": {
+            "field": "text",
+            "source": "E",
+            "translation": "E",
+            "nativeRecordSha256": "34754094c61ec0a8090164f9a38c5f814c4e059bb8185f83f1990ec4be1f28dd"
+          },
+          "Q0K2ApCijPRxo9uk": {
+            "field": "text",
+            "source": "Books containing the clues",
+            "translation": "Книги с зацепками",
+            "nativeRecordSha256": "b9944076d14f6d5206345f43a13c248b91919318803f39e6b1633371af95c072"
+          },
+          "WH27QtiUAeIseDK1": {
+            "field": "text",
+            "source": "C",
+            "translation": "C",
+            "nativeRecordSha256": "9f9202cdd660e968f087b1c6f16941ccd903c04538eb14729ade04bc6a8fe31c"
+          },
+          "Yz8FwZOIpDzfvW2g": {
+            "field": "text",
+            "source": "Tunnel Network",
+            "translation": "Сеть туннелей",
+            "nativeRecordSha256": "c513c4cf22b9d3a419902a95076b579c198d23f121f26cf47a2b724650584100"
+          },
+          "a4gBAd0AWcrUakNI": {
+            "field": "text",
+            "source": "I",
+            "translation": "I",
+            "nativeRecordSha256": "488a4d749d032bae232bfa60f7757d4bdeb98d4d54202a655ff21b873f024226"
+          },
+          "cg0u5XRqEUefMIRa": {
+            "field": "text",
+            "source": "B",
+            "translation": "B",
+            "nativeRecordSha256": "a1b1191cf756f0795d94dc11e3cb153b327409c05b0d5a8ab33c04940d4da2e7"
+          },
+          "htwRLAVxjq4iPksK": {
+            "field": "text",
+            "source": "G",
+            "translation": "G",
+            "nativeRecordSha256": "1e954666bdbc8a754872cfc6bf1a999e37e69866cf209b55a5ca208e302ed6cd"
+          },
+          "i2747yYQElMKORMr": {
+            "field": "text",
+            "source": "Sealed Niche",
+            "translation": "Запечатанная ниша",
+            "nativeRecordSha256": "4cb9dba32b1a1d54fd3bfb10d47895e16d72fa6b4d5d78e6bff8a2101d2d2e78"
+          },
+          "lbdmSLjQqJeCNIli": {
+            "field": "text",
+            "source": "D",
+            "translation": "D",
+            "nativeRecordSha256": "d0091d78d482a65897aa90ab9b73242dca3ae92af9e9aa50c26ab4caa87fac73"
+          },
+          "r8ZWth0OHE9hgD5e": {
+            "field": "text",
+            "source": "Mechanism for lowering & raising the altar",
+            "translation": "Механизм подъёма и опускания алтаря",
+            "nativeRecordSha256": "c05c897688cdab0163182eb468bef76c1b9f3de1852276af7d52f98f6d21ae8e"
+          },
+          "vwnFb3XvBH2Ul5eK": {
+            "field": "text",
+            "source": "H",
+            "translation": "H",
+            "nativeRecordSha256": "db3f24b4a1d3e458095391d2e2756ab1a9fad88ddbd7c80b1b830264536ce276"
+          },
+          "yKPYX2H6t7OmwQPL": {
+            "field": "text",
+            "source": "A",
+            "translation": "A",
+            "nativeRecordSha256": "d7bfe43774359ffc4b37ade7888bcd601dfc3169aeda38f7aafbeb493c40c994"
+          }
+        },
+        "levels": {
+          "defaultLevel0000": {
+            "field": "name",
+            "source": "Temple of Sigmar",
+            "translation": "Храм Сигмара",
+            "nativeRecordSha256": "e83c6989289d804d1c4f1cd0cf1bc69d5f5d44fabeeaf1c5e6a3d02ba06aa6a0"
+          }
+        },
+        "notes": {
+          "2mao4c7zUy34m2aJ": {
+            "field": "text",
+            "source": "Room of Records",
+            "translation": "Архив",
+            "nativeRecordSha256": "1fef2aaf0dc64af8c47aaeadd6d2d32d00065584f5dcab8c12fa2a0061cd28fb"
+          },
+          "GG41Fz5W42R1CPxn": {
+            "field": "text",
+            "source": "Temple",
+            "translation": "Храм",
+            "nativeRecordSha256": "bf34868230ab0332ad06f43189f0fcca021e747466f80adb2be4ee5e4c2013e3"
+          },
+          "IlpFpsM7202cTmji": {
+            "field": "text",
+            "source": "Graveyard and Mausoleum",
+            "translation": "Кладбище и мавзолей",
+            "nativeRecordSha256": "acb5064d19a768819e4d8b1a9a0114987194a506e28f813719100f4d95969bcd"
+          },
+          "MVVvHcNlyLFSE74E": {
+            "field": "text",
+            "source": "Crypts",
+            "translation": "Склепы",
+            "nativeRecordSha256": "8c31e5da864fd186c892a161f566793180f6c0aedca45385c29b7b52f55f1c19"
+          },
+          "PIAKuwf51m6hPQxx": {
+            "field": "text",
+            "source": "Priest's Room",
+            "translation": "Комната жреца",
+            "nativeRecordSha256": "f74eb1c118f733240d72b59fc582834cc7ae6949dae3b70824fed4484645926f"
+          },
+          "RMFMV6DCthtFNjTx": {
+            "field": "text",
+            "source": "Kitchen",
+            "translation": "Кухня",
+            "nativeRecordSha256": "dd0cbf14228aad9d4b49c849260d1f6c4c8c4f645ea9e53f67bf41b960a0d0ea"
+          },
+          "broHoClsigByHZD0": {
+            "field": "text",
+            "source": "Stores",
+            "translation": "Кладовые",
+            "nativeRecordSha256": "eef075fd08e29b5bbb2abfd54f2bc5b3634364bd8ebc626ed2569d8f0a62ccee"
+          },
+          "cnps6wPXpjhPQNhs": {
+            "field": "text",
+            "source": "Receiving Room",
+            "translation": "Помещение для приёма тел",
+            "nativeRecordSha256": "fc78ad848c3af04597d1ef4e4eee38aa9d76b169fa3e00debf6d6a9039343c9a"
+          },
+          "rmsS60sj2UmUg4Kr": {
+            "field": "text",
+            "source": "Foyer",
+            "translation": "Передняя",
+            "nativeRecordSha256": "ee4a16fb30f563c1a7aff3d92a6b206f018f14b5d3c2e8ae7b2c7d97ebb5a746"
+          }
+        }
+      }
+    },
+    "aDSJw58bVEI9SqNu": {
+      "sourceName": "Emperor Luitpold",
+      "name": "«Император Луитпольд»",
+      "children": {
+        "levels": {
+          "defaultLevel0000": {
+            "field": "name",
+            "source": "Emperor Luitpold",
+            "translation": "«Император Луитпольд»",
+            "nativeRecordSha256": "b2474f96f9db30fd9df2a9910d12398e9dfb409f198bf74f080c6b3433fc28d8"
+          }
+        },
+        "tokens": {
+          "a0pSBeimibky4Xro": {
+            "field": "name",
+            "source": "Margritte",
+            "translation": "Маргритта",
+            "nativeRecordSha256": "4aa7dde7d7ebbe87478c325d5a05d642c9771f33ab6974bb26560119bc27fe3e"
+          }
+        }
+      }
+    },
+    "ck0irgyyA5ZG6Y5p": {
+      "sourceName": "The Red Barn",
+      "name": "Красный амбар",
+      "children": {
+        "levels": {
+          "defaultLevel0000": {
+            "field": "name",
+            "source": "The Red Barn",
+            "translation": "Красный амбар",
+            "nativeRecordSha256": "b9cedbf7186ebeea232e9b463b1034c2396928c15d384b4d47c3f4b1c9c8539e"
+          }
+        },
+        "tokens": {
+          "MsTpok6j734jMkmH": {
+            "field": "name",
+            "source": "Kidnappers",
+            "translation": "Похитители",
+            "nativeRecordSha256": "9c243a7476450feb95a14376f37aed30bf671779e552920ed5cce93ff111f552"
+          },
+          "UR09gq9pOfgKP4qk": {
+            "field": "name",
+            "source": "Elvyra",
+            "translation": "Эльвира",
+            "nativeRecordSha256": "a775ebe3c0158081eb69c481567e466c44e7c40a60e5c30994789783567119c2"
+          },
+          "fDx6UJQwdt1TfeWf": {
+            "field": "name",
+            "source": "Kidnappers",
+            "translation": "Похитители",
+            "nativeRecordSha256": "c609d3416f539660b10b1003f3ba82f0c7ff01f10a87fc886f5cc8b8ad67bfb6"
+          },
+          "hOmGCD7Ltxdra5Kr": {
+            "field": "name",
+            "source": "Kidnappers",
+            "translation": "Похитители",
+            "nativeRecordSha256": "ab2222bf07053abd0945188cc4db16ca513ee771bd4ec56a0cd7c67ed964eed8"
+          }
+        }
+      }
+    },
+    "i1sYOCP72QM27Y0L": {
+      "sourceName": "Grissenwald Surrounds",
+      "name": "Окрестности Гриссенвальда",
+      "children": {
+        "levels": {
+          "defaultLevel0000": {
+            "field": "name",
+            "source": "Grissenwald Surrounds",
+            "translation": "Окрестности Гриссенвальда",
+            "nativeRecordSha256": "04c347254e50a8205755ff52a33d86eae44404cdb06dcaf689b2e5d6f91a40fd"
+          }
+        }
+      }
+    },
+    "k6lxEoUkjJBgFFff": {
+      "sourceName": "Under The Castle",
+      "name": "Под замком",
+      "children": {
+        "drawings": {
+          "25kXRtoJzmgKQX5l": {
+            "field": "text",
+            "source": "Undergound tunnel From the Dark Woods",
+            "translation": "Подземный ход из Тёмного леса",
+            "nativeRecordSha256": "4f97e82b458066bffc2405f2c1919895a5865e8d7bbb3bb35b94a6a9cd2f010c"
+          },
+          "IFYH3S9kFNfFaJCK": {
+            "field": "text",
+            "source": "The River Reik",
+            "translation": "Река Рейк",
+            "nativeRecordSha256": "f59ddd1ddc42b61d6ce9107c22b27d7b43f88e9397602ef940f59ca3a08e9064"
+          },
+          "TjfdDBZUgb9b6yE9": {
+            "field": "text",
+            "source": "Half a mile",
+            "translation": "Полмили",
+            "nativeRecordSha256": "80cb5cae65f9a8329f59cbc1c27adcc8f6b8de354828d4a0ba0d1776d28eb3a4"
+          }
+        },
+        "levels": {
+          "defaultLevel0000": {
+            "field": "name",
+            "source": "Under The Castle",
+            "translation": "Под замком",
+            "nativeRecordSha256": "f5f3e470eff47e88700f94494a4ac46c238c41dd8188a7bc6a3c924f51c69cf1"
+          }
+        },
+        "tokens": {
+          "0JUMF4Gg9qLXUFiU": {
+            "field": "name",
+            "source": "Lashworm",
+            "translation": "Хлыстовый червь",
+            "nativeRecordSha256": "2b5024e717285d1336d979ba84e4a230a06951e652ede5089b8ec2787d73fa41"
+          },
+          "0nIWVa86SpzoHTno": {
+            "field": "name",
+            "source": "Sentry",
+            "translation": "Часовой",
+            "nativeRecordSha256": "6f8f8a4abd638c76690de39d409714e7834c3df301222856533deb681d1e697c"
+          },
+          "B2c36PYTezn3RBQE": {
+            "field": "name",
+            "source": "Giant Rat",
+            "translation": "Гигантская крыса",
+            "nativeRecordSha256": "fb93d3a6bdb78b445abce630f44da56c69fbe3bbe3f0c0479f4a5891966beffe"
+          },
+          "OIhIPUoIJ7oovzGa": {
+            "field": "name",
+            "source": "Brutagh",
+            "translation": "Брутаг",
+            "nativeRecordSha256": "818cf1bacdbe07977a5fb85e3247e6bb020b3ddb9fb72160283348ea2e5086aa"
+          },
+          "PwjFvcP66leLuB2C": {
+            "field": "name",
+            "source": "Giant Bat",
+            "translation": "Гигантская летучая мышь",
+            "nativeRecordSha256": "6221e17fc042bfc2d0b5d240f093aa17f9e683d8d04b5c36c2201ed284f73e8c"
+          },
+          "QozG6Lzbochduvq3": {
+            "field": "name",
+            "source": "Giant Bat",
+            "translation": "Гигантская летучая мышь",
+            "nativeRecordSha256": "393e99853d57e3e0f8c8d177ab0361e0416c013926a50ec95e78e247512097b3"
+          },
+          "S0knP2uBFDeA4naw": {
+            "field": "name",
+            "source": "Giant Bat",
+            "translation": "Гигантская летучая мышь",
+            "nativeRecordSha256": "7a02afb5e08245938dd39bc2f2db91dc325d71ce6c8400753211d89b7f253255"
+          },
+          "SMpQpSKQ5EQIfXAC": {
+            "field": "name",
+            "source": "Monstrous Leech",
+            "translation": "Чудовищная пиявка",
+            "nativeRecordSha256": "db7be42992d7956ce2823cd7c1aed2ae4a47dc42d9f2d39dc73c7711b094866f"
+          },
+          "SvuEdY7qt8PC0jCL": {
+            "field": "name",
+            "source": "Giant Rat",
+            "translation": "Гигантская крыса",
+            "nativeRecordSha256": "fc3d88d9b380ae69e4b6eebf4eb215fadda47551c7c580e4f95c4232a0184b9e"
+          },
+          "dfrbYBsYqXezqNzQ": {
+            "field": "name",
+            "source": "Sentry",
+            "translation": "Часовой",
+            "nativeRecordSha256": "c9822ee1c93eb042b35e87e04fbf950ed82dfd12ebe1dc67d10151b8d9093c1d"
+          },
+          "gAdp8bryC6zw38Jo": {
+            "field": "name",
+            "source": "Sentry",
+            "translation": "Часовой",
+            "nativeRecordSha256": "46c1f79a24e0151be68393cd30d2971d89ddbb8237756d0dbd62370b7eb20c8a"
+          },
+          "ioedr8ZK1ieZWuRo": {
+            "field": "name",
+            "source": "Lashworm",
+            "translation": "Хлыстовый червь",
+            "nativeRecordSha256": "7e9eaf08eb51f6a46efbcd9b02e8c91cc902861950383f77018668144d40339a"
+          },
+          "sgQaQkUCh4WdQHa9": {
+            "field": "name",
+            "source": "Giant Rat",
+            "translation": "Гигантская крыса",
+            "nativeRecordSha256": "474b6606099177528394647e9c6f0b03d19a4a37e44368cc4c51aec3d98986ce"
+          },
+          "ukdSo32Z5vlOR8q0": {
+            "field": "name",
+            "source": "Giant Bat",
+            "translation": "Гигантская летучая мышь",
+            "nativeRecordSha256": "6a5749319722c573985ff76d1168aa8bfb75cc98b1d0029bdd790eb8eeab8b4b"
+          },
+          "v3ZqWJoIhEVTKrTp": {
+            "field": "name",
+            "source": "Giant Bat",
+            "translation": "Гигантская летучая мышь",
+            "nativeRecordSha256": "158ac5f57f097eae5c98c7998b618267aaf17c160626bb3a0230492b489604d4"
+          },
+          "wOWf5fmxZfuUUupQ": {
+            "field": "name",
+            "source": "Giant Rat",
+            "translation": "Гигантская крыса",
+            "nativeRecordSha256": "f6ad91415cf7297ed4c86f64c6b39e735174737b89cdbea52fdd709429d9c93e"
+          },
+          "yLdRe4PnwkH8pqsn": {
+            "field": "name",
+            "source": "Giant Bat",
+            "translation": "Гигантская летучая мышь",
+            "nativeRecordSha256": "efb78febe34dca4acde3697868e2012295e6ad7760aba69e6cadb1f4f39d4d06"
+          }
+        }
+      }
+    },
+    "m8HiYJSQTxinS4gx": {
+      "sourceName": "The Old Mine",
+      "name": "Старая шахта",
+      "children": {
+        "drawings": {
+          "31UFXhi5yyvp0KeG": {
+            "field": "text",
+            "source": "Rock Fall",
+            "translation": "Обвал",
+            "nativeRecordSha256": "0462a5bd423c09c6dc82b93a847571d75bceec794228f0b31f7f04d7fada31eb"
+          },
+          "D2psQz8kcZzfuBo3": {
+            "field": "text",
+            "source": "B",
+            "translation": "B",
+            "nativeRecordSha256": "188efac627295b76681844ca1c17acdfcb018d502ea7302203ff6129a1a683d3"
+          },
+          "EZJ3aT1P5mpvcg0m": {
+            "field": "text",
+            "source": "Tracks",
+            "translation": "Следы",
+            "nativeRecordSha256": "9b1a4e71adb80538c1e0b45cb6aa2eda5b2edc15627d717606373097f8e62e51"
+          },
+          "ElXSGmJcL52YVYFY": {
+            "field": "text",
+            "source": "Rock Fall",
+            "translation": "Обвал",
+            "nativeRecordSha256": "5438e57a9ce141d744321d3061ec92209746378c543d58ea61638215be2687af"
+          },
+          "G1iVo30ycY59ExBs": {
+            "field": "text",
+            "source": "Rock Fall",
+            "translation": "Обвал",
+            "nativeRecordSha256": "ea9b4b642a9e65e9176308ff7696c91e8390546271916b61fcbf66f734b4d426"
+          },
+          "KDmKLPzcDT3sn0ti": {
+            "field": "text",
+            "source": "Spoil Heaps",
+            "translation": "Отвалы породы",
+            "nativeRecordSha256": "4a5d9de814729a0fde6823b7e5e87fd7e25d515b2cbd3cca21d2cde10ad5e6e7"
+          },
+          "M5eR2EYD1lZLZ69n": {
+            "field": "text",
+            "source": "Spoil Heaps",
+            "translation": "Отвалы породы",
+            "nativeRecordSha256": "0310856a3b2946f715fdbb6a57b03208ddf5278b6960c2faef5172b2f38ec93f"
+          },
+          "RYowXGmCejCXgr2j": {
+            "field": "text",
+            "source": "Rock Fall",
+            "translation": "Обвал",
+            "nativeRecordSha256": "04a6300ff8fb1947dd2ffd4a0702e3a303d13c40be292e57693a23e3f070ac35"
+          },
+          "XND6Pwfi6HxKguNA": {
+            "field": "text",
+            "source": "Buggy",
+            "translation": "Вагонетка",
+            "nativeRecordSha256": "6ca27d948f7738d369007bc61732065b29a19003158ab44083ec8059a50214eb"
+          },
+          "Xbrjwf6cW4XdBnrZ": {
+            "field": "text",
+            "source": "Rock Fall",
+            "translation": "Обвал",
+            "nativeRecordSha256": "87c0fc9f8706c4f3980cd7cd8869551f9b3f50d8c19c1c14e08c4cdd7e53cda5"
+          },
+          "hB9bqGhnWn5fgo2W": {
+            "field": "text",
+            "source": "Rock Fall",
+            "translation": "Обвал",
+            "nativeRecordSha256": "0bc110d5fca0b87eeccbcc3d3462265f76270f516384ab0457d855f50d4e1b40"
+          },
+          "kPfu7kzB31Ythn6S": {
+            "field": "text",
+            "source": "Rock Fall",
+            "translation": "Обвал",
+            "nativeRecordSha256": "c7e723b9f3e9a656c0385e6fcd819b7b66063a28e066ad5729e7060e37e6e2e6"
+          },
+          "rMOh301oQjqJiSX6": {
+            "field": "text",
+            "source": "A",
+            "translation": "A",
+            "nativeRecordSha256": "c16d835e832f99acff02321eb3a314a044a01b0d4979c946006c0ac045552591"
+          },
+          "vY4p63Wyi9r8hZzO": {
+            "field": "text",
+            "source": "C",
+            "translation": "C",
+            "nativeRecordSha256": "52f9dfacfbad2fa2dbf6ec8f816940b3f8b7182148f48e66aa11f944218250ef"
+          }
+        },
+        "levels": {
+          "defaultLevel0000": {
+            "field": "name",
+            "source": "The Old Mine",
+            "translation": "Старая шахта",
+            "nativeRecordSha256": "4c91c8115abc2bfc6bf48d1bf74d4abd5125edd6e2f305621ba779d254c2ed06"
+          }
+        },
+        "tokens": {
+          "1If2bKgmczFmW3Ch": {
+            "field": "name",
+            "source": "Great Wolf",
+            "translation": "Огромный волк",
+            "nativeRecordSha256": "e00e782548fd10383bc42da94332943e3de83397060d3b68f3748d7a62ce20fa"
+          },
+          "3KZy9Bfv1R96Vvzc": {
+            "field": "name",
+            "source": "Goblin",
+            "translation": "Гоблин",
+            "nativeRecordSha256": "d1b5c6285804ad11a52c03d3787236eff0d8bc800e338555caba16a9a8b92e11"
+          },
+          "5bRvUFwP7rVhqhdg": {
+            "field": "name",
+            "source": "Goblin",
+            "translation": "Гоблин",
+            "nativeRecordSha256": "812f16ea9b6c934065aef9c488f1fb27e310ebeae5d53cd01d65bb29c9e60eae"
+          },
+          "9rMKr9XqpYbfk0Sf": {
+            "field": "name",
+            "source": "Great Wolf",
+            "translation": "Огромный волк",
+            "nativeRecordSha256": "ac6ad78f23355d81c65ce9dfb6e451cfc36cb0f9336346fb2cac88202827780f"
+          },
+          "9x8aXt1ycWVkBj2l": {
+            "field": "name",
+            "source": "Great Wolf",
+            "translation": "Огромный волк",
+            "nativeRecordSha256": "04e7e9a10d0c2757b8dd7a113117e2c8adcf556effc64e956a6b5430d63734a2"
+          },
+          "Bv4ZWMOVF8rxLpNJ": {
+            "field": "name",
+            "source": "Goblin",
+            "translation": "Гоблин",
+            "nativeRecordSha256": "cd689231efdb2e7e18450b97e756e00f2ec7a307ebb91b63fd089b1014288dc4"
+          },
+          "ByW6cAmDucuWLb4b": {
+            "field": "name",
+            "source": "Great Wolf",
+            "translation": "Огромный волк",
+            "nativeRecordSha256": "4c29a9b8681d9a8ac3daaf489bed314c7f6f31c1ed85faa5294afad28e8f8502"
+          },
+          "Cuqg2BLGHsw0JG1w": {
+            "field": "name",
+            "source": "Great Wolf",
+            "translation": "Огромный волк",
+            "nativeRecordSha256": "0ea6cbb34bb247fec08a880ab4a672f3d25d829e6fa5562880704d9dc9aef2a9"
+          },
+          "EDck1CTztC9VBdDH": {
+            "field": "name",
+            "source": "Goblin",
+            "translation": "Гоблин",
+            "nativeRecordSha256": "e30e1a5a11570cfed2a28da3c7fa32e01e2038b49f98a3d9f686c30eefed828b"
+          },
+          "FYwqp0f2LgQ9Ib5M": {
+            "field": "name",
+            "source": "Great Wolf",
+            "translation": "Огромный волк",
+            "nativeRecordSha256": "aa73bfaffd724f82877bf3543ece5b918daa0ccb56492587213c7ac4d69d73de"
+          },
+          "JlfQvJbgaOnD7dXK": {
+            "field": "name",
+            "source": "Great Wolf",
+            "translation": "Огромный волк",
+            "nativeRecordSha256": "a4beb446dc3b6c10075edc36a784df3b2b551225778140bf258c753f0ec6b8e9"
+          },
+          "Kbayd3DPJNmfA4nB": {
+            "field": "name",
+            "source": "Goblin",
+            "translation": "Гоблин",
+            "nativeRecordSha256": "233155552d85d72456e2facc4c152ac088346d3ecbb864473ea99190ec05f54c"
+          },
+          "MfGMrjsOJMsBprqG": {
+            "field": "name",
+            "source": "Great Wolf",
+            "translation": "Огромный волк",
+            "nativeRecordSha256": "d4de679aeb30ad7fc67eaf782a1373c3157eb971a3f8ad3b562c6a96e2be349b"
+          },
+          "dB8DUsXYsk7j9c8s": {
+            "field": "name",
+            "source": "Goblin",
+            "translation": "Гоблин",
+            "nativeRecordSha256": "633ba9ec66169c07889d0ceac7a29aac660a3b01aea886a784328bbe898e9ea1"
+          },
+          "e1VjZqABkqhQQWQG": {
+            "field": "name",
+            "source": "Great Wolf",
+            "translation": "Огромный волк",
+            "nativeRecordSha256": "c81bb4efaa3a6a3bc92befde66258abe1a8c1ab62392c7abb076049f3269cffc"
+          },
+          "fHMjkbVx97XT5Y0w": {
+            "field": "name",
+            "source": "Great Wolf",
+            "translation": "Огромный волк",
+            "nativeRecordSha256": "497448642370e845052b2ab42f935ae03e55a0eddc9aaf247cc82c0ca6694812"
+          },
+          "gD3SYk4LJVaEBwVT": {
+            "field": "name",
+            "source": "Great Wolf",
+            "translation": "Огромный волк",
+            "nativeRecordSha256": "771e093b40ce399533c6e04ab9de092ce01694523142ae41e3f2861a49d1fcdb"
+          },
+          "jQ8hCsnuEAqCSawO": {
+            "field": "name",
+            "source": "Great Wolf",
+            "translation": "Огромный волк",
+            "nativeRecordSha256": "008d310bfa4003455148d6c4dbd9270ba490a7f4962c6865a1dcee53fc1f4c6e"
+          },
+          "lw9tFegBoPL1zRcW": {
+            "field": "name",
+            "source": "Great Wolf",
+            "translation": "Огромный волк",
+            "nativeRecordSha256": "ab8ce6279bc866f0281723a9ff5229d6910c58a8de514c42c1f9fc2c68ca13e7"
+          },
+          "ofaSOlgVnkNaELX1": {
+            "field": "name",
+            "source": "Goblin",
+            "translation": "Гоблин",
+            "nativeRecordSha256": "2f736fa89e3c0213577a7e488c9cfc8baf87ebe96136f1e274af8a5ed19ab6f9"
+          },
+          "oww0TJ2dWqWiwCmb": {
+            "field": "name",
+            "source": "Great Wolf",
+            "translation": "Огромный волк",
+            "nativeRecordSha256": "712339d0990ebc9da3763347a83fcca255bac16a47d8394d2a390c5515d945bd"
+          },
+          "tZbNDDYtChHzIF2O": {
+            "field": "name",
+            "source": "Goblin",
+            "translation": "Гоблин",
+            "nativeRecordSha256": "74ee8bb0635cd0fb1083ec1258916844482aa4407c21d8775f28370f733a603f"
+          },
+          "vjtPJhgpWOsatvqL": {
+            "field": "name",
+            "source": "Great Wolf",
+            "translation": "Огромный волк",
+            "nativeRecordSha256": "5b7502e50b8ae57aa6e5f837250fee03ae7664553fd4e7fafdbabec4acc17b26"
+          },
+          "ytDsPt1YcrSv13cl": {
+            "field": "name",
+            "source": "Goblin",
+            "translation": "Гоблин",
+            "nativeRecordSha256": "854f417058623722a69eb2bd50e52fa846ea6f6046745713c7e3b2e964ccddc6"
+          }
+        }
+      }
+    },
+    "oGJqgSfWW6W8cRzg": {
+      "sourceName": "Grissenwald",
+      "name": "Гриссенвальд",
+      "children": {
+        "levels": {
+          "defaultLevel0000": {
+            "field": "name",
+            "source": "Grissenwald",
+            "translation": "Гриссенвальд",
+            "nativeRecordSha256": "3d7ca9f2b045dc8c80273fb28d9fc4a36a7515d9539a2a3b268fa680f9e9b595"
+          }
+        }
+      }
+    },
+    "vxrLbCZJFx6mp3oA": {
+      "sourceName": "Castle Wittgenstein",
+      "name": "Замок Виттгенштейн",
+      "children": {
+        "drawings": {
+          "1Q1zRteGI1r1fpmF": {
+            "field": "text",
+            "source": "g",
+            "translation": "g",
+            "nativeRecordSha256": "88a67f0d3a15d358a4691b28dec0a3a500d1d74fa1faad568dc907c31d641f68"
+          },
+          "2EKFn0hBQtNiONmF": {
+            "field": "text",
+            "source": "f",
+            "translation": "f",
+            "nativeRecordSha256": "7b85e2a46fe73e9d9da4276072664476d753e5b81ebce5b6321c8994f13bb5f0"
+          },
+          "3PpIpO4bPtKHXjBe": {
+            "field": "text",
+            "source": "g",
+            "translation": "g",
+            "nativeRecordSha256": "4dfa613502fd98604523912540b72acaff1ec060a0651e1c5345db51a73347e6"
+          },
+          "4ememQZThtLlm8Rb": {
+            "field": "text",
+            "source": "b",
+            "translation": "b",
+            "nativeRecordSha256": "3f234421b2997c0cde4d5b50a581030a77198323f901aa8761f1bb822ea20152"
+          },
+          "8fB4yCnOYDqk9ZEV": {
+            "field": "text",
+            "source": "f",
+            "translation": "f",
+            "nativeRecordSha256": "281630d0acfdfad600a032214d02f560cb199092626c4bd211b71fdb19b6f84e"
+          },
+          "ANSwOfN0u3vdE86a": {
+            "field": "text",
+            "source": "d",
+            "translation": "d",
+            "nativeRecordSha256": "592f64a60093dae46f52fda6a884fdbaa1789e5d53ce6ecb4cb2daf2c1f25097"
+          },
+          "DdJD8bfSERkZ0PUX": {
+            "field": "text",
+            "source": "g",
+            "translation": "g",
+            "nativeRecordSha256": "8188833c863708bf43533290eb36693eca52b95aca2207b6ed1e04a03cebe621"
+          },
+          "Ev4LWSSvoEMDi5mD": {
+            "field": "text",
+            "source": "f",
+            "translation": "f",
+            "nativeRecordSha256": "1002a798e614bda49e21d11a075322012eb05005e108544874fbbdccabca5530"
+          },
+          "FEJt60Hhh93ykRlp": {
+            "field": "text",
+            "source": "c",
+            "translation": "c",
+            "nativeRecordSha256": "f8d502687cb053d53322bb53ed8650c4d47b11db3602be4ab545dad09a63c7a8"
+          },
+          "G1uFsvVsulrmbyfy": {
+            "field": "text",
+            "source": "b",
+            "translation": "b",
+            "nativeRecordSha256": "832801fe2c37e7afb37d1286c7f69b6f6d734072ac9843e1debe4a1481763ea7"
+          },
+          "QYDOlJtYXVP6PJIp": {
+            "field": "text",
+            "source": "a",
+            "translation": "a",
+            "nativeRecordSha256": "8732878b9cb37d11d28dcc486e19e7312f977ea7d4df37b04bd20f39cf189c37"
+          },
+          "SITNux09eK2F5tPC": {
+            "field": "text",
+            "source": "a",
+            "translation": "a",
+            "nativeRecordSha256": "11c0760c35eda84387fa75e622cfc307bb470f6331ad0e6e9a8f11a9748901eb"
+          },
+          "UKf7Vp1NqLngdfqo": {
+            "field": "text",
+            "source": "b",
+            "translation": "b",
+            "nativeRecordSha256": "b37779f1dc4dcbeb4a2546f6b54000f98d721495a9165d96dc368f43196a782b"
+          },
+          "ZqUz0F0Vql3Q7sS5": {
+            "field": "text",
+            "source": "a",
+            "translation": "a",
+            "nativeRecordSha256": "53bed6dcc41069805929165f3a3ade4baba95eacd9b5493ec5b5dacef9c3a408"
+          },
+          "bINFglO4M7l3KyHw": {
+            "field": "text",
+            "source": "c",
+            "translation": "c",
+            "nativeRecordSha256": "8ac7ed8da25bcd57a2a674e4535b8518b78d639f16ed33d8f24aefde5ab18e87"
+          },
+          "gmhZ0lTGHrRuuiVK": {
+            "field": "text",
+            "source": "c",
+            "translation": "c",
+            "nativeRecordSha256": "f607a40850a4bcde5f70c9494594c460ad384723d8fbd0856bffe71e0e68bec9"
+          },
+          "r8MNJGucdlDa2H3f": {
+            "field": "text",
+            "source": "d",
+            "translation": "d",
+            "nativeRecordSha256": "202179739814491094de831fee65487c5db098f4c93430471bb3b8f9c63caf55"
+          },
+          "rld0hWwxFhqC693c": {
+            "field": "text",
+            "source": "e",
+            "translation": "e",
+            "nativeRecordSha256": "5dba247a77cbbaa41768cc60db5e1cb87802aca9e79ed22c7f00a18d9883388f"
+          },
+          "xGrbYylh0NyVLcyI": {
+            "field": "text",
+            "source": "e",
+            "translation": "e",
+            "nativeRecordSha256": "4c7776e82f95bb83ae4b8a59f78d6e1df89e2389f2411781277bf9a5fd299d85"
+          },
+          "zN4cuYTXOhn9e2bv": {
+            "field": "text",
+            "source": "e",
+            "translation": "e",
+            "nativeRecordSha256": "10ba262ec8b743aa584327bdbbc77aa101890efd03e26ffd7a2badd57e83be18"
+          },
+          "zydk1oXteBeoyeoo": {
+            "field": "text",
+            "source": "S",
+            "translation": "S",
+            "nativeRecordSha256": "b41c2ee11a31879d65ebcd8e7f73abea16def04659e79e198c2f3b7f01c6cb60"
+          }
+        },
+        "levels": {
+          "defaultLevel0000": {
+            "field": "name",
+            "source": "Castle Wittgenstein",
+            "translation": "Замок Виттгенштейн",
+            "nativeRecordSha256": "8f4f886cf36f309ea54cba7035e3e5e33ae9ec94ee9016189e670e09bff531ed"
+          }
+        },
+        "notes": {
+          "KgTGMt66GQLXr7eh": {
+            "field": "text",
+            "source": "5a. Ruins",
+            "translation": "5a. Руины",
+            "nativeRecordSha256": "0a3abd1a35c69acc17b8f0a908c51d9a563e23c1c2bc7bdfc1387a98179ccc24"
+          },
+          "SMdQYd9qTsjHXb0n": {
+            "field": "text",
+            "source": "5c. Ruins",
+            "translation": "5c. Руины",
+            "nativeRecordSha256": "d6c6e379df3cd8dbbae5939d9e1ebb926736ca948cad784dccb16f0a71ef4165"
+          },
+          "bO9Z3l2KCsImR9St": {
+            "field": "text",
+            "source": "5b. Ruins",
+            "translation": "5b. Руины",
+            "nativeRecordSha256": "999edd00373c348897e91f87ae5c2c79c23d06fbca48528fe0a1a15603794b21"
+          }
+        },
+        "tokens": {
+          "0hxziGWBKKCH71qc": {
+            "field": "name",
+            "source": "Sentry",
+            "translation": "Часовой",
+            "nativeRecordSha256": "0887ab22c92e56aa826fd07d712ddfe19df058e60deeae951db3cb43e510f4ec"
+          },
+          "2bvfJyZmGq72Hgty": {
+            "field": "name",
+            "source": "Sentry",
+            "translation": "Часовой",
+            "nativeRecordSha256": "d41f663819ece9226bde84dd4476700bee522eb4381b3d08f9e89fc1c5baf51c"
+          },
+          "30NCSOMhinnUqmW4": {
+            "field": "name",
+            "source": "Ingrid",
+            "translation": "Ингрид",
+            "nativeRecordSha256": "b9c837f46d205fa7ca9f5b760fa74ff3d61bfbdaf257867955cc31f4bef1b923"
+          },
+          "32ODBI2NekTSgDqY": {
+            "field": "name",
+            "source": "Sentry",
+            "translation": "Часовой",
+            "nativeRecordSha256": "44fe77dbbad572468225bf0cd1c778dc7491783b1fb7d18b6ff5c99ddfe6a14a"
+          },
+          "3JP2sylbroabCYZY": {
+            "field": "name",
+            "source": "Sentry",
+            "translation": "Часовой",
+            "nativeRecordSha256": "ad20c1f6bcc44c44f88e72f72fbdd6b05078e18ee91dac64f1cdfd44bfa03272"
+          },
+          "4bdFFMoAv9pPEjgq": {
+            "field": "name",
+            "source": "Sentry",
+            "translation": "Часовой",
+            "nativeRecordSha256": "93605b4e1d4963e3041869dbd46d465480f591d8bb1a0e3846dfd2de9d979651"
+          },
+          "5u7iGURqBrj33PsH": {
+            "field": "name",
+            "source": "Birdfolk",
+            "translation": "Птицелюди",
+            "nativeRecordSha256": "2dc31bd8968c052f79bda9a1dec6a8feea1cb927b477920f161cd777d26da362"
+          },
+          "6Fqpu5Vk3OPLcBkx": {
+            "field": "name",
+            "source": "Mutant Bees",
+            "translation": "Пчёлы-мутанты",
+            "nativeRecordSha256": "5786a2e7ca7b3bc8c50a3b94cb25a3ba620324f7b35e45c537cb9b975fff053f"
+          },
+          "6whPB8CwYErYmTBS": {
+            "field": "name",
+            "source": "Sentry",
+            "translation": "Часовой",
+            "nativeRecordSha256": "f3c53a824b816bc5c128e12d3845acf3ea906c9cf101943d58ccfb79e26cda41"
+          },
+          "6xOSL1yJ5acn33bN": {
+            "field": "name",
+            "source": "Captain Hegel",
+            "translation": "Капитан Гегель",
+            "nativeRecordSha256": "4f22acf5fbcca893e72273091bfa86e996f021a50980b1c0b143a36ff9b07963"
+          },
+          "7clA6cajaNqsqZpr": {
+            "field": "name",
+            "source": "Beggar",
+            "translation": "Нищий",
+            "nativeRecordSha256": "7398751355461e0fdce0a4cc910f62f7ec448a880af077c896e7280fcb093fd9"
+          },
+          "830gRXruhiiPcIrY": {
+            "field": "name",
+            "source": "Sentry",
+            "translation": "Часовой",
+            "nativeRecordSha256": "f89343674d3cc0cd85f1d5caaea73ab4e8cf7e354ee31a950fe42b9347cec620"
+          },
+          "8E0bNT5azbizDeNt": {
+            "field": "name",
+            "source": "Beggar",
+            "translation": "Нищий",
+            "nativeRecordSha256": "9b91fea6c4a32b6d173822469391f3cd7e9840978e47a2cf53035904fbe6e8d7"
+          },
+          "8jWdsaZ9nHH1BFNe": {
+            "field": "name",
+            "source": "Skeleton",
+            "translation": "Скелет",
+            "nativeRecordSha256": "a66f73eb139c8ff9e9128dd1f9528ce0599b95389221ce98f065ec35ba20c14d"
+          },
+          "8yETU91aWAd5oYPt": {
+            "field": "name",
+            "source": "Sentry",
+            "translation": "Часовой",
+            "nativeRecordSha256": "3c2649281590e19a9fa651423637cd33f1376b896bc91d1150832eae14210ecf"
+          },
+          "9lLeDd5VMbCqjbax": {
+            "field": "name",
+            "source": "Sentry",
+            "translation": "Часовой",
+            "nativeRecordSha256": "904ef6a7b915549797f4452352afda35820536498ece5ba2f0888dcd500af55b"
+          },
+          "A3VFul7p1IAnyPPp": {
+            "field": "name",
+            "source": "Sentry",
+            "translation": "Часовой",
+            "nativeRecordSha256": "22b0102f7e77b736dd95809b577cc03ba9f13f61a27d8543688b16c04db74651"
+          },
+          "BxjCEgoGy4pLutpo": {
+            "field": "name",
+            "source": "Beggar",
+            "translation": "Нищий",
+            "nativeRecordSha256": "70108d4caba4234840543e1c1121900877986ac959610697b7941440628efc5c"
+          },
+          "DBVbEu7i6mtyDJj5": {
+            "field": "name",
+            "source": "Sentry",
+            "translation": "Часовой",
+            "nativeRecordSha256": "1b08464d29551989a93437dfb16b9020e9e35599f95c7ef840becc6c45decccf"
+          },
+          "DKqPssjDG58B1dBD": {
+            "field": "name",
+            "source": "Shif",
+            "translation": "Шиф",
+            "nativeRecordSha256": "7b520b7819a1128299cb7af88c2010fef00f5d4d47578b400b747b0eaf22bd3b"
+          },
+          "E7T0f32MJVvSmbyA": {
+            "field": "name",
+            "source": "Boris",
+            "translation": "Борис",
+            "nativeRecordSha256": "f5eff99e7e333a9a47002259c54f48325daa95658c9312d780835b84f0a356d3"
+          },
+          "FFh5w0Ypf9kjhC0n": {
+            "field": "name",
+            "source": "Castle Servant",
+            "translation": "Замковый слуга",
+            "nativeRecordSha256": "367d56e8f4153f7648abad0f60fa8857d95dd1d3d48d33aaa26ab40578b79392"
+          },
+          "GVWjpu36INRsY2BS": {
+            "field": "name",
+            "source": "Birdfolk",
+            "translation": "Птицелюди",
+            "nativeRecordSha256": "bdd296d4f691423c0f1fd49c5a1c3b698fd1fa8f4e95a910a8fe1fa529afd6ad"
+          },
+          "HCEDKsQKaMRxKUOZ": {
+            "field": "name",
+            "source": "Ludwig",
+            "translation": "Людвиг",
+            "nativeRecordSha256": "06b4a76b06fe162adbb46952400fcb4871d6acbce8cc13690483f58087ced607"
+          },
+          "HEI4c1OYX2Jqb01W": {
+            "field": "name",
+            "source": "Kurt",
+            "translation": "Курт",
+            "nativeRecordSha256": "d0a42e4df896d9961a1bea0cc650f1bcfce79607ae85ada44fb137272287d23f"
+          },
+          "HYWhigOHEuDeD91O": {
+            "field": "name",
+            "source": "Sentry",
+            "translation": "Часовой",
+            "nativeRecordSha256": "119c60af77610de1c15c35f8345e58f36c1dea3f7a6c0eb92eb3a64421a30044"
+          },
+          "I6W7M8Bx3DKnMcQp": {
+            "field": "name",
+            "source": "Beggar",
+            "translation": "Нищий",
+            "nativeRecordSha256": "a2f43171eb09ad1b4bfe9e93cffe03edc6d8ce7a5ae8c1e36451671e77d66535"
+          },
+          "I9ZAvTsOTsQeOwNc": {
+            "field": "name",
+            "source": "Dolf",
+            "translation": "Дольф",
+            "nativeRecordSha256": "590ee5de8c945a4d7026a46bb5e36ac02b5bce787efa5efb7965e7ad2035f8f2"
+          },
+          "KNYHjT4TohJNGwd5": {
+            "field": "name",
+            "source": "Beggar",
+            "translation": "Нищий",
+            "nativeRecordSha256": "c1b8041d489eb66b3eb6e0a879f17dc27df6f71aace9b61f6227d49584a4b0f8"
+          },
+          "KcXElUcsQQkAqsO4": {
+            "field": "name",
+            "source": "Ulfhednar",
+            "translation": "Ульфхеднар",
+            "nativeRecordSha256": "15a32f9a21e9446e91e60d3c40758144e3a2568b864f7969e3b9f60eb5c2af34"
+          },
+          "L9LHfDEuPmIngqPS": {
+            "field": "name",
+            "source": "Castle Servant",
+            "translation": "Замковый слуга",
+            "nativeRecordSha256": "c0a5b524224068b472002d8ce88a4f89de048c9d10cb7526d961eec2ff61b63d"
+          },
+          "Lpa7Heg0ED7hg9pS": {
+            "field": "name",
+            "source": "Sentry",
+            "translation": "Часовой",
+            "nativeRecordSha256": "e0a625ffa8add6e481e6ec1989cf724b76b0dcd1515490c9c1bff9550a3901cf"
+          },
+          "MXMuHX4bfDUfyfFP": {
+            "field": "name",
+            "source": "Helga",
+            "translation": "Хельга",
+            "nativeRecordSha256": "7016de97e4085e934d3fa2c1cddd7d47785fc7aa8ee8dbc0ccef8bfa82042431"
+          },
+          "NEGgqrZmQVx1rn3m": {
+            "field": "name",
+            "source": "Sentry",
+            "translation": "Часовой",
+            "nativeRecordSha256": "55a97bf2aeb5c36ddb275a466c0653c9407d2977a4c11e9352bb6e042b43d6f9"
+          },
+          "NfA43jacbzUUNnOP": {
+            "field": "name",
+            "source": "Skeleton",
+            "translation": "Скелет",
+            "nativeRecordSha256": "03df040d559e73727a05bae4f5ec3c6816fade5fffe8e16edc42c4cfad43f129"
+          },
+          "NjlyO47nckAh8BXI": {
+            "field": "name",
+            "source": "Beggar",
+            "translation": "Нищий",
+            "nativeRecordSha256": "0d2e32e99f300eb543eed6c8f2805342be40d626cf6b154da292aad6f3fb56eb"
+          },
+          "NpBEphVgVPWWor0J": {
+            "field": "name",
+            "source": "Slurd",
+            "translation": "Слурд",
+            "nativeRecordSha256": "9f241a229744174413648f30d07e9b4c55aa5578859dd047276ad2c05b66e549"
+          },
+          "OOwBVhTq8knFCd4O": {
+            "field": "name",
+            "source": "Sentry",
+            "translation": "Часовой",
+            "nativeRecordSha256": "1fdd24e9c4fdd0a9d4c3af45e5e90011850bbcd8b461eb17daf7fc19005faca1"
+          },
+          "OhhZAG72w3XHOwEq": {
+            "field": "name",
+            "source": "Skeleton",
+            "translation": "Скелет",
+            "nativeRecordSha256": "e1e0c11a357b40cff1bb1ad77253859c5329071f5ef3d679107bd35bd3dcba0d"
+          },
+          "Q1WGuQddhqgy9xV6": {
+            "field": "name",
+            "source": "Crakatz",
+            "translation": "Кракатц",
+            "nativeRecordSha256": "13f74bef13628e66d4f4fab4ef1df4989a9a8ba6c7215ffa3c76ece26842cd51"
+          },
+          "SBBkJE25Ww87cZzz": {
+            "field": "name",
+            "source": "Sentry",
+            "translation": "Часовой",
+            "nativeRecordSha256": "63d7705c6c6fb6d2b9570ea7cc9fe4a913ef09e11f295c8322eb60b815fdfb7c"
+          },
+          "TCHDxxZmj7qfOo26": {
+            "field": "name",
+            "source": "Sentry",
+            "translation": "Часовой",
+            "nativeRecordSha256": "e5b5b5dee57768ee17db1135d651b6834e0963a7f9556ff07479b3eedae1a183"
+          },
+          "TM6fp7BNr8300Ps8": {
+            "field": "name",
+            "source": "Castle Servant",
+            "translation": "Замковый слуга",
+            "nativeRecordSha256": "15029c4f1187b1fca14c5cde4f05e6718784078a916d4fb370c87ade2bce3535"
+          },
+          "TOnlPN54hEeGsiTG": {
+            "field": "name",
+            "source": "Birdfolk",
+            "translation": "Птицелюди",
+            "nativeRecordSha256": "08d56dc65bd423766e54fcb00abe922095d50b5175b4c4ce4af4034eebc64f1c"
+          },
+          "U4AlrjcUpweg7gjJ": {
+            "field": "name",
+            "source": "Sentry",
+            "translation": "Часовой",
+            "nativeRecordSha256": "b0f4ad9443959e22b4b78e4751e30fe57e71a582da51832f08fe4745422b4ba1"
+          },
+          "UCni7o6L59K5MUFn": {
+            "field": "name",
+            "source": "The Thing in the Pit",
+            "translation": "Тварь в яме",
+            "nativeRecordSha256": "8d44dd51c884e79a9909a15ebd9735cfcdab9eb9f580007f52880e93a1537712"
+          },
+          "Un6Z2JMQzYYPnl7K": {
+            "field": "name",
+            "source": "Chaotic Organ",
+            "translation": "Орган Хаоса",
+            "nativeRecordSha256": "d96d1b792b866febc2c79ccf160b9f376e0f2532c8b55f87a0c033f5e14b4021"
+          },
+          "UtNjCdpOCdeNPMOP": {
+            "field": "name",
+            "source": "Beggar",
+            "translation": "Нищий",
+            "nativeRecordSha256": "12d93d4ca5f1e9f9d4b82a07305456230d336212908898cab9e07b19f3922565"
+          },
+          "WmiLHhTb4plB3Dq3": {
+            "field": "name",
+            "source": "The Wittgenstein Monster",
+            "translation": "Чудовище Виттгенштейнов",
+            "nativeRecordSha256": "d4ca12bada589de77dff35547a37463d7d6d465f0b14b7f7eee35b34a8a0e069"
+          },
+          "XpFyRS9AZ3iUYQYG": {
+            "field": "name",
+            "source": "Beggar",
+            "translation": "Нищий",
+            "nativeRecordSha256": "df021aa19c2139a787c7aa23b2ac6dcbebe988fc533baefe677284d911a819e3"
+          },
+          "Xzad2SNJmfOpttMo": {
+            "field": "name",
+            "source": "Sentry",
+            "translation": "Часовой",
+            "nativeRecordSha256": "3fccc6732a691c86b1368ea381d1e82304bec0b538aade733eeb88e9988aaddf"
+          },
+          "YIT3eB5llmHGzF2B": {
+            "field": "name",
+            "source": "Beggar",
+            "translation": "Нищий",
+            "nativeRecordSha256": "d54342fdffd016653ba2808adcecec7c4c2257a3fa1b88dfb8f7a8ae88f1a6f1"
+          },
+          "YplwArtJn6qzkAWl": {
+            "field": "name",
+            "source": "Castle Servant",
+            "translation": "Замковый слуга",
+            "nativeRecordSha256": "634a37cf079292eb7ed6c2d901bac3e4c7f89eaba7c9e20e2542f3b8a2aa2ec8"
+          },
+          "aKGt2qySGrfMTmCz": {
+            "field": "name",
+            "source": "Sentry",
+            "translation": "Часовой",
+            "nativeRecordSha256": "e37b03ae836bc2026e749ad4d64bbecb63d5586211d05efe4165c89393748c5f"
+          },
+          "czzTvwHBsvdh8zTy": {
+            "field": "name",
+            "source": "Sentry",
+            "translation": "Часовой",
+            "nativeRecordSha256": "ed535cf10a00cf740f6316f33c5437e2bc57b4b65cbbf34abc3eecbf7d45d992"
+          },
+          "e7zvnlYHXaJYuZBo": {
+            "field": "name",
+            "source": "Sentry",
+            "translation": "Часовой",
+            "nativeRecordSha256": "0d34af7eb758e4019f3d8f6c08ae1d3a941918ebe390dc0e99672945f9c55a88"
+          },
+          "eK2ssosAeZbVwg42": {
+            "field": "name",
+            "source": "Margritte",
+            "translation": "Маргритта",
+            "nativeRecordSha256": "44f9d9cf4e2e2583f981e1c5be41b66c9be818d45a5a7e0085e01ae805ea2a98"
+          },
+          "fNUQk3BZvInEwVTK": {
+            "field": "name",
+            "source": "Birdfolk",
+            "translation": "Птицелюди",
+            "nativeRecordSha256": "c63d7303895343529a0000c3c1d36321906d9ecf2919761d1f691cb42dff4723"
+          },
+          "fUzRSEOZDWKeEt91": {
+            "field": "name",
+            "source": "Beggar",
+            "translation": "Нищий",
+            "nativeRecordSha256": "aba339f46ca996c9fee8897d9b06acddd6a24c7224485caffa5433a864729d4f"
+          },
+          "fr43stGxpQDCgIGM": {
+            "field": "name",
+            "source": "Sentry",
+            "translation": "Часовой",
+            "nativeRecordSha256": "3c7f12c3c5c3da35501a8eb9b033031ea3ee2265c70799026d6e9dbe9844e141"
+          },
+          "gzp7c0Vzx9Z6Mhyf": {
+            "field": "name",
+            "source": "Swarm of Mutant Cats",
+            "translation": "Стая кошек-мутантов",
+            "nativeRecordSha256": "f8d6b24c84bafb8e928d30af8c14c3d383326e7248ba97f6057028f94a170716"
+          },
+          "hUTo24t5YXx6b6UV": {
+            "field": "name",
+            "source": "Grundar",
+            "translation": "Грундар",
+            "nativeRecordSha256": "0a9b3b4bd7c10692e2bff1f2502b730c2cf72935450ef9053190ecf54e8a0bfb"
+          },
+          "hZiTfa4pmsCq0YV8": {
+            "field": "name",
+            "source": "Sentry",
+            "translation": "Часовой",
+            "nativeRecordSha256": "32356b6bdcbb6da599eb13406e49044b755bba98e59761783572c69f3da04602"
+          },
+          "hnm7kYi6rFYytqoh": {
+            "field": "name",
+            "source": "Beggar",
+            "translation": "Нищий",
+            "nativeRecordSha256": "355b3f125f39644df7f34d5accb740e14d1add40908e6a609615ceac1b08c776"
+          },
+          "hsoe1CL0RJ1ghg3n": {
+            "field": "name",
+            "source": "Maw",
+            "translation": "Пасть",
+            "nativeRecordSha256": "a5c0263bc2e9c20a53233da6f27413f4ff3562779eb29f8254baa7d13a897582"
+          },
+          "hy9Hn1oI5KqvzeXE": {
+            "field": "name",
+            "source": "Otto",
+            "translation": "Отто",
+            "nativeRecordSha256": "c562cf57fc8dac4c92a79aac5541c9b927edbf90745903d6a060b26c4aa8d851"
+          },
+          "i0ZzYP5mddOcaxXu": {
+            "field": "name",
+            "source": "Beggar",
+            "translation": "Нищий",
+            "nativeRecordSha256": "59a616d3c5dee0808bddb4c7105443ff29ccc9c65f614b71f5efeee3d5d93923"
+          },
+          "j3T3dXDVAYlCWXAU": {
+            "field": "name",
+            "source": "Beggar",
+            "translation": "Нищий",
+            "nativeRecordSha256": "1e8227260eac409930346983c71a12e076e0ce850842dbac8c0afd849971c4a6"
+          },
+          "lPKyKK7eF7TcxnCP": {
+            "field": "name",
+            "source": "Skeleton",
+            "translation": "Скелет",
+            "nativeRecordSha256": "e1882834e7a6315a5428789011e792ea2524ffead86a648b79abd14b7f70f1e2"
+          },
+          "lVUFHdB762WZb49i": {
+            "field": "name",
+            "source": "Birdfolk",
+            "translation": "Птицелюди",
+            "nativeRecordSha256": "06d600f406e0c811324ec23cada9c9ed42d7cad04543f85bc0693c29ba8a24d4"
+          },
+          "lk0tc44EpDf9Eykv": {
+            "field": "name",
+            "source": "Beggar",
+            "translation": "Нищий",
+            "nativeRecordSha256": "6c97a0b2e1ae959efb9a32f022fbe6fc72386499fa9726bab5b1dd03e14979dc"
+          },
+          "mUwt33YnIGSTqSxs": {
+            "field": "name",
+            "source": "Sentry",
+            "translation": "Часовой",
+            "nativeRecordSha256": "d5e5197221188210805fcfd893060c8d2827fcb22602b8e432a27703d053d035"
+          },
+          "nHTOkyCOb5WL6yd3": {
+            "field": "name",
+            "source": "Beggar",
+            "translation": "Нищий",
+            "nativeRecordSha256": "9c9ad09d1aa90b336e44f694063cc6747ca9c16c83bcea401b86faa0d0a798b8"
+          },
+          "ngOI9kdA8feIW28C": {
+            "field": "name",
+            "source": "Fritz",
+            "translation": "Фриц",
+            "nativeRecordSha256": "7948fbc30c7acbff92856f6194780ecbabac8d6719f99930b095bf4a00eb822c"
+          },
+          "otkgo33cCFeqjoFt": {
+            "field": "name",
+            "source": "Castle Servant",
+            "translation": "Замковый слуга",
+            "nativeRecordSha256": "1fa558e4290738ad0431d7dbbc760aef2eba254f84de9b3545f6e839378d5449"
+          },
+          "pZPMHnwKwQVIDrTq": {
+            "field": "name",
+            "source": "Skeleton",
+            "translation": "Скелет",
+            "nativeRecordSha256": "749aff81d9b4d996bce971bb680c4f956ec932bbda36c98f9181d4d029881cf6"
+          },
+          "pjTEmhWDxOvl4kyY": {
+            "field": "name",
+            "source": "Sergeant Klinger",
+            "translation": "Сержант Клингер",
+            "nativeRecordSha256": "4561966ab0c650f06f3445166515c4df2d6875bcd7ec6c4ea75a5ceeeb8854ca"
+          },
+          "rbjwKf3hp9PjpAFe": {
+            "field": "name",
+            "source": "Sentry",
+            "translation": "Часовой",
+            "nativeRecordSha256": "d72e65cb8b7cf23727570228ad13bec585ce8a31304c8f1c7468a55a5e199c2c"
+          },
+          "sy5O1F97MB1qsRKr": {
+            "field": "name",
+            "source": "Beggar",
+            "translation": "Нищий",
+            "nativeRecordSha256": "aaa94344f90567e9971ce73897226b09fd7e0504cd09b2dd195c0c06e8aac83b"
+          },
+          "uRAeTgYq1LC0zMMB": {
+            "field": "name",
+            "source": "Unseen Ghost",
+            "translation": "Незримый призрак",
+            "nativeRecordSha256": "7489701b5cf72de653313a1201071ef4a7acb6be6fd577d7f39138e06efc163d"
+          },
+          "uSvjneH9Hfw3AfgI": {
+            "field": "name",
+            "source": "Hans",
+            "translation": "Ганс",
+            "nativeRecordSha256": "4c04e4a2f68ab60c7da1e330824f059ef39f403b82e9eeacc7d97222deacd62b"
+          },
+          "vEq3gb796DHOhqDR": {
+            "field": "name",
+            "source": "Sentry",
+            "translation": "Часовой",
+            "nativeRecordSha256": "9e09a30cca19814117472ea9282fa8cd4304e45d88e11752d57f7de601951b10"
+          },
+          "vIpNzHwodaWPQC9T": {
+            "field": "name",
+            "source": "Skeleton",
+            "translation": "Скелет",
+            "nativeRecordSha256": "9f7446de405838bcc5baf627ba5bb1f270519d1ae0864b3dfe9b0bb787c2984d"
+          },
+          "vehJB0p3dTl4a785": {
+            "field": "name",
+            "source": "Rat Swarm",
+            "translation": "Крысиная стая",
+            "nativeRecordSha256": "8c27315c69b8ae5c5ff824e233f8d62d2071dd33453f3f86f9d6b53594446ac0"
+          },
+          "vsjyRPCB9aTSY5e8": {
+            "field": "name",
+            "source": "Beggar",
+            "translation": "Нищий",
+            "nativeRecordSha256": "cc5bb430d1d492273c42fcdd12dffb7881782a902d255f3c97f124f4bb1e61c8"
+          },
+          "woX0KBIOXjCaeQmT": {
+            "field": "name",
+            "source": "Daemonette",
+            "translation": "Демонетка",
+            "nativeRecordSha256": "1ef19e7642a097d3f3cf6d45ac335b5989c386f8fda6173239b36cde25e12374"
+          },
+          "xKOeU3QyAj9yxMKW": {
+            "field": "name",
+            "source": "Sentry",
+            "translation": "Часовой",
+            "nativeRecordSha256": "b23e59adb1048a353623a80c9105f73eec1929e285a9566ff33b10f4bd12386d"
+          },
+          "xnxxkC6yVqyRnMZd": {
+            "field": "name",
+            "source": "Beggar",
+            "translation": "Нищий",
+            "nativeRecordSha256": "387bb4288f8e9471cdc06d14204d84e72fd9ba74de5437876e9c02b289299e94"
+          },
+          "yDEiJ7IPFkFkFMXJ": {
+            "field": "name",
+            "source": "Birdfolk",
+            "translation": "Птицелюди",
+            "nativeRecordSha256": "c11957f841dc4999cd15ca00f0249eccc31d1a49bf33ed601d8e0b6669dd152a"
+          }
+        }
+      }
+    },
+    "yP2ara84Sj86X6ZE": {
+      "sourceName": "The Devil's Bowl",
+      "name": "Дьявольская чаша",
+      "children": {
+        "drawings": {
+          "CHYw1imAOCYi6ZVl": {
+            "field": "text",
+            "source": "4",
+            "translation": "4",
+            "nativeRecordSha256": "c064a35e3e2a0dbe349f34e151323678f25bd706ac04e2d9842a29b588b37a0b"
+          },
+          "DeXRNW38LS0rOlG8": {
+            "field": "text",
+            "source": "6",
+            "translation": "6",
+            "nativeRecordSha256": "5f49b2a58e6d1f8afcbcb5c1b170a6cf8b3316466dbe9ae0902910f03b6cf0ac"
+          },
+          "GXFZ5JsEaYddBnzK": {
+            "field": "text",
+            "source": "2",
+            "translation": "2",
+            "nativeRecordSha256": "c94c47129652d13a666e7e5331363a33b69ac4a2378987fca7514f185e171f37"
+          },
+          "I7cZa40YA1Mbqolw": {
+            "field": "text",
+            "source": "Ancient Skeletons",
+            "translation": "Древние скелеты",
+            "nativeRecordSha256": "1ee422a5ab968348f691395056c4e746e37566574678081e8c17e82fc8066ac3"
+          },
+          "KycUwKmtc6CKkMxf": {
+            "field": "text",
+            "source": "Rockfall",
+            "translation": "Обвал",
+            "nativeRecordSha256": "1684196aed9e4bf8754651754de369192259e89e6dc25288af78580c5aacc5d3"
+          },
+          "Qfq6123do0bjijz9": {
+            "field": "text",
+            "source": "A",
+            "translation": "A",
+            "nativeRecordSha256": "82446f63ef0dc02a13fbd4cc03c6160a467e458c971ea67772884c740c385afb"
+          },
+          "QhBIJdzZQ2IY9CG1": {
+            "field": "text",
+            "source": "Grave",
+            "translation": "Могила",
+            "nativeRecordSha256": "952f0b1c5a74efd79e042fbb46b65ba56a8ba75a7c02cac0973420f49f8b551f"
+          },
+          "QyIAyzD56itjc0HG": {
+            "field": "text",
+            "source": "1",
+            "translation": "1",
+            "nativeRecordSha256": "340c419a674dc29cdcc1d0237148fad03754b7eddcd97f03880ee132243a4cb8"
+          },
+          "UKI4sVH2NVTosSdN": {
+            "field": "text",
+            "source": "Cave",
+            "translation": "Пещера",
+            "nativeRecordSha256": "1734afdabd68f2d6bd5c07894b1103f641ca4e871bae550bb8c466b3c176d142"
+          },
+          "aaePD2Oe3QcQfH8y": {
+            "field": "text",
+            "source": "7",
+            "translation": "7",
+            "nativeRecordSha256": "0ae711628db2934da13796c64712c84d0999b4c85399fd83bfb213ec7e77964b"
+          },
+          "eM1ImjDhdZVq658F": {
+            "field": "text",
+            "source": "Waterfall",
+            "translation": "Водопад",
+            "nativeRecordSha256": "8a26542e5edaf507c453c03670a822fd49f05f9769aa5df353f5b36591df6ede"
+          },
+          "jW78USc41QgxcdV2": {
+            "field": "text",
+            "source": "Crater Rim",
+            "translation": "Край кратера",
+            "nativeRecordSha256": "6d36998edd9127d2c8ff2e9e201b8d9b0cb1d649ab3c5d6e0d7cfb661665b0d6"
+          },
+          "rgN6Y2l9M3FgjZSV": {
+            "field": "text",
+            "source": "5",
+            "translation": "5",
+            "nativeRecordSha256": "b2fa05779866b9c3a6838b6e8216b55952c189663b9da47bd84f0135485850ee"
+          },
+          "t2hsdAwSfbidwy5u": {
+            "field": "text",
+            "source": "3",
+            "translation": "3",
+            "nativeRecordSha256": "437797397826ea8a6a074256acb09f06487c97257011251388e8f0ff4c401618"
+          },
+          "vVeglqaIJSiSKR68": {
+            "field": "text",
+            "source": "8",
+            "translation": "8",
+            "nativeRecordSha256": "7f0d7d0b7c4ccacc107225e46c2c94f9c67e48f7fbb0ca3d2b99df63266edfd4"
+          },
+          "vZAOvHnsFWxmB7Zl": {
+            "field": "text",
+            "source": "B",
+            "translation": "B",
+            "nativeRecordSha256": "58ce3dcfd264cbd4c3c8fbecbc5b42cf0ba730b55b9794fc782dd8b400337627"
+          },
+          "xIUwjEswPfq9BMhm": {
+            "field": "text",
+            "source": "Stream",
+            "translation": "Ручей",
+            "nativeRecordSha256": "1c4147ab698048c716e664d83aa9053d30cd12a2ad07bf075e3c21191b307e1b"
+          },
+          "xLkFVoOEbHbCuZkp": {
+            "field": "text",
+            "source": "Lake",
+            "translation": "Озеро",
+            "nativeRecordSha256": "66d5417a564bc8419099f7963a29095e964ef0326b83b60b3cef729fb90d0c95"
+          }
+        },
+        "levels": {
+          "defaultLevel0000": {
+            "field": "name",
+            "source": "The Devil's Bowl",
+            "translation": "Дьявольская чаша",
+            "nativeRecordSha256": "57b8c9383783e81df733f3d569939262bb79dc4878fe115881277dc444bc3276"
+          }
+        },
+        "tokens": {
+          "615qK1vE8yL0RgCg": {
+            "field": "name",
+            "source": "Crot",
+            "translation": "Крот",
+            "nativeRecordSha256": "892513082496086484131f0c6e9da7ce78a5b5185752e8a5e8fdc1f1d62ec7e9"
+          },
+          "9gD4OtbnYhpZRQhh": {
+            "field": "name",
+            "source": "Skaven Warrior",
+            "translation": "Воин-скавен",
+            "nativeRecordSha256": "24f94f69a5a6147605f82fc1e862edce95e50d85fa9053c28ca8c92f6c83af66"
+          },
+          "JKPpRsTjIxfnq1OP": {
+            "field": "name",
+            "source": "Skeleton",
+            "translation": "Скелет",
+            "nativeRecordSha256": "7f44a0adaa42306e7c2df5d4eacc541891ad4c9900879883ee49517fab0d49e8"
+          },
+          "OapXkqgqOLGen3g7": {
+            "field": "name",
+            "source": "Skaven Warrior",
+            "translation": "Воин-скавен",
+            "nativeRecordSha256": "311b68c9630de08b1a897564ac99ccbde1f42ba19225912fb58ca7f980388d42"
+          },
+          "QTYujGl4z4BGEkPi": {
+            "field": "name",
+            "source": "Skaven Warrior",
+            "translation": "Воин-скавен",
+            "nativeRecordSha256": "7533f1001be254b5350bcb1f0884bec5dd4516c3749608690b680cba60f37206"
+          },
+          "Z9NgIYGGbuQ8A8in": {
+            "field": "name",
+            "source": "Skaven Warrior",
+            "translation": "Воин-скавен",
+            "nativeRecordSha256": "3c34087521375cb45e708f608e4610f4ca1b883c5d4efc8a016bdf12bfcd7afd"
+          },
+          "ZiZEfXbHQCehwjOJ": {
+            "field": "name",
+            "source": "Brunhilde",
+            "translation": "Брунхильда",
+            "nativeRecordSha256": "703119f121b7b8539e229f5477d1d6ad4d3a4e44e22ca244219c9c85a5731a0f"
+          },
+          "coden5oZHyFEJF25": {
+            "field": "name",
+            "source": "Skeleton",
+            "translation": "Скелет",
+            "nativeRecordSha256": "0212e1c7adbaf78bd562c2856be420fe17c568df770c02d0acb4811877cd70aa"
+          },
+          "mW7SY3LllD8F2Zb9": {
+            "field": "name",
+            "source": "Skeleton",
+            "translation": "Скелет",
+            "nativeRecordSha256": "527a1fdb7e25bd576187d9eb759f0e89072860d2134ea91a6309a2f2b8f119ec"
+          },
+          "sgPz6Xki5KvSQF2f": {
+            "field": "name",
+            "source": "Skeleton",
+            "translation": "Скелет",
+            "nativeRecordSha256": "1b6099dfb5c647268b420f823716ef60de19d2eb0036e4868981c879eb0e281f"
+          },
+          "wD1E8zMGdp57P8vi": {
+            "field": "name",
+            "source": "Skaven Warrior",
+            "translation": "Воин-скавен",
+            "nativeRecordSha256": "a2529a3d02518aeaa57621ef6a3d2efa0d3b740d265ee3356353e7a4760903ec"
+          }
+        }
+      }
+    }
+  },
+  "pending": [
+    "token delta item/effect display",
+    "runtime integration"
+  ]
+}

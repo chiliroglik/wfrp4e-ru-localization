@@ -1,0 +1,38 @@
+{
+  "foundry": "14.370",
+  "system": "10.0.3",
+  "mode": "candidate-converters-on-live-compendium-documents",
+  "counts": {
+    "items": 121,
+    "standaloneEffects": 77,
+    "standaloneScriptLabels": 85,
+    "actors": 178,
+    "itemEffects": 737,
+    "scriptLabels": 925,
+    "actorItems": 5780,
+    "journals": 26,
+    "tables": 11,
+    "scenes": 19
+  },
+  "errorCount": 0,
+  "errors": [],
+  "worldDocumentsWritten": false,
+  "serverModuleUpdated": false,
+  "dictionaryHashes": {
+    "wfrp4e-dotr.actors.json": "01c3829dad949f3a065ec53f188d57d54bca317dd7255b97e0fdff044db02d8c",
+    "wfrp4e-dotr.items.json": "9cbc5c475236c5809c167c6232cf068663fa586325cf19f32fdfe66937f99ae8",
+    "wfrp4e-dotr.journals.json": "b22b68e479c289dcf459a4574213e0a4e0227acb00629bdaafc4ccdca8460345",
+    "wfrp4e-dotr.tables.json": "700f5f08377fc5353927fd29a8a241525ff1ef37946c7e092dd42bb85a50ab1d",
+    "wfrp4e-dotr.scenes.json": "df09d666731c9f417146c15b680adcd37b7076d9b92386d4bc7aa1d6ecc0f7c7"
+  },
+  "converterHash": "e2a35e135e894e905d5c1bc95d333d1832af05756a584127763f2a790b392320",
+  "version": "0.3.0-dev.48",
+  "nativeVersion": "7.2.0",
+  "originalDictionaryCountUnchanged": 30,
+  "fullGameplayTested": false,
+  "handoutSheetRendered": true,
+  "nodeTestsPassed": 48,
+  "pythonTestsPassed": 38,
+  "nativeValidatorsErrors": 0,
+  "zipValidated": true
+}

@@ -33,7 +33,12 @@
     "wfrp4e-eis.items.json": "c5db2947c8471d5c895853afcaa1957252f102effdc8818fd040f5a2093d89fc",
     "wfrp4e-eis.actors.json": "545234dcd27bdda437cff2b09511f092567ff5bdc1ed65f835f1534d0be81971",
     "wfrp4e-eis.tables.json": "fc6c6ce39fa307eda824abdd65e39756d668f9ad2e0a9f1ae23bde0c32365c89",
-    "wfrp4e-eis.scenes.json": "dc7920e0472aa4ee5aae21fd04c6c183d7a16c2b69bdd7760b63f3a7280e2dc0"
+    "wfrp4e-eis.scenes.json": "dc7920e0472aa4ee5aae21fd04c6c183d7a16c2b69bdd7760b63f3a7280e2dc0",
+    "wfrp4e-dotr.actors.json": "01c3829dad949f3a065ec53f188d57d54bca317dd7255b97e0fdff044db02d8c",
+    "wfrp4e-dotr.items.json": "9cbc5c475236c5809c167c6232cf068663fa586325cf19f32fdfe66937f99ae8",
+    "wfrp4e-dotr.journals.json": "b22b68e479c289dcf459a4574213e0a4e0227acb00629bdaafc4ccdca8460345",
+    "wfrp4e-dotr.scenes.json": "df09d666731c9f417146c15b680adcd37b7076d9b92386d4bc7aa1d6ecc0f7c7",
+    "wfrp4e-dotr.tables.json": "700f5f08377fc5353927fd29a8a241525ff1ef37946c7e092dd42bb85a50ab1d"
   },
   "copiedRuntimeFiles": 61,
   "originalWorldsOrOfficialModulesIncluded": false,
@@ -72,6 +77,9 @@
     }
   ],
   "displayBindingHashes": {
-    "data/eis-folders.json": "b108e4f89e6e80455edf66dd9e84b05373fc5e60fae9747021d2eedb1593cf69"
-  }
+    "data/eis-folders.json": "6d5d0bb41fd8e76c0562ab4aa51c3a96ac7069b85c78eb0a8ddd186efa86503f",
+    "data/package-display-bindings.json": "f9d8de361946068b791601281a1e648376d295d5e16b6896a5a8f612c6fc61b2"
+  },
+  "dotrVersion": "0.3.0-dev.48",
+  "dotrNativeVersion": "7.2.0"
 }

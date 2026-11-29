@@ -1,0 +1,31 @@
+{
+  "source": "Exact localized values observed under ru-wfrp4e in Foundry 14.370; preserve spell-parser terminology",
+  "fields": {
+    "contraction": {
+      "Exposure to dirty water; Test as in description.": "Воздействие грязной воды; Проверка, как указано в описании",
+      "If you fail an Average (+20) Endurance Test after close contact with an infected person.": "Если вы провалите Заурядную (+20) проверку стойкости после близкого контакта с инфицированным существом.",
+      "Exposure to dirty water or spoiled food; Test as in description.": "Воздействие грязной воды или порченой еды; Проверки по описанию.",
+      "Exposure to dirty water; Test as in description": "Воздействие грязной воды; Проверка, как указано в описании"
+    },
+    "symptoms": {
+      "Special (see description)": "Особые (смотри описание)",
+      "Frequent Itching, Shame": "Постоянный зуд, стыд"
+    },
+    "range": {
+      "You": "персонаж",
+      "Self": "Персонаж",
+      "Willpower Bonus yards": "Рейтинг силы воли ярдов"
+    },
+    "target": {
+      "You": "Персонаж",
+      "Fellowship yards": "Харизма ярдов",
+      "Willpower Bonus yards": "Рейтинг силы воли ярдов"
+    },
+    "duration": {
+      "Willpower Bonus Rounds": "Рейтинг силы воли раундов",
+      "Fellowship Bonus Rounds": "Рейтинг харизмы раундов",
+      "Willpower Bonus minutes": "Рейтинг силы воли минут",
+      "Instant": "мгновенная"
+    }
+  }
+}

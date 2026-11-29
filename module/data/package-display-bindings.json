@@ -361,6 +361,52 @@
           ]
         }
       }
+    },
+    "wfrp4e-dotr": {
+      "sourceTitle": "WFRP4e - Death on the Reik",
+      "title": "WFRP4e — Смерть на Рейке",
+      "folderName": "Смерть на Рейке",
+      "folderSourceNames": [
+        "Death on the Reik",
+        "Смерть на Рейке"
+      ],
+      "packs": {
+        "wfrp4e-dotr.actors": {
+          "sourceLabel": "Actors (Death on the Reik)",
+          "label": "Бестиарий (Смерть на Рейке)",
+          "sourceLabels": [
+            "Actors (Death on the Reik)"
+          ]
+        },
+        "wfrp4e-dotr.items": {
+          "sourceLabel": "Items (Death on the Reik)",
+          "label": "Предметы (Смерть на Рейке)",
+          "sourceLabels": [
+            "Items (Death on the Reik)"
+          ]
+        },
+        "wfrp4e-dotr.journals": {
+          "sourceLabel": "Journals (Death on the Reik)",
+          "label": "Журналы (Смерть на Рейке)",
+          "sourceLabels": [
+            "Journals (Death on the Reik)"
+          ]
+        },
+        "wfrp4e-dotr.tables": {
+          "sourceLabel": "Tables (Death on the Reik)",
+          "label": "Таблицы (Смерть на Рейке)",
+          "sourceLabels": [
+            "Tables (Death on the Reik)"
+          ]
+        },
+        "wfrp4e-dotr.scenes": {
+          "sourceLabel": "Scenes (Death on the Reik)",
+          "label": "Сцены (Смерть на Рейке)",
+          "sourceLabels": [
+            "Scenes (Death on the Reik)"
+          ]
+        }
+      }
     }
   }
 }

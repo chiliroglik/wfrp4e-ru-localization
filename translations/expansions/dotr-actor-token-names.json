@@ -1,0 +1,1607 @@
+{
+  "status": "authoring-not-integrated",
+  "entries": {
+    "0aLc5yLyQhzzQ0Aj": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "0aLc5yLyQhzzQ0Aj",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Reik Eel",
+      "translation": "Рейкский угорь",
+      "sourceActorName": "Reik Eel"
+    },
+    "0fjPbArcl7uXDEnT": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "0fjPbArcl7uXDEnT",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Stefan",
+      "translation": "Штефан",
+      "sourceActorName": "Stefan"
+    },
+    "1rnx5OhLRhiUK29X": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "1rnx5OhLRhiUK29X",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Kratz",
+      "translation": "Кратц",
+      "sourceActorName": "Kratz, Sergeant Of The Guard"
+    },
+    "21NIcfvb7eXZqiIo": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "21NIcfvb7eXZqiIo",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Maximillian",
+      "translation": "Максимиллиан",
+      "sourceActorName": "Maximillian Schnippmesser"
+    },
+    "2H4qR0ucLiZYxcDG": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "2H4qR0ucLiZYxcDG",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Cannibal",
+      "translation": "Людоед",
+      "sourceActorName": "Cannibal"
+    },
+    "2IwkTzKIsxtjA4AG": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "2IwkTzKIsxtjA4AG",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Carlo",
+      "translation": "Карло",
+      "sourceActorName": "Carlo"
+    },
+    "2YjfKNdAtKcfdDq1": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "2YjfKNdAtKcfdDq1",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Ulfhednar",
+      "translation": "Ульфхеднар",
+      "sourceActorName": "Ulfhednar The Destroyer"
+    },
+    "2fsU3gUUNfv86mhk": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "2fsU3gUUNfv86mhk",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Hans",
+      "translation": "Ганс",
+      "sourceActorName": "Hans (Fellow Travellers)"
+    },
+    "2zSEEFf1JgTfQ0EM": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "2zSEEFf1JgTfQ0EM",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Giant Rat",
+      "translation": "Гигантская крыса",
+      "sourceActorName": "Giant Rat (Wittgenstein)"
+    },
+    "32A6e6Jf4SpKmASY": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "32A6e6Jf4SpKmASY",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Johanna",
+      "translation": "Йоханна",
+      "sourceActorName": "Johanna Schnee"
+    },
+    "3FqEfKT0KpcN2cVB": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "3FqEfKT0KpcN2cVB",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Mutant Bees",
+      "translation": "Пчёлы-мутанты",
+      "sourceActorName": "Mutant Bees"
+    },
+    "3K8n0EmzIvvO8CaK": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "3K8n0EmzIvvO8CaK",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Sigismund",
+      "translation": "Сигизмунд",
+      "sourceActorName": "Sigismund von der Bahr"
+    },
+    "3VsyPdeVxnTzUQPk": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "3VsyPdeVxnTzUQPk",
+      "type": "vehicle",
+      "field": "prototypeToken.name",
+      "source": "Patrol Boat",
+      "translation": "Патрульное судно",
+      "sourceActorName": "Patrol Boat"
+    },
+    "3zrEqowes3kjsbOP": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "3zrEqowes3kjsbOP",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Second Pilot Reiner",
+      "translation": "Второй лоцман Райнер",
+      "sourceActorName": "Reiner Petersen"
+    },
+    "4OxcJ5fd6Hy9sQfj": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "4OxcJ5fd6Hy9sQfj",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Sigfrida",
+      "translation": "Зигфрида",
+      "sourceActorName": "Sigfrida Junker"
+    },
+    "56PL8nepVxx51FC7": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "56PL8nepVxx51FC7",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Grundar",
+      "translation": "Грундар",
+      "sourceActorName": "Grundar (Castle Wittgenstein)"
+    },
+    "5EI89gq14N3aYdg3": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "5EI89gq14N3aYdg3",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Karl",
+      "translation": "Карл",
+      "sourceActorName": "Karl Dampfer"
+    },
+    "5WdFdIexAZYHMCN0": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "5WdFdIexAZYHMCN0",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Gutbag",
+      "translation": "Гатбэг",
+      "sourceActorName": "Gutbag Stoat Throttler"
+    },
+    "5y0HNZkm3anFiGY2": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "5y0HNZkm3anFiGY2",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Eusapia",
+      "translation": "Эусапия",
+      "sourceActorName": "Eusapia Balacañon"
+    },
+    "6455iMweyeMpYj9T": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "6455iMweyeMpYj9T",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Bosun Hans",
+      "translation": "Боцман Ганс",
+      "sourceActorName": "Hans Sauber"
+    },
+    "6ErSA0Dmya7Yt9Lk": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "6ErSA0Dmya7Yt9Lk",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Pig Headed Mutant",
+      "translation": "Свиновидный мутант",
+      "sourceActorName": "Pig Headed Mutant"
+    },
+    "6SQWHEzmXNuVfB8N": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "6SQWHEzmXNuVfB8N",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Lashworm",
+      "translation": "Хлыстовый червь",
+      "sourceActorName": "Lashworm"
+    },
+    "6o2DfWDmpdgu5mUX": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "6o2DfWDmpdgu5mUX",
+      "type": "vehicle",
+      "field": "prototypeToken.name",
+      "source": "Typical Barge",
+      "translation": "Обычная баржа",
+      "sourceActorName": "Typical Barge"
+    },
+    "711ez0jzjfbrb3HE": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "711ez0jzjfbrb3HE",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Grugor",
+      "translation": "Гругор",
+      "sourceActorName": "Grugor Lustig"
+    },
+    "7BD2QUJGN6y51kat": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "7BD2QUJGN6y51kat",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Birdfolk",
+      "translation": "Птицелюди",
+      "sourceActorName": "Birdfolk"
+    },
+    "7a5vHhRxCI7ZsI09": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "7a5vHhRxCI7ZsI09",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Roland",
+      "translation": "Роланд",
+      "sourceActorName": "Roland ‘The Horse’ Bruckesel"
+    },
+    "7mmA4GXfSyR5H6Lz": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "7mmA4GXfSyR5H6Lz",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "The Wittgenstein Monster",
+      "translation": "Чудовище Виттгенштейнов",
+      "sourceActorName": "The Wittgenstein Monster"
+    },
+    "7sMQmh6ECevj7KAl": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "7sMQmh6ECevj7KAl",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Dederick",
+      "translation": "Дедерик",
+      "sourceActorName": "Dederick Ritter"
+    },
+    "8pGP8RfiG76nMJsC": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "8pGP8RfiG76nMJsC",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Great Wolf",
+      "translation": "Огромный волк",
+      "sourceActorName": "Great Wolf"
+    },
+    "8qOHq9fNYatIn63r": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "8qOHq9fNYatIn63r",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Gurda",
+      "translation": "Гурда",
+      "sourceActorName": "Gurda"
+    },
+    "8xYAPlRLgbNOq519": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "8xYAPlRLgbNOq519",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Brother Rolf",
+      "translation": "Брат Рольф",
+      "sourceActorName": "Brother Rolf"
+    },
+    "9VrWyL1JVLRtY8au": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "9VrWyL1JVLRtY8au",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Green Furred Mutant",
+      "translation": "Зеленомехий мутант",
+      "sourceActorName": "Green Furred Mutant"
+    },
+    "9gvp0PubHNk46yNf": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "9gvp0PubHNk46yNf",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Wilgryn",
+      "translation": "Вильгрин",
+      "sourceActorName": "‘Wet’ Wilgryn Augenlos"
+    },
+    "9mZPLMfkYwwdO9z7": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "9mZPLMfkYwwdO9z7",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Watch Recruit",
+      "translation": "Новобранец Городской стражи",
+      "sourceActorName": "Watch Recruit"
+    },
+    "A40D3OX5hJKF2xuk": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "A40D3OX5hJKF2xuk",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Mutant Cat",
+      "translation": "Кошка-мутант",
+      "sourceActorName": "Mutant Cat"
+    },
+    "AUpwf9ZR5IMVgyHm": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "AUpwf9ZR5IMVgyHm",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Ruairi",
+      "translation": "Руайри",
+      "sourceActorName": "Ruairi Roddy"
+    },
+    "Az8G5vd6t6lQk1hU": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "Az8G5vd6t6lQk1hU",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "River Patrol Crew",
+      "translation": "Команда речного патруля",
+      "sourceActorName": "River Patrol Crew"
+    },
+    "BH888JnCTxvs6dV3": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "BH888JnCTxvs6dV3",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Naiad",
+      "translation": "Наяда",
+      "sourceActorName": "Naiad"
+    },
+    "BNaGZ8zGdxKgIGvf": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "BNaGZ8zGdxKgIGvf",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Bella",
+      "translation": "Белла",
+      "sourceActorName": "Bella Hornwhistler"
+    },
+    "Bu4Cw65z1l7t4T0y": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "Bu4Cw65z1l7t4T0y",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Goat Mutant",
+      "translation": "Козлиный мутант",
+      "sourceActorName": "Goat Mutant"
+    },
+    "CCk4qz0jmWzCRwHM": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "CCk4qz0jmWzCRwHM",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Sigrund",
+      "translation": "Зигрунд",
+      "sourceActorName": "Sigrund Dopplewasser"
+    },
+    "CYQmOXaBgNR1PvD9": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "CYQmOXaBgNR1PvD9",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Kurt",
+      "translation": "Курт",
+      "sourceActorName": "Kurt von Wittgenstein"
+    },
+    "CtTU5wISlfEESPXJ": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "CtTU5wISlfEESPXJ",
+      "type": "vehicle",
+      "field": "prototypeToken.name",
+      "source": "Row Boat",
+      "translation": "Гребная лодка",
+      "sourceActorName": "Row Boat"
+    },
+    "DRlS1CNBxnVL4aim": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "DRlS1CNBxnVL4aim",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Hannes",
+      "translation": "Ганнес",
+      "sourceActorName": "Hannes (Fellow Travellers)"
+    },
+    "DosEWIDMLtXPCMSo": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "DosEWIDMLtXPCMSo",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "First Pilot Ella",
+      "translation": "Первый лоцман Элла",
+      "sourceActorName": "Ella Greendale"
+    },
+    "Ds6XjlKZSuu1AjpK": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "Ds6XjlKZSuu1AjpK",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Vine",
+      "translation": "Лоза",
+      "sourceActorName": "Vine"
+    },
+    "E7b6S4q7thsdgt59": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "E7b6S4q7thsdgt59",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Slurd",
+      "translation": "Слурд",
+      "sourceActorName": "Slurd The Butler"
+    },
+    "Ee0M4M7ROmyzNhDl": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "Ee0M4M7ROmyzNhDl",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Vorster",
+      "translation": "Форстер",
+      "sourceActorName": "Vorster the Elder"
+    },
+    "FTT9hoFswIqAW9do": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "FTT9hoFswIqAW9do",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Matthias",
+      "translation": "Маттиас",
+      "sourceActorName": "Matthias Blucher"
+    },
+    "GRnpBS560hRuoOZd": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "GRnpBS560hRuoOZd",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Skaven Warrior",
+      "translation": "Воин-скавен",
+      "sourceActorName": "Skaven Warrior"
+    },
+    "GeRv4d2bJgr9H91m": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "GeRv4d2bJgr9H91m",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Monstrous Leech",
+      "translation": "Чудовищная пиявка",
+      "sourceActorName": "Monstrous Leech"
+    },
+    "HFBU4BWGtCS88beo": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "HFBU4BWGtCS88beo",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Fritz",
+      "translation": "Фриц",
+      "sourceActorName": "Fritz Carhingar (Alternative)"
+    },
+    "HFtAZZmdaSukdtkd": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "HFtAZZmdaSukdtkd",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Brunhilde",
+      "translation": "Брунхильда",
+      "sourceActorName": "Brunhilde Gratten"
+    },
+    "HS6NMMKkoJhOmVAD": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "HS6NMMKkoJhOmVAD",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Giant Bat",
+      "translation": "Гигантская летучая мышь",
+      "sourceActorName": "Giant Bat (Wittgenstein)"
+    },
+    "HoRIcFyhgSPLyrd0": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "HoRIcFyhgSPLyrd0",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Luigi",
+      "translation": "Луиджи",
+      "sourceActorName": "Luigi Belladonna"
+    },
+    "I9jJAXajLasIuM2b": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "I9jJAXajLasIuM2b",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Hans-Peter",
+      "translation": "Ганс-Петер",
+      "sourceActorName": "Hans-Peter Schiller"
+    },
+    "INWIvCzyaigunduj": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "INWIvCzyaigunduj",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Goblin",
+      "translation": "Гоблин",
+      "sourceActorName": "Goblin of the Twisted Maw"
+    },
+    "Igcx6uFlJrzMplWY": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "Igcx6uFlJrzMplWY",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Hanse",
+      "translation": "Ганзе",
+      "sourceActorName": "Hanse"
+    },
+    "J2cgcgVT1mCOPKaQ": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "J2cgcgVT1mCOPKaQ",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Harold",
+      "translation": "Гарольд",
+      "sourceActorName": "Harold"
+    },
+    "J2gcD0wui2vjEoLB": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "J2gcD0wui2vjEoLB",
+      "type": "character",
+      "field": "prototypeToken.name",
+      "source": "Sigrid",
+      "translation": "Сигрид",
+      "sourceActorName": "Sigrid Sommerfeld"
+    },
+    "JPH3aDjaHPMg9sps": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "JPH3aDjaHPMg9sps",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Josef",
+      "translation": "Йозеф",
+      "sourceActorName": "Josef Quartjin"
+    },
+    "JgMiudqnXlYViAOG": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "JgMiudqnXlYViAOG",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Chief Cook Max",
+      "translation": "Главный повар Макс",
+      "sourceActorName": "Maximillian ‘Max’ Berryhill"
+    },
+    "JhWLUo9i2TV6BRUG": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "JhWLUo9i2TV6BRUG",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Hilda",
+      "translation": "Хильда",
+      "sourceActorName": "Hilda Eysenck"
+    },
+    "Jlcjyb5lQKNExquT": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "Jlcjyb5lQKNExquT",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Mia",
+      "translation": "Мия",
+      "sourceActorName": "Mia Answell"
+    },
+    "Jt8EG8i0KLadHXju": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "Jt8EG8i0KLadHXju",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Sailing Crew",
+      "translation": "Команда парусного судна",
+      "sourceActorName": "Sailing Crew"
+    },
+    "JxoG6n49gRjNg6kR": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "JxoG6n49gRjNg6kR",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Purser Eberhardt",
+      "translation": "Казначей Эберхардт",
+      "sourceActorName": "Eberhardt Kleingeld"
+    },
+    "KE2xU8UltLaCnulO": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "KE2xU8UltLaCnulO",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Carrion",
+      "translation": "Падальщик",
+      "sourceActorName": "The Carrion"
+    },
+    "LMxMQ4wJqeoFmDhj": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "LMxMQ4wJqeoFmDhj",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Uwe",
+      "translation": "Уве",
+      "sourceActorName": "Uwe Wasserhund"
+    },
+    "LU1GuIBsrcwGkNjR": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "LU1GuIBsrcwGkNjR",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Tentacled Mutant",
+      "translation": "Щупальцевый мутант",
+      "sourceActorName": "Tentacled Mutant"
+    },
+    "LskCuTumSjA0zyDs": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "LskCuTumSjA0zyDs",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Furio",
+      "translation": "Фурио",
+      "sourceActorName": "Furio"
+    },
+    "MZzOguXqybtVxIDy": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "MZzOguXqybtVxIDy",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Sven",
+      "translation": "Свен",
+      "sourceActorName": "Sven Stoutbeard"
+    },
+    "McYjz3uPeqrIFE8a": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "McYjz3uPeqrIFE8a",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Avaloi",
+      "translation": "Авалои",
+      "sourceActorName": "Avaloi Winesong"
+    },
+    "MfPomxv4rLduRmsV": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "MfPomxv4rLduRmsV",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Castle Servant",
+      "translation": "Замковый слуга",
+      "sourceActorName": "Castle Servant"
+    },
+    "Mz3PWB0kZ8WlussY": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "Mz3PWB0kZ8WlussY",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Dealmaker",
+      "translation": "Коммерсант",
+      "sourceActorName": "Quick-witted Dealmaker"
+    },
+    "NMka0BEZ7togXyi6": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "NMka0BEZ7togXyi6",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Watch Sergeant",
+      "translation": "Сержант Городской стражи",
+      "sourceActorName": "Watch Sergeant"
+    },
+    "NSfa2kFiXH3Wwtwe": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "NSfa2kFiXH3Wwtwe",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Graf Orlock",
+      "translation": "Граф Орлок",
+      "sourceActorName": "Graf Orlok"
+    },
+    "NTvkBP3VP4dtBqM0": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "NTvkBP3VP4dtBqM0",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Ernst",
+      "translation": "Эрнст",
+      "sourceActorName": "Ernst Heidlemann"
+    },
+    "NYxZVvgONdp6LbbP": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "NYxZVvgONdp6LbbP",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Bernhardt",
+      "translation": "Бернхардт",
+      "sourceActorName": "Bernhardt Dampfer"
+    },
+    "NvVdp4mo6drBuE7M": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "NvVdp4mo6drBuE7M",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Bathilda",
+      "translation": "Батильда",
+      "sourceActorName": "Bathilda Fischer"
+    },
+    "O1PE3Ycum6EgmSiC": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "O1PE3Ycum6EgmSiC",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Durak",
+      "translation": "Дурак",
+      "sourceActorName": "Durak Dimholt"
+    },
+    "OF35NiRpF5Nmbl2z": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "OF35NiRpF5Nmbl2z",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Shif",
+      "translation": "Шиф",
+      "sourceActorName": "Shif Doppler"
+    },
+    "OhZFJJ3YkKyvy4To": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "OhZFJJ3YkKyvy4To",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Agrin",
+      "translation": "Агрин",
+      "sourceActorName": "Agrin Losburg"
+    },
+    "PYnvQPEqN5cWcDlo": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "PYnvQPEqN5cWcDlo",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Sentry",
+      "translation": "Часовой",
+      "sourceActorName": "Sentry"
+    },
+    "Pa77IT9maJR1nU7M": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "Pa77IT9maJR1nU7M",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Alex",
+      "translation": "Алекс",
+      "sourceActorName": "Alex Eisen"
+    },
+    "Qmhw9ADBYj0XDs5f": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "Qmhw9ADBYj0XDs5f",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Reginhard",
+      "translation": "Регинхард",
+      "sourceActorName": "Reginhard Vieth"
+    },
+    "QtGfWms9MAFQ8BvO": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "QtGfWms9MAFQ8BvO",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Thierry",
+      "translation": "Тьерри",
+      "sourceActorName": "Thierry Ostend"
+    },
+    "R1IWXaphx1LoMgkX": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "R1IWXaphx1LoMgkX",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Outlaw",
+      "translation": "Разбойник",
+      "sourceActorName": "Outlaw"
+    },
+    "R47duWq7Qvtg00MV": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "R47duWq7Qvtg00MV",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Chaotic Organ",
+      "translation": "Орган Хаоса",
+      "sourceActorName": "Chaotic Organ"
+    },
+    "RFvY1DZtLCZVC1u0": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "RFvY1DZtLCZVC1u0",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Beak-Faced Mutant",
+      "translation": "Клювастый мутант",
+      "sourceActorName": "Beak-Face Mutant"
+    },
+    "RtDDue3g8fFFNPKT": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "RtDDue3g8fFFNPKT",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Dwarf Miner",
+      "translation": "Гном-шахтёр",
+      "sourceActorName": "Dwarf Miner"
+    },
+    "SF8pUozAlQ7gFSbw": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "SF8pUozAlQ7gFSbw",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Winged Mutant",
+      "translation": "Крылатый мутант",
+      "sourceActorName": "Winged Mutant"
+    },
+    "TqgaIwyTYxDr4Dbh": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "TqgaIwyTYxDr4Dbh",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Sophie",
+      "translation": "Софи",
+      "sourceActorName": "Sophie van Haagen"
+    },
+    "TwMIxQHXELK0cOnW": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "TwMIxQHXELK0cOnW",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Young Blood",
+      "translation": "Горячая голова",
+      "sourceActorName": "Young Blood"
+    },
+    "UQH4LgHVYsuRJNJs": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "UQH4LgHVYsuRJNJs",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Skeleton",
+      "translation": "Скелет",
+      "sourceActorName": "Skeleton (Castle Wittgenstein)"
+    },
+    "USyqhyNdCSObjPB4": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "USyqhyNdCSObjPB4",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Elias",
+      "translation": "Элиас",
+      "sourceActorName": "Elias Answell"
+    },
+    "UwiVxXsGAf3FqNtp": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "UwiVxXsGAf3FqNtp",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Obnoxious Trader",
+      "translation": "Несносный торговец",
+      "sourceActorName": "Self Made, Obnoxious Trader"
+    },
+    "VdK2FAqQTqT0Y19Q": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "VdK2FAqQTqT0Y19Q",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Crot",
+      "translation": "Крот",
+      "sourceActorName": "Crot Scaback"
+    },
+    "VrW95rsxRaz16SJK": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "VrW95rsxRaz16SJK",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Grissenwald Villager",
+      "translation": "Житель Гриссенвальда",
+      "sourceActorName": "Grissenwald Villager"
+    },
+    "WRadDGyMqHvgOBYv": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "WRadDGyMqHvgOBYv",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Herbert",
+      "translation": "Герберт",
+      "sourceActorName": "Herbert Marcuse"
+    },
+    "WVl9WYluoFPfEh9Y": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "WVl9WYluoFPfEh9Y",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Daemonette",
+      "translation": "Демонетка",
+      "sourceActorName": "Lesser Daemon Of Slaanesh"
+    },
+    "WfxapBOJ8gADyiNw": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "WfxapBOJ8gADyiNw",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Shadow",
+      "translation": "Тень",
+      "sourceActorName": "Shadow The Cat"
+    },
+    "WsWe8ZcQYJpa3NsE": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "WsWe8ZcQYJpa3NsE",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Three Eyed Mutant",
+      "translation": "Трёхглазый мутант",
+      "sourceActorName": "Three Eyed Mutant"
+    },
+    "WwacZBjM7X2WLkp2": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "WwacZBjM7X2WLkp2",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "August",
+      "translation": "Август",
+      "sourceActorName": "August Hauser"
+    },
+    "XBQJexqsDA8sBzc0": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "XBQJexqsDA8sBzc0",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Simone",
+      "translation": "Симона",
+      "sourceActorName": "Simone L’escalier"
+    },
+    "XRQKQgOkJ3PZ8yiq": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "XRQKQgOkJ3PZ8yiq",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Organ Tentacles",
+      "translation": "Щупальца органа",
+      "sourceActorName": "Organ Tentacles"
+    },
+    "XmHuHn4qcnPhbMni": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "XmHuHn4qcnPhbMni",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Edgar",
+      "translation": "Эдгар",
+      "sourceActorName": "Edgar ‘The Pike’ Ebrecht"
+    },
+    "XnbjVh5LNivuiSX6": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "XnbjVh5LNivuiSX6",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Amoeba",
+      "translation": "Амёба",
+      "sourceActorName": "Amoeba"
+    },
+    "XuxvUnVILyAvhDw1": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "XuxvUnVILyAvhDw1",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Liza",
+      "translation": "Лиза",
+      "sourceActorName": "Liza Sauber"
+    },
+    "Y6YXumQskhYNhT4c": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "Y6YXumQskhYNhT4c",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Gor",
+      "translation": "Гор",
+      "sourceActorName": "Beastman – Gor"
+    },
+    "YhsQVv2v2HLQ64rG": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "YhsQVv2v2HLQ64rG",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Giant Eel",
+      "translation": "Гигантский угорь",
+      "sourceActorName": "Giant Leech"
+    },
+    "YtXOCYBXgY0SHh3N": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "YtXOCYBXgY0SHh3N",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Ghoul Champion",
+      "translation": "Предводитель упырей",
+      "sourceActorName": "Ghoul Champion"
+    },
+    "aGPAXAzBh5AnTWFl": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "aGPAXAzBh5AnTWFl",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Aynjulls",
+      "translation": "Эйнджуллс",
+      "sourceActorName": "Aynjulls Isembeard"
+    },
+    "aXFzRsefQ7YCXxOj": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "aXFzRsefQ7YCXxOj",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Reiner",
+      "translation": "Райнер",
+      "sourceActorName": "Reiner Dampfer"
+    },
+    "akXzwoLHUzChhRT0": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "akXzwoLHUzChhRT0",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Georg",
+      "translation": "Георг",
+      "sourceActorName": "Georg Hegel"
+    },
+    "bUxA8zyayMarTXP7": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "bUxA8zyayMarTXP7",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Father Marcus",
+      "translation": "Отец Маркус",
+      "sourceActorName": "Father Marcus"
+    },
+    "bdIAKK02PKbvCLFu": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "bdIAKK02PKbvCLFu",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Frida",
+      "translation": "Фрида",
+      "sourceActorName": "Frida Bismarck"
+    },
+    "coToMwKXdQLbuDVF": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "coToMwKXdQLbuDVF",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "???",
+      "translation": "???",
+      "sourceActorName": "Purple Hand Cultist"
+    },
+    "d27DUTrCLXj4o4gX": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "d27DUTrCLXj4o4gX",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Klaus",
+      "translation": "Клаус",
+      "sourceActorName": "Klaus Jager"
+    },
+    "d5DOFEHcSsypKaNB": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "d5DOFEHcSsypKaNB",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Dumpling",
+      "translation": "Дамплинг",
+      "sourceActorName": "Dumpling Hayfoot"
+    },
+    "dEVeJ9SMkWL55IHn": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "dEVeJ9SMkWL55IHn",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Corrobreth",
+      "translation": "Корробрет",
+      "sourceActorName": "Corrobreth The Priest"
+    },
+    "eOCJDasiygZbx7An": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "eOCJDasiygZbx7An",
+      "type": "vehicle",
+      "field": "prototypeToken.name",
+      "source": "Fishing Skiff",
+      "translation": "Рыбацкий ялик",
+      "sourceActorName": "Fishing Skiff"
+    },
+    "eTJhA0G9taNJ78hr": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "eTJhA0G9taNJ78hr",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Klaus",
+      "translation": "Клаус",
+      "sourceActorName": "Klaus"
+    },
+    "eXgTGfKnR4vhgZnQ": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "eXgTGfKnR4vhgZnQ",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Armchair General",
+      "translation": "Диванный полководец",
+      "sourceActorName": "Armchair General"
+    },
+    "ev6i3B7kdmRXOdIu": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "ev6i3B7kdmRXOdIu",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Boris",
+      "translation": "Борис",
+      "sourceActorName": "Boris Landsmaan"
+    },
+    "fmUd7AtbJckbiWo6": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "fmUd7AtbJckbiWo6",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Margritte",
+      "translation": "Маргритта",
+      "sourceActorName": "Lady Margritte von Wittgenstein"
+    },
+    "fstf0N5z3RRwl9J2": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "fstf0N5z3RRwl9J2",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Stirpike",
+      "translation": "Штирская щука",
+      "sourceActorName": "Stirpike"
+    },
+    "g16FaMiaWUfmpLZA": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "g16FaMiaWUfmpLZA",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Elderly Duchess",
+      "translation": "Пожилая герцогиня",
+      "sourceActorName": "Elderly Duchess"
+    },
+    "g1nyFfw4nqArxQXK": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "g1nyFfw4nqArxQXK",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Rat Swarm",
+      "translation": "Крысиная стая",
+      "sourceActorName": "Rat Swarm (Castle Wittgenstein)"
+    },
+    "gZciwzFWtZkP9AEH": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "gZciwzFWtZkP9AEH",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Skysoarer",
+      "translation": "Небесный паритель",
+      "sourceActorName": "Skysoarer"
+    },
+    "gjlMsoOEcSH8lNQs": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "gjlMsoOEcSH8lNQs",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Kurt",
+      "translation": "Курт",
+      "sourceActorName": "Kurt Kutzmann"
+    },
+    "gl8HCJtwlr8FdrLY": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "gl8HCJtwlr8FdrLY",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Skeleton",
+      "translation": "Скелет",
+      "sourceActorName": "Skeleton"
+    },
+    "hRwq4t2RXObUIk7K": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "hRwq4t2RXObUIk7K",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Dwarf Gambler",
+      "translation": "Гном-игрок",
+      "sourceActorName": "Dwarf Gambler"
+    },
+    "hnyW0UNguefePWsi": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "hnyW0UNguefePWsi",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Krazold",
+      "translation": "Кразольд",
+      "sourceActorName": "Krazold Ironhand"
+    },
+    "ihG2gFIFF6Ai5Gik": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "ihG2gFIFF6Ai5Gik",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Ludwig",
+      "translation": "Людвиг",
+      "sourceActorName": "Ludwig von Wittgenstein"
+    },
+    "j3XNhduYwpEeBcOk": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "j3XNhduYwpEeBcOk",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Heironymous",
+      "translation": "Иероним",
+      "sourceActorName": "Heironymous Blitzen"
+    },
+    "je17I8EOzdG7s5lz": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "je17I8EOzdG7s5lz",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Emaciated Mutant",
+      "translation": "Истощённый мутант",
+      "sourceActorName": "Emaciated Mutant"
+    },
+    "jxwUeDvGdm2xU4hG": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "jxwUeDvGdm2xU4hG",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Engineer",
+      "translation": "Инженер",
+      "sourceActorName": "Dwarf Engineer"
+    },
+    "kMZg1EbDjxYSQrWu": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "kMZg1EbDjxYSQrWu",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Gertrud",
+      "translation": "Гертруда",
+      "sourceActorName": "Gertrud Schützenberger"
+    },
+    "kyAFKxInnAxoqJfL": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "kyAFKxInnAxoqJfL",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Elvyra",
+      "translation": "Эльвира",
+      "sourceActorName": "Elvyra Kleinestun"
+    },
+    "l4L2tkcw2A2ELU0F": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "l4L2tkcw2A2ELU0F",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Frontier Commander",
+      "translation": "Пограничный командир",
+      "sourceActorName": "Frontier Commander"
+    },
+    "lA6XlTfB9AyH8JVn": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "lA6XlTfB9AyH8JVn",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Otto",
+      "translation": "Отто",
+      "sourceActorName": "Otto Gerber"
+    },
+    "lYCFrEGSkken5SBz": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "lYCFrEGSkken5SBz",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Furry Mutant",
+      "translation": "Мохнатый мутант",
+      "sourceActorName": "Furry Mutant"
+    },
+    "lwV4qSJ0n31COQ0a": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "lwV4qSJ0n31COQ0a",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Kitchen Staff",
+      "translation": "Кухонная прислуга",
+      "sourceActorName": "Kitchen Staff"
+    },
+    "mgg2XiN562IP1e2J": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "mgg2XiN562IP1e2J",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Chaotic Corpse",
+      "translation": "Труп Хаоса",
+      "sourceActorName": "Chaotic Corpse"
+    },
+    "nhQTMg511YdopqJI": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "nhQTMg511YdopqJI",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Fritz",
+      "translation": "Фриц",
+      "sourceActorName": "Fritz Carhingar"
+    },
+    "nlrew23beZAtLPNo": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "nlrew23beZAtLPNo",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Brutagh",
+      "translation": "Брутаг",
+      "sourceActorName": "Brutagh The Mutant"
+    },
+    "o4Tigb2IUzxySP16": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "o4Tigb2IUzxySP16",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Crakatz",
+      "translation": "Кракатц",
+      "sourceActorName": "Crakatz"
+    },
+    "o70nVj9zFugOHPoP": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "o70nVj9zFugOHPoP",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Beggar",
+      "translation": "Попрошайка",
+      "sourceActorName": "The Beggars Of Wittgendorf"
+    },
+    "o7qH1nfVzjVKd3Tx": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "o7qH1nfVzjVKd3Tx",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Guard Sergeant",
+      "translation": "Сержант стражи",
+      "sourceActorName": "Guard Sergeant"
+    },
+    "ohx4btGNaWPnb59A": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "ohx4btGNaWPnb59A",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Hans",
+      "translation": "Ганс",
+      "sourceActorName": "Hans Vollrat"
+    },
+    "ozlxWbUDtxFF8E9H": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "ozlxWbUDtxFF8E9H",
+      "type": "vehicle",
+      "field": "prototypeToken.name",
+      "source": "Large Barge",
+      "translation": "Большая баржа",
+      "sourceActorName": "Large Barge"
+    },
+    "q7064fntFAgxGaYH": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "q7064fntFAgxGaYH",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Otto",
+      "translation": "Отто",
+      "sourceActorName": "Otto Boormann"
+    },
+    "q7DYHbjxedEeX2WN": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "q7DYHbjxedEeX2WN",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Max",
+      "translation": "Макс",
+      "sourceActorName": "Max Wagner"
+    },
+    "qmyTFgfbGqPl1cT9": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "qmyTFgfbGqPl1cT9",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Captain Regina",
+      "translation": "Капитан Регина",
+      "sourceActorName": "Regina Willendorf"
+    },
+    "rLcfjvyDNDxKViA0": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "rLcfjvyDNDxKViA0",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "River Troll",
+      "translation": "Речной тролль",
+      "sourceActorName": "River Troll"
+    },
+    "rctu3kXGjPB7fNSc": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "rctu3kXGjPB7fNSc",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Adalia",
+      "translation": "Адалия",
+      "sourceActorName": "Adalia Eisen"
+    },
+    "sTHKz6t9BrnGpDB3": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "sTHKz6t9BrnGpDB3",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Broker",
+      "translation": "Барышник",
+      "sourceActorName": "Experienced Broker"
+    },
+    "tCDLCDRYyPyNkFzB": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "tCDLCDRYyPyNkFzB",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Brother Martin",
+      "translation": "Брат Мартин",
+      "sourceActorName": "Brother Martin"
+    },
+    "tJZor0Cob9PdPifY": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "tJZor0Cob9PdPifY",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Stewards",
+      "translation": "Стюарды",
+      "sourceActorName": "Stewards"
+    },
+    "tslFtQFPcFWc7XQ5": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "tslFtQFPcFWc7XQ5",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Slagdarg",
+      "translation": "Слагдарг",
+      "sourceActorName": "Slagdarg"
+    },
+    "twEyPCWxbSP0goe1": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "twEyPCWxbSP0goe1",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Big Eared Mutant",
+      "translation": "Ушастый мутант",
+      "sourceActorName": "Big Eared Mutant"
+    },
+    "uqh51IC4Ijgjj8sy": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "uqh51IC4Ijgjj8sy",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Gorim",
+      "translation": "Горим",
+      "sourceActorName": "Gorim Greathammer"
+    },
+    "vgazeY44kVGP4tmW": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "vgazeY44kVGP4tmW",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Jean",
+      "translation": "Жан",
+      "sourceActorName": "Jean Rousseaux"
+    },
+    "vnfWKFzR8bmAfrOo": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "vnfWKFzR8bmAfrOo",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Hilma",
+      "translation": "Хильма",
+      "sourceActorName": "Hilma Bootschlecht"
+    },
+    "vu4Z1dGlOE1xd3s6": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "vu4Z1dGlOE1xd3s6",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Oarsmen",
+      "translation": "Гребцы",
+      "sourceActorName": "Oarsmen"
+    },
+    "wEoJOAlqqXkWUYw4": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "wEoJOAlqqXkWUYw4",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Astrit",
+      "translation": "Астрит",
+      "sourceActorName": "Astrit"
+    },
+    "wXB3Bam0z0kp45Ht": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "wXB3Bam0z0kp45Ht",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Etelka",
+      "translation": "Этелька",
+      "sourceActorName": "Etelka Herzen"
+    },
+    "wwwoy9PIIDOQZdF8": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "wwwoy9PIIDOQZdF8",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Renate",
+      "translation": "Рената",
+      "sourceActorName": "Renate Hausier"
+    },
+    "xUFB9X37gs00Pe6e": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "xUFB9X37gs00Pe6e",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Kidnappers",
+      "translation": "Похитители",
+      "sourceActorName": "Kidnappers"
+    },
+    "xpL1PCjRpv8nWYea": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "xpL1PCjRpv8nWYea",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Zombie",
+      "translation": "Зомби",
+      "sourceActorName": "Zombie"
+    },
+    "xsp8SRHEsbicn702": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "xsp8SRHEsbicn702",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "River Patrol Captain",
+      "translation": "Капитан речного патруля",
+      "sourceActorName": "River Patrol Captain"
+    },
+    "yEV94KfBL3DZn6ex": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "yEV94KfBL3DZn6ex",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Emelia",
+      "translation": "Эмилия",
+      "sourceActorName": "Emelia Luneburg"
+    },
+    "ySbdLyidudlMwGhU": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "ySbdLyidudlMwGhU",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Ingrid",
+      "translation": "Ингрид",
+      "sourceActorName": "Ingrid von Wittgenstein"
+    },
+    "yfjOl7z34jNnAPnb": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "yfjOl7z34jNnAPnb",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Maw",
+      "translation": "Пасть",
+      "sourceActorName": "Maw"
+    },
+    "zUj35ohhGobaxD3r": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "zUj35ohhGobaxD3r",
+      "type": "npc",
+      "field": "prototypeToken.name",
+      "source": "Sofia",
+      "translation": "София",
+      "sourceActorName": "Sofia Fischer"
+    },
+    "zgoa3d7A1H0bpazr": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "zgoa3d7A1H0bpazr",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "The Thing in the Pit",
+      "translation": "Тварь в яме",
+      "sourceActorName": "The Thing In The Pit"
+    },
+    "zjBMhpkrFsQcquL5": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "zjBMhpkrFsQcquL5",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Unseen Ghost",
+      "translation": "Незримый призрак",
+      "sourceActorName": "Unseen Ghost"
+    },
+    "zlWevMBbZHQrAdZg": {
+      "collection": "wfrp4e-dotr.actors",
+      "actor": "zlWevMBbZHQrAdZg",
+      "type": "creature",
+      "field": "prototypeToken.name",
+      "source": "Skaven Warrior",
+      "translation": "Воин-скавен",
+      "sourceActorName": "Skaven Warrior"
+    }
+  }
+}

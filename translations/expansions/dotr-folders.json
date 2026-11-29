@@ -1,0 +1,242 @@
+{
+  "status": "authoring-not-integrated",
+  "sourceVersion": "7.2.0",
+  "collections": {
+    "wfrp4e-dotr.journals": {
+      "PKWBymPqn2PxGded": {
+        "sourceName": "Adventure",
+        "name": "Приключение",
+        "parent": null,
+        "type": "JournalEntry"
+      },
+      "dHmOgd94pBK0y3WI": {
+        "sourceName": "Companion",
+        "name": "Дополнение",
+        "parent": null,
+        "type": "JournalEntry"
+      }
+    },
+    "wfrp4e-dotr.items": {
+      "7kFyk5KiB6fVqbit": {
+        "sourceName": "Criticals",
+        "name": "Критические повреждения",
+        "parent": "uhtegEO9diTreju3",
+        "type": "Item"
+      },
+      "BklzLmZbleBRvnuC": {
+        "sourceName": "Trappings",
+        "name": "Инвентарь",
+        "parent": null,
+        "type": "Item"
+      },
+      "JeuzIurcNjawCDum": {
+        "sourceName": "Prayers",
+        "name": "Молитвы",
+        "parent": null,
+        "type": "Item"
+      },
+      "PeC0k5bEKWy1PDjg": {
+        "sourceName": "Ammunition",
+        "name": "Боеприпасы",
+        "parent": "uhtegEO9diTreju3",
+        "type": "Item"
+      },
+      "SZryze7C4xnI87Ll": {
+        "sourceName": "Herbs",
+        "name": "Травы",
+        "parent": "BklzLmZbleBRvnuC",
+        "type": "Item"
+      },
+      "b04Hlg1C4EZDk26a": {
+        "sourceName": "Weapons",
+        "name": "Оружие",
+        "parent": "uhtegEO9diTreju3",
+        "type": "Item"
+      },
+      "bE9FzNf9jIyO48JO": {
+        "sourceName": "Talents",
+        "name": "Таланты",
+        "parent": null,
+        "type": "Item"
+      },
+      "cuSAaKvV7LGfpqtd": {
+        "sourceName": "Diseases",
+        "name": "Болезни",
+        "parent": null,
+        "type": "Item"
+      },
+      "mqmgFBAdX7S24AT7": {
+        "sourceName": "Modifications",
+        "name": "Улучшения",
+        "parent": "uhtegEO9diTreju3",
+        "type": "Item"
+      },
+      "q6wORYQ28vC7PYUv": {
+        "sourceName": "Careers",
+        "name": "Карьеры",
+        "parent": null,
+        "type": "Item"
+      },
+      "u1exIfJdxyR01hCh": {
+        "sourceName": "Spells",
+        "name": "Заклинания",
+        "parent": null,
+        "type": "Item"
+      },
+      "uhtegEO9diTreju3": {
+        "sourceName": "Vehicle",
+        "name": "Транспорт",
+        "parent": null,
+        "type": "Item"
+      },
+      "vh9q5zsWT9Wo0uod": {
+        "sourceName": "Mutations",
+        "name": "Мутации",
+        "parent": null,
+        "type": "Item"
+      },
+      "wvnqjaHZIliUa723": {
+        "sourceName": "Traits",
+        "name": "Черты",
+        "parent": null,
+        "type": "Item"
+      }
+    },
+    "wfrp4e-dotr.actors": {
+      "5hQBzZQhikWPqx3x": {
+        "sourceName": "Vengeance of the Gravelord",
+        "name": "Месть могильного владыки",
+        "parent": "OoEPEtf677wIc7a3",
+        "type": "Actor"
+      },
+      "5u2xqO7SjpVkLCEg": {
+        "sourceName": "Chapter 4: Grissenwald to the Barren Hills",
+        "name": "Глава 4: из Гриссенвальда в Бесплодные холмы",
+        "parent": "DIliLrPuY4UKvn5v",
+        "type": "Actor"
+      },
+      "8Z4g2ixMnFvoqPCk": {
+        "sourceName": "Chapter 6: Wittgendorf",
+        "name": "Глава 6: Виттгендорф",
+        "parent": "DIliLrPuY4UKvn5v",
+        "type": "Actor"
+      },
+      "CtwTkk85wSwxoNJ1": {
+        "sourceName": "A River Bestiary",
+        "name": "Речной бестиарий",
+        "parent": "OoEPEtf677wIc7a3",
+        "type": "Actor"
+      },
+      "DIliLrPuY4UKvn5v": {
+        "sourceName": "Adventure",
+        "name": "Приключение",
+        "parent": null,
+        "type": "Actor"
+      },
+      "EuI3Zjz4RkdzIw0v": {
+        "sourceName": "Chapter 2: Altdorf to Kemperbad",
+        "name": "Глава 2: из Альтдорфа в Кемпербад",
+        "parent": "DIliLrPuY4UKvn5v",
+        "type": "Actor"
+      },
+      "H7Xao9Q6OzU0GNDS": {
+        "sourceName": "Chapter 7: Castle Wittgenstein",
+        "name": "Глава 7: замок Виттгенштейн",
+        "parent": "DIliLrPuY4UKvn5v",
+        "type": "Actor"
+      },
+      "NGf6yfMLDER8PUmI": {
+        "sourceName": "River Navigation",
+        "name": "Речное судоходство",
+        "parent": "OoEPEtf677wIc7a3",
+        "type": "Actor"
+      },
+      "OoEPEtf677wIc7a3": {
+        "sourceName": "Companion",
+        "name": "Дополнение",
+        "parent": null,
+        "type": "Actor"
+      },
+      "OqTO6f2XBzOBATWb": {
+        "sourceName": "Wreckers, Smugglers & Pirates",
+        "name": "Кораблекрушители, контрабандисты и пираты",
+        "parent": "OoEPEtf677wIc7a3",
+        "type": "Actor"
+      },
+      "Q8rIaqe9SNyPXtZr": {
+        "sourceName": "The Imperial River Patrol",
+        "name": "Имперский речной патруль",
+        "parent": "OoEPEtf677wIc7a3",
+        "type": "Actor"
+      },
+      "THMwsLFWk4yiezay": {
+        "sourceName": "Fellow Travellers",
+        "name": "Попутчики",
+        "parent": "OoEPEtf677wIc7a3",
+        "type": "Actor"
+      },
+      "ZyawfJZhKYA8Avp2": {
+        "sourceName": "Chapter 1: Bögenhafen To Altdorf",
+        "name": "Глава 1: из Богенхафена в Альтдорф",
+        "parent": "DIliLrPuY4UKvn5v",
+        "type": "Actor"
+      },
+      "cChZ80B5h9uFzCxj": {
+        "sourceName": "Appendix",
+        "name": "Приложение",
+        "parent": "DIliLrPuY4UKvn5v",
+        "type": "Actor"
+      },
+      "fPYfXzxQwO69O7u6": {
+        "sourceName": "Deleted Scenes",
+        "name": "Вырезанные сцены",
+        "parent": "OoEPEtf677wIc7a3",
+        "type": "Actor"
+      },
+      "gBUOlII57UBg3p7j": {
+        "sourceName": "Chapter 8: A Stop Along the Way",
+        "name": "Глава 8: остановка в пути",
+        "parent": "DIliLrPuY4UKvn5v",
+        "type": "Actor"
+      },
+      "liZ4y5Uhc5dB8Sb0": {
+        "sourceName": "The Emperor Luitpold",
+        "name": "«Император Луитпольд»",
+        "parent": "OoEPEtf677wIc7a3",
+        "type": "Actor"
+      },
+      "vK4CQWo94oz6kb6F": {
+        "sourceName": "Chapter 3: Kemperbad to Black Peaks",
+        "name": "Глава 3: из Кемпербада к Чёрным вершинам",
+        "parent": "DIliLrPuY4UKvn5v",
+        "type": "Actor"
+      },
+      "xiVsqO90Ekx2u2v0": {
+        "sourceName": "Riverfolk",
+        "name": "Речной народ",
+        "parent": "OoEPEtf677wIc7a3",
+        "type": "Actor"
+      }
+    },
+    "wfrp4e-dotr.scenes": {
+      "C8MSeI21xvwss6Zb": {
+        "sourceName": "Death on the Reik",
+        "name": "Смерть на Рейке",
+        "parent": null,
+        "type": "Scene"
+      },
+      "ewFHKrnTlVBeMKU9": {
+        "sourceName": "Companion",
+        "name": "Дополнение",
+        "parent": null,
+        "type": "Scene"
+      },
+      "xPljwbcBUEOrlPlm": {
+        "sourceName": "Castle Wittgenstein",
+        "name": "Замок Виттгенштейн",
+        "parent": null,
+        "type": "Scene"
+      }
+    }
+  }
+}
