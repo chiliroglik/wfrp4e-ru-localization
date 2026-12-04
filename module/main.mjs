@@ -1,6 +1,6 @@
 const ID = 'wfrp4e-ru-overlay';
 const SOURCE = 'module:' + ID + ':ru';
-const COLLECTIONS = ['wfrp4e-tribes.actors','wfrp4e-tribes.items','wfrp4e-tribes.journals','wfrp4e-tribes.tables','wfrp4e-tribes.scenes','wfrp4e-dotr.actors','wfrp4e-dotr.items','wfrp4e-dotr.journals','wfrp4e-dotr.tables','wfrp4e-dotr.scenes','wfrp4e-eis.actors','wfrp4e-eis.tables','wfrp4e-eis.scenes','wfrp4e-eis.items','wfrp4e-eis.journals','wfrp4e-wom.items','wfrp4e-wom.actors','wfrp4e-wom.tables','wfrp4e-wom.journals','wfrp4e-wom.macros','wfrp4e-helf.items','wfrp4e-helf.actors','wfrp4e-helf.tables','wfrp4e-helf.journals','wfrp4e-helf.scenes','wfrp4e-archives3.items', 'wfrp4e-archives3.tables', 'wfrp4e-archives3.actors', 'wfrp4e-archives2.items', 'wfrp4e-archives2.tables', 'wfrp4e-archives2.actors', 'wfrp4e-archives1.actors', 'wfrp4e-archives1.journals', 'wfrp4e-archives2.journals', 'wfrp4e-archives3.journals', 'wfrp4e-core.items', 'wfrp4e-dslf.items', 'wfrp4e-core.journals', 'wfrp4e-core.tables', 'wfrp4e-core.actors'];
+const COLLECTIONS = ['wfrp4e-dwarfs.actors','wfrp4e-dwarfs.items','wfrp4e-dwarfs.journals','wfrp4e-dwarfs.tables','wfrp4e-up-in-arms.items','wfrp4e-up-in-arms.actors','wfrp4e-up-in-arms.journals','wfrp4e-up-in-arms.tables','wfrp4e-tribes.actors','wfrp4e-tribes.items','wfrp4e-tribes.journals','wfrp4e-tribes.tables','wfrp4e-tribes.scenes','wfrp4e-dotr.actors','wfrp4e-dotr.items','wfrp4e-dotr.journals','wfrp4e-dotr.tables','wfrp4e-dotr.scenes','wfrp4e-eis.actors','wfrp4e-eis.tables','wfrp4e-eis.scenes','wfrp4e-eis.items','wfrp4e-eis.journals','wfrp4e-wom.items','wfrp4e-wom.actors','wfrp4e-wom.tables','wfrp4e-wom.journals','wfrp4e-wom.macros','wfrp4e-helf.items','wfrp4e-helf.actors','wfrp4e-helf.tables','wfrp4e-helf.journals','wfrp4e-helf.scenes','wfrp4e-archives3.items', 'wfrp4e-archives3.tables', 'wfrp4e-archives3.actors', 'wfrp4e-archives2.items', 'wfrp4e-archives2.tables', 'wfrp4e-archives2.actors', 'wfrp4e-archives1.actors', 'wfrp4e-archives1.journals', 'wfrp4e-archives2.journals', 'wfrp4e-archives3.journals', 'wfrp4e-core.items', 'wfrp4e-dslf.items', 'wfrp4e-core.journals', 'wfrp4e-core.tables', 'wfrp4e-core.actors'];
 Hooks.once('init', () => game.babele.register({module: ID, lang: 'ru', dir: 'translations'}));
 Hooks.once('babele.ready', async () => {
   const mod = game.modules.get(ID);
@@ -43,3 +43,9 @@ import './dotr-display-main.mjs';
 import './tribes-display-main.mjs';
 
 import './native-preparation-compat-main.mjs';
+
+import './uia-display-main.mjs';
+
+import './uia-journal-main.mjs';
+
+import './dwarfs-display-main.mjs';

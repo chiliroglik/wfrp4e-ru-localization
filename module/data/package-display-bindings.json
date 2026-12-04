@@ -453,6 +453,90 @@
           "label": "Сцены (Племена и бедствия)"
         }
       }
+    },
+    "wfrp4e-up-in-arms": {
+      "sourceTitle": "WFRP4e - Up in Arms",
+      "title": "WFRP4e — Во всеоружии",
+      "folderName": "Во всеоружии",
+      "folderSourceNames": [
+        "Up In Arms",
+        "Up in Arms",
+        "К оружию!",
+        "Во всеоружии"
+      ],
+      "packs": {
+        "wfrp4e-up-in-arms.actors": {
+          "sourceLabel": "Actors (Up In Arms)",
+          "sourceLabels": [
+            "Actors (Up In Arms)",
+            "Бестиарий (К оружию!)"
+          ],
+          "label": "Бестиарий (Во всеоружии)"
+        },
+        "wfrp4e-up-in-arms.items": {
+          "sourceLabel": "Items (Up In Arms)",
+          "sourceLabels": [
+            "Items (Up In Arms)",
+            "Предметы (К оружию!)"
+          ],
+          "label": "Предметы (Во всеоружии)"
+        },
+        "wfrp4e-up-in-arms.journals": {
+          "sourceLabel": "Journals (Up In Arms)",
+          "sourceLabels": [
+            "Journals (Up In Arms)",
+            "Журналы (К оружию!)"
+          ],
+          "label": "Журналы (Во всеоружии)"
+        },
+        "wfrp4e-up-in-arms.tables": {
+          "sourceLabel": "Tables (Up In Arms)",
+          "sourceLabels": [
+            "Tables (Up In Arms)",
+            "Таблицы (К оружию!)"
+          ],
+          "label": "Таблицы (Во всеоружии)"
+        }
+      }
+    },
+    "wfrp4e-dwarfs": {
+      "sourceTitle": "WFRP4e - Dwarf Bundle",
+      "title": "WFRP4e — Гномы",
+      "folderName": "Гномы",
+      "folderSourceNames": [
+        "Dwarf Bundle",
+        "Гномы"
+      ],
+      "packs": {
+        "wfrp4e-dwarfs.actors": {
+          "sourceLabel": "Actors (Dwarf Bundle)",
+          "sourceLabels": [
+            "Actors (Dwarf Bundle)"
+          ],
+          "label": "Бестиарий (Гномы)"
+        },
+        "wfrp4e-dwarfs.items": {
+          "sourceLabel": "Items (Dwarf Bundle)",
+          "sourceLabels": [
+            "Items (Dwarf Bundle)"
+          ],
+          "label": "Предметы (Гномы)"
+        },
+        "wfrp4e-dwarfs.journals": {
+          "sourceLabel": "Journals (Dwarf Bundle)",
+          "sourceLabels": [
+            "Journals (Dwarf Bundle)"
+          ],
+          "label": "Журналы (Гномы)"
+        },
+        "wfrp4e-dwarfs.tables": {
+          "sourceLabel": "Tables (Dwarf Bundle)",
+          "sourceLabels": [
+            "Tables (Dwarf Bundle)"
+          ],
+          "label": "Таблицы (Гномы)"
+        }
+      }
     }
   }
 }

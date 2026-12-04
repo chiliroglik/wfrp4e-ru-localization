@@ -1,0 +1,33 @@
+{
+  "status": "authoring-in-progress-not-integrated",
+  "sourceVersion": "7.2.0",
+  "scriptSha256": "90f358cd5bbb63e8fed29bf6d08ffb686d80a33328c2cba71f3a22c381457356",
+  "method": "_performUsage",
+  "allowedMethodHashes": [
+    "01343cf0c30f6327ba33d16e0840f73dfbe0ef4784950cc5c7b9390ad93942ff",
+    "188f0c7c6a11777ba92794e8405b001869ebb8c0f37386b9bc339d3ad137f7fd"
+  ],
+  "skillId": "ALfoy80HaKJvPfj6",
+  "actors": {
+    "clP5J4O8uPliZabR": [
+      "yBTfaGeLPMZ6aRnQ"
+    ],
+    "uxjCgfxUXOCmTVav": [
+      "ygDgeaWwSG4YWs26"
+    ]
+  },
+  "nativeSourceIssues": [
+    {
+      "scope": "Rune of Force description",
+      "note": "The original calls the applied rune Rune of Impact; kept as an original naming inconsistency, no rule numbers changed."
+    },
+    {
+      "scope": "Rune of Retribution",
+      "note": "Two distinct Item IDs use the same name for different effects; both retained."
+    },
+    {
+      "scope": "Career display fields",
+      "note": "Original lls: Cool, Warrioris and Iron Breaker mapped to the canonical Russian display terms; source identities retained."
+    }
+  ]
+}

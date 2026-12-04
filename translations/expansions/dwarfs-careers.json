@@ -1,0 +1,4527 @@
+{
+  "status": "assembled-runtime-unverified",
+  "sourceVersion": "7.2.0",
+  "entries": {
+    "0Mb8vjTBIj8sM8TB": {
+      "sourceName": "Karak Ranger",
+      "name": "Егерь карака",
+      "sourceDescriptionSha256": "2f97e1d0735a962d4bb07c484daad0234ec0146f4e43f3465ba4f097042e906a",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.qdrVQaSEERSAHGp6]{Егерь карака}</p>",
+      "fields": {
+        "class.value": {
+          "source": "Rangers",
+          "translation": "Странники"
+        },
+        "careergroup.value": {
+          "source": "Karak Ranger",
+          "translation": "Егерь карака"
+        },
+        "skills": {
+          "source": [
+            "Athletics",
+            "Climb",
+            "Cool",
+            "Dodge",
+            "Endurance",
+            "Melee (Basic)",
+            "Outdoor Survival",
+            "Perception",
+            "Ranged (Throwing)",
+            "Trade (Cartographer)",
+            "Consume Alcohol",
+            "Melee (Two-Handed)",
+            "Play (Drum or Horn)",
+            "Ranged (Crossbow)",
+            "Secret Signs (Ranger)",
+            "Stealth (Any One)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Лазание",
+            "Хладнокровие",
+            "Уклонение",
+            "Стойкость",
+            "Рукопашный бой (основное)",
+            "Выживание",
+            "Наблюдательность",
+            "Стрельба (метательное)",
+            "Ремесло (картограф)",
+            "Кутёж",
+            "Рукопашный бой (двуручное)",
+            "Музицирование (барабан или рог)",
+            "Стрельба (арбалеты)",
+            "Тайные знаки (охотники)",
+            "Скрытность (на выбор)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Combat Aware",
+            "Demolisher",
+            "Rover",
+            "Tireless"
+          ],
+          "translation": [
+            "Бдительность",
+            "Разрушитель",
+            "Скиталец",
+            "Неутомимый"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Dwarf Greataxe",
+            "Dwarf Crossbow",
+            "Dwarf Crossbow Bolts",
+            "Breastplate",
+            "Mail Skirt",
+            "Plate Open Helm"
+          ],
+          "translation": [
+            "Гномья секира",
+            "Гномий арбалет",
+            "Гномьи арбалетные болты",
+            "Латная кираса",
+            "Кольчужная юбка",
+            "Открытый латный шлем"
+          ]
+        }
+      }
+    },
+    "0VjOjuel7YLSPZtK": {
+      "sourceName": "Brewer",
+      "name": "Пивовар",
+      "sourceDescriptionSha256": "c077ad7c74063238562e64290b59ad9d13e173b0f248562e4668ef3884f0343e",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.rPVUBtpgerLO6V95]{Пивовар}</p>",
+      "fields": {
+        "class.value": {
+          "source": "Burghers",
+          "translation": "Горожане"
+        },
+        "careergroup.value": {
+          "source": "Brewer",
+          "translation": "Пивовар"
+        },
+        "skills": {
+          "source": [
+            "Athletics",
+            "Consume Alcohol",
+            "Cool",
+            "Drive",
+            "Endurance",
+            "Entertain (Singing or Storytelling)",
+            "Evaluate",
+            "Melee (Basic or Two-handed)",
+            "Perception",
+            "Trade (Brewer)",
+            "Charm",
+            "Dodge",
+            "Heal",
+            "Gossip",
+            "Language (Guilder)",
+            "Ranged (Crossbow or Throwing)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Кутёж",
+            "Хладнокровие",
+            "Вождение",
+            "Стойкость",
+            "Артистизм (пение или сказительство)",
+            "Оценка",
+            "Рукопашный бой (основное или двуручное)",
+            "Наблюдательность",
+            "Ремесло (пивовар)",
+            "Обаяние",
+            "Уклонение",
+            "Лечение",
+            "Сплетничество",
+            "Язык (гильдейский)",
+            "Стрельба (арбалеты или метательное)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Dealmaker",
+            "Gregarious",
+            "Liquid Fortification",
+            "Sturdy"
+          ],
+          "translation": [
+            "Коммерсант",
+            "Общительность",
+            "Жидкая храбрость",
+            "Бугай"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Tankard",
+            "Ale Keg",
+            "Book (Recipe)",
+            "Dwarf Axe",
+            "Breastplate",
+            "Mail Skirt",
+            "Plate Open Helm"
+          ],
+          "translation": [
+            "Кружка",
+            "Бочонок пива",
+            "Книга (рецепты)",
+            "Гномий топор",
+            "Латная кираса",
+            "Кольчужная юбка",
+            "Открытый латный шлем"
+          ]
+        }
+      }
+    },
+    "0aMHxSwv90z7x9QQ": {
+      "sourceName": "Stoneshaper",
+      "name": "Камнерез",
+      "sourceDescriptionSha256": "8a04de936d330d16903db3e61eaeacec0c002c0abf1672f6937dd18d0e1b5ed7",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.2sU1fo8k3mXEEd4v#stoneshaper]{Камнерезы} заменяют 2-ю ступень карьеры «@UUID[Compendium.wfrp4e-core.journals.JournalEntry.wczCPcuHT4VQDLpL.JournalEntryPage.GWrZq3xoRSsDnQe0]{Ремесленник}». Характеристика соответствующей ступени карьеры заменяется на Инициативу.</p><h4 class=\"no-toc\"></h4>",
+      "fields": {
+        "class.value": {
+          "source": "Burghers",
+          "translation": "Горожане"
+        },
+        "careergroup.value": {
+          "source": "Artisan",
+          "translation": "Ремесленник"
+        },
+        "skills": {
+          "source": [
+            "Athletics",
+            "Cool",
+            "Consume Alcohol",
+            "Dodge",
+            "Endurance",
+            "Evaluate",
+            "Stealth (Urban)",
+            "Trade (Any)",
+            "Climb",
+            "Language (Guilder)",
+            "Lore (Geology)",
+            "Navigation",
+            "Set Trap",
+            "Stealth (Underground)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Хладнокровие",
+            "Кутёж",
+            "Уклонение",
+            "Стойкость",
+            "Оценка",
+            "Скрытность (города)",
+            "Ремесло (на выбор)",
+            "Лазание",
+            "Язык (гильдейский)",
+            "Знание (геология)",
+            "Ориентирование",
+            "Обращение с ловушками",
+            "Скрытность (подземелья)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Enclosed Fighter",
+            "Entrenchment",
+            "Sixth Sense",
+            "Tireless"
+          ],
+          "translation": [
+            "Боец в тесноте",
+            "Укрепление позиции",
+            "Шестое чувство",
+            "Неутомимый"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Trade Tools (Mason)",
+            "Dwarf Warhammer"
+          ],
+          "translation": [
+            "Ремесленные инструменты (каменщик)",
+            "Гномий боевой молот"
+          ]
+        }
+      }
+    },
+    "30Igzfaa48RwZa0s": {
+      "sourceName": "Berserker Priest",
+      "name": "Жрец-берсерк",
+      "sourceDescriptionSha256": "94c8d6d877c2843b6056324e046c7aca45842d15e58aad2d79d5fc3efc726155",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.TbJo0d2j5W4Q0s19]{Жрец Рока}</p>",
+      "fields": {
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Doom Priest",
+          "translation": "Жрец Рока"
+        },
+        "skills": {
+          "source": [
+            "Art (Tattoo)",
+            "Consume Alcohol",
+            "Cool",
+            "Dodge",
+            "Endurance",
+            "Entertain (Storytelling)",
+            "Intimidate",
+            "Language (Battle Tongue)",
+            "Melee (Basic)",
+            "Play (Horn)",
+            "Leadership",
+            "Lore (Theology or Warfare)",
+            "Melee (Two-Handed)",
+            "Perception",
+            "Ranged (Throwing)",
+            "Runesmithing",
+            "Athletics",
+            "Lore (Runes)",
+            "Melee (Flail)",
+            "Secret Signs (Brotherhood of Grimnir)"
+          ],
+          "translation": [
+            "Искусство (Тату)",
+            "Кутёж",
+            "Хладнокровие",
+            "Уклонение",
+            "Стойкость",
+            "Артистизм (сказительство)",
+            "Запугивание",
+            "Язык (боевой арго)",
+            "Рукопашный бой (основное)",
+            "Музицирование (рожок)",
+            "Лидерство",
+            "Знание (теология или военное дело)",
+            "Рукопашный бой (двуручное)",
+            "Наблюдательность",
+            "Стрельба (метательное)",
+            "Ковка рун",
+            "Атлетика",
+            "Знание (руны)",
+            "Рукопашный бой (цепы)",
+            "Тайные знаки (Братство Гримнира)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Fearless (All)",
+            "Magic Defiance",
+            "Rune Magic (Weapon Runes)",
+            "War Leader"
+          ],
+          "translation": [
+            "Бесстрашие (всё)",
+            "Противостояние магии",
+            "Рунная магия (руны оружия)",
+            "Командир"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Wards of Grimnir",
+            "Two Chainaxes or Dwarf Throwing Axes",
+            "Gold Jewellery",
+            "Apprentice Glorifier"
+          ],
+          "translation": [
+            "Обереги Гримнира",
+            "Два топора на цепи или гномьих метательных топора",
+            "Золотые украшения",
+            "Ученик прославителя"
+          ]
+        }
+      }
+    },
+    "5Oss42ItrQjGToEv": {
+      "sourceName": "Glorifier",
+      "name": "Прославитель",
+      "sourceDescriptionSha256": "94c8d6d877c2843b6056324e046c7aca45842d15e58aad2d79d5fc3efc726155",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.TbJo0d2j5W4Q0s19]{Жрец Рока}</p>",
+      "fields": {
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Doom Priest",
+          "translation": "Жрец Рока"
+        },
+        "skills": {
+          "source": [
+            "Art (Tattoo)",
+            "Consume Alcohol",
+            "Cool",
+            "Dodge",
+            "Endurance",
+            "Entertain (Storytelling)",
+            "Intimidate",
+            "Language (Battle Tongue)",
+            "Melee (Basic)",
+            "Play (Horn)"
+          ],
+          "translation": [
+            "Искусство (Тату)",
+            "Кутёж",
+            "Хладнокровие",
+            "Уклонение",
+            "Стойкость",
+            "Артистизм (сказительство)",
+            "Запугивание",
+            "Язык (боевой арго)",
+            "Рукопашный бой (основное)",
+            "Музицирование (рожок)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Ancestral Grudge",
+            "Demolisher",
+            "Frenzy",
+            "Strong-minded"
+          ],
+          "translation": [
+            "Родовая обида",
+            "Разрушитель",
+            "Ярость",
+            "Твёрдость духа"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Dwarf Axe",
+            "Tattoos",
+            "Flask of Spirits",
+            "Mail Coat"
+          ],
+          "translation": [
+            "Гномий топор",
+            "Татуировки",
+            "Фляжка с крепкой выпивкой",
+            "Кольчуга"
+          ]
+        }
+      }
+    },
+    "8lybzOkmyJ0qzFEb": {
+      "sourceName": "Grudgemaster",
+      "name": "Мастер обид",
+      "sourceDescriptionSha256": "52fce408ee6e746420b93c6675e63f030172e9797711378f2b85ccf02cf6916f",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.V3eCexb4ptC92Ny7#grudgemaster]{Мастера обид} заменяют 3-ю ступень карьеры «@UUID[Compendium.wfrp4e-core.journals.JournalEntry.wczCPcuHT4VQDLpL.JournalEntryPage.uIKbkjQpNUCGIQRv]{Законник}».</p>",
+      "fields": {
+        "class.value": {
+          "source": "Academics",
+          "translation": "Книгочеи"
+        },
+        "careergroup.value": {
+          "source": "Lawyer",
+          "translation": "Законник"
+        },
+        "skills": {
+          "source": [
+            "Consume Alcohol",
+            "Endurance",
+            "Haggle",
+            "Language (Classical)",
+            "Lore (Law)",
+            "Lore (Theology)",
+            "Perception",
+            "Research",
+            "Athletics",
+            "Evaluate",
+            "Intimidate",
+            "Navigation",
+            "Stealth (Underground)",
+            "Lore (Heraldry or History)",
+            "Intuition",
+            "Language (Any One)",
+            "Lore (Any One)",
+            "Secret Signs (Guilder)"
+          ],
+          "translation": [
+            "Кутёж",
+            "Стойкость",
+            "Торговля",
+            "Язык (классический)",
+            "Знание (закон)",
+            "Знание (теология)",
+            "Наблюдательность",
+            "Книжные изыскания",
+            "Атлетика",
+            "Оценка",
+            "Запугивание",
+            "Ориентирование",
+            "Скрытность (подземелья)",
+            "Знание (геральдика или история)",
+            "Интуиция",
+            "Язык (любой один)",
+            "Знание (любое одно)",
+            "Тайные знаки (одна из гильдий)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Ancestral Grudge",
+            "Bookish",
+            "Long Memory",
+            "Supportive"
+          ],
+          "translation": [
+            "Родовая обида",
+            "Книжный червь",
+            "Долгая память",
+            "Услужливость"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Research Archive",
+            "Beardling Apprentice",
+            "Key to the Hall of Remembering"
+          ],
+          "translation": [
+            "Исследовательский архив",
+            "Юнобородый ученик",
+            "Ключ от Зала памяти"
+          ]
+        }
+      }
+    },
+    "9L9I5bHLJabDPfUk": {
+      "sourceName": "Guild Engineer",
+      "name": "Гильдейский инженер",
+      "sourceDescriptionSha256": "203d120d7bb151b9fa014021787e866e3ecb88795d37dc4ea27733aeec4f3d4d",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.jkXHadBFgM5tvHnS#guild-engineer]{Гильдейские инженеры} заменяют 2-ю ступень карьеры «@UUID[Compendium.wfrp4e-core.journals.JournalEntry.wczCPcuHT4VQDLpL.JournalEntryPage.hVKMI3xwuUpO3P6c]{Инженер}» или «@UUID[Compendium.wfrp4e-up-in-arms.journals.JournalEntry.PgIAJWjuYUxR8NRc.JournalEntryPage.KID8Xu7W7Jvygl9K]{Артиллерист}» (<strong>Во всеоружии</strong>).</p>",
+      "fields": {
+        "class.value": {
+          "source": "Academics",
+          "translation": "Книгочеи"
+        },
+        "careergroup.value": {
+          "source": "Engineer",
+          "translation": "Инженер"
+        },
+        "skills": {
+          "source": [
+            "Consume Alcohol",
+            "Cool",
+            "Endurance",
+            "Language (Classical)",
+            "Lore (Engineer)",
+            "Perception",
+            "Ranged (Blackpowder)",
+            "Trade (Engineer)",
+            "Dodge",
+            "Drive",
+            "Melee (Any One)",
+            "Ranged (Any One)",
+            "Research",
+            "Trade (Any One)"
+          ],
+          "translation": [
+            "Кутёж",
+            "Хладнокровие",
+            "Стойкость",
+            "Язык (классический)",
+            "Знание (инженерное дело)",
+            "Наблюдательность",
+            "Стрельба (пороховое)",
+            "Ремесло (инженер)",
+            "Уклонение",
+            "Вождение",
+            "Рукопашный бой (на выбор)",
+            "Стрельба (на выбор)",
+            "Книжные изыскания",
+            "Ремесло (на выбор)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Craftsman (Engineer)",
+            "Crew Commander",
+            "Entrenchment",
+            "Orientation"
+          ],
+          "translation": [
+            "Умелец (инженер)",
+            "Командир расчёта",
+            "Укрепление позиции",
+            "Чувство направления"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Trade Tools (Engineer)",
+            "Dwarf Warhammer or Dwarf Greathammer",
+            "Dwarf Handgun or Dwarf Pistol",
+            "Gromril Suit",
+            "Telescope"
+          ],
+          "translation": [
+            "Инструменты ремесленника (инженер)",
+            "Гномий боевой молот или гномий двуручный молот",
+            "Гномья аркебуза или гномий пистолет",
+            "Комплект громриловой брони",
+            "Зрительная труба"
+          ]
+        }
+      }
+    },
+    "9kxMveu6xf58QF87": {
+      "sourceName": "Mountaineer",
+      "name": "Горец",
+      "sourceDescriptionSha256": "2f97e1d0735a962d4bb07c484daad0234ec0146f4e43f3465ba4f097042e906a",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.qdrVQaSEERSAHGp6]{Егерь карака}</p>",
+      "fields": {
+        "class.value": {
+          "source": "Rangers",
+          "translation": "Странники"
+        },
+        "careergroup.value": {
+          "source": "Karak Ranger",
+          "translation": "Егерь карака"
+        },
+        "skills": {
+          "source": [
+            "Athletics",
+            "Climb",
+            "Cool",
+            "Dodge",
+            "Endurance",
+            "Melee (Basic)",
+            "Outdoor Survival",
+            "Perception",
+            "Ranged (Throwing)",
+            "Trade (Cartographer)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Лазание",
+            "Хладнокровие",
+            "Уклонение",
+            "Стойкость",
+            "Рукопашный бой (основное)",
+            "Выживание",
+            "Наблюдательность",
+            "Стрельба (метательное)",
+            "Ремесло (картограф)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Orientation",
+            "Stone Soup",
+            "Strider (Any One)",
+            "Strong Back"
+          ],
+          "translation": [
+            "Чувство направления",
+            "Каменный суп",
+            "Проходимец (на выбор)",
+            "Сильная спина"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Dwarf Axe",
+            "Dwarf Throwing Axe",
+            "Mail Coat",
+            "Sturdy Boots",
+            "Rope"
+          ],
+          "translation": [
+            "Гномий топор",
+            "Гномий метательный топор",
+            "Кольчуга",
+            "Крепкие сапоги",
+            "Верёвка"
+          ]
+        }
+      }
+    },
+    "9nltX1RnFc9JBOMP": {
+      "sourceName": "Hearthseer",
+      "name": "Провидец очага",
+      "sourceDescriptionSha256": "c08936bbaa9c7260190ce9d613cca90b14151f0679b453e1ab38053336f08455",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.f0Obua2spiHsYxG7]{Жрец Очага}</p>",
+      "fields": {
+        "class.value": {
+          "source": "Academics",
+          "translation": "Книгочеи"
+        },
+        "careergroup.value": {
+          "source": "Hearth Priest",
+          "translation": "Жрец Очага"
+        },
+        "skills": {
+          "source": [
+            "Art (Any One)",
+            "Charm",
+            "Cool",
+            "Consume Alcohol",
+            "Endurance",
+            "Entertain (Any One)",
+            "Gossip",
+            "Heal",
+            "Melee (Basic or Two-handed)",
+            "Trade (Brewer or Cook)",
+            "Intimidate",
+            "Intuition",
+            "Leadership",
+            "Lore (Runes or Theology)",
+            "Perception",
+            "Runesmithing",
+            "Language (Any One)",
+            "Lore (Medicine or Anatomy)",
+            "Research",
+            "Trade (Any One)"
+          ],
+          "translation": [
+            "Искусство (на выбор)",
+            "Обаяние",
+            "Хладнокровие",
+            "Кутёж",
+            "Стойкость",
+            "Артистизм (на выбор)",
+            "Сплетничество",
+            "Лечение",
+            "Рукопашный бой (основное или двуручное)",
+            "Ремесло (пивовар или повар)",
+            "Запугивание",
+            "Интуиция",
+            "Лидерство",
+            "Знание (руны или теология)",
+            "Наблюдательность",
+            "Ковка рун",
+            "Язык (любой один)",
+            "Знание (медицина или анатомия)",
+            "Книжные изыскания",
+            "Ремесло (на выбор)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Magical Sense",
+            "Master Rune Magic (Talismanic Runes)",
+            "Menacing",
+            "Pure Soul"
+          ],
+          "translation": [
+            "Магическое чутьё",
+            "Мастер рунной магии (руны-талисманы)",
+            "Грозный вид",
+            "Духовная чистота"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Runic Shield"
+          ],
+          "translation": [
+            "Рунический щит"
+          ]
+        }
+      }
+    },
+    "A4AHJtsWvRc7IbxS": {
+      "sourceName": "Forgelord",
+      "name": "Владыка кузни",
+      "sourceDescriptionSha256": "cbda9121ea7b01a289f3b6be20b0acba45890f44482260da5a9988bc984d7b38",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.VilPSenjmyt3wD0y]{Жрец Кузни}</p>",
+      "fields": {
+        "class.value": {
+          "source": "Academics",
+          "translation": "Книгочеи"
+        },
+        "careergroup.value": {
+          "source": "Forge Priest",
+          "translation": "Жрец Кузни"
+        },
+        "skills": {
+          "source": [
+            "Art (Sculpture or Engraving)",
+            "Cool",
+            "Consume Alcohol",
+            "Endurance",
+            "Entertain (Singing)",
+            "Evaluate",
+            "Haggle",
+            "Lore (Geology or Metallurgy)",
+            "Melee (Basic or Two-handed)",
+            "Trade (Any One)",
+            "Language (Battle or Guilder)",
+            "Leadership",
+            "Lore (Runes or Theology)",
+            "Research",
+            "Runesmithing",
+            "Secret Signs (Miner or Guilder)",
+            "Climb",
+            "Lore (Any One)",
+            "Navigation",
+            "Perception",
+            "Intimidate",
+            "Intuition"
+          ],
+          "translation": [
+            "Искусство (скульптура или гравировка)",
+            "Хладнокровие",
+            "Кутёж",
+            "Стойкость",
+            "Артистизм (пение)",
+            "Оценка",
+            "Торговля",
+            "Знание (геология или металлургия)",
+            "Рукопашный бой (основное или двуручное)",
+            "Ремесло (на выбор)",
+            "Язык (боевой или гильдейский)",
+            "Лидерство",
+            "Знание (руны или теология)",
+            "Книжные изыскания",
+            "Ковка рун",
+            "Тайные знаки (рудокопы или гильдии)",
+            "Лазание",
+            "Знание (любое одно)",
+            "Ориентирование",
+            "Наблюдательность",
+            "Запугивание",
+            "Интуиция"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Iron Will",
+            "Master Rune Magic (All Forms)",
+            "Pure Soul",
+            "Rune Magic (all Forms)"
+          ],
+          "translation": [
+            "Железная воля",
+            "Мастер рунной магии (все виды)",
+            "Духовная чистота",
+            "Рунная магия (все виды)"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Runic Hammer"
+          ],
+          "translation": [
+            "Рунический молот"
+          ]
+        }
+      }
+    },
+    "Ars0LeKylvhYRnyy": {
+      "sourceName": "Hammerer",
+      "name": "Молотобоец",
+      "sourceDescriptionSha256": "467f4a369794859428cf5989ca2edfc2dc13d1f7d6c1f9b6c4c3611896f20889",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.QaEN7G9bQ7LQBViX]{Молотобоец}</p><p></p>",
+      "fields": {
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Hammerer",
+          "translation": "Молотобоец"
+        },
+        "skills": {
+          "source": [
+            "Climb",
+            "Consume Alcohol",
+            "Cool",
+            "Dodge",
+            "Endurance",
+            "Language (Battle Tongue)",
+            "Melee (Basic)",
+            "Melee (Two-Handed)",
+            "Perception",
+            "Play (Drum or Horn)",
+            "Athletics",
+            "Gamble",
+            "Heal",
+            "Intimidate",
+            "Intuition",
+            "Lore (Heraldry)"
+          ],
+          "translation": [
+            "Лазание",
+            "Кутёж",
+            "Хладнокровие",
+            "Уклонение",
+            "Стойкость",
+            "Язык (боевой арго)",
+            "Рукопашный бой (основное)",
+            "Рукопашный бой (двуручное)",
+            "Наблюдательность",
+            "Музицирование (барабан или рог)",
+            "Атлетика",
+            "Азартные игры",
+            "Лечение",
+            "Запугивание",
+            "Интуиция",
+            "Знание (геральдика)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Drilled",
+            "Kingsguard",
+            "Strike to Stun",
+            "Tireless"
+          ],
+          "translation": [
+            "Строевая подготовка",
+            "Королевский страж",
+            "Ошеломляющий удар",
+            "Неутомимый"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Dwarf Greathammer",
+            "Breastplate",
+            "Mail Skirt",
+            "Plate Open Helm"
+          ],
+          "translation": [
+            "Гномий двуручный молот",
+            "Латная кираса",
+            "Кольчужная юбка",
+            "Открытый латный шлем"
+          ]
+        }
+      }
+    },
+    "D3hlQSDCe7irzYID": {
+      "sourceName": "Apprentice Brewer",
+      "name": "Ученик пивовара",
+      "sourceDescriptionSha256": "c077ad7c74063238562e64290b59ad9d13e173b0f248562e4668ef3884f0343e",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.rPVUBtpgerLO6V95]{Пивовар}</p>",
+      "fields": {
+        "class.value": {
+          "source": "Burghers",
+          "translation": "Горожане"
+        },
+        "careergroup.value": {
+          "source": "Brewer",
+          "translation": "Пивовар"
+        },
+        "skills": {
+          "source": [
+            "Athletics",
+            "Consume Alcohol",
+            "Cool",
+            "Drive",
+            "Endurance",
+            "Entertain (Singing or Storytelling)",
+            "Evaluate",
+            "Melee (Basic or Two-handed)",
+            "Perception",
+            "Trade (Brewer)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Кутёж",
+            "Хладнокровие",
+            "Вождение",
+            "Стойкость",
+            "Артистизм (пение или сказительство)",
+            "Оценка",
+            "Рукопашный бой (основное или двуручное)",
+            "Наблюдательность",
+            "Ремесло (пивовар)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Carouser",
+            "Craftsman (Brewer)",
+            "Strong Back",
+            "Very Strong"
+          ],
+          "translation": [
+            "Заядлый кутила",
+            "Ремесленник (пивовар)",
+            "Сильная спина",
+            "Силач"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Trade Tools (Brewer)",
+            "Mop and Bucket"
+          ],
+          "translation": [
+            "Ремесленные инструменты (пивовар)",
+            "Швабра и ведро"
+          ]
+        }
+      }
+    },
+    "DQaPn5HmLL5EVdWT": {
+      "sourceName": "Shieldbreaker",
+      "name": "Щитолом",
+      "sourceDescriptionSha256": "ef4ff5fe0d496b94785e2acc9c0109968c4c8a11447c7832bfb5fe541e224b7b",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.JV6RxsA7oABzeqjS]{Железолом}</p>",
+      "fields": {
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Iron Breaker",
+          "translation": "Железолом"
+        },
+        "skills": {
+          "source": [
+            "Athletics",
+            "Climb",
+            "Cool",
+            "Dodge",
+            "Endurance",
+            "Intimidate",
+            "Language (Battle Tongue)",
+            "Melee (Basic)",
+            "Play (Drum or Horn)",
+            "Stealth (Underground)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Лазание",
+            "Хладнокровие",
+            "Уклонение",
+            "Стойкость",
+            "Запугивание",
+            "Язык (боевой арго)",
+            "Рукопашный бой (основное)",
+            "Музицирование (барабан или рог)",
+            "Скрытность (подземелья)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Orientation",
+            "Strider (Rocky)",
+            "Strong Back",
+            "Warrior Born"
+          ],
+          "translation": [
+            "Чувство направления",
+            "Проходимец (скалы)",
+            "Сильная спина",
+            "Прирождённый воин"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Dwarf Axe or Dwarf Warhammer",
+            "Shield",
+            "Mail Coat",
+            "Leather Leggings",
+            "Rope"
+          ],
+          "translation": [
+            "Гномий топор или гномий боевой молот",
+            "Щит",
+            "Кольчуга",
+            "Кожаные штаны",
+            "Верёвка"
+          ]
+        }
+      }
+    },
+    "GI8r9LegLhNb4SnQ": {
+      "sourceName": "Hearth Priest",
+      "name": "Жрец Очага",
+      "sourceDescriptionSha256": "c08936bbaa9c7260190ce9d613cca90b14151f0679b453e1ab38053336f08455",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.f0Obua2spiHsYxG7]{Жрец Очага}</p>",
+      "fields": {
+        "class.value": {
+          "source": "Academics",
+          "translation": "Книгочеи"
+        },
+        "careergroup.value": {
+          "source": "Hearth Priest",
+          "translation": "Жрец Очага"
+        },
+        "skills": {
+          "source": [
+            "Art (Any One)",
+            "Charm",
+            "Cool",
+            "Consume Alcohol",
+            "Endurance",
+            "Entertain (Any One)",
+            "Gossip",
+            "Heal",
+            "Melee (Basic or Two-handed)",
+            "Trade (Brewer or Cook)",
+            "Intimidate",
+            "Intuition",
+            "Leadership",
+            "Lore (Runes or Theology)",
+            "Perception",
+            "Runesmithing"
+          ],
+          "translation": [
+            "Искусство (на выбор)",
+            "Обаяние",
+            "Хладнокровие",
+            "Кутёж",
+            "Стойкость",
+            "Артистизм (на выбор)",
+            "Сплетничество",
+            "Лечение",
+            "Рукопашный бой (основное или двуручное)",
+            "Ремесло (пивовар или повар)",
+            "Запугивание",
+            "Интуиция",
+            "Лидерство",
+            "Знание (руны или теология)",
+            "Наблюдательность",
+            "Ковка рун"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Liquid Fortification",
+            "Rune Magic (Protection Runes and Talismanic Runes)",
+            "Supportive",
+            "Surgery"
+          ],
+          "translation": [
+            "Жидкая храбрость",
+            "Рунная магия (защитные руны и руны-талисманы)",
+            "Услужливость",
+            "Хирург"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Cult Medallion",
+            "Dwarf Axe",
+            "Shield",
+            "Trade Tools (Smith)",
+            "Breastplate",
+            "Mail Skirt",
+            "Plate Open Helm"
+          ],
+          "translation": [
+            "Культовый медальон",
+            "Гномий топор",
+            "Щит",
+            "Ремесленные инструменты (кузнец)",
+            "Латная кираса",
+            "Кольчужная юбка",
+            "Открытый латный шлем"
+          ]
+        }
+      }
+    },
+    "HXIyeyCITVdkQ25k": {
+      "sourceName": "Thunderer",
+      "name": "Громобой",
+      "sourceDescriptionSha256": "925350a36d143fdd8fab5fa1b76ae12fa316e8aa07aebe469ba0e0a92846a835",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.qmtRA6uyaw9vQD9x#thunderer]{Громобои} заменяют 2-ю ступень карьеры «@UUID[Compendium.wfrp4e-core.journals.JournalEntry.wczCPcuHT4VQDLpL.JournalEntryPage.1OTZ386bMWJ6wfzX]{Солдат}» или «@UUID[Compendium.wfrp4e-up-in-arms.journals.JournalEntry.PgIAJWjuYUxR8NRc.JournalEntryPage.hCtfLrI7R6mJg6YV]{Аркебузир}» (<strong>Во всеоружии</strong>).</p><h4 class=\"no-toc\"></h4>",
+      "fields": {
+        "class.value": {
+          "source": "Warrioris",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Soldier",
+          "translation": "Солдат"
+        },
+        "skills": {
+          "source": [
+            "Athletics",
+            "Climb",
+            "Cool",
+            "Dodge",
+            "Endurance",
+            "Language (Battle)",
+            "Melee (Basic)",
+            "Play (Drum or Fife)",
+            "Evaluate",
+            "Gamble",
+            "Intimidate",
+            "Outdoor Survival",
+            "Ranged (Engineering)",
+            "Trade (Gunsmith)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Лазание",
+            "Хладнокровие",
+            "Уклонение",
+            "Стойкость",
+            "Язык (боевой арго)",
+            "Рукопашный бой (основное)",
+            "Музицирование (барабан или флейта)",
+            "Оценка",
+            "Азартные игры",
+            "Запугивание",
+            "Выживание",
+            "Стрельба (инженерное)",
+            "Ремесло (ружейник)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Dragon Belcher",
+            "Drilled",
+            "Tireless",
+            "Unshakable"
+          ],
+          "translation": [
+            "Драконье дыхание",
+            "Строевая подготовка",
+            "Неутомимый",
+            "Стреляный боец"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Dwarf Handgun",
+            "Dwarf Bullets and Powder",
+            "Breastplate",
+            "Mail Skirt",
+            "Plate Open Helm"
+          ],
+          "translation": [
+            "Гномья аркебуза",
+            "Гномьи пули и порох",
+            "Латная кираса",
+            "Кольчужная юбка",
+            "Открытый латный шлем"
+          ]
+        }
+      }
+    },
+    "IJzMt8xbrJtBxABY": {
+      "sourceName": "Forge Priest",
+      "name": "Жрец Кузни",
+      "sourceDescriptionSha256": "cbda9121ea7b01a289f3b6be20b0acba45890f44482260da5a9988bc984d7b38",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.VilPSenjmyt3wD0y]{Жрец Кузни}</p>",
+      "fields": {
+        "class.value": {
+          "source": "Academics",
+          "translation": "Книгочеи"
+        },
+        "careergroup.value": {
+          "source": "Forge Priest",
+          "translation": "Жрец Кузни"
+        },
+        "skills": {
+          "source": [
+            "Art (Sculpture or Engraving)",
+            "Cool",
+            "Consume Alcohol",
+            "Endurance",
+            "Entertain (Singing)",
+            "Evaluate",
+            "Haggle",
+            "Lore (Geology or Metallurgy)",
+            "Melee (Basic or Two-handed)",
+            "Trade (Any One)",
+            "Language (Battle or Guilder)",
+            "Leadership",
+            "Lore (Runes or Theology)",
+            "Research",
+            "Runesmithing",
+            "Secret Signs (Miner or Guilder)"
+          ],
+          "translation": [
+            "Искусство (скульптура или гравировка)",
+            "Хладнокровие",
+            "Кутёж",
+            "Стойкость",
+            "Артистизм (пение)",
+            "Оценка",
+            "Торговля",
+            "Знание (геология или металлургия)",
+            "Рукопашный бой (основное или двуручное)",
+            "Ремесло (на выбор)",
+            "Язык (боевой или гильдейский)",
+            "Лидерство",
+            "Знание (руны или теология)",
+            "Книжные изыскания",
+            "Ковка рун",
+            "Тайные знаки (рудокопы или гильдии)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Bludgeoner",
+            "Detect Artefact",
+            "Rune Magic (Protection Runes)",
+            "Sturdy"
+          ],
+          "translation": [
+            "Дубинщик",
+            "Распознание артефакта",
+            "Рунная магия (защитные руны)",
+            "Бугай"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Dwarf Warhammer",
+            "Trade Tools (Any One)",
+            "Breastplate",
+            "Mail Skirt",
+            "Plate Open Helm or Miner's Helm (Open)"
+          ],
+          "translation": [
+            "Гномий боевой молот",
+            "Ремесленные инструменты (на выбор)",
+            "Латная кираса",
+            "Кольчужная юбка",
+            "Открытый латный шлем или шахтёрский шлем (открытый)"
+          ]
+        }
+      }
+    },
+    "JvkzJukqh0si0nvI": {
+      "sourceName": "Karak Lord",
+      "name": "Владыка карака",
+      "sourceDescriptionSha256": "6359653cdb2ec7bc835a72e271bb53112f5e0f1ae5efc7e2ab63b0cc83fafd5a",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.nAZIg7F5Z4ugswxp]{Тан}</p>",
+      "fields": {
+        "class.value": {
+          "source": "Courtiers",
+          "translation": "Придворные"
+        },
+        "careergroup.value": {
+          "source": "Thane",
+          "translation": "Тан"
+        },
+        "skills": {
+          "source": [
+            "Athletics",
+            "Consume Alcohol",
+            "Dodge",
+            "Gamble",
+            "Leadership",
+            "Lore (Heraldry or History)",
+            "Melee (Basic or Two-handed)",
+            "Ranged (Crossbow or Blackpowder)",
+            "Secret Signs (Guilder)",
+            "Trade (Any One)",
+            "Art (Writing)",
+            "Charm",
+            "Cool",
+            "Evaluate",
+            "Lore (Local or Politics)",
+            "Language (Any One)",
+            "Endurance",
+            "Haggle",
+            "Intimidate",
+            "Intuition"
+          ],
+          "translation": [
+            "Атлетика",
+            "Кутёж",
+            "Уклонение",
+            "Азартные игры",
+            "Лидерство",
+            "Знание (геральдика или история)",
+            "Рукопашный бой (основное или двуручное)",
+            "Стрельба (арбалеты или пороховое)",
+            "Тайные знаки (одна из гильдий)",
+            "Ремесло (на выбор)",
+            "Искусство (письмо)",
+            "Обаяние",
+            "Хладнокровие",
+            "Оценка",
+            "Знание (местность или политика)",
+            "Язык (любой один)",
+            "Стойкость",
+            "Торговля",
+            "Запугивание",
+            "Интуиция"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Iron Will",
+            "Long Memory",
+            "Public Speaker",
+            "Wealthy"
+          ],
+          "translation": [
+            "Железная воля",
+            "Долгая память",
+            "Оратор",
+            "Богач"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Army of Dwarf Warriors",
+            "Runic Wargear",
+            "Oath Stone",
+            "1000",
+            "Jewellery worth 500 GC"
+          ],
+          "translation": [
+            "Армия гномьих воинов",
+            "Руническое боевое снаряжение",
+            "Камень клятв",
+            "1000",
+            "Украшения стоимостью 500 ЗК"
+          ]
+        }
+      }
+    },
+    "KTkIhVBYei2TEiNj": {
+      "sourceName": "Gate Keeper",
+      "name": "Хранитель врат",
+      "sourceDescriptionSha256": "467f4a369794859428cf5989ca2edfc2dc13d1f7d6c1f9b6c4c3611896f20889",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.QaEN7G9bQ7LQBViX]{Молотобоец}</p><p></p>",
+      "fields": {
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Hammerer",
+          "translation": "Молотобоец"
+        },
+        "skills": {
+          "source": [
+            "Climb",
+            "Consume Alcohol",
+            "Cool",
+            "Dodge",
+            "Endurance",
+            "Language (Battle Tongue)",
+            "Melee (Basic)",
+            "Melee (Two-Handed)",
+            "Perception",
+            "Play (Drum or Horn)",
+            "Athletics",
+            "Gamble",
+            "Heal",
+            "Intimidate",
+            "Intuition",
+            "Lore (Heraldry)",
+            "Gossip",
+            "Leadership",
+            "Lore (Geology)",
+            "Navigation"
+          ],
+          "translation": [
+            "Лазание",
+            "Кутёж",
+            "Хладнокровие",
+            "Уклонение",
+            "Стойкость",
+            "Язык (боевой арго)",
+            "Рукопашный бой (основное)",
+            "Рукопашный бой (двуручное)",
+            "Наблюдательность",
+            "Музицирование (барабан или рог)",
+            "Атлетика",
+            "Азартные игры",
+            "Лечение",
+            "Запугивание",
+            "Интуиция",
+            "Знание (геральдика)",
+            "Сплетничество",
+            "Лидерство",
+            "Знание (геология)",
+            "Ориентирование"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Enclosed Fighter",
+            "Unshakable",
+            "Very Strong",
+            "War Leader"
+          ],
+          "translation": [
+            "Боец в тесноте",
+            "Стреляный боец",
+            "Силач",
+            "Командир"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Gate Key",
+            "Runic Hammer or Runic Battle Standard",
+            "Shield",
+            "Unit of Hammerers"
+          ],
+          "translation": [
+            "Ключ от врат",
+            "Рунический молот или руническое боевое знамя",
+            "Щит",
+            "Отряд молотобойцев"
+          ]
+        }
+      }
+    },
+    "KjR4PhH0hD4p07sX": {
+      "sourceName": "Apprentice Runesmith",
+      "name": "Ученик рунного кователя",
+      "sourceDescriptionSha256": "836973daa9373993382c4eb330d74b57cbf2cc686b5bd0a5b4d727a4dee5c2d6",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.9dhNVsbORRzqH0gJ]{Рунный кователь}</p>",
+      "fields": {
+        "class.value": {
+          "source": "Academics",
+          "translation": "Книгочеи"
+        },
+        "careergroup.value": {
+          "source": "Runesmith",
+          "translation": "Рунный кователь"
+        },
+        "skills": {
+          "source": [
+            "Art (Sculpture or Engraving)",
+            "Cool",
+            "Consume Alcohol",
+            "Endurance",
+            "Evaluate",
+            "Intuition",
+            "Lore (Runes)",
+            "Runesmithing",
+            "Melee (Basic or Two-Handed)",
+            "Trade (Smith)"
+          ],
+          "translation": [
+            "Искусство (скульптура или гравировка)",
+            "Хладнокровие",
+            "Кутёж",
+            "Стойкость",
+            "Оценка",
+            "Интуиция",
+            "Знание (руны)",
+            "Ковка рун",
+            "Рукопашный бой (основное или двуручное)",
+            "Ремесло (кузнец)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Detect Artefact",
+            "Magic Resistance",
+            "Rune Magic (Rune of Striking)",
+            "Strong Back"
+          ],
+          "translation": [
+            "Распознание артефакта",
+            "Устойчивость к магии",
+            "Рунная магия (Руна удара)",
+            "Сильная спина"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Trade Tools (Smith)",
+            "Dwarf Warhammer or Dwarf Greathammer",
+            "Breastplate",
+            "Mail Skirt",
+            "Plate Open Helm"
+          ],
+          "translation": [
+            "Ремесленные инструменты (кузнец)",
+            "Гномий боевой молот или гномий двуручный молот",
+            "Латная кираса",
+            "Кольчужная юбка",
+            "Открытый латный шлем"
+          ]
+        }
+      }
+    },
+    "LvKacTMWlTypaNTK": {
+      "sourceName": "Forgemaster",
+      "name": "Мастер кузни",
+      "sourceDescriptionSha256": "cbda9121ea7b01a289f3b6be20b0acba45890f44482260da5a9988bc984d7b38",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.VilPSenjmyt3wD0y]{Жрец Кузни}</p>",
+      "fields": {
+        "class.value": {
+          "source": "Academics",
+          "translation": "Книгочеи"
+        },
+        "careergroup.value": {
+          "source": "Forge Priest",
+          "translation": "Жрец Кузни"
+        },
+        "skills": {
+          "source": [
+            "Art (Sculpture or Engraving)",
+            "Cool",
+            "Consume Alcohol",
+            "Endurance",
+            "Entertain (Singing)",
+            "Evaluate",
+            "Haggle",
+            "Lore (Geology or Metallurgy)",
+            "Melee (Basic or Two-handed)",
+            "Trade (Any One)",
+            "Language (Battle or Guilder)",
+            "Leadership",
+            "Lore (Runes or Theology)",
+            "Research",
+            "Runesmithing",
+            "Secret Signs (Miner or Guilder)",
+            "Climb",
+            "Lore (Any One)",
+            "Navigation",
+            "Perception"
+          ],
+          "translation": [
+            "Искусство (скульптура или гравировка)",
+            "Хладнокровие",
+            "Кутёж",
+            "Стойкость",
+            "Артистизм (пение)",
+            "Оценка",
+            "Торговля",
+            "Знание (геология или металлургия)",
+            "Рукопашный бой (основное или двуручное)",
+            "Ремесло (на выбор)",
+            "Язык (боевой или гильдейский)",
+            "Лидерство",
+            "Знание (руны или теология)",
+            "Книжные изыскания",
+            "Ковка рун",
+            "Тайные знаки (рудокопы или гильдии)",
+            "Лазание",
+            "Знание (любое одно)",
+            "Ориентирование",
+            "Наблюдательность"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Forgefire",
+            "Magic Defiance",
+            "Master Tradesman (Any One)",
+            "Rune Magic (Armour Runes and Engineering Runes)"
+          ],
+          "translation": [
+            "Кузнечный огонь",
+            "Противостояние магии",
+            "Мастер своего дела (на выбор)",
+            "Рунная магия (руны брони и инженерные руны)"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Temple",
+            "Dwarf Greathammer",
+            "Gromril Suit",
+            "Beardling Initiate"
+          ],
+          "translation": [
+            "Храм",
+            "Гномий двуручный молот",
+            "Комплект громриловой брони",
+            "Юнобородый послушник"
+          ]
+        }
+      }
+    },
+    "MGmMnDKww0n8Kdnh": {
+      "sourceName": "Brother of Grimnir",
+      "name": "Брат Гримнира",
+      "sourceDescriptionSha256": "bd461512bc75faf3b615e5eec6fafdd3ab76611d73fc51dbcaebe0394d08771b",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.fJoZHg4UQa1NNdoo#brother-of-grimnir]{Братья Гримнира} заменяют 2-ю ступень карьеры «@UUID[Compendium.wfrp4e-core.journals.JournalEntry.wczCPcuHT4VQDLpL.JournalEntryPage.5leTOZ6Wj35bS1IV#♟-giant-slayer]{Убийца}».</p>",
+      "fields": {
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Slayer",
+          "translation": "Убийца"
+        },
+        "skills": {
+          "source": [
+            "Consume Alcohol",
+            "Cool",
+            "Dodge",
+            "Endurance",
+            "Gamble",
+            "Heal",
+            "Lore (Trolls)",
+            "Melee (Basic)",
+            "Art (Tattoo)",
+            "Intimidate",
+            "Language (Battle)",
+            "Melee (Two-handed)",
+            "Outdoor Survival",
+            "Secret Signs (Brotherhood of Grimnir)"
+          ],
+          "translation": [
+            "Кутёж",
+            "Хладнокровие",
+            "Уклонение",
+            "Стойкость",
+            "Азартные игры",
+            "Лечение",
+            "Знание (тролли)",
+            "Рукопашный бой (основное)",
+            "Искусство (Тату)",
+            "Запугивание",
+            "Язык (боевой арго)",
+            "Рукопашный бой (двуручное)",
+            "Выживание",
+            "Тайные знаки (Братство Гримнира)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Demolisher",
+            "Magic Defiance",
+            "Sharp",
+            "Very Strong"
+          ],
+          "translation": [
+            "Разрушитель",
+            "Противостояние магии",
+            "Проницательность",
+            "Силач"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Wards of Grimnir",
+            "Dwarf Axe or Dwarf Greataxe"
+          ],
+          "translation": [
+            "Обереги Гримнира",
+            "Гномий топор или гномья секира"
+          ]
+        }
+      }
+    },
+    "MY5B75DjYDJucqq4": {
+      "sourceName": "Loremaster",
+      "name": "Мудрец",
+      "sourceDescriptionSha256": "334b5990cdf872be701a2fa09a63e17755d55e52d1193844735722c95073eb70",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.YTrgryFaOxW5tXHO]{Рунотёс}</p><p></p>",
+      "fields": {
+        "class.value": {
+          "source": "Academics",
+          "translation": "Книгочеи"
+        },
+        "careergroup.value": {
+          "source": "Runescribe",
+          "translation": "Рунотёс"
+        },
+        "skills": {
+          "source": [
+            "Art (Writing)",
+            "Consume Alcohol",
+            "Entertain (Singing or Storytelling)",
+            "Evaluate",
+            "Gamble",
+            "Haggle",
+            "Language (Any One)",
+            "Lore (Any One)",
+            "Research",
+            "Stealth (Any One)",
+            "Gossip",
+            "Intuition",
+            "Lore (Any One)",
+            "Navigation",
+            "Perception",
+            "Trade (Any One)",
+            "Heal",
+            "Lore (Any One)",
+            "Outdoor Survival",
+            "Track",
+            "Cool",
+            "Lore (Any One)"
+          ],
+          "translation": [
+            "Искусство (письмо)",
+            "Кутёж",
+            "Артистизм (пение или сказительство)",
+            "Оценка",
+            "Азартные игры",
+            "Торговля",
+            "Язык (любой один)",
+            "Знание (любое одно)",
+            "Книжные изыскания",
+            "Скрытность (на выбор)",
+            "Сплетничество",
+            "Интуиция",
+            "Знание (любое одно)",
+            "Ориентирование",
+            "Наблюдательность",
+            "Ремесло (на выбор)",
+            "Лечение",
+            "Знание (любое одно)",
+            "Выживание",
+            "Выслеживание",
+            "Хладнокровие",
+            "Знание (любое одно)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Blather",
+            "Detect Artefact",
+            "Public Speaker",
+            "Tireless"
+          ],
+          "translation": [
+            "Трёп",
+            "Распознание артефакта",
+            "Оратор",
+            "Неутомимый"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Personal Study",
+            "Lorekeeper Apprentice"
+          ],
+          "translation": [
+            "Личный кабинет",
+            "Ученик хранителя знаний"
+          ]
+        }
+      }
+    },
+    "MwrR72MDY2rsuywh": {
+      "sourceName": "Doomseeker",
+      "name": "Искатель рока",
+      "sourceDescriptionSha256": "20f7b307067ec4376bbae10cdeba41ddff5911e5da5786551d0097b7fdd7c4ab",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.fJoZHg4UQa1NNdoo#doomseeker]{Искатели рока} заменяют 3-ю ступень карьеры «@UUID[Compendium.wfrp4e-core.journals.JournalEntry.wczCPcuHT4VQDLpL.JournalEntryPage.5leTOZ6Wj35bS1IV#♟-dragon-slayer]{Убийца}».</p>",
+      "fields": {
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Slayer",
+          "translation": "Убийца"
+        },
+        "skills": {
+          "source": [
+            "Consume Alcohol",
+            "Cool",
+            "Dodge",
+            "Endurance",
+            "Gamble",
+            "Heal",
+            "Lore (Trolls)",
+            "Melee (Basic)",
+            "Art (Tattoo)",
+            "Intimidate",
+            "Language (Battle Tongue)",
+            "Melee (Two-handed)",
+            "Outdoor Survival",
+            "Secret Signs (Brotherhood of Grimnir)",
+            "Athletics",
+            "Climb",
+            "Melee (Flail)",
+            "Perception"
+          ],
+          "translation": [
+            "Кутёж",
+            "Хладнокровие",
+            "Уклонение",
+            "Стойкость",
+            "Азартные игры",
+            "Лечение",
+            "Знание (тролли)",
+            "Рукопашный бой (основное)",
+            "Искусство (Тату)",
+            "Запугивание",
+            "Язык (боевой арго)",
+            "Рукопашный бой (двуручное)",
+            "Выживание",
+            "Тайные знаки (Братство Гримнира)",
+            "Атлетика",
+            "Лазание",
+            "Рукопашный бой (цепы)",
+            "Наблюдательность"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Ambidextrous",
+            "Combat Master",
+            "Glorious Demise",
+            "Whirlwind of Death"
+          ],
+          "translation": [
+            "Амбидекстр",
+            "Мастер боя",
+            "Славная гибель",
+            "Вихрь смерти"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Whirling Blades of Death",
+            "Whirling Blades of Death"
+          ],
+          "translation": [
+            "Вращающиеся клинки смерти",
+            "Вращающиеся клинки смерти"
+          ]
+        }
+      }
+    },
+    "OC2HfW9TDRuEnI3D": {
+      "sourceName": "Apprentice Runescribe",
+      "name": "Ученик рунотёса",
+      "sourceDescriptionSha256": "334b5990cdf872be701a2fa09a63e17755d55e52d1193844735722c95073eb70",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.YTrgryFaOxW5tXHO]{Рунотёс}</p><p></p>",
+      "fields": {
+        "class.value": {
+          "source": "Academics",
+          "translation": "Книгочеи"
+        },
+        "careergroup.value": {
+          "source": "Runescribe",
+          "translation": "Рунотёс"
+        },
+        "skills": {
+          "source": [
+            "Art (Writing)",
+            "Consume Alcohol",
+            "Entertain (Singing or Storytelling)",
+            "Evaluate",
+            "Gamble",
+            "Haggle",
+            "Language (Any One)",
+            "Lore (Any One)",
+            "Research",
+            "Stealth (Any One)"
+          ],
+          "translation": [
+            "Искусство (письмо)",
+            "Кутёж",
+            "Артистизм (пение или сказительство)",
+            "Оценка",
+            "Азартные игры",
+            "Торговля",
+            "Язык (любой один)",
+            "Знание (любое одно)",
+            "Книжные изыскания",
+            "Скрытность (на выбор)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Read/Write"
+          ],
+          "translation": [
+            "Грамотность"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Trade Tools (Engraver)",
+            "Stone Tablets",
+            "Metal Foil Sheets",
+            "Writing Kit",
+            "Books"
+          ],
+          "translation": [
+            "Инструменты гравёра",
+            "Каменные таблички",
+            "Листы металлической фольги",
+            "Писчий набор",
+            "Книги"
+          ]
+        }
+      }
+    },
+    "PmCZ3cAKwf0DVNhc": {
+      "sourceName": "Deadeye",
+      "name": "Меткий глаз",
+      "sourceDescriptionSha256": "2f97e1d0735a962d4bb07c484daad0234ec0146f4e43f3465ba4f097042e906a",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.qdrVQaSEERSAHGp6]{Егерь карака}</p>",
+      "fields": {
+        "class.value": {
+          "source": "Rangers",
+          "translation": "Странники"
+        },
+        "careergroup.value": {
+          "source": "Karak Ranger",
+          "translation": "Егерь карака"
+        },
+        "skills": {
+          "source": [
+            "Athletics",
+            "Climb",
+            "Cool",
+            "Dodge",
+            "Endurance",
+            "Melee (Basic)",
+            "Outdoor Survival",
+            "Perception",
+            "Ranged (Throwing)",
+            "Trade (Cartographer)",
+            "Consume Alcohol",
+            "Melee (Two-Handed)",
+            "Play (Drum or Horn)",
+            "Ranged (Crossbow)",
+            "Secret Signs (Ranger)",
+            "Stealth (Any One)",
+            "Intuition",
+            "Lore (Engineering or Geology)",
+            "Navigation",
+            "Track"
+          ],
+          "translation": [
+            "Атлетика",
+            "Лазание",
+            "Хладнокровие",
+            "Уклонение",
+            "Стойкость",
+            "Рукопашный бой (основное)",
+            "Выживание",
+            "Наблюдательность",
+            "Стрельба (метательное)",
+            "Ремесло (картограф)",
+            "Кутёж",
+            "Рукопашный бой (двуручное)",
+            "Музицирование (барабан или рог)",
+            "Стрельба (арбалеты)",
+            "Тайные знаки (охотники)",
+            "Скрытность (на выбор)",
+            "Интуиция",
+            "Знание (инженерное дело или геология)",
+            "Ориентирование",
+            "Выслеживание"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Harpooner",
+            "Night Vision",
+            "Nose for Trouble",
+            "Seasoned Traveller"
+          ],
+          "translation": [
+            "Гарпунщик",
+            "Сумеречное зрение",
+            "Чутьё на неприятности",
+            "Бывалый путешественник"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Shield",
+            "Map"
+          ],
+          "translation": [
+            "Щит",
+            "Карта"
+          ]
+        }
+      }
+    },
+    "QmijaHD0VMq5qJvK": {
+      "sourceName": "Sky Pilot",
+      "name": "Небесный пилот",
+      "sourceDescriptionSha256": "6f46fbb5b2565790d303985e34b668d9b8336abbe7c4ff880b355ab1bbaa6ad0",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.jkXHadBFgM5tvHnS#sky-pilot]{Небесные пилоты} заменяют 3-ю ступень карьеры «@UUID[Compendium.wfrp4e-core.journals.JournalEntry.wczCPcuHT4VQDLpL.JournalEntryPage.hVKMI3xwuUpO3P6c]{Инженер}». Характеристика соответствующей ступени карьеры заменяется на Проворство.</p>",
+      "fields": {
+        "class.value": {
+          "source": "Academics",
+          "translation": "Книгочеи"
+        },
+        "careergroup.value": {
+          "source": "Engineer",
+          "translation": "Инженер"
+        },
+        "skills": {
+          "source": [
+            "Consume Alcohol",
+            "Cool",
+            "Endurance",
+            "Language (Classical)",
+            "Lore (Engineer)",
+            "Perception",
+            "Ranged (Blackpowder)",
+            "Trade (Engineer)",
+            "Dodge",
+            "Drive",
+            "Melee (Any One)",
+            "Ranged (Any One)",
+            "Research",
+            "Trade (Any One)",
+            "Charm",
+            "Navigation",
+            "Outdoor Survival",
+            "Sail (Skycraft)"
+          ],
+          "translation": [
+            "Кутёж",
+            "Хладнокровие",
+            "Стойкость",
+            "Язык (классический)",
+            "Знание (инженерное дело)",
+            "Наблюдательность",
+            "Стрельба (пороховое)",
+            "Ремесло (инженер)",
+            "Уклонение",
+            "Вождение",
+            "Рукопашный бой (на выбор)",
+            "Стрельба (на выбор)",
+            "Книжные изыскания",
+            "Ремесло (на выбор)",
+            "Обаяние",
+            "Ориентирование",
+            "Выживание",
+            "Хождение под парусом (воздушные суда)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Acute Sense (Sight)",
+            "Maverick",
+            "Seasoned Traveller",
+            "Short Fuse"
+          ],
+          "translation": [
+            "Обострённое восприятие (зрение)",
+            "Вольнодумец",
+            "Бывалый путешественник",
+            "Короткий запал"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Pilot's License",
+            "Dwarf Pistol"
+          ],
+          "translation": [
+            "Лицензия пилота",
+            "Гномий пистолет"
+          ]
+        }
+      }
+    },
+    "Qsk05wprfSAl55Bo": {
+      "sourceName": "Reckoner",
+      "name": "Счетовод",
+      "sourceDescriptionSha256": "cdc3f7447ae54d1ff3ef63acd3f080d7768b660dac2d61191054812cec5c8c33",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.V3eCexb4ptC92Ny7#reckoner]{Счетоводы} заменяют 2-ю ступень карьеры «@UUID[Compendium.wfrp4e-core.journals.JournalEntry.wczCPcuHT4VQDLpL.JournalEntryPage.uIKbkjQpNUCGIQRv]{Законник}».</p>",
+      "fields": {
+        "class.value": {
+          "source": "Academics",
+          "translation": "Книгочеи"
+        },
+        "careergroup.value": {
+          "source": "Lawyer",
+          "translation": "Законник"
+        },
+        "skills": {
+          "source": [
+            "Consume Alcohol",
+            "Endurance",
+            "Haggle",
+            "Language (Classical)",
+            "Lore (Law)",
+            "Lore (Theology)",
+            "Perception",
+            "Research",
+            "Athletics",
+            "Evaluate",
+            "Intimidate",
+            "Navigation",
+            "Stealth (Underground)",
+            "Lore (Heraldry or History)"
+          ],
+          "translation": [
+            "Кутёж",
+            "Стойкость",
+            "Торговля",
+            "Язык (классический)",
+            "Знание (закон)",
+            "Знание (теология)",
+            "Наблюдательность",
+            "Книжные изыскания",
+            "Атлетика",
+            "Оценка",
+            "Запугивание",
+            "Ориентирование",
+            "Скрытность (подземелья)",
+            "Знание (геральдика или история)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Dealmaker",
+            "Menacing",
+            "Sturdy",
+            "Tireless"
+          ],
+          "translation": [
+            "Коммерсант",
+            "Грозный вид",
+            "Бугай",
+            "Неутомимый"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Reckoner’s Log",
+            "Runescribing Kit",
+            "Shattered Tablets (1d10)",
+            "Dwarf Axe or Dwarf Warhammer",
+            "Breastplate",
+            "Mail Skirt",
+            "Plate Open Helm"
+          ],
+          "translation": [
+            "Книга счетовода",
+            "Инструменты рунотёса",
+            "Разбитые таблички (1d10)",
+            "Гномий топор или гномий боевой молот",
+            "Латная кираса",
+            "Кольчужная юбка",
+            "Открытый латный шлем"
+          ]
+        }
+      }
+    },
+    "RoxG2PszqgLyvxWH": {
+      "sourceName": "Lodefinder",
+      "name": "Рудознатец",
+      "sourceDescriptionSha256": "d80adb45429b40cc4ee5432f087446b4822cbb304054d89731dcf0137aaea235",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.0Q7Hv624kfFZ2Pje#lodefinder]{Рудознатцы} заменяют 3-ю ступень карьеры «@UUID[Compendium.wfrp4e-core.journals.JournalEntry.wczCPcuHT4VQDLpL.JournalEntryPage.Nu2diwbUfo786wYt]{Шахтёр}».</p><h4 class=\"no-toc\"></h4>",
+      "fields": {
+        "class.value": {
+          "source": "Peasants",
+          "translation": "Крестьяне"
+        },
+        "careergroup.value": {
+          "source": "Miner",
+          "translation": "Шахтёр"
+        },
+        "skills": {
+          "source": [
+            "lls: Cool",
+            "Endurance",
+            "Intuition",
+            "Lore (Local)",
+            "Melee (Two-handed)",
+            "Outdoor Survival",
+            "Perception",
+            "Swim",
+            "Climb",
+            "Entertain (Singing)",
+            "Evaluate",
+            "Ranged (Explosives)",
+            "Secret Signs (Miner)",
+            "Stealth (Underground)",
+            "Drive",
+            "Lore (Geology)",
+            "Melee (Engineering)",
+            "Navigation"
+          ],
+          "translation": [
+            "Хладнокровие",
+            "Стойкость",
+            "Интуиция",
+            "Знание (местные края)",
+            "Рукопашный бой (двуручное)",
+            "Выживание",
+            "Наблюдательность",
+            "Плавание",
+            "Лазание",
+            "Артистизм (пение)",
+            "Оценка",
+            "Стрельба (взрывчатка)",
+            "Тайные знаки (рудокопы)",
+            "Скрытность (подземелья)",
+            "Вождение",
+            "Знание (геология)",
+            "Рукопашный бой (инженерное)",
+            "Ориентирование"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Detect Artefact",
+            "Orientation",
+            "Short Fuse",
+            "Tunnel Rat"
+          ],
+          "translation": [
+            "Распознание артефакта",
+            "Чувство направления",
+            "Короткий запал",
+            "Тоннельная крыса"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Steam Drill",
+            "Blasting Charge",
+            "Beardling Apprentice"
+          ],
+          "translation": [
+            "Паровой бур",
+            "Подрывной заряд",
+            "Юнобородый ученик"
+          ]
+        }
+      }
+    },
+    "SOPkzsrz9Hmtypwt": {
+      "sourceName": "Quarreller",
+      "name": "Арбалетчик",
+      "sourceDescriptionSha256": "98ce02a586e8c3365e2ae8ab9a226b887e538338df06a5dd0e9c65f473784cd2",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.qmtRA6uyaw9vQD9x#quarreller]{Арбалетчики} заменяют 2-ю ступень карьеры «@UUID[Compendium.wfrp4e-core.journals.JournalEntry.wczCPcuHT4VQDLpL.JournalEntryPage.1OTZ386bMWJ6wfzX]{Солдат}».</p>",
+      "fields": {
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Soldier",
+          "translation": "Солдат"
+        },
+        "skills": {
+          "source": [
+            "Athletics",
+            "Climb",
+            "Cool",
+            "Dodge",
+            "Endurance",
+            "Language (Battle)",
+            "Melee (Basic)",
+            "Play (Drum or Fife)",
+            "Consume Alcohol",
+            "Gamble",
+            "Intimidate",
+            "Melee (Two-handed)",
+            "Outdoor Survival",
+            "Ranged (Crossbow)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Лазание",
+            "Хладнокровие",
+            "Уклонение",
+            "Стойкость",
+            "Язык (боевой арго)",
+            "Рукопашный бой (основное)",
+            "Музицирование (барабан или флейта)",
+            "Кутёж",
+            "Азартные игры",
+            "Запугивание",
+            "Рукопашный бой (двуручное)",
+            "Выживание",
+            "Стрельба (арбалеты)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Drilled",
+            "Harpooner",
+            "Rapid Reload",
+            "Tireless"
+          ],
+          "translation": [
+            "Строевая подготовка",
+            "Гарпунщик",
+            "Быстрая перезарядка",
+            "Неутомимый"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Dwarf Crossbow",
+            "Dwarf Crossbow Bolts",
+            "Breastplate",
+            "Mail Skirt",
+            "Plate Open Helm"
+          ],
+          "translation": [
+            "Гномий арбалет",
+            "Гномьи арбалетные болты",
+            "Латная кираса",
+            "Кольчужная юбка",
+            "Открытый латный шлем"
+          ]
+        }
+      }
+    },
+    "VT1V1dp5k4L300Gz": {
+      "sourceName": "Hearthmaster",
+      "name": "Хранитель очага",
+      "sourceDescriptionSha256": "c08936bbaa9c7260190ce9d613cca90b14151f0679b453e1ab38053336f08455",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.f0Obua2spiHsYxG7]{Жрец Очага}</p>",
+      "fields": {
+        "class.value": {
+          "source": "Academics",
+          "translation": "Книгочеи"
+        },
+        "careergroup.value": {
+          "source": "Hearth Priest",
+          "translation": "Жрец Очага"
+        },
+        "skills": {
+          "source": [
+            "Art (Any One)",
+            "Charm",
+            "Cool",
+            "Consume Alcohol",
+            "Endurance",
+            "Entertain (Any One)",
+            "Gossip",
+            "Heal",
+            "Melee (Basic or Two-handed)",
+            "Trade (Brewer or Cook)",
+            "Intimidate",
+            "Intuition",
+            "Leadership",
+            "Lore (Runes or Theology)",
+            "Perception",
+            "Runesmithing",
+            "Language (Any One)",
+            "Lore (Medicine or Anatomy)",
+            "Research",
+            "Trade (Any One)"
+          ],
+          "translation": [
+            "Искусство (на выбор)",
+            "Обаяние",
+            "Хладнокровие",
+            "Кутёж",
+            "Стойкость",
+            "Артистизм (на выбор)",
+            "Сплетничество",
+            "Лечение",
+            "Рукопашный бой (основное или двуручное)",
+            "Ремесло (пивовар или повар)",
+            "Запугивание",
+            "Интуиция",
+            "Лидерство",
+            "Знание (руны или теология)",
+            "Наблюдательность",
+            "Ковка рун",
+            "Язык (любой один)",
+            "Знание (медицина или анатомия)",
+            "Книжные изыскания",
+            "Ремесло (на выбор)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Magic Defiance",
+            "Pharmacist",
+            "Resistance (Any One)",
+            "Master Rune Magic (Protection Runes)"
+          ],
+          "translation": [
+            "Противостояние магии",
+            "Фармацевт",
+            "Устойчивость (на выбор)",
+            "Мастер рунной магии (защитные руны)"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Temple",
+            "Gromril Suit",
+            "Brazier",
+            "Beardling Initiate"
+          ],
+          "translation": [
+            "Храм",
+            "Комплект громриловой брони",
+            "Жаровня",
+            "Юнобородый послушник"
+          ]
+        }
+      }
+    },
+    "Y1xbqA8GCABTFkWn": {
+      "sourceName": "Ironbeard",
+      "name": "Железнобородый",
+      "sourceDescriptionSha256": "ef4ff5fe0d496b94785e2acc9c0109968c4c8a11447c7832bfb5fe541e224b7b",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.JV6RxsA7oABzeqjS]{Железолом}</p>",
+      "fields": {
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Iron Breaker",
+          "translation": "Железолом"
+        },
+        "skills": {
+          "source": [
+            "Athletics",
+            "Climb",
+            "Cool",
+            "Dodge",
+            "Endurance",
+            "Intimidate",
+            "Language (Battle Tongue)",
+            "Melee (Basic)",
+            "Play (Drum or Horn)",
+            "Stealth (Underground)",
+            "Consume Alcohol",
+            "Entertain (Singing)",
+            "Intimidate",
+            "Lore (Geology)",
+            "Melee (Any One)",
+            "Secret Signs (Miner)",
+            "Navigation",
+            "Perception",
+            "Ranged (Engineering)",
+            "Set Trap",
+            "Leadership",
+            "Lore (Warfare)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Лазание",
+            "Хладнокровие",
+            "Уклонение",
+            "Стойкость",
+            "Запугивание",
+            "Язык (боевой арго)",
+            "Рукопашный бой (основное)",
+            "Музицирование (барабан или рог)",
+            "Скрытность (подземелья)",
+            "Кутёж",
+            "Артистизм (пение)",
+            "Запугивание",
+            "Знание (геология)",
+            "Рукопашный бой (на выбор)",
+            "Тайные знаки (рудокопы)",
+            "Ориентирование",
+            "Наблюдательность",
+            "Стрельба (инженерное)",
+            "Обращение с ловушками",
+            "Лидерство",
+            "Знание (военное дело)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Combat Aware",
+            "Implacable",
+            "Short Fuse",
+            "War Leader"
+          ],
+          "translation": [
+            "Бдительность",
+            "Суровый",
+            "Короткий запал",
+            "Командир"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Two Drakefire Pistols or Trollhammer Torpedo",
+            "Cinderblast Bomb",
+            "Unit of Ironbreakers"
+          ],
+          "translation": [
+            "Два драконопламенных пистолета или троллебойная торпеда",
+            "Пепельная бомба",
+            "Отряд железоломов"
+          ]
+        }
+      }
+    },
+    "YKmI0arQPsxptzoI": {
+      "sourceName": "Gate Sealer",
+      "name": "Запечатывающий врата",
+      "sourceDescriptionSha256": "94c8d6d877c2843b6056324e046c7aca45842d15e58aad2d79d5fc3efc726155",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.TbJo0d2j5W4Q0s19]{Жрец Рока}</p>",
+      "fields": {
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Doom Priest",
+          "translation": "Жрец Рока"
+        },
+        "skills": {
+          "source": [
+            "Art (Tattoo)",
+            "Consume Alcohol",
+            "Cool",
+            "Dodge",
+            "Endurance",
+            "Entertain (Storytelling)",
+            "Intimidate",
+            "Language (Battle Tongue)",
+            "Melee (Basic)",
+            "Play (Horn)",
+            "Leadership",
+            "Lore (Theology or Warfare)",
+            "Melee (Two-Handed)",
+            "Perception",
+            "Ranged (Throwing)",
+            "Runesmithing",
+            "Athletics",
+            "Lore (Runes)",
+            "Melee (Flail)",
+            "Secret Signs (Brotherhood of Grimnir)",
+            "Outdoor Survival",
+            "Lore (Chaos)"
+          ],
+          "translation": [
+            "Искусство (Тату)",
+            "Кутёж",
+            "Хладнокровие",
+            "Уклонение",
+            "Стойкость",
+            "Артистизм (сказительство)",
+            "Запугивание",
+            "Язык (боевой арго)",
+            "Рукопашный бой (основное)",
+            "Музицирование (рожок)",
+            "Лидерство",
+            "Знание (теология или военное дело)",
+            "Рукопашный бой (двуручное)",
+            "Наблюдательность",
+            "Стрельба (метательное)",
+            "Ковка рун",
+            "Атлетика",
+            "Знание (руны)",
+            "Рукопашный бой (цепы)",
+            "Тайные знаки (Братство Гримнира)",
+            "Выживание",
+            "Знание (Хаос)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Glorious Demise",
+            "Master Rune Magic (All Forms)"
+          ],
+          "translation": [
+            "Славная гибель",
+            "Мастер рунной магии (все виды)"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Runic Axe"
+          ],
+          "translation": [
+            "Рунический топор"
+          ]
+        }
+      }
+    },
+    "Zq5q05g26D9b0aNg": {
+      "sourceName": "Karak Miner",
+      "name": "Рудокоп карака",
+      "sourceDescriptionSha256": "7eb6c1661b8ca8808b566397412c7ab842e736736a11bb11961739cca071576e",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.0Q7Hv624kfFZ2Pje#karak-miner]{Рудокопы карака} заменяют 2-ю ступень карьеры «@UUID[Compendium.wfrp4e-core.journals.JournalEntry.wczCPcuHT4VQDLpL.JournalEntryPage.Nu2diwbUfo786wYt]{Шахтёр}».</p><h4 class=\"no-toc\"></h4>",
+      "fields": {
+        "class.value": {
+          "source": "Peasants",
+          "translation": "Крестьяне"
+        },
+        "careergroup.value": {
+          "source": "Miner",
+          "translation": "Шахтёр"
+        },
+        "skills": {
+          "source": [
+            "lls: Cool",
+            "Endurance",
+            "Intuition",
+            "Lore (Local)",
+            "Melee (Two-handed)",
+            "Outdoor Survival",
+            "Perception",
+            "Swim",
+            "Climb",
+            "Entertain (Singing)",
+            "Evaluate",
+            "Ranged (Explosives)",
+            "Secret Signs (Miner)",
+            "Stealth (Underground)"
+          ],
+          "translation": [
+            "Хладнокровие",
+            "Стойкость",
+            "Интуиция",
+            "Знание (местные края)",
+            "Рукопашный бой (двуручное)",
+            "Выживание",
+            "Наблюдательность",
+            "Плавание",
+            "Лазание",
+            "Артистизм (пение)",
+            "Оценка",
+            "Стрельба (взрывчатка)",
+            "Тайные знаки (рудокопы)",
+            "Скрытность (подземелья)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Enclosed Fighter",
+            "Night Vision",
+            "Strider (Rocky)",
+            "Underminer"
+          ],
+          "translation": [
+            "Боец в тесноте",
+            "Сумеречное зрение",
+            "Проходимец (скалы)",
+            "Подкопщик"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Dwarf Pick",
+            "Miner's Helm (Open)",
+            "Davrich Lamp",
+            "Candle",
+            "Lamp Oil",
+            "Breastplate",
+            "Mail Skirt"
+          ],
+          "translation": [
+            "Гномья кирка",
+            "Шахтёрский шлем (открытый)",
+            "Лампа Давриха",
+            "Свеча",
+            "Ламповое масло",
+            "Латная кираса",
+            "Кольчужная юбка"
+          ]
+        }
+      }
+    },
+    "acYCupSL1sRX90Ov": {
+      "sourceName": "Oathsworn",
+      "name": "Связанный клятвой",
+      "sourceDescriptionSha256": "467f4a369794859428cf5989ca2edfc2dc13d1f7d6c1f9b6c4c3611896f20889",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.QaEN7G9bQ7LQBViX]{Молотобоец}</p><p></p>",
+      "fields": {
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Hammerer",
+          "translation": "Молотобоец"
+        },
+        "skills": {
+          "source": [
+            "Climb",
+            "Consume Alcohol",
+            "Cool",
+            "Dodge",
+            "Endurance",
+            "Language (Battle Tongue)",
+            "Melee (Basic)",
+            "Melee (Two-Handed)",
+            "Perception",
+            "Play (Drum or Horn)"
+          ],
+          "translation": [
+            "Лазание",
+            "Кутёж",
+            "Хладнокровие",
+            "Уклонение",
+            "Стойкость",
+            "Язык (боевой арго)",
+            "Рукопашный бой (основное)",
+            "Рукопашный бой (двуручное)",
+            "Наблюдательность",
+            "Музицирование (барабан или рог)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Bludgeoner",
+            "Combat Aware",
+            "Strong Back",
+            "Warrior Born"
+          ],
+          "translation": [
+            "Дубинщик",
+            "Бдительность",
+            "Сильная спина",
+            "Прирождённый воин"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Dwarf Warhammer",
+            "Boiled Leather Breastplate"
+          ],
+          "translation": [
+            "Гномий боевой молот",
+            "Кираса из варёной кожи"
+          ]
+        }
+      }
+    },
+    "asbv8SDdPq7PsUAI": {
+      "sourceName": "Runesmith",
+      "name": "Рунный кователь",
+      "sourceDescriptionSha256": "836973daa9373993382c4eb330d74b57cbf2cc686b5bd0a5b4d727a4dee5c2d6",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.9dhNVsbORRzqH0gJ]{Рунный кователь}</p>",
+      "fields": {
+        "class.value": {
+          "source": "Academics",
+          "translation": "Книгочеи"
+        },
+        "careergroup.value": {
+          "source": "Runesmith",
+          "translation": "Рунный кователь"
+        },
+        "skills": {
+          "source": [
+            "Art (Sculpture or Engraving)",
+            "Cool",
+            "Consume Alcohol",
+            "Endurance",
+            "Evaluate",
+            "Intuition",
+            "Lore (Runes)",
+            "Runesmithing",
+            "Melee (Basic or Two-Handed)",
+            "Trade (Smith)",
+            "Academics",
+            "Athletics",
+            "Dodge",
+            "Intimidate",
+            "Lore (Geology or Metallurgy)",
+            "Perception",
+            "Stealth (Any One)"
+          ],
+          "translation": [
+            "Искусство (скульптура или гравировка)",
+            "Хладнокровие",
+            "Кутёж",
+            "Стойкость",
+            "Оценка",
+            "Интуиция",
+            "Знание (руны)",
+            "Ковка рун",
+            "Рукопашный бой (основное или двуручное)",
+            "Ремесло (кузнец)",
+            "Книгочеи",
+            "Атлетика",
+            "Уклонение",
+            "Запугивание",
+            "Знание (геология или металлургия)",
+            "Наблюдательность",
+            "Скрытность (на выбор)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Forgefire",
+            "Magic Defiance",
+            "Magical Sense",
+            "Rune Magic (All Forms)"
+          ],
+          "translation": [
+            "Кузнечный огонь",
+            "Противостояние магии",
+            "Магическое чутьё",
+            "Рунная магия (все виды)"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Runic Item",
+            "Gromril Suit",
+            "Gromril Helm (Open)"
+          ],
+          "translation": [
+            "Рунический предмет",
+            "Комплект громриловой брони",
+            "Громриловый шлем (открытый)"
+          ]
+        }
+      }
+    },
+    "b2q0fSiiPEnfMyDB": {
+      "sourceName": "Thane",
+      "name": "Тан",
+      "sourceDescriptionSha256": "6359653cdb2ec7bc835a72e271bb53112f5e0f1ae5efc7e2ab63b0cc83fafd5a",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.nAZIg7F5Z4ugswxp]{Тан}</p>",
+      "fields": {
+        "class.value": {
+          "source": "Courtiers",
+          "translation": "Придворные"
+        },
+        "careergroup.value": {
+          "source": "Thane",
+          "translation": "Тан"
+        },
+        "skills": {
+          "source": [
+            "Athletics",
+            "Consume Alcohol",
+            "Dodge",
+            "Gamble",
+            "Leadership",
+            "Lore (Heraldry or History)",
+            "Melee (Basic or Two-handed)",
+            "Ranged (Crossbow or Blackpowder)",
+            "Secret Signs (Guilder)",
+            "Trade (Any One)",
+            "Art (Writing)",
+            "Charm",
+            "Cool",
+            "Evaluate",
+            "Lore (Local or Politics)",
+            "Language (Any One)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Кутёж",
+            "Уклонение",
+            "Азартные игры",
+            "Лидерство",
+            "Знание (геральдика или история)",
+            "Рукопашный бой (основное или двуручное)",
+            "Стрельба (арбалеты или пороховое)",
+            "Тайные знаки (одна из гильдий)",
+            "Ремесло (на выбор)",
+            "Искусство (письмо)",
+            "Обаяние",
+            "Хладнокровие",
+            "Оценка",
+            "Знание (местность или политика)",
+            "Язык (любой один)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Argumentative",
+            "Carouser",
+            "Dealmaker",
+            "Public Speaker"
+          ],
+          "translation": [
+            "Спорщик",
+            "Заядлый кутила",
+            "Коммерсант",
+            "Оратор"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Loyal Clan",
+            "Basic Weapon (Any One) or Shield",
+            "Dwarf Pistol",
+            "Gromril Suit",
+            "Jewellery worth 50 GC"
+          ],
+          "translation": [
+            "Верный клан",
+            "Основное оружие (на выбор) или щит",
+            "Гномий пистолет",
+            "Комплект громриловой брони",
+            "Украшения стоимостью 50 ЗК"
+          ]
+        }
+      }
+    },
+    "bt7wl6AZQxGCiHsq": {
+      "sourceName": "Shieldbearer",
+      "name": "Щитоносец",
+      "sourceDescriptionSha256": "467f4a369794859428cf5989ca2edfc2dc13d1f7d6c1f9b6c4c3611896f20889",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.QaEN7G9bQ7LQBViX]{Молотобоец}</p><p></p>",
+      "fields": {
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Hammerer",
+          "translation": "Молотобоец"
+        },
+        "skills": {
+          "source": [
+            "Climb",
+            "Consume Alcohol",
+            "Cool",
+            "Dodge",
+            "Endurance",
+            "Language (Battle Tongue)",
+            "Melee (Basic)",
+            "Melee (Two-Handed)",
+            "Perception",
+            "Play (Drum or Horn)",
+            "Athletics",
+            "Gamble",
+            "Heal",
+            "Intimidate",
+            "Intuition",
+            "Lore (Heraldry)",
+            "Gossip",
+            "Leadership",
+            "Lore (Geology)",
+            "Navigation",
+            "Lore (Warfare)",
+            "Outdoor Survival"
+          ],
+          "translation": [
+            "Лазание",
+            "Кутёж",
+            "Хладнокровие",
+            "Уклонение",
+            "Стойкость",
+            "Язык (боевой арго)",
+            "Рукопашный бой (основное)",
+            "Рукопашный бой (двуручное)",
+            "Наблюдательность",
+            "Музицирование (барабан или рог)",
+            "Атлетика",
+            "Азартные игры",
+            "Лечение",
+            "Запугивание",
+            "Интуиция",
+            "Знание (геральдика)",
+            "Сплетничество",
+            "Лидерство",
+            "Знание (геология)",
+            "Ориентирование",
+            "Знание (военное дело)",
+            "Выживание"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Iron Will",
+            "Pure Soul",
+            "Strong-minded",
+            "Tenacious"
+          ],
+          "translation": [
+            "Железная воля",
+            "Духовная чистота",
+            "Твёрдость духа",
+            "Упрямство"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Shield Platform"
+          ],
+          "translation": [
+            "Щитовой помост"
+          ]
+        }
+      }
+    },
+    "cFEedDuCMpzerP8k": {
+      "sourceName": "Brewmaster",
+      "name": "Мастер-пивовар",
+      "sourceDescriptionSha256": "c077ad7c74063238562e64290b59ad9d13e173b0f248562e4668ef3884f0343e",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.rPVUBtpgerLO6V95]{Пивовар}</p>",
+      "fields": {
+        "class.value": {
+          "source": "Burghers",
+          "translation": "Горожане"
+        },
+        "careergroup.value": {
+          "source": "Brewer",
+          "translation": "Пивовар"
+        },
+        "skills": {
+          "source": [
+            "Athletics",
+            "Consume Alcohol",
+            "Cool",
+            "Drive",
+            "Endurance",
+            "Entertain (Singing or Storytelling)",
+            "Evaluate",
+            "Melee (Basic or Two-handed)",
+            "Perception",
+            "Trade (Brewer)",
+            "Charm",
+            "Dodge",
+            "Heal",
+            "Gossip",
+            "Language (Guilder)",
+            "Ranged (Crossbow or Throwing)",
+            "Haggle",
+            "Leadership",
+            "Secret Signs (Guilder)",
+            "Trade (Apothecary)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Кутёж",
+            "Хладнокровие",
+            "Вождение",
+            "Стойкость",
+            "Артистизм (пение или сказительство)",
+            "Оценка",
+            "Рукопашный бой (основное или двуручное)",
+            "Наблюдательность",
+            "Ремесло (пивовар)",
+            "Обаяние",
+            "Уклонение",
+            "Лечение",
+            "Сплетничество",
+            "Язык (гильдейский)",
+            "Стрельба (арбалеты или метательное)",
+            "Торговля",
+            "Лидерство",
+            "Тайные знаки (одна из гильдий)",
+            "Ремесло (аптекарь)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Acute Sense (Taste)",
+            "Concoct",
+            "Stout-hearted",
+            "Master Tradesman (Brewer)"
+          ],
+          "translation": [
+            "Обострённое восприятие (вкус)",
+            "Походный рецепт",
+            "Отважное сердце",
+            "Мастер ремесла (пивовар)"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Brewery",
+            "Ingredients",
+            "Thermometer",
+            "Beardling Apprentice"
+          ],
+          "translation": [
+            "Пивоварня",
+            "Ингредиент",
+            "Термометр",
+            "Юнобородый ученик"
+          ]
+        }
+      }
+    },
+    "cKOs5fHkxvUzmI6j": {
+      "sourceName": "Chief Victualler",
+      "name": "Главный провиантмейстер",
+      "sourceDescriptionSha256": "c077ad7c74063238562e64290b59ad9d13e173b0f248562e4668ef3884f0343e",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.rPVUBtpgerLO6V95]{Пивовар}</p>",
+      "fields": {
+        "class.value": {
+          "source": "Burghers",
+          "translation": "Горожане"
+        },
+        "careergroup.value": {
+          "source": "Brewer",
+          "translation": "Пивовар"
+        },
+        "skills": {
+          "source": [
+            "Athletics",
+            "Consume Alcohol",
+            "Cool",
+            "Drive",
+            "Endurance",
+            "Entertain (Singing or Storytelling)",
+            "Evaluate",
+            "Melee (Basic or Two-handed)",
+            "Perception",
+            "Trade (Brewer)",
+            "Charm",
+            "Dodge",
+            "Heal",
+            "Gossip",
+            "Language (Guilder)",
+            "Ranged (Crossbow or Throwing)",
+            "Haggle",
+            "Leadership",
+            "Secret Signs (Guilder)",
+            "Trade (Apothecary)",
+            "Intuition",
+            "Trade (Cook)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Кутёж",
+            "Хладнокровие",
+            "Вождение",
+            "Стойкость",
+            "Артистизм (пение или сказительство)",
+            "Оценка",
+            "Рукопашный бой (основное или двуручное)",
+            "Наблюдательность",
+            "Ремесло (пивовар)",
+            "Обаяние",
+            "Уклонение",
+            "Лечение",
+            "Сплетничество",
+            "Язык (гильдейский)",
+            "Стрельба (арбалеты или метательное)",
+            "Торговля",
+            "Лидерство",
+            "Тайные знаки (одна из гильдий)",
+            "Ремесло (аптекарь)",
+            "Интуиция",
+            "Ремесло (повар)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Acute Sense (Smell)",
+            "Master Tradesman (Cook)",
+            "Magnum Opus",
+            "Resistance (Poison)"
+          ],
+          "translation": [
+            "Обострённое восприятие (обоняние)",
+            "Мастер ремесла (повар)",
+            "Великое произведение",
+            "Устойчивость (яд)"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Trade Tools (Cook)",
+            "Tasting Spoon",
+            "Kitchen with Staff"
+          ],
+          "translation": [
+            "Поварские инструменты",
+            "Дегустационная ложка",
+            "Кухня с прислугой"
+          ]
+        }
+      }
+    },
+    "caMleWH6L6u2cAzx": {
+      "sourceName": "Ranger Captain",
+      "name": "Капитан егерей",
+      "sourceDescriptionSha256": "2f97e1d0735a962d4bb07c484daad0234ec0146f4e43f3465ba4f097042e906a",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.qdrVQaSEERSAHGp6]{Егерь карака}</p>",
+      "fields": {
+        "class.value": {
+          "source": "Rangers",
+          "translation": "Странники"
+        },
+        "careergroup.value": {
+          "source": "Karak Ranger",
+          "translation": "Егерь карака"
+        },
+        "skills": {
+          "source": [
+            "Athletics",
+            "Climb",
+            "Cool",
+            "Dodge",
+            "Endurance",
+            "Melee (Basic)",
+            "Outdoor Survival",
+            "Perception",
+            "Ranged (Throwing)",
+            "Trade (Cartographer)",
+            "Consume Alcohol",
+            "Melee (Two-Handed)",
+            "Play (Drum or Horn)",
+            "Ranged (Crossbow)",
+            "Secret Signs (Ranger)",
+            "Stealth (Any One)",
+            "Intuition",
+            "Lore (Engineering or Geology)",
+            "Navigation",
+            "Track",
+            "Leadership",
+            "Set Trap"
+          ],
+          "translation": [
+            "Атлетика",
+            "Лазание",
+            "Хладнокровие",
+            "Уклонение",
+            "Стойкость",
+            "Рукопашный бой (основное)",
+            "Выживание",
+            "Наблюдательность",
+            "Стрельба (метательное)",
+            "Ремесло (картограф)",
+            "Кутёж",
+            "Рукопашный бой (двуручное)",
+            "Музицирование (барабан или рог)",
+            "Стрельба (арбалеты)",
+            "Тайные знаки (охотники)",
+            "Скрытность (на выбор)",
+            "Интуиция",
+            "Знание (инженерное дело или геология)",
+            "Ориентирование",
+            "Выслеживание",
+            "Лидерство",
+            "Обращение с ловушками"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Scale Sheer Surface",
+            "Tenacious",
+            "Trapper",
+            "Well-prepared"
+          ],
+          "translation": [
+            "Цепкость",
+            "Упрямство",
+            "Ловчий",
+            "Предусмотрительный"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Trade Tools (Cartographer)",
+            "Unit of Rangers"
+          ],
+          "translation": [
+            "Инструменты картографа",
+            "Отряд егерей"
+          ]
+        }
+      }
+    },
+    "ckoqlr2z51qOEIXO": {
+      "sourceName": "Hearth Initiate",
+      "name": "Послушник Очага",
+      "sourceDescriptionSha256": "c08936bbaa9c7260190ce9d613cca90b14151f0679b453e1ab38053336f08455",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.f0Obua2spiHsYxG7]{Жрец Очага}</p>",
+      "fields": {
+        "class.value": {
+          "source": "Academics",
+          "translation": "Книгочеи"
+        },
+        "careergroup.value": {
+          "source": "Hearth Priest",
+          "translation": "Жрец Очага"
+        },
+        "skills": {
+          "source": [
+            "Art (Any One)",
+            "Charm",
+            "Cool",
+            "Consume Alcohol",
+            "Endurance",
+            "Entertain (Any One)",
+            "Gossip",
+            "Heal",
+            "Melee (Basic or Two-handed)",
+            "Trade (Brewer or Cook)"
+          ],
+          "translation": [
+            "Искусство (на выбор)",
+            "Обаяние",
+            "Хладнокровие",
+            "Кутёж",
+            "Стойкость",
+            "Артистизм (на выбор)",
+            "Сплетничество",
+            "Лечение",
+            "Рукопашный бой (основное или двуручное)",
+            "Ремесло (пивовар или повар)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Carouser",
+            "Field Dressing",
+            "Perfect Pitch",
+            "Well-prepared"
+          ],
+          "translation": [
+            "Заядлый кутила",
+            "Полевая перевязка",
+            "Абсолютный слух",
+            "Предусмотрительный"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Toasting Tankard",
+            "Mail Coat",
+            "Lantern"
+          ],
+          "translation": [
+            "Кружка для тостов",
+            "Кольчуга",
+            "Фонарь"
+          ]
+        }
+      }
+    },
+    "cn9bF4FMiTQ4jsKc": {
+      "sourceName": "Outcast Engineer",
+      "name": "Инженер-изгой",
+      "sourceDescriptionSha256": "91a629d3c43f0d9d54d84a71aaabb7ebb8844398350cdd2fd0fc30ddc0b6a547",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.jkXHadBFgM5tvHnS#outcast-engineer]{Инженеры-изгои} заменяют 3-ю ступень карьеры «@UUID[Compendium.wfrp4e-core.journals.JournalEntry.wczCPcuHT4VQDLpL.JournalEntryPage.hVKMI3xwuUpO3P6c]{Инженер}» или «@UUID[Compendium.wfrp4e-up-in-arms.journals.JournalEntry.PgIAJWjuYUxR8NRc.JournalEntryPage.KID8Xu7W7Jvygl9K]{Артиллерист}» (<strong>Во всеоружии</strong>).</p>",
+      "fields": {
+        "class.value": {
+          "source": "Academics",
+          "translation": "Книгочеи"
+        },
+        "careergroup.value": {
+          "source": "Engineer",
+          "translation": "Инженер"
+        },
+        "skills": {
+          "source": [
+            "Consume Alcohol",
+            "Cool",
+            "Endurance",
+            "Language (Classical)",
+            "Lore (Engineer)",
+            "Perception",
+            "Ranged (Blackpowder)",
+            "Trade (Engineer)",
+            "Bribery",
+            "Entertain",
+            "Gamble",
+            "Trade (Any One)"
+          ],
+          "translation": [
+            "Кутёж",
+            "Хладнокровие",
+            "Стойкость",
+            "Язык (классический)",
+            "Знание (инженерное дело)",
+            "Наблюдательность",
+            "Стрельба (пороховое)",
+            "Ремесло (инженер)",
+            "Подкуп",
+            "Артистизм",
+            "Азартные игры",
+            "Ремесло (на выбор)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Argumentative",
+            "Dragon Belcher",
+            "Master Tradesman (Engineer)",
+            "Sniper"
+          ],
+          "translation": [
+            "Спорщик",
+            "Драконье дыхание",
+            "Мастер своего дела (инженер)",
+            "Снайпер"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Dwarf Axe or Dwarf Greataxe",
+            "Repeating Dwarf Handgun",
+            "Mark of Shame"
+          ],
+          "translation": [
+            "Гномий топор или гномья секира",
+            "Многозарядная гномья аркебуза",
+            "Знак позора"
+          ]
+        }
+      }
+    },
+    "f6uoMB35YN2VpAGJ": {
+      "sourceName": "Lorekeeper",
+      "name": "Хранитель знаний",
+      "sourceDescriptionSha256": "334b5990cdf872be701a2fa09a63e17755d55e52d1193844735722c95073eb70",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.YTrgryFaOxW5tXHO]{Рунотёс}</p><p></p>",
+      "fields": {
+        "class.value": {
+          "source": "Academics",
+          "translation": "Книгочеи"
+        },
+        "careergroup.value": {
+          "source": "Runescribe",
+          "translation": "Рунотёс"
+        },
+        "skills": {
+          "source": [
+            "Art (Writing)",
+            "Consume Alcohol",
+            "Entertain (Singing or Storytelling)",
+            "Evaluate",
+            "Gamble",
+            "Haggle",
+            "Language (Any One)",
+            "Lore (Any One)",
+            "Research",
+            "Stealth (Any One)",
+            "Gossip",
+            "Intuition",
+            "Lore (Any One)",
+            "Navigation",
+            "Perception",
+            "Trade (Any One)",
+            "Heal",
+            "Lore (Any One)",
+            "Outdoor Survival",
+            "Track"
+          ],
+          "translation": [
+            "Искусство (письмо)",
+            "Кутёж",
+            "Артистизм (пение или сказительство)",
+            "Оценка",
+            "Азартные игры",
+            "Торговля",
+            "Язык (любой один)",
+            "Знание (любое одно)",
+            "Книжные изыскания",
+            "Скрытность (на выбор)",
+            "Сплетничество",
+            "Интуиция",
+            "Знание (любое одно)",
+            "Ориентирование",
+            "Наблюдательность",
+            "Ремесло (на выбор)",
+            "Лечение",
+            "Знание (любое одно)",
+            "Выживание",
+            "Выслеживание"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Ancestral Grudge",
+            "Gregarious",
+            "Linguistics",
+            "Savant (Any One)"
+          ],
+          "translation": [
+            "Родовая обида",
+            "Общительность",
+            "Полиглот",
+            "Кладезь знаний (на выбор)"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Dwarf Axe or Dwarf Warhammer",
+            "Breastplate",
+            "Mail Skirt",
+            "Plate Open Helm",
+            "Key to the Royal Library"
+          ],
+          "translation": [
+            "Гномий топор или гномий боевой молот",
+            "Латная кираса",
+            "Кольчужная юбка",
+            "Открытый латный шлем",
+            "Ключ от королевской библиотеки"
+          ]
+        }
+      }
+    },
+    "fboIynCMdyOxuscD": {
+      "sourceName": "Doom Priest",
+      "name": "Жрец Рока",
+      "sourceDescriptionSha256": "94c8d6d877c2843b6056324e046c7aca45842d15e58aad2d79d5fc3efc726155",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.TbJo0d2j5W4Q0s19]{Жрец Рока}</p>",
+      "fields": {
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Doom Priest",
+          "translation": "Жрец Рока"
+        },
+        "skills": {
+          "source": [
+            "Art (Tattoo)",
+            "Consume Alcohol",
+            "Cool",
+            "Dodge",
+            "Endurance",
+            "Entertain (Storytelling)",
+            "Intimidate",
+            "Language (Battle Tongue)",
+            "Melee (Basic)",
+            "Play (Horn)",
+            "Leadership",
+            "Lore (Theology or Warfare)",
+            "Melee (Two-Handed)",
+            "Perception",
+            "Ranged (Thrown)",
+            "Runesmithing"
+          ],
+          "translation": [
+            "Искусство (Тату)",
+            "Кутёж",
+            "Хладнокровие",
+            "Уклонение",
+            "Стойкость",
+            "Артистизм (сказительство)",
+            "Запугивание",
+            "Язык (боевой арго)",
+            "Рукопашный бой (основное)",
+            "Музицирование (рожок)",
+            "Лидерство",
+            "Знание (теология или военное дело)",
+            "Рукопашный бой (двуручное)",
+            "Наблюдательность",
+            "Стрельба (метательное)",
+            "Ковка рун"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Ambidextrous",
+            "Dual Wielder",
+            "Inspiring",
+            "Rune Magic (Protection Runes)"
+          ],
+          "translation": [
+            "Амбидекстр",
+            "Бой двумя оружиями",
+            "Воодушевление",
+            "Рунная магия (защитные руны)"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Dwarf Axe or Dwarf Greataxe",
+            "Trade Tools (Smith)",
+            "Breastplate",
+            "Mail Skirt",
+            "Plate Open Helm"
+          ],
+          "translation": [
+            "Гномий топор или гномья секира",
+            "Ремесленные инструменты (кузнец)",
+            "Латная кираса",
+            "Кольчужная юбка",
+            "Открытый латный шлем"
+          ]
+        }
+      }
+    },
+    "hObVaP15uJgCIGPc": {
+      "sourceName": "Runebearer",
+      "name": "Руноносец",
+      "sourceDescriptionSha256": "71543ce5ae783dfc45c0ebb7b1673e86609bd422f45c55d18aa8386d78568787",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.f66xvaeQu7YmDWy8#runebearer]{Руноносцы} заменяют 2-ю ступень карьеры «@UUID[Compendium.wfrp4e-core.journals.JournalEntry.wczCPcuHT4VQDLpL.JournalEntryPage.9XoJinyH6CsOcJ1h]{Посланец}».</p>",
+      "fields": {
+        "class.value": {
+          "source": "Rangers",
+          "translation": "Странники"
+        },
+        "careergroup.value": {
+          "source": "Messenger",
+          "translation": "Посланец"
+        },
+        "skills": {
+          "source": [
+            "Athletics",
+            "Climb",
+            "Dodge",
+            "Endurance",
+            "Gossip",
+            "Navigation",
+            "Perception",
+            "Melee (Brawling)",
+            "Cool",
+            "Melee (Basic)",
+            "Ranged (Crossbow)",
+            "Secret Signs (Ranger)",
+            "Stealth (Any One)",
+            "Swim"
+          ],
+          "translation": [
+            "Атлетика",
+            "Лазание",
+            "Уклонение",
+            "Стойкость",
+            "Сплетничество",
+            "Ориентирование",
+            "Наблюдательность",
+            "Рукопашный бой (кулачное)",
+            "Хладнокровие",
+            "Рукопашный бой (основное)",
+            "Стрельба (арбалеты)",
+            "Тайные знаки (охотники)",
+            "Скрытность (на выбор)",
+            "Плавание"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Orientation",
+            "Seasoned Traveller",
+            "Strider (Rocky)",
+            "Tireless"
+          ],
+          "translation": [
+            "Чувство направления",
+            "Бывалый путешественник",
+            "Проходимец (скалы)",
+            "Неутомимый"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Dwarf Axe",
+            "Dwarf Crossbow",
+            "Dwarf Crossbow Bolts",
+            "Leather Jack"
+          ],
+          "translation": [
+            "Гномий топор",
+            "Гномий арбалет",
+            "Гномьи арбалетные болты",
+            "Кожаная куртка"
+          ]
+        }
+      }
+    },
+    "i7hkljpXeZvfYZog": {
+      "sourceName": "Forge Initiate",
+      "name": "Послушник Кузни",
+      "sourceDescriptionSha256": "cbda9121ea7b01a289f3b6be20b0acba45890f44482260da5a9988bc984d7b38",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.VilPSenjmyt3wD0y]{Жрец Кузни}</p>",
+      "fields": {
+        "class.value": {
+          "source": "Academics",
+          "translation": "Книгочеи"
+        },
+        "careergroup.value": {
+          "source": "Forge Priest",
+          "translation": "Жрец Кузни"
+        },
+        "skills": {
+          "source": [
+            "Art (Sculpture or Engraving)",
+            "Cool",
+            "Consume Alcohol",
+            "Endurance",
+            "Entertain (Singing)",
+            "Evaluate",
+            "Haggle",
+            "Lore (Geology or Metallurgy)",
+            "Melee (Basic or Two-handed)",
+            "Trade (Any One)"
+          ],
+          "translation": [
+            "Искусство (скульптура или гравировка)",
+            "Хладнокровие",
+            "Кутёж",
+            "Стойкость",
+            "Артистизм (пение)",
+            "Оценка",
+            "Торговля",
+            "Знание (геология или металлургия)",
+            "Рукопашный бой (основное или двуручное)",
+            "Ремесло (на выбор)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Craftsman (Any One)",
+            "Enclosed Fighter",
+            "Stone Soup",
+            "Strong Back"
+          ],
+          "translation": [
+            "Умелец (на выбор)",
+            "Боец в тесноте",
+            "Каменный суп",
+            "Сильная спина"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Dwarf Pick",
+            "Mail Coat"
+          ],
+          "translation": [
+            "Гномья кирка",
+            "Кольчуга"
+          ]
+        }
+      }
+    },
+    "jnwORgLxteS832Ao": {
+      "sourceName": "Runemaster",
+      "name": "Мастер рун",
+      "sourceDescriptionSha256": "836973daa9373993382c4eb330d74b57cbf2cc686b5bd0a5b4d727a4dee5c2d6",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.9dhNVsbORRzqH0gJ]{Рунный кователь}</p>",
+      "fields": {
+        "class.value": {
+          "source": "Academics",
+          "translation": "Книгочеи"
+        },
+        "careergroup.value": {
+          "source": "Runesmith",
+          "translation": "Рунный кователь"
+        },
+        "skills": {
+          "source": [
+            "Art (Sculpture or Engraving)",
+            "Cool",
+            "Consume Alcohol",
+            "Endurance",
+            "Evaluate",
+            "Intuition",
+            "Lore (Runes)",
+            "Runesmithing",
+            "Melee (Basic or Two-Handed)",
+            "Trade (Smith)",
+            "Academics",
+            "Athletics",
+            "Dodge",
+            "Intimidate",
+            "Lore (Geology or Metallurgy)",
+            "Perception",
+            "Stealth (Any One)",
+            "Climb",
+            "Navigation",
+            "Pick Lock",
+            "Set Trap"
+          ],
+          "translation": [
+            "Искусство (скульптура или гравировка)",
+            "Хладнокровие",
+            "Кутёж",
+            "Стойкость",
+            "Оценка",
+            "Интуиция",
+            "Знание (руны)",
+            "Ковка рун",
+            "Рукопашный бой (основное или двуручное)",
+            "Ремесло (кузнец)",
+            "Книгочеи",
+            "Атлетика",
+            "Уклонение",
+            "Запугивание",
+            "Знание (геология или металлургия)",
+            "Наблюдательность",
+            "Скрытность (на выбор)",
+            "Лазание",
+            "Ориентирование",
+            "Взлом",
+            "Обращение с ловушками"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Acute Sense (Touch)",
+            "Long Memory",
+            "Master Rune Magic (All Forms)",
+            "Tireless"
+          ],
+          "translation": [
+            "Обострённое восприятие (осязание)",
+            "Долгая память",
+            "Мастер рунной магии (все виды)",
+            "Неутомимый"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Runic Wargear",
+            "Shield",
+            "Workshop (Runesmith)",
+            "Beardling Apprentice"
+          ],
+          "translation": [
+            "Руническое боевое снаряжение",
+            "Щит",
+            "Мастерская (рунный кователь)",
+            "Юнобородый ученик"
+          ]
+        }
+      }
+    },
+    "kMcKNyNZzd0ZW7PK": {
+      "sourceName": "Axefighter",
+      "name": "Секироносец",
+      "sourceDescriptionSha256": "cae917139b144060f3c23d2c2a33e019645f4e34fc6dd5bff8b923eea483780d",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.qmtRA6uyaw9vQD9x#axefighter]{Секироносцы} заменяют 2-ю ступень карьеры «@UUID[Compendium.wfrp4e-core.journals.JournalEntry.wczCPcuHT4VQDLpL.JournalEntryPage.1OTZ386bMWJ6wfzX]{Солдат}». Характеристика соответствующей ступени карьеры заменяется на Силу.</p>",
+      "fields": {
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Soldier",
+          "translation": "Солдат"
+        },
+        "skills": {
+          "source": [
+            "Athletics",
+            "Climb",
+            "Cool",
+            "Dodge",
+            "Endurance",
+            "Language (Battle)",
+            "Melee (Basic)",
+            "Play (Drum or Fife)",
+            "Consume Alcohol",
+            "Gamble",
+            "Intimidate",
+            "Melee (Two-handed)",
+            "Outdoor Survival",
+            "Ranged (Throwing)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Лазание",
+            "Хладнокровие",
+            "Уклонение",
+            "Стойкость",
+            "Язык (боевой арго)",
+            "Рукопашный бой (основное)",
+            "Музицирование (барабан или флейта)",
+            "Кутёж",
+            "Азартные игры",
+            "Запугивание",
+            "Рукопашный бой (двуручное)",
+            "Выживание",
+            "Стрельба (метательное)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Demolisher",
+            "Drilled",
+            "Shieldsman",
+            "Tireless"
+          ],
+          "translation": [
+            "Разрушитель",
+            "Строевая подготовка",
+            "Щитоносец",
+            "Неутомимый"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Dwarf Axe or Dwarf Greataxe",
+            "Shield",
+            "Breastplate",
+            "Mail Skirt",
+            "Plate Open Helm"
+          ],
+          "translation": [
+            "Гномий топор или гномья секира",
+            "Щит",
+            "Латная кираса",
+            "Кольчужная юбка",
+            "Открытый латный шлем"
+          ]
+        }
+      }
+    },
+    "nHRoopUKHpGlesfl": {
+      "sourceName": "Runescribe",
+      "name": "Рунотёс",
+      "sourceDescriptionSha256": "334b5990cdf872be701a2fa09a63e17755d55e52d1193844735722c95073eb70",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.YTrgryFaOxW5tXHO]{Рунотёс}</p><p></p>",
+      "fields": {
+        "class.value": {
+          "source": "Academics",
+          "translation": "Книгочеи"
+        },
+        "careergroup.value": {
+          "source": "Runescribe",
+          "translation": "Рунотёс"
+        },
+        "skills": {
+          "source": [
+            "Art (Writing)",
+            "Consume Alcohol",
+            "Entertain (Singing or Storytelling)",
+            "Evaluate",
+            "Gamble",
+            "Haggle",
+            "Language (Any One)",
+            "Lore (Any One)",
+            "Research",
+            "Stealth (Any One)",
+            "Gossip",
+            "Intuition",
+            "Lore (Any One)",
+            "Navigation",
+            "Perception",
+            "Trade (Any One)"
+          ],
+          "translation": [
+            "Искусство (письмо)",
+            "Кутёж",
+            "Артистизм (пение или сказительство)",
+            "Оценка",
+            "Азартные игры",
+            "Торговля",
+            "Язык (любой один)",
+            "Знание (любое одно)",
+            "Книжные изыскания",
+            "Скрытность (на выбор)",
+            "Сплетничество",
+            "Интуиция",
+            "Знание (любое одно)",
+            "Ориентирование",
+            "Наблюдательность",
+            "Ремесло (на выбор)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Acute Sense (Touch)",
+            "Bookish",
+            "Lip Reading",
+            "Long Memory"
+          ],
+          "translation": [
+            "Обострённое восприятие (осязание)",
+            "Книжный червь",
+            "Чтение по губам",
+            "Долгая память"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Research Archive",
+            "Mail Coat",
+            "Beardling Apprentice"
+          ],
+          "translation": [
+            "Исследовательский архив",
+            "Кольчуга",
+            "Юнобородый ученик"
+          ]
+        }
+      }
+    },
+    "okpp8YMG0XeKaK4k": {
+      "sourceName": "Runelord",
+      "name": "Владыка рун",
+      "sourceDescriptionSha256": "836973daa9373993382c4eb330d74b57cbf2cc686b5bd0a5b4d727a4dee5c2d6",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.9dhNVsbORRzqH0gJ]{Рунный кователь}</p>",
+      "fields": {
+        "class.value": {
+          "source": "Academics",
+          "translation": "Книгочеи"
+        },
+        "careergroup.value": {
+          "source": "Runesmith",
+          "translation": "Рунный кователь"
+        },
+        "skills": {
+          "source": [
+            "Art (Sculpture or Engraving)",
+            "Cool",
+            "Consume Alcohol",
+            "Endurance",
+            "Evaluate",
+            "Intuition",
+            "Lore (Runes)",
+            "Runesmithing",
+            "Melee (Basic or Two-Handed)",
+            "Trade (Smith)",
+            "Academics",
+            "Athletics",
+            "Dodge",
+            "Intimidate",
+            "Lore (Geology or Metallurgy)",
+            "Perception",
+            "Stealth (Any One)",
+            "Climb",
+            "Navigation",
+            "Pick Lock",
+            "Set Trap",
+            "Leadership",
+            "Lore (Any)"
+          ],
+          "translation": [
+            "Искусство (скульптура или гравировка)",
+            "Хладнокровие",
+            "Кутёж",
+            "Стойкость",
+            "Оценка",
+            "Интуиция",
+            "Знание (руны)",
+            "Ковка рун",
+            "Рукопашный бой (основное или двуручное)",
+            "Ремесло (кузнец)",
+            "Книгочеи",
+            "Атлетика",
+            "Уклонение",
+            "Запугивание",
+            "Знание (геология или металлургия)",
+            "Наблюдательность",
+            "Скрытность (на выбор)",
+            "Лазание",
+            "Ориентирование",
+            "Взлом",
+            "Обращение с ловушками",
+            "Лидерство",
+            "Знание (любое)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Ancestral Grudge",
+            "Iron Will",
+            "Menacing",
+            "Pure Soul"
+          ],
+          "translation": [
+            "Родовая обида",
+            "Железная воля",
+            "Грозный вид",
+            "Духовная чистота"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Master Runic Wargear"
+          ],
+          "translation": [
+            "Боевое снаряжение с мастер-рунами"
+          ]
+        }
+      }
+    },
+    "pPeh9mn9TOzZwsqR": {
+      "sourceName": "Throng Leader",
+      "name": "Предводитель войска",
+      "sourceDescriptionSha256": "6359653cdb2ec7bc835a72e271bb53112f5e0f1ae5efc7e2ab63b0cc83fafd5a",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.nAZIg7F5Z4ugswxp]{Тан}</p>",
+      "fields": {
+        "class.value": {
+          "source": "Courtiers",
+          "translation": "Придворные"
+        },
+        "careergroup.value": {
+          "source": "Thane",
+          "translation": "Тан"
+        },
+        "skills": {
+          "source": [
+            "Athletics",
+            "Consume Alcohol",
+            "Dodge",
+            "Gamble",
+            "Leadership",
+            "Lore (Heraldry or History)",
+            "Melee (Basic or Two-handed)",
+            "Ranged (Crossbow or Blackpowder)",
+            "Secret Signs (Guilder)",
+            "Trade (Any One)",
+            "Art (Writing)",
+            "Charm",
+            "Cool",
+            "Evaluate",
+            "Lore (Local or Politics)",
+            "Language (Any One)",
+            "Endurance",
+            "Haggle",
+            "Intimidate",
+            "Intuition"
+          ],
+          "translation": [
+            "Атлетика",
+            "Кутёж",
+            "Уклонение",
+            "Азартные игры",
+            "Лидерство",
+            "Знание (геральдика или история)",
+            "Рукопашный бой (основное или двуручное)",
+            "Стрельба (арбалеты или пороховое)",
+            "Тайные знаки (одна из гильдий)",
+            "Ремесло (на выбор)",
+            "Искусство (письмо)",
+            "Обаяние",
+            "Хладнокровие",
+            "Оценка",
+            "Знание (местность или политика)",
+            "Язык (любой один)",
+            "Стойкость",
+            "Торговля",
+            "Запугивание",
+            "Интуиция"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Inspiring",
+            "Tireless",
+            "Unshakable",
+            "War Leader"
+          ],
+          "translation": [
+            "Воодушевление",
+            "Неутомимый",
+            "Стреляный боец",
+            "Командир"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Unit of Dwarf Warriors",
+            "Quality Weaponry",
+            "Gromril Helm (Open or Closed)",
+            "250",
+            "Jewellery worth 200 GC"
+          ],
+          "translation": [
+            "Отряд гномьих воинов",
+            "Качественное оружие",
+            "Громриловый шлем (открытый или закрытый)",
+            "250",
+            "Украшения стоимостью 200 ЗК"
+          ]
+        }
+      }
+    },
+    "s05TUd1dp0442v8T": {
+      "sourceName": "Heritor",
+      "name": "Наследник",
+      "sourceDescriptionSha256": "6359653cdb2ec7bc835a72e271bb53112f5e0f1ae5efc7e2ab63b0cc83fafd5a",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.nAZIg7F5Z4ugswxp]{Тан}</p>",
+      "fields": {
+        "class.value": {
+          "source": "Courtiers",
+          "translation": "Придворные"
+        },
+        "careergroup.value": {
+          "source": "Thane",
+          "translation": "Тан"
+        },
+        "skills": {
+          "source": [
+            "Athletics",
+            "Consume Alcohol",
+            "Dodge",
+            "Gamble",
+            "Leadership",
+            "Lore (Heraldry or History)",
+            "Melee (Basic or Two-handed)",
+            "Ranged (Crossbow or Blackpowder)",
+            "Secret Signs (Guilder)",
+            "Trade (Any One)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Кутёж",
+            "Уклонение",
+            "Азартные игры",
+            "Лидерство",
+            "Знание (геральдика или история)",
+            "Рукопашный бой (основное или двуручное)",
+            "Стрельба (арбалеты или пороховое)",
+            "Тайные знаки (одна из гильдий)",
+            "Ремесло (на выбор)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Ancestral Grudge",
+            "Noble Blood",
+            "Read/Write",
+            "Strong Back"
+          ],
+          "translation": [
+            "Родовая обида",
+            "Благородная кровь",
+            "Грамотность",
+            "Сильная спина"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Basic Weapon (Any One) or Twohanded Weapon (Any One)",
+            "Crossbow or Dwarf Handgun",
+            "Breastplate",
+            "Mail Skirt",
+            "Plate Open Helm",
+            "Jewellery worth 3d10 GC"
+          ],
+          "translation": [
+            "Основное оружие (на выбор) или двуручное оружие (на выбор)",
+            "Арбалет или гномья аркебуза",
+            "Латная кираса",
+            "Кольчужная юбка",
+            "Открытый латный шлем",
+            "Украшения стоимостью 3d10 ЗК"
+          ]
+        }
+      }
+    },
+    "uMdGrtl9onBDJ51R": {
+      "sourceName": "War-mourner",
+      "name": "Воин-плакальщик",
+      "sourceDescriptionSha256": "c75b8be0b1be9499d19240ce65eb68bce2b2484c225401317964a7572112f624",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.fJoZHg4UQa1NNdoo#wae-mourner]{Воины-плакальщики} заменяют 3-ю ступень карьеры «@UUID[Compendium.wfrp4e-core.journals.JournalEntry.wczCPcuHT4VQDLpL.JournalEntryPage.5leTOZ6Wj35bS1IV#♟-daemon-slayer]{Убийца}».</p>",
+      "fields": {
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Slayer",
+          "translation": "Убийца"
+        },
+        "skills": {
+          "source": [
+            "Consume Alcohol",
+            "Cool",
+            "Dodge",
+            "Endurance",
+            "Gamble",
+            "Heal",
+            "Lore (Trolls)",
+            "Melee (Basic)",
+            "Art (Tattoo)",
+            "Intimidate",
+            "Language (Battle Tongue)",
+            "Melee (Two-handed)",
+            "Outdoor Survival",
+            "Secret Signs (Brotherhood of Grimnir)",
+            "Athletics",
+            "Climb",
+            "Melee (Flail)",
+            "Perception",
+            "Intuition",
+            "Leadership"
+          ],
+          "translation": [
+            "Кутёж",
+            "Хладнокровие",
+            "Уклонение",
+            "Стойкость",
+            "Азартные игры",
+            "Лечение",
+            "Знание (тролли)",
+            "Рукопашный бой (основное)",
+            "Искусство (Тату)",
+            "Запугивание",
+            "Язык (боевой арго)",
+            "Рукопашный бой (двуручное)",
+            "Выживание",
+            "Тайные знаки (Братство Гримнира)",
+            "Атлетика",
+            "Лазание",
+            "Рукопашный бой (цепы)",
+            "Наблюдательность",
+            "Интуиция",
+            "Лидерство"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Ancestral Grudge",
+            "Berserk Charge",
+            "Combat Master",
+            "War Leader"
+          ],
+          "translation": [
+            "Родовая обида",
+            "Неистовый натиск",
+            "Мастер боя",
+            "Командир"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Runic Chainaxe",
+            "Runic Chainaxe"
+          ],
+          "translation": [
+            "Рунический топор на цепи",
+            "Рунический топор на цепи"
+          ]
+        }
+      }
+    },
+    "w4OGQIfUvzixVN3K": {
+      "sourceName": "Irondrake",
+      "name": "Железный дракон",
+      "sourceDescriptionSha256": "ef4ff5fe0d496b94785e2acc9c0109968c4c8a11447c7832bfb5fe541e224b7b",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.JV6RxsA7oABzeqjS]{Железолом}</p>",
+      "fields": {
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Iron Breaker",
+          "translation": "Железолом"
+        },
+        "skills": {
+          "source": [
+            "Athletics",
+            "Climb",
+            "Cool",
+            "Dodge",
+            "Endurance",
+            "Intimidate",
+            "Language (Battle Tongue)",
+            "Melee (Basic)",
+            "Play (Drum or Horn)",
+            "Stealth (Underground)",
+            "Consume Alcohol",
+            "Entertain (Singing)",
+            "Intimidate",
+            "Lore (Geology)",
+            "Melee (Any One)",
+            "Secret Signs (Miner)",
+            "Navigation",
+            "Perception",
+            "Ranged (Engineering)",
+            "Set Trap"
+          ],
+          "translation": [
+            "Атлетика",
+            "Лазание",
+            "Хладнокровие",
+            "Уклонение",
+            "Стойкость",
+            "Запугивание",
+            "Язык (боевой арго)",
+            "Рукопашный бой (основное)",
+            "Музицирование (барабан или рог)",
+            "Скрытность (подземелья)",
+            "Кутёж",
+            "Артистизм (пение)",
+            "Запугивание",
+            "Знание (геология)",
+            "Рукопашный бой (на выбор)",
+            "Тайные знаки (рудокопы)",
+            "Ориентирование",
+            "Наблюдательность",
+            "Стрельба (инженерное)",
+            "Обращение с ловушками"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Dragon Belcher",
+            "Night Vision",
+            "Underminer",
+            "Unshakable"
+          ],
+          "translation": [
+            "Драконье дыхание",
+            "Сумеречное зрение",
+            "Подкопщик",
+            "Стреляный боец"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Drake Gun",
+            "Runic Armour"
+          ],
+          "translation": [
+            "Драконье ружьё",
+            "Руническая броня"
+          ]
+        }
+      }
+    },
+    "zodNCJBKVZuxS6VX": {
+      "sourceName": "Ironbreaker",
+      "name": "Железолом",
+      "sourceDescriptionSha256": "ef4ff5fe0d496b94785e2acc9c0109968c4c8a11447c7832bfb5fe541e224b7b",
+      "description": "<p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.JV6RxsA7oABzeqjS]{Железолом}</p>",
+      "fields": {
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Iron Breaker",
+          "translation": "Железолом"
+        },
+        "skills": {
+          "source": [
+            "Athletics",
+            "Climb",
+            "Cool",
+            "Dodge",
+            "Endurance",
+            "Intimidate",
+            "Language (Battle Tongue)",
+            "Melee (Basic)",
+            "Play (Drum or Horn)",
+            "Stealth (Underground)",
+            "Consume Alcohol",
+            "Entertain (Singing)",
+            "Intimidate",
+            "Lore (Geology)",
+            "Melee (Any One)",
+            "Secret Signs (Miner)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Лазание",
+            "Хладнокровие",
+            "Уклонение",
+            "Стойкость",
+            "Запугивание",
+            "Язык (боевой арго)",
+            "Рукопашный бой (основное)",
+            "Музицирование (барабан или рог)",
+            "Скрытность (подземелья)",
+            "Кутёж",
+            "Артистизм (пение)",
+            "Запугивание",
+            "Знание (геология)",
+            "Рукопашный бой (на выбор)",
+            "Тайные знаки (рудокопы)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Drilled",
+            "Enclosed Fighter",
+            "Shieldsman",
+            "Tireless"
+          ],
+          "translation": [
+            "Строевая подготовка",
+            "Боец в тесноте",
+            "Щитоносец",
+            "Неутомимый"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Gromril Suit",
+            "Gromril Helm (Closed)"
+          ],
+          "translation": [
+            "Комплект громриловой брони",
+            "Громриловый шлем (закрытый)"
+          ]
+        }
+      }
+    }
+  },
+  "unresolvedTerms": []
+}

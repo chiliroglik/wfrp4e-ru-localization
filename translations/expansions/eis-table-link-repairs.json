@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "version": "0.3.0-dev.57",
+  "collection": "wfrp4e-eis.tables",
+  "tableId": "J4l0H05a5JmQlQfL",
+  "resultId": "whO4kgFMUiSHOB40",
+  "field": "description",
+  "old": "@UUID[Compendium.wfrp4e-core.journals.NS3YGlJQxwTggjRX.Journal Entry Page.bdfiyhEYtKs7irqc#falling]{падение}",
+  "new": "@UUID[Compendium.wfrp4e-core.journals.NS3YGlJQxwTggjRX.JournalEntryPage.bdfiyhEYtKs7irqc#falling]{падение}",
+  "targetVerified": {
+    "collection": "wfrp4e-core.journals",
+    "journalId": "NS3YGlJQxwTggjRX",
+    "pageId": "bdfiyhEYtKs7irqc",
+    "anchor": "falling"
+  },
+  "scope": "Owner-authorized repair of one inherited broken UUID; other prose, commands and mechanical data unchanged."
+}

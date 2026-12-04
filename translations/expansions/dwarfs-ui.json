@@ -1,0 +1,127 @@
+{
+  "status": "assembled-runtime-unverified",
+  "sourceVersion": "7.2.0",
+  "sourceSha256": "4109c9b80914a0a88e2ea67368e119dd96927b2553b19ecbdaddb69751112617",
+  "entries": {
+    "WFRP4E.Rune": {
+      "source": "Rune",
+      "translation": "Руна"
+    },
+    "WFRP4E.Runes": {
+      "source": "Runes",
+      "translation": "Руны"
+    },
+    "TYPES.Item.wfrp4e-dwarfs.rune": {
+      "source": "Rune",
+      "translation": "Руна"
+    },
+    "WFRP4E.Category": {
+      "source": "Category",
+      "translation": "Категория"
+    },
+    "WFRP4E.MasterRune": {
+      "source": "Master Rune",
+      "translation": "Мастер-руна"
+    },
+    "WFRP4E.RequiredSL": {
+      "source": "Required SL",
+      "translation": "Необходимые УУ"
+    },
+    "WFRP4E.ArmourType.Gromril": {
+      "source": "Gromril",
+      "translation": "Громрил"
+    },
+    "WFRP4E.RuneCategory.Weapon": {
+      "source": "Weapon",
+      "translation": "Оружие"
+    },
+    "WFRP4E.RuneCategory.Armour": {
+      "source": "Armour",
+      "translation": "Броня"
+    },
+    "WFRP4E.RuneCategory.Talisman": {
+      "source": "Talisman",
+      "translation": "Талисман"
+    },
+    "WFRP4E.RuneCategory.Protection": {
+      "source": "Protection",
+      "translation": "Защита"
+    },
+    "WFRP4E.RuneCategory.Engineering": {
+      "source": "Engineering",
+      "translation": "Инженерия"
+    },
+    "WFRP4E.RuneCategory.Doom": {
+      "source": "Doom",
+      "translation": "Рок"
+    },
+    "SHEET.Perpetrator": {
+      "source": "Perpetrator",
+      "translation": "Виновник"
+    },
+    "SHEET.Offence": {
+      "source": "Offence",
+      "translation": "Проступок"
+    },
+    "SHEET.Date": {
+      "source": "Date",
+      "translation": "Дата"
+    },
+    "SHEET.Restitution": {
+      "source": "Restitution",
+      "translation": "Возмещение"
+    },
+    "SHEET.Blood": {
+      "source": "Blood Grudge",
+      "translation": "Кровавая обида"
+    },
+    "SHEET.Resolved": {
+      "source": "Resolved",
+      "translation": "Улажена"
+    },
+    "SHEET.GrudgeList": {
+      "source": "Book of Grudges",
+      "translation": "Книга Обид"
+    },
+    "CHARGEN.Message.ReplacedTrappings": {
+      "source": "<p>Replaced <strong>{item}</strong> with <strong>{replacement}</strong>",
+      "translation": "<p>Предмет <strong>{item}</strong> заменён на <strong>{replacement}</strong>"
+    },
+    "WH.Models.rune.FIELDS.category.label": {
+      "source": "Category",
+      "translation": "Категория"
+    },
+    "WH.Models.rune.FIELDS.master.label": {
+      "source": "Master Rune",
+      "translation": "Мастер-руна"
+    },
+    "WH.Models.rune.FIELDS.SL.required.label": {
+      "source": "SL Required",
+      "translation": "Необходимые УУ"
+    },
+    "PROPERTY.Spread": {
+      "source": "Spread",
+      "translation": "Разброс"
+    },
+    "PROPERTY.Crewed": {
+      "source": "Crewed",
+      "translation": "Расчёт"
+    },
+    "PROPERTY.Salvo": {
+      "source": "Salvo",
+      "translation": "Залп"
+    },
+    "WFRP4E.Properties.Spread": {
+      "source": "<p>Weapons with the Spread quality fire an expanding cloud of projectiles which may strike several targets. Depending on the range to the target, weapons with this quality behave somewhat differently.</p>    <div style='margin-left: 30px'><p><strong>Point Blank</strong>: The shot targets a single individual. Add (Rating) to the weapon’s Damage.</p>        <p><strong>Short Range to Long Range</strong>: The shot targets a single individual, and the next (Rating) closest visible creatures. No two targets may be more than (Rating) yards apart.</p>        <p><strong>Extreme Range</strong>: As for Short to Long Range, but reduce the weapon’s damage by (Rating) as well.</p>    </div>",
+      "translation": "<p>Оружие с достоинством Разброс выпускает расширяющееся облако снарядов, способное поразить несколько целей. Его действие зависит от расстояния до цели.</p>    <div style='margin-left: 30px'><p><strong>В упор</strong>: Выстрел нацелен на одно существо. Добавьте значение достоинства к урону оружия.</p>        <p><strong>От ближней до дальней дистанции</strong>: Выстрел нацелен на одно существо и ещё на число ближайших видимых существ, равное значению достоинства. Расстояние между любыми двумя целями не должно превышать это значение в ярдах.</p>        <p><strong>Предельная дистанция</strong>: Как для ближней—дальней дистанции, но урон оружия также уменьшается на значение достоинства.</p>    </div>"
+    },
+    "WFRP4E.Properties.Salvo": {
+      "source": "@UUID[Compendium.wfrp4e-dwarfs.journals.TIBTC2eAzMRwtQH0.JournalEntryPage.MDNEtNn6jjMBmQLl#salvo-(rating)]{Salvo}",
+      "translation": "@UUID[Compendium.wfrp4e-dwarfs.journals.TIBTC2eAzMRwtQH0.JournalEntryPage.MDNEtNn6jjMBmQLl#salvo-(rating)]{Залп}"
+    },
+    "WFRP4E.Properties.Crewed": {
+      "source": "@UUID[Compendium.wfrp4e-dwarfs.journals.TIBTC2eAzMRwtQH0.JournalEntryPage.MDNEtNn6jjMBmQLl#crewed-(rating)]{Crewed}",
+      "translation": "@UUID[Compendium.wfrp4e-dwarfs.journals.TIBTC2eAzMRwtQH0.JournalEntryPage.MDNEtNn6jjMBmQLl#crewed-(rating)]{Расчёт}"
+    }
+  }
+}

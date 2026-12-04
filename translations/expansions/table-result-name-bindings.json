@@ -1,0 +1,3920 @@
+{
+  "schemaVersion": 1,
+  "version": "0.3.0-dev.58",
+  "sourceVersion": "7.2.0",
+  "collections": {
+    "wfrp4e-eis.tables": {
+      "5iBRldFY9PmS1f7G": {
+        "Y0RW4cC3iT5D92l9": {
+          "sourceName": "Bear Head",
+          "name": "Медвежья голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.P448U1YiALUtDOYv",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "P448U1YiALUtDOYv"
+        },
+        "lKv3VdWnfsIQBi6h": {
+          "sourceName": "Boar Head",
+          "name": "Кабанья голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.gG99k8ioiEswj5W7",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "gG99k8ioiEswj5W7"
+        },
+        "j5srihczZrtnuyCi": {
+          "sourceName": "Bull Head",
+          "name": "Бычья голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.UHdgMrc2RP5szE7U",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "UHdgMrc2RP5szE7U"
+        },
+        "ftqiLjigdnvb9I7o": {
+          "sourceName": "Dog Head",
+          "name": "Собачья голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.NCZJR8oP1BydpEaL",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "NCZJR8oP1BydpEaL"
+        },
+        "AdCSMC7rR7ksl0kz": {
+          "sourceName": "Eagle Head",
+          "name": "Орлиная голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.VJ0LFX9q5NeOv7jT",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "VJ0LFX9q5NeOv7jT"
+        },
+        "fKed4wxzTCIzz5XG": {
+          "sourceName": "Goat Head",
+          "name": "Козлиная голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.rqUrJ0gEmnUPyQNR",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "rqUrJ0gEmnUPyQNR"
+        },
+        "vo85v2nPqOyAX0pE": {
+          "sourceName": "Wolf Head",
+          "name": "Волчья голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.4DUyxZdDXi2ei1ru",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "4DUyxZdDXi2ei1ru"
+        },
+        "CC8vtoAJzAX4m54j": {
+          "sourceName": "Snake Head",
+          "name": "Змеиная голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.OKFUSUiOkwUE7QNU",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "OKFUSUiOkwUE7QNU"
+        }
+      },
+      "6oQSawzDAUfAAFSH": {
+        "k3IqEDsV5KGLuHII": {
+          "sourceName": "Animalistic Legs",
+          "name": "Звериные ноги",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.RGayIjR72yJlTvZx",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "RGayIjR72yJlTvZx"
+        },
+        "SFFcvCYD9KUKg1ew": {
+          "sourceName": "Acid Blood",
+          "name": "Кислотная кровь",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.XbWHvyzcS2dYBLxy",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "XbWHvyzcS2dYBLxy"
+        },
+        "WnjdXXBaslOhs46k": {
+          "sourceName": "Beaked Face",
+          "name": "Клюв",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.7GFCYoVdFuhwSVPy",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "7GFCYoVdFuhwSVPy"
+        },
+        "NAFZVIref75L7a1q": {
+          "sourceName": "Beast Head",
+          "name": "Звериная голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.tXjVy9AgMJgP54yZ",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "tXjVy9AgMJgP54yZ"
+        },
+        "hR73MC09aDxlBRt3": {
+          "sourceName": "Beweaponed Extremities",
+          "name": "Приросшее оружие",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.bGxDVux4RfbD1YhB",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "bGxDVux4RfbD1YhB"
+        },
+        "2rjUAfJf1Z7PqAXA": {
+          "sourceName": "Big Ears",
+          "name": "Большие уши",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.zJFhxAXWzV6ZEIrS",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "zJFhxAXWzV6ZEIrS"
+        },
+        "L5Uguu7RdMbSCnoU": {
+          "sourceName": "Bird's Feet",
+          "name": "Птичьи лапки",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.Q9X19Laf3dW5Ygem",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "Q9X19Laf3dW5Ygem"
+        },
+        "Z6suhvKAA9tfiKO6": {
+          "sourceName": "Blank Face",
+          "name": "Безликий",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.EXgBFl9iZnBEH5QF",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "EXgBFl9iZnBEH5QF"
+        },
+        "dFRqiUtLKCon0h11": {
+          "sourceName": "Breathe Fire",
+          "name": "Огнедышащий",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.cCEVXrJUB9l682JF",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "cCEVXrJUB9l682JF"
+        },
+        "5fdQMTo2URxjMD9r": {
+          "sourceName": "Bulging Eyes",
+          "name": "Выпученные глаза",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.hFZ2eJUdWBIiZiqI",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "hFZ2eJUdWBIiZiqI"
+        },
+        "Bt2QPLxCenl9N6zB": {
+          "sourceName": "Burning Skin",
+          "name": "Пылающая кожа",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.4AxwPjHE5H7qh6FD",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "4AxwPjHE5H7qh6FD"
+        },
+        "9l35i6gWrXqkDnoE": {
+          "sourceName": "Carapace",
+          "name": "Панцирь",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.GFDf08YjfA3rBcew",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "GFDf08YjfA3rBcew"
+        },
+        "naTk1Qju4qWe8EYh": {
+          "sourceName": "Claws",
+          "name": "Когти",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.oNEAQK3U4zTVQJ5R",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "oNEAQK3U4zTVQJ5R"
+        },
+        "8PigZV2lLu0Iu52a": {
+          "sourceName": "Cloud of Flies",
+          "name": "Облако мух",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.4uiNFVlWe50InlYX",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "4uiNFVlWe50InlYX"
+        },
+        "PnZS2Zw180jrfVCW": {
+          "sourceName": "Corpulent",
+          "name": "Тучность",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.WYFaXngDpdp9rG5G",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "WYFaXngDpdp9rG5G"
+        },
+        "JJFgbzYwecvKfG2a": {
+          "sourceName": "Crested Head",
+          "name": "Голова с гребнем",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.LCWnv34fdBh786Lg",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "LCWnv34fdBh786Lg"
+        },
+        "V0ZL9rq8vXWAl6EK": {
+          "sourceName": "Deafening Cry",
+          "name": "Оглушительный крик",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.Fn4oyaEu8T7ulH5r",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "Fn4oyaEu8T7ulH5r"
+        },
+        "ObbDFpDtjaltko8P": {
+          "sourceName": "Distended Digits",
+          "name": "Длинные пальцы",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.OrupYvTOI2jdOiUo",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "OrupYvTOI2jdOiUo"
+        },
+        "4jtEqLcliXguMdw3": {
+          "sourceName": "Elastic Arms",
+          "name": "Гибкие руки",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.NSfDyRFhjIirrGmd",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "NSfDyRFhjIirrGmd"
+        },
+        "JZUG8AXkRsd4KEix": {
+          "sourceName": "Emaciated",
+          "name": "Истощение",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.0ZxDmvsU1HIBzuSP",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "0ZxDmvsU1HIBzuSP"
+        },
+        "Gr16UAdCwnj2hzu2": {
+          "sourceName": "Evil Eye",
+          "name": "Дурной глаз",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.TKGWAFJwwFlB5qhk",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "TKGWAFJwwFlB5qhk"
+        },
+        "esWXlkGPOq6qLOpe": {
+          "sourceName": "Extra Leg Joints",
+          "name": "Многосуставчатые ноги",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.C92TVClDYiJfF2V6",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "C92TVClDYiJfF2V6"
+        },
+        "qDWJzXSUQaMBYZaG": {
+          "sourceName": "Extra Mouth",
+          "name": "Дополнительный рот",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.6RHQo1l5ulJkpVgn",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "6RHQo1l5ulJkpVgn"
+        },
+        "ZKb3098VZJCAEgoe": {
+          "sourceName": "Eyestalks",
+          "name": "Глаза-стебельки",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.ejfCuaUgNuJsb5sT",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "ejfCuaUgNuJsb5sT"
+        },
+        "Vl2UYAz2K53PlFTa": {
+          "sourceName": "Fleshy Tentacle",
+          "name": "Кожистое щупальце",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.P4kooD6L7C6EOEBE",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "P4kooD6L7C6EOEBE"
+        },
+        "DL1I4zUHDRpl9mwI": {
+          "sourceName": "Foul Odour",
+          "name": "Омерзительный запах",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.P7D3Iuh2ueGNTqdg",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "P7D3Iuh2ueGNTqdg"
+        },
+        "5Y3aXudlMiWo4Fdd": {
+          "sourceName": "Furred Skin",
+          "name": "Звериная шкура",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.1JMeEaM2nDHU5gp7",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "1JMeEaM2nDHU5gp7"
+        },
+        "iHW9e5sdeTcvwyq8": {
+          "sourceName": "Gills",
+          "name": "Жабры",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.ZuCoMd6USGH0MDfH",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "ZuCoMd6USGH0MDfH"
+        },
+        "FnBPbMaa13XXS1pj": {
+          "sourceName": "Glowing Skin",
+          "name": "Светящаяся кожа",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.cSx0NYRkh984z0Np",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "cSx0NYRkh984z0Np"
+        },
+        "jDHxhtMggeBr5sUp": {
+          "sourceName": "Headless",
+          "name": "Безголовый",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.CEkEhklDcsfUCLZR",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "CEkEhklDcsfUCLZR"
+        },
+        "XBxsMwcHvoOfJy67": {
+          "sourceName": "Hopper",
+          "name": "Жабьи ноги",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.fgcNAGRYoUhE3yb9",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "fgcNAGRYoUhE3yb9"
+        },
+        "Kfkln4up1HmU8kN0": {
+          "sourceName": "Inhuman Beauty",
+          "name": "Нечеловеческая красота",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.uDWDaaFajtHXsyp3",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "uDWDaaFajtHXsyp3"
+        },
+        "5cx18p4EX3UoMRGD": {
+          "sourceName": "Iron Skin",
+          "name": "Железная кожа",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.W2jyjRFnuNadvPGa",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "W2jyjRFnuNadvPGa"
+        },
+        "X4RFdFbOHzLuRCNR": {
+          "sourceName": "Lolling Tongue",
+          "name": "Длинный язык",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.WpRH3fKU33jGmtUt",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "WpRH3fKU33jGmtUt"
+        },
+        "GoUrjVzsvSxz1jEC": {
+          "sourceName": "Long Arms",
+          "name": "Длинные руки",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.Jre2KJsz5gB700CY",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "Jre2KJsz5gB700CY"
+        },
+        "l7F5ze0FhF1oSEhI": {
+          "sourceName": "Long Legs",
+          "name": "Длиные ноги",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.4y99oLqMiPLptOaH",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "4y99oLqMiPLptOaH"
+        },
+        "J9ZzxmjKqCxsO7um": {
+          "sourceName": "Long Neck",
+          "name": "Длинная шея",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.8LccDWq0NReTeE0B",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "8LccDWq0NReTeE0B"
+        },
+        "JIYrGqqyhozh21PW": {
+          "sourceName": "Multiple Arms",
+          "name": "Дополнительные руки",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.MT16sKCPRQmiy4MJ",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "MT16sKCPRQmiy4MJ"
+        },
+        "suVaZHvVRIIRrDwn": {
+          "sourceName": "Multiple Legs",
+          "name": "Дополнительные ноги",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.0MxaNsefsQObrIQy",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "0MxaNsefsQObrIQy"
+        },
+        "sAr5lPdkc2vKYeLf": {
+          "sourceName": "One Eye",
+          "name": "Одноглазый",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.7koQRhc8sEl1XkWN",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "7koQRhc8sEl1XkWN"
+        },
+        "p1jLjLODjFcldfG3": {
+          "sourceName": "Patchy Feathers",
+          "name": "Пучки перьев",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.0VpEA88S9JOvyEFS",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "0VpEA88S9JOvyEFS"
+        },
+        "RB6RvYT0R6hQq6WW": {
+          "sourceName": "Pin Head",
+          "name": "Маленькая голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.F5zx5gSLAGC2hiDE",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "F5zx5gSLAGC2hiDE"
+        },
+        "09fryDrF3FndrhjW": {
+          "sourceName": "Pointed Head",
+          "name": "Остроголовый",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.AjJNwBmIV1VRPtLS",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "AjJNwBmIV1VRPtLS"
+        },
+        "mWAJKrgoECGXFPDf": {
+          "sourceName": "Rearranged Face",
+          "name": "Смещённое лицо",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.OJy15qOyhb81qY2C",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "OJy15qOyhb81qY2C"
+        },
+        "lcMxTHIdy4TbPjNa": {
+          "sourceName": "Rotting Flesh",
+          "name": "Гниющая плоть",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.hiNRXBk70tszyUsY",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "hiNRXBk70tszyUsY"
+        },
+        "Qr0btSeNVJq0z7cI": {
+          "sourceName": "Shifting Colours",
+          "name": "Изменение цветов",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.DJK1Tsz0fna0ADg2",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "DJK1Tsz0fna0ADg2"
+        },
+        "xmUozFfYfdgdSxHC": {
+          "sourceName": "Short Legs",
+          "name": "Короткие ноги",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.9jsz5qK4tf58DbRz",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "9jsz5qK4tf58DbRz"
+        },
+        "2HDBUq0QF4WXU0Lp": {
+          "sourceName": "Skull Face",
+          "name": "Голый череп",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.RHm2O18BgWkm23Da",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "RHm2O18BgWkm23Da"
+        },
+        "bzxjpgOAtheXdxND": {
+          "sourceName": "Spiked Skin",
+          "name": "Шипастая кожа",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.BDwo5yO8GM1cMiBA",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "BDwo5yO8GM1cMiBA"
+        },
+        "IgYC84TZYfz8pvRi": {
+          "sourceName": "Suckered Hands and Feet",
+          "name": "Липкие руки и ноги",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.sV5gPy9ml87AKeX2",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "sV5gPy9ml87AKeX2"
+        },
+        "fJ9B8ySFVkE0Us5L": {
+          "sourceName": "Tail",
+          "name": "Хвост",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.VSISxXBnDMIuZFCu",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "VSISxXBnDMIuZFCu"
+        },
+        "66TsOFbcp84Cw1ei": {
+          "sourceName": "Thorny Scales",
+          "name": "Шипастая чешуя",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.FRwy5vKNrmkW9qRI",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "FRwy5vKNrmkW9qRI"
+        },
+        "VBT6OjqbuafTpna8": {
+          "sourceName": "Three Eyes",
+          "name": "Трёхглазый",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.lpBpQGZMy2inQlZq",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "lpBpQGZMy2inQlZq"
+        },
+        "cPapQipNWFXj6e3x": {
+          "sourceName": "Transparent Skin",
+          "name": "Прозрачная кожа",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.ZUDKdhab8rGJEL5n",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "ZUDKdhab8rGJEL5n"
+        },
+        "kpTcx0MBV3uQ9hxq": {
+          "sourceName": "Two Heads",
+          "name": "Двухголовый",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.TDtgI5zFoQGQAhkd",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "TDtgI5zFoQGQAhkd"
+        },
+        "kjtNEjlnw9s5JUxM": {
+          "sourceName": "Uneven Horns",
+          "name": "Кривые рога",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.yVGqbdebUNijCZ3r",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "yVGqbdebUNijCZ3r"
+        },
+        "Hhqe6C9erL565xEZ": {
+          "sourceName": "Unusual Skin",
+          "name": "Необычная кожа",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.928Gc6cj8SMR9UvK",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "928Gc6cj8SMR9UvK"
+        },
+        "1JmQKgIg7G2EAj0U": {
+          "sourceName": "Warp Frenzy",
+          "name": "Искажающее бешенство",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.VvMSLXiRF4mI2KSY",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "VvMSLXiRF4mI2KSY"
+        },
+        "FsLgvssfWDqLcVMK": {
+          "sourceName": "Webbed Feet",
+          "name": "Перепончатые лапы",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.1Ht88EsWOOkQeCk6",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "1Ht88EsWOOkQeCk6"
+        },
+        "uPMNRpC52G3JRQ9B": {
+          "sourceName": "Weeping Pus",
+          "name": "Сочащийся гной",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.RQIux5somIMmUCGG",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "RQIux5somIMmUCGG"
+        },
+        "UI0rEzQ6Zx4ip2B0": {
+          "sourceName": "Whiskered Snout",
+          "name": "Звериный нос",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.FBrMliYVuBh0tliN",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "FBrMliYVuBh0tliN"
+        },
+        "PPRHzK13efCV5b5e": {
+          "sourceName": "Wings",
+          "name": "Крылья",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.e2qdJ1brdc6DoPa4",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "e2qdJ1brdc6DoPa4"
+        }
+      },
+      "801P0Pcpu3zWIhQ0": {
+        "JnzWJX3D5KPcvGxl": {
+          "sourceName": "Bear Head",
+          "name": "Медвежья голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.P448U1YiALUtDOYv",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "P448U1YiALUtDOYv"
+        },
+        "XZMBEJlQI4gaVXVT": {
+          "sourceName": "Boar Head",
+          "name": "Кабанья голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.gG99k8ioiEswj5W7",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "gG99k8ioiEswj5W7"
+        },
+        "DSqIH77CLVZuu8wx": {
+          "sourceName": "Bull Head",
+          "name": "Бычья голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.UHdgMrc2RP5szE7U",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "UHdgMrc2RP5szE7U"
+        },
+        "LdS5AERwD5qcMynV": {
+          "sourceName": "Dog Head",
+          "name": "Собачья голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.NCZJR8oP1BydpEaL",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "NCZJR8oP1BydpEaL"
+        },
+        "YLsKHoOuTgVDlNCq": {
+          "sourceName": "Eagle Head",
+          "name": "Орлиная голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.VJ0LFX9q5NeOv7jT",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "VJ0LFX9q5NeOv7jT"
+        },
+        "o8vZdzbP7RsuEMeK": {
+          "sourceName": "Rat Head",
+          "name": "Крысиная голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.24ffgX9chl463jsM",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "24ffgX9chl463jsM"
+        },
+        "j77TSpyLS4V5lZRZ": {
+          "sourceName": "Goat Head",
+          "name": "Козлиная голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.rqUrJ0gEmnUPyQNR",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "rqUrJ0gEmnUPyQNR"
+        },
+        "ltWa0609KlsUpyLN": {
+          "sourceName": "Wolf Head",
+          "name": "Волчья голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.4DUyxZdDXi2ei1ru",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "4DUyxZdDXi2ei1ru"
+        },
+        "YmoPM69H5dXGZTCP": {
+          "sourceName": "Snake Head",
+          "name": "Змеиная голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.OKFUSUiOkwUE7QNU",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "OKFUSUiOkwUE7QNU"
+        },
+        "7JW5oW6SJIRO73rN": {
+          "sourceName": "Giant Spider Head",
+          "name": "Паучья голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.HEtGCvMRVpCOdtWq",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "HEtGCvMRVpCOdtWq"
+        }
+      },
+      "HIlYwE7LxsW7OX0z": {
+        "unfExiCrtb9aeGNu": {
+          "sourceName": "Animalistic Psyche",
+          "name": "Животный разум",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.UZ5bcKjFGbRcrHL6",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "UZ5bcKjFGbRcrHL6"
+        },
+        "3UwZKvIUH6WagnTx": {
+          "sourceName": "Awful Cravings",
+          "name": "Ужасные пристрастия",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.WUuVChLDF6fOLmHX",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "WUuVChLDF6fOLmHX"
+        },
+        "kUZrwHL4b1uJQiQ5": {
+          "sourceName": "Beacon of Corruption",
+          "name": "Маяк искажения",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.WSzbWokq1EVHRl0z",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "WSzbWokq1EVHRl0z"
+        },
+        "LmUOekElwbh5G6wg": {
+          "sourceName": "Beast Within",
+          "name": "Внутренний зверь",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.VeCvAdN7TnwEyyu0",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "VeCvAdN7TnwEyyu0"
+        },
+        "uMxKquDDM8pd0E7h": {
+          "sourceName": "Beyond Pain",
+          "name": "За пределами боли",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.6mL7LVtjlpKqfzLD",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "6mL7LVtjlpKqfzLD"
+        },
+        "SLrbIwOMeo0ppEbO": {
+          "sourceName": "Blasphemous Soul",
+          "name": "Богохульная душа",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.HAw3VRN8XcsBClPT",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "HAw3VRN8XcsBClPT"
+        },
+        "2p380YJbmb4r59gV": {
+          "sourceName": "Blasted Mind",
+          "name": "Проклятый разум",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.MUPhnpdYek3h1mm8",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "MUPhnpdYek3h1mm8"
+        },
+        "vOtDnbZAzNqjzUhC": {
+          "sourceName": "Chaotic Dreams",
+          "name": "Хаотические сны",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.0jaMZRJvJ5L12WZ2",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "0jaMZRJvJ5L12WZ2"
+        },
+        "4tfbXebheYgyPdAx": {
+          "sourceName": "Crawling Skin",
+          "name": "Мурашки",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.DVF74DvmMttrvboI",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "DVF74DvmMttrvboI"
+        },
+        "0wakPiksezbKYS33": {
+          "sourceName": "Hateful Impulses",
+          "name": "Приступы отвращения",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.tcBFO4ATKpT0h3GT",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "tcBFO4ATKpT0h3GT"
+        },
+        "qdTC6KMJXMDFuqGV": {
+          "sourceName": "Hollow Heart",
+          "name": "Бессердечность",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.oZzmVlMOZ02NaPkZ",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "oZzmVlMOZ02NaPkZ"
+        },
+        "rKbvIUXzFBC82Xrv": {
+          "sourceName": "Hounds of Despair",
+          "name": "Гончие отчаяния",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.rSH0QjyeYQ3A6ms9",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "rSH0QjyeYQ3A6ms9"
+        },
+        "MeaYF1bJtRvHuK8R": {
+          "sourceName": "Hurried Masochism",
+          "name": "Поспешный мазохизм",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.vgQ9GK4S6kcZgCS8",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "vgQ9GK4S6kcZgCS8"
+        },
+        "Gx8x7jZS3cTJKIO1": {
+          "sourceName": "Lingering Foulness",
+          "name": "Несмываемая грязь",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.j2fJWOX4xLgdVdfc",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "j2fJWOX4xLgdVdfc"
+        },
+        "xaCjYzOsyqqPGX9G": {
+          "sourceName": "Lonely Spirit",
+          "name": "Боязнь одиночества",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.HEaxp50NEPnFiihl",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "HEaxp50NEPnFiihl"
+        },
+        "rHNggAwKQBsK5jpQ": {
+          "sourceName": "Mental Blocks",
+          "name": "Провалы в памяти",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.Seb2VOuQVhBGVGN3",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "Seb2VOuQVhBGVGN3"
+        },
+        "yJ5Ydnmb2Ga5fJmt": {
+          "sourceName": "Mindless Wandering",
+          "name": "Безумное блуждание",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.3YbX5MUDVsFeHhnJ",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "3YbX5MUDVsFeHhnJ"
+        },
+        "S5JZ4UzyNVAE2hA2": {
+          "sourceName": "Monstrous Paranoia",
+          "name": "Чудовищная паранойа",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.9uNiVxLE4qVSLmd5",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "9uNiVxLE4qVSLmd5"
+        },
+        "RGkRiF8cnZIOZ96Z": {
+          "sourceName": "Panicked Urgency",
+          "name": "Настойчивая паника",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.PTNrW1z4zZtpLW2i",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "PTNrW1z4zZtpLW2i"
+        },
+        "ect0MY93VFQOhtTv": {
+          "sourceName": "Ravenous Hunger",
+          "name": "Ненасытный голод",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.AbhmfpmtEASoCV6R",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "AbhmfpmtEASoCV6R"
+        },
+        "t9FzRCrLvO8Z1nmC": {
+          "sourceName": "Shaky Morale",
+          "name": "Низкий боевой дух",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.Zh68gzYMLW8vZgVo",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "Zh68gzYMLW8vZgVo"
+        },
+        "xtKzMad3AGlcJLds": {
+          "sourceName": "Soul Sickness",
+          "name": "Душевнобольной",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.outL99LlRQa3aSbe",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "outL99LlRQa3aSbe"
+        },
+        "JtJSPTCmOaJjE3tK": {
+          "sourceName": "Suspicious Mind",
+          "name": "Подозрительность",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.1MI5UADJkt042mGm",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "1MI5UADJkt042mGm"
+        },
+        "a0YSSo109CLRRQlG": {
+          "sourceName": "Terrible Phobia",
+          "name": "Ужасная фобия",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.qcwonzZPzC9zQKJk",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "qcwonzZPzC9zQKJk"
+        },
+        "En6BjcGDhSv86rZa": {
+          "sourceName": "Tortured Visions",
+          "name": "Кошмарные видения",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.JS0LEfU1Y5clOJpT",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "JS0LEfU1Y5clOJpT"
+        },
+        "VyJTgLobt1Ty4UXe": {
+          "sourceName": "Totally Unhinged",
+          "name": "Неуравновешенность",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.atYAndIzpFIfq0Wb",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "atYAndIzpFIfq0Wb"
+        },
+        "I0jUcyGhgPQysSrb": {
+          "sourceName": "Worried Jitters",
+          "name": "Мандраж",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.BZ5iT2wQq7rOQ0Vo",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "BZ5iT2wQq7rOQ0Vo"
+        },
+        "CdwUhg1CyLm8e328": {
+          "sourceName": "Aethyric Leak",
+          "name": "Эфирная утечка",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.d1Wbfp3mDRK1r3nV",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "d1Wbfp3mDRK1r3nV"
+        }
+      },
+      "Il315RbrrVIgKFsU": {
+        "sUw9Tf31ae8Ulhx0": {
+          "sourceName": "Animalistic Psyche",
+          "name": "Животный разум",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.UZ5bcKjFGbRcrHL6",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "UZ5bcKjFGbRcrHL6"
+        },
+        "FN2cRLY6ohDlRNlR": {
+          "sourceName": "Awful Cravings",
+          "name": "Ужасные пристрастия",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.WUuVChLDF6fOLmHX",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "WUuVChLDF6fOLmHX"
+        },
+        "h1P52WxZBWIRnGOX": {
+          "sourceName": "Beacon of Corruption",
+          "name": "Маяк искажения",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.WSzbWokq1EVHRl0z",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "WSzbWokq1EVHRl0z"
+        },
+        "urYOoVCRazo5yS6P": {
+          "sourceName": "Beast Within",
+          "name": "Внутренний зверь",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.VeCvAdN7TnwEyyu0",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "VeCvAdN7TnwEyyu0"
+        },
+        "YAKpqGZupNGK77bY": {
+          "sourceName": "Beyond Pain",
+          "name": "За пределами боли",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.6mL7LVtjlpKqfzLD",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "6mL7LVtjlpKqfzLD"
+        },
+        "pztLZ39bVmdvEpdi": {
+          "sourceName": "Blasphemous Soul",
+          "name": "Богохульная душа",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.HAw3VRN8XcsBClPT",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "HAw3VRN8XcsBClPT"
+        },
+        "ZJtvUKpiqByiTv5M": {
+          "sourceName": "Blasted Mind",
+          "name": "Проклятый разум",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.MUPhnpdYek3h1mm8",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "MUPhnpdYek3h1mm8"
+        },
+        "Bn9kIjkAKrVIuRvk": {
+          "sourceName": "Chaotic Dreams",
+          "name": "Хаотические сны",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.0jaMZRJvJ5L12WZ2",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "0jaMZRJvJ5L12WZ2"
+        },
+        "m9vWL9TBnaQ10Dka": {
+          "sourceName": "Crawling Skin",
+          "name": "Мурашки",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.DVF74DvmMttrvboI",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "DVF74DvmMttrvboI"
+        },
+        "LcKQX4FNhkbRQE2m": {
+          "sourceName": "Fantasist",
+          "name": "Рассеянная мечтательность",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.FiuDSQMSXg1W3tCN",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "FiuDSQMSXg1W3tCN"
+        },
+        "uBqouGLFIMU061GI": {
+          "sourceName": "Fitful Hatred",
+          "name": "Порывистая ненависть",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.RR3xRb1fOSQxzJcJ",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "RR3xRb1fOSQxzJcJ"
+        },
+        "22LwkumvJAqxDByv": {
+          "sourceName": "Hateful Impulses",
+          "name": "Приступы отвращения",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.tcBFO4ATKpT0h3GT",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "tcBFO4ATKpT0h3GT"
+        },
+        "0Bw1I3eD3rEJAvYf": {
+          "sourceName": "Hollow Heart",
+          "name": "Бессердечность",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.oZzmVlMOZ02NaPkZ",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "oZzmVlMOZ02NaPkZ"
+        },
+        "qLuXhC9tnTMDLtco": {
+          "sourceName": "Hurried Masochism",
+          "name": "Поспешный мазохизм",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.vgQ9GK4S6kcZgCS8",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "vgQ9GK4S6kcZgCS8"
+        },
+        "LFLhF8L70dIk0hd1": {
+          "sourceName": "Mental Blocks",
+          "name": "Провалы в памяти",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.Seb2VOuQVhBGVGN3",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "Seb2VOuQVhBGVGN3"
+        },
+        "HRGCICxShBClWmbG": {
+          "sourceName": "Mindless Wandering",
+          "name": "Безумное блуждание",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.3YbX5MUDVsFeHhnJ",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "3YbX5MUDVsFeHhnJ"
+        },
+        "dYQFXSLOrLhZoWSM": {
+          "sourceName": "Panicked Urgency",
+          "name": "Настойчивая паника",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.PTNrW1z4zZtpLW2i",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "PTNrW1z4zZtpLW2i"
+        },
+        "u4eh8KnUzucOjHu7": {
+          "sourceName": "Ravenous Hunger",
+          "name": "Ненасытный голод",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.AbhmfpmtEASoCV6R",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "AbhmfpmtEASoCV6R"
+        },
+        "rZ1wXlslPWgnWdCJ": {
+          "sourceName": "Shaky Morale",
+          "name": "Низкий боевой дух",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.Zh68gzYMLW8vZgVo",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "Zh68gzYMLW8vZgVo"
+        },
+        "Gq0rW2JKaBOAij5G": {
+          "sourceName": "Soul Sickness",
+          "name": "Душевнобольной",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.outL99LlRQa3aSbe",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "outL99LlRQa3aSbe"
+        },
+        "9hSrbolOHGuE6Qc6": {
+          "sourceName": "Suspicious Mind",
+          "name": "Подозрительность",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.1MI5UADJkt042mGm",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "1MI5UADJkt042mGm"
+        },
+        "sFGB7B79rePvpAbb": {
+          "sourceName": "Terrible Phobia",
+          "name": "Ужасная фобия",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.qcwonzZPzC9zQKJk",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "qcwonzZPzC9zQKJk"
+        },
+        "Y4Auze1KK4Pjq0Fb": {
+          "sourceName": "Thrill Seeker",
+          "name": "Любитель острых ощущений",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.IOxLxxGPIwj6Zjk2",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "IOxLxxGPIwj6Zjk2"
+        },
+        "0etOzsx51Dq3Kqte": {
+          "sourceName": "Tortured Visions",
+          "name": "Кошмарные видения",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.JS0LEfU1Y5clOJpT",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "JS0LEfU1Y5clOJpT"
+        },
+        "SBwnpMVTfjMcoXoB": {
+          "sourceName": "Totally Unhinged",
+          "name": "Неуравновешенность",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.atYAndIzpFIfq0Wb",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "atYAndIzpFIfq0Wb"
+        },
+        "yNLjK4vrppqXaiSo": {
+          "sourceName": "Unending Malice",
+          "name": "Неизбывная злоба",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.apBxYVRVp4Jt6gxy",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "apBxYVRVp4Jt6gxy"
+        },
+        "8kRrNL7vwOMZjc3a": {
+          "sourceName": "Worried Jitters",
+          "name": "Мандраж",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.BZ5iT2wQq7rOQ0Vo",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "BZ5iT2wQq7rOQ0Vo"
+        }
+      },
+      "JGMaOUFnjYhLgiDS": {
+        "AyLY8IW7VI7kOZ3G": {
+          "sourceName": "Aethyric Leak",
+          "name": "Эфирная утечка",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.d1Wbfp3mDRK1r3nV",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "d1Wbfp3mDRK1r3nV"
+        },
+        "e1Ub5989R3i41h9U": {
+          "sourceName": "Animalistic Psyche",
+          "name": "Животный разум",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.UZ5bcKjFGbRcrHL6",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "UZ5bcKjFGbRcrHL6"
+        },
+        "W20WEVj2TgQO8QoN": {
+          "sourceName": "Awful Cravings",
+          "name": "Ужасные пристрастия",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.WUuVChLDF6fOLmHX",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "WUuVChLDF6fOLmHX"
+        },
+        "k39uh5pZ7GKl19lQ": {
+          "sourceName": "Beacon of Corruption",
+          "name": "Маяк искажения",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.WSzbWokq1EVHRl0z",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "WSzbWokq1EVHRl0z"
+        },
+        "Pf9hcMNMr7G99HVq": {
+          "sourceName": "Beast Within",
+          "name": "Внутренний зверь",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.VeCvAdN7TnwEyyu0",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "VeCvAdN7TnwEyyu0"
+        },
+        "fIVvkoxRZhaC0QAf": {
+          "sourceName": "Beyond Pain",
+          "name": "За пределами боли",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.6mL7LVtjlpKqfzLD",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "6mL7LVtjlpKqfzLD"
+        },
+        "kRJ2tOSEoR0c3tdl": {
+          "sourceName": "Blasphemous Soul",
+          "name": "Богохульная душа",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.HAw3VRN8XcsBClPT",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "HAw3VRN8XcsBClPT"
+        },
+        "wbzOs16E9raTjFdB": {
+          "sourceName": "Blasted Mind",
+          "name": "Проклятый разум",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.MUPhnpdYek3h1mm8",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "MUPhnpdYek3h1mm8"
+        },
+        "8XOfM6TjXH7dwZOT": {
+          "sourceName": "Chaotic Dreams",
+          "name": "Хаотические сны",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.0jaMZRJvJ5L12WZ2",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "0jaMZRJvJ5L12WZ2"
+        },
+        "y9Hi0AoNsXoWumvD": {
+          "sourceName": "Crawling Skin",
+          "name": "Мурашки",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.DVF74DvmMttrvboI",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "DVF74DvmMttrvboI"
+        },
+        "IXNddUCcQQBR5cgQ": {
+          "sourceName": "Fantasist",
+          "name": "Рассеянная мечтательность",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.FiuDSQMSXg1W3tCN",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "FiuDSQMSXg1W3tCN"
+        },
+        "aCwW7TvTipnIE4R8": {
+          "sourceName": "Fitful Hatred",
+          "name": "Порывистая ненависть",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.RR3xRb1fOSQxzJcJ",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "RR3xRb1fOSQxzJcJ"
+        },
+        "lZfCA4hBWYmzt96n": {
+          "sourceName": "Glorious Corruption",
+          "name": "Восхитительное осквернение",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.VSE9hlaLztX5HzI9",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "VSE9hlaLztX5HzI9"
+        },
+        "QTyGsUCyJcFKLdA2": {
+          "sourceName": "Hollow Heart",
+          "name": "Бессердечность",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.oZzmVlMOZ02NaPkZ",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "oZzmVlMOZ02NaPkZ"
+        },
+        "daaoyuxCZJFMYijC": {
+          "sourceName": "Hounds of Despair",
+          "name": "Гончие отчаяния",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.rSH0QjyeYQ3A6ms9",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "rSH0QjyeYQ3A6ms9"
+        },
+        "YYZrQP1CCoGhdJV3": {
+          "sourceName": "Hurried Masochism",
+          "name": "Поспешный мазохизм",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.vgQ9GK4S6kcZgCS8",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "vgQ9GK4S6kcZgCS8"
+        },
+        "atra1uKPUdTOE4LB": {
+          "sourceName": "Jealous Thoughts",
+          "name": "Завистливость",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.2JQWBLFSixeI6W6L",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "2JQWBLFSixeI6W6L"
+        },
+        "I40EVA3zLv2wngUb": {
+          "sourceName": "Lonely Spirit",
+          "name": "Боязнь одиночества",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.HEaxp50NEPnFiihl",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "HEaxp50NEPnFiihl"
+        },
+        "rfDqPc21R1E43O2R": {
+          "sourceName": "Mental Blocks",
+          "name": "Провалы в памяти",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.Seb2VOuQVhBGVGN3",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "Seb2VOuQVhBGVGN3"
+        },
+        "LBtUaipsRzKBMAKY": {
+          "sourceName": "Monstrous Paranoia",
+          "name": "Чудовищная паранойа",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.9uNiVxLE4qVSLmd5",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "9uNiVxLE4qVSLmd5"
+        },
+        "YVdUCaJnLbCbOdZ6": {
+          "sourceName": "Panicked Urgency",
+          "name": "Настойчивая паника",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.PTNrW1z4zZtpLW2i",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "PTNrW1z4zZtpLW2i"
+        },
+        "aLEmRJZQHsfw8YD1": {
+          "sourceName": "Ravenous Hunger",
+          "name": "Ненасытный голод",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.AbhmfpmtEASoCV6R",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "AbhmfpmtEASoCV6R"
+        },
+        "yFpBEKeErNZ4Qsw8": {
+          "sourceName": "Shaky Morale",
+          "name": "Низкий боевой дух",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.Zh68gzYMLW8vZgVo",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "Zh68gzYMLW8vZgVo"
+        },
+        "GLy2a9SunJBkkxnO": {
+          "sourceName": "Soul Sickness",
+          "name": "Душевнобольной",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.outL99LlRQa3aSbe",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "outL99LlRQa3aSbe"
+        },
+        "u7K0SK5O7VQK9X1T": {
+          "sourceName": "Suspicious Mind",
+          "name": "Подозрительность",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.1MI5UADJkt042mGm",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "1MI5UADJkt042mGm"
+        },
+        "0fVKlHCI9IgAaAh6": {
+          "sourceName": "Thrill Seeker",
+          "name": "Любитель острых ощущений",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.IOxLxxGPIwj6Zjk2",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "IOxLxxGPIwj6Zjk2"
+        },
+        "tO9Ck0WreIH2WtRz": {
+          "sourceName": "Tortured Visions",
+          "name": "Кошмарные видения",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.JS0LEfU1Y5clOJpT",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "JS0LEfU1Y5clOJpT"
+        },
+        "KB3Uqwz5ACSL1rFx": {
+          "sourceName": "Totally Unhinged",
+          "name": "Неуравновешенность",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.atYAndIzpFIfq0Wb",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "atYAndIzpFIfq0Wb"
+        },
+        "UdfLnqK14kc5XTKJ": {
+          "sourceName": "Unending Malice",
+          "name": "Неизбывная злоба",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.apBxYVRVp4Jt6gxy",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "apBxYVRVp4Jt6gxy"
+        },
+        "OlmaecNtXjDHNq8n": {
+          "sourceName": "Worried Jitters",
+          "name": "Мандраж",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.BZ5iT2wQq7rOQ0Vo",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "BZ5iT2wQq7rOQ0Vo"
+        }
+      },
+      "QcZT0gHJCrbC3iR6": {
+        "KdPFFem2bZiRsKqv": {
+          "sourceName": "Animalistic Legs",
+          "name": "Звериные ноги",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.RGayIjR72yJlTvZx",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "RGayIjR72yJlTvZx"
+        },
+        "SUnGoGqh1vPOJ6kd": {
+          "sourceName": "Acid Blood",
+          "name": "Кислотная кровь",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.XbWHvyzcS2dYBLxy",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "XbWHvyzcS2dYBLxy"
+        },
+        "ae8vxZkJzbdtoc7B": {
+          "sourceName": "Beaked Face",
+          "name": "Клюв",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.7GFCYoVdFuhwSVPy",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "7GFCYoVdFuhwSVPy"
+        },
+        "ht3EgIDZeIIj1Tz7": {
+          "sourceName": "Beast Head",
+          "name": "Звериная голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.tXjVy9AgMJgP54yZ",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "tXjVy9AgMJgP54yZ"
+        },
+        "ZnqQRFwPE23dx8W8": {
+          "sourceName": "Beweaponed Extremities",
+          "name": "Приросшее оружие",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.bGxDVux4RfbD1YhB",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "bGxDVux4RfbD1YhB"
+        },
+        "cHQSw7XwtHCX27O3": {
+          "sourceName": "Big Ears",
+          "name": "Большие уши",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.zJFhxAXWzV6ZEIrS",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "zJFhxAXWzV6ZEIrS"
+        },
+        "qPmQScWmI93ej14R": {
+          "sourceName": "Bird's Feet",
+          "name": "Птичьи лапки",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.Q9X19Laf3dW5Ygem",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "Q9X19Laf3dW5Ygem"
+        },
+        "lEAkGoCJf2fh4b59": {
+          "sourceName": "Blank Face",
+          "name": "Безликий",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.EXgBFl9iZnBEH5QF",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "EXgBFl9iZnBEH5QF"
+        },
+        "7NHr9s8ShqCFi7aI": {
+          "sourceName": "Breathe Fire",
+          "name": "Огнедышащий",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.cCEVXrJUB9l682JF",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "cCEVXrJUB9l682JF"
+        },
+        "OD1cAaKJEbhdhGr6": {
+          "sourceName": "Bulging Eyes",
+          "name": "Выпученные глаза",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.hFZ2eJUdWBIiZiqI",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "hFZ2eJUdWBIiZiqI"
+        },
+        "KnEaG7SYJpA4yAgz": {
+          "sourceName": "Burning Skin",
+          "name": "Пылающая кожа",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.4AxwPjHE5H7qh6FD",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "4AxwPjHE5H7qh6FD"
+        },
+        "988FSXNL9MVJkgSA": {
+          "sourceName": "Carapace",
+          "name": "Панцирь",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.GFDf08YjfA3rBcew",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "GFDf08YjfA3rBcew"
+        },
+        "BKejBSZj4gK43NF1": {
+          "sourceName": "Claws",
+          "name": "Когти",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.oNEAQK3U4zTVQJ5R",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "oNEAQK3U4zTVQJ5R"
+        },
+        "Zru9R0mvN9lUrt5G": {
+          "sourceName": "Crested Head",
+          "name": "Голова с гребнем",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.LCWnv34fdBh786Lg",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "LCWnv34fdBh786Lg"
+        },
+        "RUOby2beID0SygaB": {
+          "sourceName": "Deafening Cry",
+          "name": "Оглушительный крик",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.Fn4oyaEu8T7ulH5r",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "Fn4oyaEu8T7ulH5r"
+        },
+        "kidWg8uumYh9a6Yn": {
+          "sourceName": "Distended Digits",
+          "name": "Длинные пальцы",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.OrupYvTOI2jdOiUo",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "OrupYvTOI2jdOiUo"
+        },
+        "L5YzOpE9IhUj3Zox": {
+          "sourceName": "Elastic Arms",
+          "name": "Гибкие руки",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.NSfDyRFhjIirrGmd",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "NSfDyRFhjIirrGmd"
+        },
+        "FgPweyu4HWErL8UM": {
+          "sourceName": "Emaciated",
+          "name": "Истощение",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.0ZxDmvsU1HIBzuSP",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "0ZxDmvsU1HIBzuSP"
+        },
+        "W7MOq3HsKElwxrRU": {
+          "sourceName": "Evil Eye",
+          "name": "Дурной глаз",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.TKGWAFJwwFlB5qhk",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "TKGWAFJwwFlB5qhk"
+        },
+        "zrCOd16Tu34swG6E": {
+          "sourceName": "Extra Leg Joints",
+          "name": "Многосуставчатые ноги",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.C92TVClDYiJfF2V6",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "C92TVClDYiJfF2V6"
+        },
+        "JUh6U1FXVCitRJSv": {
+          "sourceName": "Extra Mouth",
+          "name": "Дополнительный рот",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.6RHQo1l5ulJkpVgn",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "6RHQo1l5ulJkpVgn"
+        },
+        "Qjy96AZ4NqqFd0iN": {
+          "sourceName": "Eyestalks",
+          "name": "Глаза-стебельки",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.ejfCuaUgNuJsb5sT",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "ejfCuaUgNuJsb5sT"
+        },
+        "FD1sGnILzLFODbOB": {
+          "sourceName": "Fleshy Tentacle",
+          "name": "Кожистое щупальце",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.P4kooD6L7C6EOEBE",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "P4kooD6L7C6EOEBE"
+        },
+        "MChJMG2ChTUEMo7u": {
+          "sourceName": "Foul Odour",
+          "name": "Омерзительный запах",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.P7D3Iuh2ueGNTqdg",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "P7D3Iuh2ueGNTqdg"
+        },
+        "jPyjO7x5W42c0RSG": {
+          "sourceName": "Furred Skin",
+          "name": "Звериная шкура",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.1JMeEaM2nDHU5gp7",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "1JMeEaM2nDHU5gp7"
+        },
+        "AWIGVwnhYugrBsK0": {
+          "sourceName": "Gills",
+          "name": "Жабры",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.ZuCoMd6USGH0MDfH",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "ZuCoMd6USGH0MDfH"
+        },
+        "rXHqcQb67vvaLm4w": {
+          "sourceName": "Glowing Skin",
+          "name": "Светящаяся кожа",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.cSx0NYRkh984z0Np",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "cSx0NYRkh984z0Np"
+        },
+        "n7GJM7XSKOi6GSlk": {
+          "sourceName": "Headless",
+          "name": "Безголовый",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.CEkEhklDcsfUCLZR",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "CEkEhklDcsfUCLZR"
+        },
+        "hhwz0uZxnyKgTmpZ": {
+          "sourceName": "Hopper",
+          "name": "Жабьи ноги",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.fgcNAGRYoUhE3yb9",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "fgcNAGRYoUhE3yb9"
+        },
+        "SHefA0fsxt013zjr": {
+          "sourceName": "Inhuman Beauty",
+          "name": "Нечеловеческая красота",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.uDWDaaFajtHXsyp3",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "uDWDaaFajtHXsyp3"
+        },
+        "Rnw7LuAj6R66rijf": {
+          "sourceName": "Iron Skin",
+          "name": "Железная кожа",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.W2jyjRFnuNadvPGa",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "W2jyjRFnuNadvPGa"
+        },
+        "uULCtJRrDRw3keyF": {
+          "sourceName": "Long Arms",
+          "name": "Длинные руки",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.Jre2KJsz5gB700CY",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "Jre2KJsz5gB700CY"
+        },
+        "9BMLLDkDfm7rb5BB": {
+          "sourceName": "Long Legs",
+          "name": "Длиные ноги",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.4y99oLqMiPLptOaH",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "4y99oLqMiPLptOaH"
+        },
+        "fhhodwBUFsBAi8I8": {
+          "sourceName": "Long Neck",
+          "name": "Длинная шея",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.8LccDWq0NReTeE0B",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "8LccDWq0NReTeE0B"
+        },
+        "6mSUXb8rw2DZVgwv": {
+          "sourceName": "Multiple Arms",
+          "name": "Дополнительные руки",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.MT16sKCPRQmiy4MJ",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "MT16sKCPRQmiy4MJ"
+        },
+        "m4Ry6ph7cJcRLhbW": {
+          "sourceName": "Multiple Legs",
+          "name": "Дополнительные ноги",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.0MxaNsefsQObrIQy",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "0MxaNsefsQObrIQy"
+        },
+        "OyiDMAwTaPEgKfsN": {
+          "sourceName": "One Eye",
+          "name": "Одноглазый",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.7koQRhc8sEl1XkWN",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "7koQRhc8sEl1XkWN"
+        },
+        "CjO9oMRnjiZRpVMD": {
+          "sourceName": "Patchy Feathers",
+          "name": "Пучки перьев",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.0VpEA88S9JOvyEFS",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "0VpEA88S9JOvyEFS"
+        },
+        "tr473ZcdjFxvB3TP": {
+          "sourceName": "Rearranged Face",
+          "name": "Смещённое лицо",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.OJy15qOyhb81qY2C",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "OJy15qOyhb81qY2C"
+        },
+        "UPomSq6KuuCJk5KJ": {
+          "sourceName": "Shifting Colours",
+          "name": "Изменение цветов",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.DJK1Tsz0fna0ADg2",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "DJK1Tsz0fna0ADg2"
+        },
+        "JwjXvsVQPnBEayIH": {
+          "sourceName": "Short Legs",
+          "name": "Короткие ноги",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.9jsz5qK4tf58DbRz",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "9jsz5qK4tf58DbRz"
+        },
+        "ZRax4nzhpoqG7kYa": {
+          "sourceName": "Suckered Hands and Feet",
+          "name": "Липкие руки и ноги",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.sV5gPy9ml87AKeX2",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "sV5gPy9ml87AKeX2"
+        },
+        "WT0tmmkEUKrxmlq6": {
+          "sourceName": "Tail",
+          "name": "Хвост",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.VSISxXBnDMIuZFCu",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "VSISxXBnDMIuZFCu"
+        },
+        "HSfGrCjCw6EbvEQi": {
+          "sourceName": "Thorny Scales",
+          "name": "Шипастая чешуя",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.FRwy5vKNrmkW9qRI",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "FRwy5vKNrmkW9qRI"
+        },
+        "7SnaTedHkzR01bh9": {
+          "sourceName": "Three Eyes",
+          "name": "Трёхглазый",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.lpBpQGZMy2inQlZq",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "lpBpQGZMy2inQlZq"
+        },
+        "rwGDS8mKMSyT5TR1": {
+          "sourceName": "Transparent Skin",
+          "name": "Прозрачная кожа",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.ZUDKdhab8rGJEL5n",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "ZUDKdhab8rGJEL5n"
+        },
+        "M8fVvtJMrWTXvBZq": {
+          "sourceName": "Two Heads",
+          "name": "Двухголовый",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.TDtgI5zFoQGQAhkd",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "TDtgI5zFoQGQAhkd"
+        },
+        "DrWbDYDu1ZeVNi2S": {
+          "sourceName": "Uneven Horns",
+          "name": "Кривые рога",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.yVGqbdebUNijCZ3r",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "yVGqbdebUNijCZ3r"
+        },
+        "yqpZMb5i6naA7bEm": {
+          "sourceName": "Unusual Skin",
+          "name": "Необычная кожа",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.928Gc6cj8SMR9UvK",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "928Gc6cj8SMR9UvK"
+        },
+        "EjB817S9NNQF86WX": {
+          "sourceName": "Warp Frenzy",
+          "name": "Искажающее бешенство",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.VvMSLXiRF4mI2KSY",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "VvMSLXiRF4mI2KSY"
+        },
+        "C4oY0XlSZzDZnmA5": {
+          "sourceName": "Webbed Feet",
+          "name": "Перепончатые лапы",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.1Ht88EsWOOkQeCk6",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "1Ht88EsWOOkQeCk6"
+        },
+        "yMrW84bQUU5MV4SC": {
+          "sourceName": "Whiskered Snout",
+          "name": "Звериный нос",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.FBrMliYVuBh0tliN",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "FBrMliYVuBh0tliN"
+        },
+        "3lRprbJvE3ATWq9h": {
+          "sourceName": "Wings",
+          "name": "Крылья",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.e2qdJ1brdc6DoPa4",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "e2qdJ1brdc6DoPa4"
+        }
+      },
+      "S8xb5vxQ6bpKeqif": {
+        "C7MKJunASey9elhr": {
+          "sourceName": "Bear Head",
+          "name": "Медвежья голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.P448U1YiALUtDOYv",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "P448U1YiALUtDOYv"
+        },
+        "jThSzi8tXfVCiPTk": {
+          "sourceName": "Boar Head",
+          "name": "Кабанья голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.gG99k8ioiEswj5W7",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "gG99k8ioiEswj5W7"
+        },
+        "Xl8slsun9V4X9nA6": {
+          "sourceName": "Bull Head",
+          "name": "Бычья голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.UHdgMrc2RP5szE7U",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "UHdgMrc2RP5szE7U"
+        },
+        "YS71AoWeMC1tMast": {
+          "sourceName": "Dog Head",
+          "name": "Собачья голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.NCZJR8oP1BydpEaL",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "NCZJR8oP1BydpEaL"
+        },
+        "uBHHNejoLl8cG9PC": {
+          "sourceName": "Eagle Head",
+          "name": "Орлиная голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.VJ0LFX9q5NeOv7jT",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "VJ0LFX9q5NeOv7jT"
+        },
+        "TvBpQKuyOM8x7rzj": {
+          "sourceName": "Goat Head",
+          "name": "Козлиная голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.rqUrJ0gEmnUPyQNR",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "rqUrJ0gEmnUPyQNR"
+        },
+        "oxhYNjxAP07C32h3": {
+          "sourceName": "Wolf Head",
+          "name": "Волчья голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.4DUyxZdDXi2ei1ru",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "4DUyxZdDXi2ei1ru"
+        },
+        "qPqzNwo5yyWsuIAm": {
+          "sourceName": "Snake Head",
+          "name": "Змеиная голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.OKFUSUiOkwUE7QNU",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "OKFUSUiOkwUE7QNU"
+        }
+      },
+      "ViruKIslPphOEEqC": {
+        "BPjN4gqjLF6ebjIp": {
+          "sourceName": "Bear Head",
+          "name": "Медвежья голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.P448U1YiALUtDOYv",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "P448U1YiALUtDOYv"
+        },
+        "xhc7sHQU4m2TY985": {
+          "sourceName": "Boar Head",
+          "name": "Кабанья голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.gG99k8ioiEswj5W7",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "gG99k8ioiEswj5W7"
+        },
+        "u1FUuHM31Ki8GRot": {
+          "sourceName": "Bull Head",
+          "name": "Бычья голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.UHdgMrc2RP5szE7U",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "UHdgMrc2RP5szE7U"
+        },
+        "OAyWH9xRRRibXjwi": {
+          "sourceName": "Dog Head",
+          "name": "Собачья голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.NCZJR8oP1BydpEaL",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "NCZJR8oP1BydpEaL"
+        },
+        "M5husDKjy2N5EST5": {
+          "sourceName": "Eagle Head",
+          "name": "Орлиная голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.VJ0LFX9q5NeOv7jT",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "VJ0LFX9q5NeOv7jT"
+        },
+        "mi1MNxbZtt5fEoWS": {
+          "sourceName": "Rat Head",
+          "name": "Крысиная голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.24ffgX9chl463jsM",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "24ffgX9chl463jsM"
+        },
+        "28ObWNQkd58h4x0C": {
+          "sourceName": "Goat Head",
+          "name": "Козлиная голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.rqUrJ0gEmnUPyQNR",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "rqUrJ0gEmnUPyQNR"
+        },
+        "uToAXXLJg9g5G3d5": {
+          "sourceName": "Wolf Head",
+          "name": "Волчья голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.4DUyxZdDXi2ei1ru",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "4DUyxZdDXi2ei1ru"
+        },
+        "gr1FLTg5LkKOhTXR": {
+          "sourceName": "Snake Head",
+          "name": "Змеиная голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.OKFUSUiOkwUE7QNU",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "OKFUSUiOkwUE7QNU"
+        },
+        "muMRO7amKq0Sl8IZ": {
+          "sourceName": "Giant Spider Head",
+          "name": "Паучья голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.HEtGCvMRVpCOdtWq",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "HEtGCvMRVpCOdtWq"
+        }
+      },
+      "Wlq6Fd8c9edaWfzt": {
+        "Kn5A09jLbHXAhoVB": {
+          "sourceName": "Animalistic Legs",
+          "name": "Звериные ноги",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.RGayIjR72yJlTvZx",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "RGayIjR72yJlTvZx"
+        },
+        "VgzLHq6eM4Ej483R": {
+          "sourceName": "Acid Blood",
+          "name": "Кислотная кровь",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.XbWHvyzcS2dYBLxy",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "XbWHvyzcS2dYBLxy"
+        },
+        "rIciBgwJqGpHKXwQ": {
+          "sourceName": "Beaked Face",
+          "name": "Клюв",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.7GFCYoVdFuhwSVPy",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "7GFCYoVdFuhwSVPy"
+        },
+        "qjAxztnFaizJbEI2": {
+          "sourceName": "Beast Head",
+          "name": "Звериная голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.tXjVy9AgMJgP54yZ",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "tXjVy9AgMJgP54yZ"
+        },
+        "BpECnYbIdlwDB3Sv": {
+          "sourceName": "Beweaponed Extremities",
+          "name": "Приросшее оружие",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.bGxDVux4RfbD1YhB",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "bGxDVux4RfbD1YhB"
+        },
+        "XlhKTfcP1SJ61Nb9": {
+          "sourceName": "Big Ears",
+          "name": "Большие уши",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.zJFhxAXWzV6ZEIrS",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "zJFhxAXWzV6ZEIrS"
+        },
+        "SbV6Z1lZDo8lkRad": {
+          "sourceName": "Breathe Fire",
+          "name": "Огнедышащий",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.cCEVXrJUB9l682JF",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "cCEVXrJUB9l682JF"
+        },
+        "O0aFmJPpDHle5OgT": {
+          "sourceName": "Bulging Eyes",
+          "name": "Выпученные глаза",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.hFZ2eJUdWBIiZiqI",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "hFZ2eJUdWBIiZiqI"
+        },
+        "XGm3EYyKnjPQiOkB": {
+          "sourceName": "Burning Skin",
+          "name": "Пылающая кожа",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.4AxwPjHE5H7qh6FD",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "4AxwPjHE5H7qh6FD"
+        },
+        "7vVcr4Zb0lJ8qfqU": {
+          "sourceName": "Carapace",
+          "name": "Панцирь",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.GFDf08YjfA3rBcew",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "GFDf08YjfA3rBcew"
+        },
+        "UPx6o7WevNRCQ0qP": {
+          "sourceName": "Claws",
+          "name": "Когти",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.oNEAQK3U4zTVQJ5R",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "oNEAQK3U4zTVQJ5R"
+        },
+        "VaBeAKMy8DziGA2H": {
+          "sourceName": "Crested Head",
+          "name": "Голова с гребнем",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.LCWnv34fdBh786Lg",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "LCWnv34fdBh786Lg"
+        },
+        "YeXrD0tPSky14ml9": {
+          "sourceName": "Deafening Cry",
+          "name": "Оглушительный крик",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.Fn4oyaEu8T7ulH5r",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "Fn4oyaEu8T7ulH5r"
+        },
+        "1PUGVsMx7aiMdmFU": {
+          "sourceName": "Distended Digits",
+          "name": "Длинные пальцы",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.OrupYvTOI2jdOiUo",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "OrupYvTOI2jdOiUo"
+        },
+        "l1L3l8JLednjeTHv": {
+          "sourceName": "Emaciated",
+          "name": "Истощение",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.0ZxDmvsU1HIBzuSP",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "0ZxDmvsU1HIBzuSP"
+        },
+        "fXXlQr5Pd5hdEDuE": {
+          "sourceName": "Extra Leg Joints",
+          "name": "Многосуставчатые ноги",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.C92TVClDYiJfF2V6",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "C92TVClDYiJfF2V6"
+        },
+        "nq5tJnhCzM41Vr8d": {
+          "sourceName": "Extra Mouth",
+          "name": "Дополнительный рот",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.6RHQo1l5ulJkpVgn",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "6RHQo1l5ulJkpVgn"
+        },
+        "9kdLEWIefNP0L2aa": {
+          "sourceName": "Furred Skin",
+          "name": "Звериная шкура",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.1JMeEaM2nDHU5gp7",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "1JMeEaM2nDHU5gp7"
+        },
+        "AEC4Z5Aind7KCzmN": {
+          "sourceName": "Glowing Skin",
+          "name": "Светящаяся кожа",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.cSx0NYRkh984z0Np",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "cSx0NYRkh984z0Np"
+        },
+        "hWc72vCAUoT6XU7k": {
+          "sourceName": "Headless",
+          "name": "Безголовый",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.CEkEhklDcsfUCLZR",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "CEkEhklDcsfUCLZR"
+        },
+        "kKEEx4VKAnIjgcCe": {
+          "sourceName": "Hopper",
+          "name": "Жабьи ноги",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.fgcNAGRYoUhE3yb9",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "fgcNAGRYoUhE3yb9"
+        },
+        "cBoYFw0LqmxEOFz5": {
+          "sourceName": "Iron Skin",
+          "name": "Железная кожа",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.W2jyjRFnuNadvPGa",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "W2jyjRFnuNadvPGa"
+        },
+        "JZFRC0AT31dXtBpF": {
+          "sourceName": "Lolling Tongue",
+          "name": "Длинный язык",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.WpRH3fKU33jGmtUt",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "WpRH3fKU33jGmtUt"
+        },
+        "FSUHamnyJ9CHy1Qm": {
+          "sourceName": "Long Arms",
+          "name": "Длинные руки",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.Jre2KJsz5gB700CY",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "Jre2KJsz5gB700CY"
+        },
+        "m0un2oidqudQ8IsJ": {
+          "sourceName": "Long Legs",
+          "name": "Длиные ноги",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.4y99oLqMiPLptOaH",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "4y99oLqMiPLptOaH"
+        },
+        "Z3BiXk4pWyBezj8O": {
+          "sourceName": "Multiple Arms",
+          "name": "Дополнительные руки",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.MT16sKCPRQmiy4MJ",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "MT16sKCPRQmiy4MJ"
+        },
+        "XjQcp6djHmncrDnn": {
+          "sourceName": "Multiple Legs",
+          "name": "Дополнительные ноги",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.0MxaNsefsQObrIQy",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "0MxaNsefsQObrIQy"
+        },
+        "HF5GCrRGt78vLOwc": {
+          "sourceName": "One Eye",
+          "name": "Одноглазый",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.7koQRhc8sEl1XkWN",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "7koQRhc8sEl1XkWN"
+        },
+        "TcvWJcioA2nouEAR": {
+          "sourceName": "Pin Head",
+          "name": "Маленькая голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.F5zx5gSLAGC2hiDE",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "F5zx5gSLAGC2hiDE"
+        },
+        "fc5RTVudX7dwcG6O": {
+          "sourceName": "Pointed Head",
+          "name": "Остроголовый",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.AjJNwBmIV1VRPtLS",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "AjJNwBmIV1VRPtLS"
+        },
+        "U6y7xLoOLwlEjT7Y": {
+          "sourceName": "Rearranged Face",
+          "name": "Смещённое лицо",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.OJy15qOyhb81qY2C",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "OJy15qOyhb81qY2C"
+        },
+        "YezNOvgpH1LCKXWF": {
+          "sourceName": "Shifting Colours",
+          "name": "Изменение цветов",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.DJK1Tsz0fna0ADg2",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "DJK1Tsz0fna0ADg2"
+        },
+        "FkmRlSONa7Mf7rCJ": {
+          "sourceName": "Short Legs",
+          "name": "Короткие ноги",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.9jsz5qK4tf58DbRz",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "9jsz5qK4tf58DbRz"
+        },
+        "9pw4sDgTzuhyjpPi": {
+          "sourceName": "Skull Face",
+          "name": "Голый череп",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.RHm2O18BgWkm23Da",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "RHm2O18BgWkm23Da"
+        },
+        "IwMxn88zgB4pG0Oh": {
+          "sourceName": "Spiked Skin",
+          "name": "Шипастая кожа",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.BDwo5yO8GM1cMiBA",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "BDwo5yO8GM1cMiBA"
+        },
+        "CEx1XYSslthKcrQc": {
+          "sourceName": "Suckered Hands and Feet",
+          "name": "Липкие руки и ноги",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.sV5gPy9ml87AKeX2",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "sV5gPy9ml87AKeX2"
+        },
+        "FIQctNBSuoW65pa5": {
+          "sourceName": "Tail",
+          "name": "Хвост",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.VSISxXBnDMIuZFCu",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "VSISxXBnDMIuZFCu"
+        },
+        "CeJsu2tyXt9ScxF8": {
+          "sourceName": "Thorny Scales",
+          "name": "Шипастая чешуя",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.FRwy5vKNrmkW9qRI",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "FRwy5vKNrmkW9qRI"
+        },
+        "W3hqNcwFJh4Pzeg6": {
+          "sourceName": "Three Eyes",
+          "name": "Трёхглазый",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.lpBpQGZMy2inQlZq",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "lpBpQGZMy2inQlZq"
+        },
+        "3q7EGJCFcSZb3H2J": {
+          "sourceName": "Transparent Skin",
+          "name": "Прозрачная кожа",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.ZUDKdhab8rGJEL5n",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "ZUDKdhab8rGJEL5n"
+        },
+        "AzRGmEQRx8tE9qbp": {
+          "sourceName": "Two Heads",
+          "name": "Двухголовый",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.TDtgI5zFoQGQAhkd",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "TDtgI5zFoQGQAhkd"
+        },
+        "yndvHbDZMsGt8tBr": {
+          "sourceName": "Uneven Horns",
+          "name": "Кривые рога",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.yVGqbdebUNijCZ3r",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "yVGqbdebUNijCZ3r"
+        },
+        "tb0kFCp001XIWa7x": {
+          "sourceName": "Unusual Skin",
+          "name": "Необычная кожа",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.928Gc6cj8SMR9UvK",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "928Gc6cj8SMR9UvK"
+        },
+        "rgJzRO1rMxV9JgJy": {
+          "sourceName": "Warp Frenzy",
+          "name": "Искажающее бешенство",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.VvMSLXiRF4mI2KSY",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "VvMSLXiRF4mI2KSY"
+        },
+        "L3pbc1YiGwOxmg96": {
+          "sourceName": "Webbed Feet",
+          "name": "Перепончатые лапы",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.1Ht88EsWOOkQeCk6",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "1Ht88EsWOOkQeCk6"
+        },
+        "yuwmZKYW4eQb8mYU": {
+          "sourceName": "Weeping Pus",
+          "name": "Сочащийся гной",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.RQIux5somIMmUCGG",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "RQIux5somIMmUCGG"
+        },
+        "3FC1vihbWfRL1dA5": {
+          "sourceName": "Whiskered Snout",
+          "name": "Звериный нос",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.FBrMliYVuBh0tliN",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "FBrMliYVuBh0tliN"
+        },
+        "2FgUWdhbeOYPAHLv": {
+          "sourceName": "Wings",
+          "name": "Крылья",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.e2qdJ1brdc6DoPa4",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "e2qdJ1brdc6DoPa4"
+        }
+      },
+      "cL9568fX5ZbnCs62": {
+        "aSui36bJDirE3Jqb": {
+          "sourceName": "Aethyric Leak",
+          "name": "Эфирная утечка",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.d1Wbfp3mDRK1r3nV",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "d1Wbfp3mDRK1r3nV"
+        },
+        "HOuz3TEGQBqt3OVr": {
+          "sourceName": "Animalistic Psyche",
+          "name": "Животный разум",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.UZ5bcKjFGbRcrHL6",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "UZ5bcKjFGbRcrHL6"
+        },
+        "Po6aJJclTAx7DwoB": {
+          "sourceName": "Awful Cravings",
+          "name": "Ужасные пристрастия",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.WUuVChLDF6fOLmHX",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "WUuVChLDF6fOLmHX"
+        },
+        "VwiLgRUfaQSKt78r": {
+          "sourceName": "Beacon of Corruption",
+          "name": "Маяк искажения",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.WSzbWokq1EVHRl0z",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "WSzbWokq1EVHRl0z"
+        },
+        "I47sE1ZU0KTRcjJx": {
+          "sourceName": "Beast Within",
+          "name": "Внутренний зверь",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.VeCvAdN7TnwEyyu0",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "VeCvAdN7TnwEyyu0"
+        },
+        "u3Ve9VFIUKJKuIE7": {
+          "sourceName": "Beyond Pain",
+          "name": "За пределами боли",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.6mL7LVtjlpKqfzLD",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "6mL7LVtjlpKqfzLD"
+        },
+        "56KZJIKxG7xxUjnG": {
+          "sourceName": "Blasphemous Soul",
+          "name": "Богохульная душа",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.HAw3VRN8XcsBClPT",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "HAw3VRN8XcsBClPT"
+        },
+        "SCAuRrBAi1rMmiub": {
+          "sourceName": "Blasted Mind",
+          "name": "Проклятый разум",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.MUPhnpdYek3h1mm8",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "MUPhnpdYek3h1mm8"
+        },
+        "hPBlZo7XAxtZcffp": {
+          "sourceName": "Chaotic Dreams",
+          "name": "Хаотические сны",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.0jaMZRJvJ5L12WZ2",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "0jaMZRJvJ5L12WZ2"
+        },
+        "AMAhpaJ14uWqZNnK": {
+          "sourceName": "Crawling Skin",
+          "name": "Мурашки",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.DVF74DvmMttrvboI",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "DVF74DvmMttrvboI"
+        },
+        "fS7xhy5tz2hHadhv": {
+          "sourceName": "Fantasist",
+          "name": "Рассеянная мечтательность",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.FiuDSQMSXg1W3tCN",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "FiuDSQMSXg1W3tCN"
+        },
+        "jPMRSSPvZtIdLBWt": {
+          "sourceName": "Fitful Hatred",
+          "name": "Порывистая ненависть",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.RR3xRb1fOSQxzJcJ",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "RR3xRb1fOSQxzJcJ"
+        },
+        "xq0OoIm5vpunpZDC": {
+          "sourceName": "Glorious Corruption",
+          "name": "Восхитительное осквернение",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.VSE9hlaLztX5HzI9",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "VSE9hlaLztX5HzI9"
+        },
+        "WRJjwtLjVRxyA9TD": {
+          "sourceName": "Hateful Impulses",
+          "name": "Приступы отвращения",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.tcBFO4ATKpT0h3GT",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "tcBFO4ATKpT0h3GT"
+        },
+        "hP0p956WIZ9AC68P": {
+          "sourceName": "Hollow Heart",
+          "name": "Бессердечность",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.oZzmVlMOZ02NaPkZ",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "oZzmVlMOZ02NaPkZ"
+        },
+        "msPdqcgBJ6h7ZXhw": {
+          "sourceName": "Hounds of Despair",
+          "name": "Гончие отчаяния",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.rSH0QjyeYQ3A6ms9",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "rSH0QjyeYQ3A6ms9"
+        },
+        "DHkdwu2hN4IayoXq": {
+          "sourceName": "Hurried Masochism",
+          "name": "Поспешный мазохизм",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.vgQ9GK4S6kcZgCS8",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "vgQ9GK4S6kcZgCS8"
+        },
+        "MjRjgLrBoyzdFV82": {
+          "sourceName": "Jealous Thoughts",
+          "name": "Завистливость",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.2JQWBLFSixeI6W6L",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "2JQWBLFSixeI6W6L"
+        },
+        "kvDOoKz8AamnOsGd": {
+          "sourceName": "Lingering Foulness",
+          "name": "Несмываемая грязь",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.j2fJWOX4xLgdVdfc",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "j2fJWOX4xLgdVdfc"
+        },
+        "yGfZGFuss567785c": {
+          "sourceName": "Lonely Spirit",
+          "name": "Боязнь одиночества",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.HEaxp50NEPnFiihl",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "HEaxp50NEPnFiihl"
+        },
+        "lW1dl0WUxHLqO062": {
+          "sourceName": "Mental Blocks",
+          "name": "Провалы в памяти",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.Seb2VOuQVhBGVGN3",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "Seb2VOuQVhBGVGN3"
+        },
+        "p5xlatzZtufSPIXq": {
+          "sourceName": "Mindless Wandering",
+          "name": "Безумное блуждание",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.3YbX5MUDVsFeHhnJ",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "3YbX5MUDVsFeHhnJ"
+        },
+        "6vwLcbLJ8PtgN6PV": {
+          "sourceName": "Monstrous Paranoia",
+          "name": "Чудовищная паранойа",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.9uNiVxLE4qVSLmd5",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "9uNiVxLE4qVSLmd5"
+        },
+        "mbz6BX4skJvMeTHi": {
+          "sourceName": "Panicked Urgency",
+          "name": "Настойчивая паника",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.PTNrW1z4zZtpLW2i",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "PTNrW1z4zZtpLW2i"
+        },
+        "lni3UuKH8wtNxaNS": {
+          "sourceName": "Ravenous Hunger",
+          "name": "Ненасытный голод",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.AbhmfpmtEASoCV6R",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "AbhmfpmtEASoCV6R"
+        },
+        "hGzaD7H1nnwE86Cn": {
+          "sourceName": "Shaky Morale",
+          "name": "Низкий боевой дух",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.Zh68gzYMLW8vZgVo",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "Zh68gzYMLW8vZgVo"
+        },
+        "LGqBqqhaUHn0YatM": {
+          "sourceName": "Soul Sickness",
+          "name": "Душевнобольной",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.outL99LlRQa3aSbe",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "outL99LlRQa3aSbe"
+        },
+        "CWa3btnHlnYmmovb": {
+          "sourceName": "Suspicious Mind",
+          "name": "Подозрительность",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.1MI5UADJkt042mGm",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "1MI5UADJkt042mGm"
+        },
+        "8yGLyB7MzuPsRNLi": {
+          "sourceName": "Terrible Phobia",
+          "name": "Ужасная фобия",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.qcwonzZPzC9zQKJk",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "qcwonzZPzC9zQKJk"
+        },
+        "WNNipMVDBIzjpTsR": {
+          "sourceName": "Thrill Seeker",
+          "name": "Любитель острых ощущений",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.IOxLxxGPIwj6Zjk2",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "IOxLxxGPIwj6Zjk2"
+        },
+        "dwffjFO0x01RAaNr": {
+          "sourceName": "Tortured Visions",
+          "name": "Кошмарные видения",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.JS0LEfU1Y5clOJpT",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "JS0LEfU1Y5clOJpT"
+        },
+        "Hm1At63Xq7WNR7sn": {
+          "sourceName": "Totally Unhinged",
+          "name": "Неуравновешенность",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.atYAndIzpFIfq0Wb",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "atYAndIzpFIfq0Wb"
+        },
+        "teKdwwoYM0s6TTEn": {
+          "sourceName": "Unending Malice",
+          "name": "Неизбывная злоба",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.apBxYVRVp4Jt6gxy",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "apBxYVRVp4Jt6gxy"
+        },
+        "2T3DFqn1lOGvVvbz": {
+          "sourceName": "Worried Jitters",
+          "name": "Мандраж",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.BZ5iT2wQq7rOQ0Vo",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "BZ5iT2wQq7rOQ0Vo"
+        }
+      },
+      "iUFJ2mYmXj564CzL": {
+        "I2NLzWnvuxxCwu5n": {
+          "sourceName": "Aethyric Leak",
+          "name": "Эфирная утечка",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.d1Wbfp3mDRK1r3nV",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "d1Wbfp3mDRK1r3nV"
+        },
+        "gl0m2iJCusfPUg1V": {
+          "sourceName": "Animalistic Psyche",
+          "name": "Животный разум",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.UZ5bcKjFGbRcrHL6",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "UZ5bcKjFGbRcrHL6"
+        },
+        "nwexcTYMg2guQLWl": {
+          "sourceName": "Awful Cravings",
+          "name": "Ужасные пристрастия",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.WUuVChLDF6fOLmHX",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "WUuVChLDF6fOLmHX"
+        },
+        "DzEWFfZ0S44mMqgS": {
+          "sourceName": "Beacon of Corruption",
+          "name": "Маяк искажения",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.WSzbWokq1EVHRl0z",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "WSzbWokq1EVHRl0z"
+        },
+        "yD7JRfbJw3yY3yuo": {
+          "sourceName": "Beast Within",
+          "name": "Внутренний зверь",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.VeCvAdN7TnwEyyu0",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "VeCvAdN7TnwEyyu0"
+        },
+        "sMQfY7d7w5pqsIKH": {
+          "sourceName": "Beyond Pain",
+          "name": "За пределами боли",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.6mL7LVtjlpKqfzLD",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "6mL7LVtjlpKqfzLD"
+        },
+        "nb84DnQGjksFbT3y": {
+          "sourceName": "Blasphemous Soul",
+          "name": "Богохульная душа",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.HAw3VRN8XcsBClPT",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "HAw3VRN8XcsBClPT"
+        },
+        "rg6yY9yNqQ9fKInO": {
+          "sourceName": "Chaotic Dreams",
+          "name": "Хаотические сны",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.0jaMZRJvJ5L12WZ2",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "0jaMZRJvJ5L12WZ2"
+        },
+        "c4D2mGN2Yz6LW1to": {
+          "sourceName": "Fantasist",
+          "name": "Рассеянная мечтательность",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.FiuDSQMSXg1W3tCN",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "FiuDSQMSXg1W3tCN"
+        },
+        "zjybShTYAprIvh54": {
+          "sourceName": "Glorious Corruption",
+          "name": "Восхитительное осквернение",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.VSE9hlaLztX5HzI9",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "VSE9hlaLztX5HzI9"
+        },
+        "lePqEgPlBd7Swtjn": {
+          "sourceName": "Hateful Impulses",
+          "name": "Приступы отвращения",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.tcBFO4ATKpT0h3GT",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "tcBFO4ATKpT0h3GT"
+        },
+        "Uy14HpohXX7lPaJH": {
+          "sourceName": "Hollow Heart",
+          "name": "Бессердечность",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.oZzmVlMOZ02NaPkZ",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "oZzmVlMOZ02NaPkZ"
+        },
+        "Z21xux4U05H6JIAy": {
+          "sourceName": "Hounds of Despair",
+          "name": "Гончие отчаяния",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.rSH0QjyeYQ3A6ms9",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "rSH0QjyeYQ3A6ms9"
+        },
+        "GiSsuBJ2oBQXJ8PM": {
+          "sourceName": "Jealous Thoughts",
+          "name": "Завистливость",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.2JQWBLFSixeI6W6L",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "2JQWBLFSixeI6W6L"
+        },
+        "D4InadsKFB7DgwXY": {
+          "sourceName": "Lingering Foulness",
+          "name": "Несмываемая грязь",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.j2fJWOX4xLgdVdfc",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "j2fJWOX4xLgdVdfc"
+        },
+        "4udvTBFfzvIi0H5e": {
+          "sourceName": "Mindless Wandering",
+          "name": "Безумное блуждание",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.3YbX5MUDVsFeHhnJ",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "3YbX5MUDVsFeHhnJ"
+        },
+        "HHItDG6g5bsl5WpO": {
+          "sourceName": "Monstrous Paranoia",
+          "name": "Чудовищная паранойа",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.9uNiVxLE4qVSLmd5",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "9uNiVxLE4qVSLmd5"
+        },
+        "qdZrl9Auwrv09aqQ": {
+          "sourceName": "Panicked Urgency",
+          "name": "Настойчивая паника",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.PTNrW1z4zZtpLW2i",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "PTNrW1z4zZtpLW2i"
+        },
+        "99ec1pJBwbV32N3I": {
+          "sourceName": "Ravenous Hunger",
+          "name": "Ненасытный голод",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.AbhmfpmtEASoCV6R",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "AbhmfpmtEASoCV6R"
+        },
+        "6uJYVn4uMDBIlkH0": {
+          "sourceName": "Shaky Morale",
+          "name": "Низкий боевой дух",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.Zh68gzYMLW8vZgVo",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "Zh68gzYMLW8vZgVo"
+        },
+        "FkXuQ6QoLcapR1h8": {
+          "sourceName": "Soul Sickness",
+          "name": "Душевнобольной",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.outL99LlRQa3aSbe",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "outL99LlRQa3aSbe"
+        },
+        "8PyPv1iKt63Kbi0G": {
+          "sourceName": "Suspicious Mind",
+          "name": "Подозрительность",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.1MI5UADJkt042mGm",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "1MI5UADJkt042mGm"
+        },
+        "eC0vctJ9RYRl3rfp": {
+          "sourceName": "Terrible Phobia",
+          "name": "Ужасная фобия",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.qcwonzZPzC9zQKJk",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "qcwonzZPzC9zQKJk"
+        },
+        "k39Qyz18La5VExZL": {
+          "sourceName": "Thrill Seeker",
+          "name": "Любитель острых ощущений",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.IOxLxxGPIwj6Zjk2",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "IOxLxxGPIwj6Zjk2"
+        },
+        "NZruATmd8JRAdKBI": {
+          "sourceName": "Tortured Visions",
+          "name": "Кошмарные видения",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.JS0LEfU1Y5clOJpT",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "JS0LEfU1Y5clOJpT"
+        },
+        "DnKzt6xOCjZ0Wcmk": {
+          "sourceName": "Totally Unhinged",
+          "name": "Неуравновешенность",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.atYAndIzpFIfq0Wb",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "atYAndIzpFIfq0Wb"
+        },
+        "GnyDOnVS5DdrAI27": {
+          "sourceName": "Unending Malice",
+          "name": "Неизбывная злоба",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.apBxYVRVp4Jt6gxy",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "apBxYVRVp4Jt6gxy"
+        },
+        "s1dW4hmHNXP3hScU": {
+          "sourceName": "Worried Jitters",
+          "name": "Мандраж",
+          "documentUuid": "Compendium.wfrp4e-core.items.Item.BZ5iT2wQq7rOQ0Vo",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "BZ5iT2wQq7rOQ0Vo"
+        }
+      },
+      "jkRP5HTexP6UDMDI": {
+        "uyNECLvN4knV5gG4": {
+          "sourceName": "Animalistic Legs",
+          "name": "Звериные ноги",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.RGayIjR72yJlTvZx",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "RGayIjR72yJlTvZx"
+        },
+        "Q5i5sX0UECtXtmFi": {
+          "sourceName": "Acid Blood",
+          "name": "Кислотная кровь",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.XbWHvyzcS2dYBLxy",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "XbWHvyzcS2dYBLxy"
+        },
+        "yVwmPZJemeaBxi8M": {
+          "sourceName": "Beaked Face",
+          "name": "Клюв",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.7GFCYoVdFuhwSVPy",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "7GFCYoVdFuhwSVPy"
+        },
+        "T6NQ13KyJ2JNleUv": {
+          "sourceName": "Beast Head",
+          "name": "Звериная голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.tXjVy9AgMJgP54yZ",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "tXjVy9AgMJgP54yZ"
+        },
+        "QTNJZkWMT3lcj7tc": {
+          "sourceName": "Beweaponed Extremities",
+          "name": "Приросшее оружие",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.bGxDVux4RfbD1YhB",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "bGxDVux4RfbD1YhB"
+        },
+        "3NCBJ2jCHgcOnuTy": {
+          "sourceName": "Big Ears",
+          "name": "Большие уши",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.zJFhxAXWzV6ZEIrS",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "zJFhxAXWzV6ZEIrS"
+        },
+        "1H8ZLf8IRTeikExZ": {
+          "sourceName": "Breathe Fire",
+          "name": "Огнедышащий",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.cCEVXrJUB9l682JF",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "cCEVXrJUB9l682JF"
+        },
+        "xqP3KqSa4vNT68Ir": {
+          "sourceName": "Carapace",
+          "name": "Панцирь",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.GFDf08YjfA3rBcew",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "GFDf08YjfA3rBcew"
+        },
+        "zqoUPxFMx80OyAIe": {
+          "sourceName": "Claws",
+          "name": "Когти",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.oNEAQK3U4zTVQJ5R",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "oNEAQK3U4zTVQJ5R"
+        },
+        "Lm1eBS0l2cf6NsIU": {
+          "sourceName": "Corpulent",
+          "name": "Тучность",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.WYFaXngDpdp9rG5G",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "WYFaXngDpdp9rG5G"
+        },
+        "eI97fLogP4X5aPAq": {
+          "sourceName": "Crested Head",
+          "name": "Голова с гребнем",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.LCWnv34fdBh786Lg",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "LCWnv34fdBh786Lg"
+        },
+        "HP3b4FgQ4bwO5W5t": {
+          "sourceName": "Deafening Cry",
+          "name": "Оглушительный крик",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.Fn4oyaEu8T7ulH5r",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "Fn4oyaEu8T7ulH5r"
+        },
+        "42tBaVJazeDycF99": {
+          "sourceName": "Distended Digits",
+          "name": "Длинные пальцы",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.OrupYvTOI2jdOiUo",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "OrupYvTOI2jdOiUo"
+        },
+        "bFb7oonEQEgyuvCS": {
+          "sourceName": "Elastic Arms",
+          "name": "Гибкие руки",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.NSfDyRFhjIirrGmd",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "NSfDyRFhjIirrGmd"
+        },
+        "6Ij4UXEpBq9KHhzr": {
+          "sourceName": "Emaciated",
+          "name": "Истощение",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.0ZxDmvsU1HIBzuSP",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "0ZxDmvsU1HIBzuSP"
+        },
+        "afft8j9H8l1NeVpW": {
+          "sourceName": "Evil Eye",
+          "name": "Дурной глаз",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.TKGWAFJwwFlB5qhk",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "TKGWAFJwwFlB5qhk"
+        },
+        "iNYBlPQKXqy2i35T": {
+          "sourceName": "Extra Leg Joints",
+          "name": "Многосуставчатые ноги",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.C92TVClDYiJfF2V6",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "C92TVClDYiJfF2V6"
+        },
+        "yeC4lAQkwoMeglGb": {
+          "sourceName": "Extra Mouth",
+          "name": "Дополнительный рот",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.6RHQo1l5ulJkpVgn",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "6RHQo1l5ulJkpVgn"
+        },
+        "RQKlcy3xPAA0qMrC": {
+          "sourceName": "Eyestalks",
+          "name": "Глаза-стебельки",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.ejfCuaUgNuJsb5sT",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "ejfCuaUgNuJsb5sT"
+        },
+        "4SrQjK2Bf3IyIcZ2": {
+          "sourceName": "Fleshy Tentacle",
+          "name": "Кожистое щупальце",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.P4kooD6L7C6EOEBE",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "P4kooD6L7C6EOEBE"
+        },
+        "9H7Z38BCdbikLUbd": {
+          "sourceName": "Furred Skin",
+          "name": "Звериная шкура",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.1JMeEaM2nDHU5gp7",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "1JMeEaM2nDHU5gp7"
+        },
+        "MWSXGvr4Fc087OdI": {
+          "sourceName": "Gills",
+          "name": "Жабры",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.ZuCoMd6USGH0MDfH",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "ZuCoMd6USGH0MDfH"
+        },
+        "SYFTPcPGL55dzprC": {
+          "sourceName": "Glowing Skin",
+          "name": "Светящаяся кожа",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.cSx0NYRkh984z0Np",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "cSx0NYRkh984z0Np"
+        },
+        "IA3NVBcOxSYZaO6D": {
+          "sourceName": "Hopper",
+          "name": "Жабьи ноги",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.fgcNAGRYoUhE3yb9",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "fgcNAGRYoUhE3yb9"
+        },
+        "eemBGVAQOoUnKrQz": {
+          "sourceName": "Inhuman Beauty",
+          "name": "Нечеловеческая красота",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.uDWDaaFajtHXsyp3",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "uDWDaaFajtHXsyp3"
+        },
+        "WQVUOtq3whsk55NH": {
+          "sourceName": "Iron Skin",
+          "name": "Железная кожа",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.W2jyjRFnuNadvPGa",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "W2jyjRFnuNadvPGa"
+        },
+        "eOmzudD5gL0NFAIC": {
+          "sourceName": "Lolling Tongue",
+          "name": "Длинный язык",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.WpRH3fKU33jGmtUt",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "WpRH3fKU33jGmtUt"
+        },
+        "qNzeUWmT9CxAJhO2": {
+          "sourceName": "Long Arms",
+          "name": "Длинные руки",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.Jre2KJsz5gB700CY",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "Jre2KJsz5gB700CY"
+        },
+        "Hr7Kw8XhJwkc9fFV": {
+          "sourceName": "Long Legs",
+          "name": "Длиные ноги",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.4y99oLqMiPLptOaH",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "4y99oLqMiPLptOaH"
+        },
+        "heIQCWp7BejO5d7Q": {
+          "sourceName": "Long Neck",
+          "name": "Длинная шея",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.8LccDWq0NReTeE0B",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "8LccDWq0NReTeE0B"
+        },
+        "51rbHKr8A73NOUzC": {
+          "sourceName": "Multiple Arms",
+          "name": "Дополнительные руки",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.MT16sKCPRQmiy4MJ",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "MT16sKCPRQmiy4MJ"
+        },
+        "Hhr6swZ5lwdrocVB": {
+          "sourceName": "Multiple Legs",
+          "name": "Дополнительные ноги",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.0MxaNsefsQObrIQy",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "0MxaNsefsQObrIQy"
+        },
+        "QsgoT5hJbxg4html": {
+          "sourceName": "One Eye",
+          "name": "Одноглазый",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.7koQRhc8sEl1XkWN",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "7koQRhc8sEl1XkWN"
+        },
+        "BZxPRw8txeESk70T": {
+          "sourceName": "Patchy Feathers",
+          "name": "Пучки перьев",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.0VpEA88S9JOvyEFS",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "0VpEA88S9JOvyEFS"
+        },
+        "c0ikg2oC2KuKAYfi": {
+          "sourceName": "Pin Head",
+          "name": "Маленькая голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.F5zx5gSLAGC2hiDE",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "F5zx5gSLAGC2hiDE"
+        },
+        "lVn3ucOKaP3fQR6Z": {
+          "sourceName": "Pointed Head",
+          "name": "Остроголовый",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.AjJNwBmIV1VRPtLS",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "AjJNwBmIV1VRPtLS"
+        },
+        "KupQGBG0HuZtwU32": {
+          "sourceName": "Shifting Colours",
+          "name": "Изменение цветов",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.DJK1Tsz0fna0ADg2",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "DJK1Tsz0fna0ADg2"
+        },
+        "OYfyb93NxzPLVmWF": {
+          "sourceName": "Short Legs",
+          "name": "Короткие ноги",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.9jsz5qK4tf58DbRz",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "9jsz5qK4tf58DbRz"
+        },
+        "ELhP2DnW8MdaZ0QI": {
+          "sourceName": "Spiked Skin",
+          "name": "Шипастая кожа",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.BDwo5yO8GM1cMiBA",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "BDwo5yO8GM1cMiBA"
+        },
+        "eLQBQhLU3NyC0lPR": {
+          "sourceName": "Suckered Hands and Feet",
+          "name": "Липкие руки и ноги",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.sV5gPy9ml87AKeX2",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "sV5gPy9ml87AKeX2"
+        },
+        "GHl7rWfH2VCplhKR": {
+          "sourceName": "Tail",
+          "name": "Хвост",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.VSISxXBnDMIuZFCu",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "VSISxXBnDMIuZFCu"
+        },
+        "jUKd24cax3QS2G2r": {
+          "sourceName": "Thorny Scales",
+          "name": "Шипастая чешуя",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.FRwy5vKNrmkW9qRI",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "FRwy5vKNrmkW9qRI"
+        },
+        "jSbo3aLNGCA8HQX5": {
+          "sourceName": "Three Eyes",
+          "name": "Трёхглазый",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.lpBpQGZMy2inQlZq",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "lpBpQGZMy2inQlZq"
+        },
+        "AiZ1YYuBgMzPLyxb": {
+          "sourceName": "Two Heads",
+          "name": "Двухголовый",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.TDtgI5zFoQGQAhkd",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "TDtgI5zFoQGQAhkd"
+        },
+        "DqZzZnFqfJqvR8Kf": {
+          "sourceName": "Unusual Skin",
+          "name": "Необычная кожа",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.928Gc6cj8SMR9UvK",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "928Gc6cj8SMR9UvK"
+        },
+        "bBQLGjYDqUgqsja2": {
+          "sourceName": "Warp Frenzy",
+          "name": "Искажающее бешенство",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.VvMSLXiRF4mI2KSY",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "VvMSLXiRF4mI2KSY"
+        },
+        "mHDprxwFLWg0EWN7": {
+          "sourceName": "Webbed Feet",
+          "name": "Перепончатые лапы",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.1Ht88EsWOOkQeCk6",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "1Ht88EsWOOkQeCk6"
+        },
+        "H1T662ZHiGJ1mcm5": {
+          "sourceName": "Wings",
+          "name": "Крылья",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.e2qdJ1brdc6DoPa4",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "e2qdJ1brdc6DoPa4"
+        }
+      },
+      "vA6ewTlQs7JcDelv": {
+        "cUOcDbNyPCG3Fwr7": {
+          "sourceName": "Bear Head",
+          "name": "Медвежья голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.P448U1YiALUtDOYv",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "P448U1YiALUtDOYv"
+        },
+        "frc3IJZtzmou63TB": {
+          "sourceName": "Boar Head",
+          "name": "Кабанья голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.gG99k8ioiEswj5W7",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "gG99k8ioiEswj5W7"
+        },
+        "xlK1DTzC27Qf3keq": {
+          "sourceName": "Dog Head",
+          "name": "Собачья голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.NCZJR8oP1BydpEaL",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "NCZJR8oP1BydpEaL"
+        },
+        "eRHDSR30vJRtW9jd": {
+          "sourceName": "Eagle Head",
+          "name": "Орлиная голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.VJ0LFX9q5NeOv7jT",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "VJ0LFX9q5NeOv7jT"
+        },
+        "0NOLUq5sXkzyVruf": {
+          "sourceName": "Rat Head",
+          "name": "Крысиная голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.24ffgX9chl463jsM",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "24ffgX9chl463jsM"
+        },
+        "BcrFcXOLx7FrHwzh": {
+          "sourceName": "Goat Head",
+          "name": "Козлиная голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.rqUrJ0gEmnUPyQNR",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "rqUrJ0gEmnUPyQNR"
+        },
+        "KxyMyLEZW1f6C1Ke": {
+          "sourceName": "Snake Head",
+          "name": "Змеиная голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.OKFUSUiOkwUE7QNU",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "OKFUSUiOkwUE7QNU"
+        },
+        "Sxy10iACdLYMTHUZ": {
+          "sourceName": "Giant Spider Head",
+          "name": "Паучья голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.HEtGCvMRVpCOdtWq",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "HEtGCvMRVpCOdtWq"
+        }
+      },
+      "x6Ubbxs23muXUBBS": {
+        "bc8ddSwBmsrBpzdv": {
+          "sourceName": "Animalistic Legs",
+          "name": "Звериные ноги",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.RGayIjR72yJlTvZx",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "RGayIjR72yJlTvZx"
+        },
+        "EXLUXFd1ARKZLjwo": {
+          "sourceName": "Acid Blood",
+          "name": "Кислотная кровь",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.XbWHvyzcS2dYBLxy",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "XbWHvyzcS2dYBLxy"
+        },
+        "1ts1BYzAtQdzJn7d": {
+          "sourceName": "Beast Head",
+          "name": "Звериная голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.tXjVy9AgMJgP54yZ",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "tXjVy9AgMJgP54yZ"
+        },
+        "wcfTEtmzFhwdq3Fa": {
+          "sourceName": "Beweaponed Extremities",
+          "name": "Приросшее оружие",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.bGxDVux4RfbD1YhB",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "bGxDVux4RfbD1YhB"
+        },
+        "hUwDZmOWDlkSiNSH": {
+          "sourceName": "Big Ears",
+          "name": "Большие уши",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.zJFhxAXWzV6ZEIrS",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "zJFhxAXWzV6ZEIrS"
+        },
+        "8MnSq0QGz6rynSf7": {
+          "sourceName": "Bird's Feet",
+          "name": "Птичьи лапки",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.Q9X19Laf3dW5Ygem",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "Q9X19Laf3dW5Ygem"
+        },
+        "ZgJHen8LgILtgnJo": {
+          "sourceName": "Blank Face",
+          "name": "Безликий",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.EXgBFl9iZnBEH5QF",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "EXgBFl9iZnBEH5QF"
+        },
+        "6g0155u9LUa4hKAC": {
+          "sourceName": "Breathe Fire",
+          "name": "Огнедышащий",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.cCEVXrJUB9l682JF",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "cCEVXrJUB9l682JF"
+        },
+        "lBtVeL4lBHs1f1hW": {
+          "sourceName": "Bulging Eyes",
+          "name": "Выпученные глаза",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.hFZ2eJUdWBIiZiqI",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "hFZ2eJUdWBIiZiqI"
+        },
+        "UfDjaLq9ROAtjy4Y": {
+          "sourceName": "Carapace",
+          "name": "Панцирь",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.GFDf08YjfA3rBcew",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "GFDf08YjfA3rBcew"
+        },
+        "vfMURX2Rc7bCjMmy": {
+          "sourceName": "Claws",
+          "name": "Когти",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.oNEAQK3U4zTVQJ5R",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "oNEAQK3U4zTVQJ5R"
+        },
+        "DhxobeL6rJV894nT": {
+          "sourceName": "Cloud of Flies",
+          "name": "Облако мух",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.4uiNFVlWe50InlYX",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "4uiNFVlWe50InlYX"
+        },
+        "6emSJw3kv50hg8kV": {
+          "sourceName": "Corpulent",
+          "name": "Тучность",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.WYFaXngDpdp9rG5G",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "WYFaXngDpdp9rG5G"
+        },
+        "EZxQVQ2x9QH1WjlX": {
+          "sourceName": "Crested Head",
+          "name": "Голова с гребнем",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.LCWnv34fdBh786Lg",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "LCWnv34fdBh786Lg"
+        },
+        "xoRlFAdRowhGMUF8": {
+          "sourceName": "Deafening Cry",
+          "name": "Оглушительный крик",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.Fn4oyaEu8T7ulH5r",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "Fn4oyaEu8T7ulH5r"
+        },
+        "FQIbttapzdEr2qu5": {
+          "sourceName": "Elastic Arms",
+          "name": "Гибкие руки",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.NSfDyRFhjIirrGmd",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "NSfDyRFhjIirrGmd"
+        },
+        "5gZmWrlsXsRs7yxX": {
+          "sourceName": "Emaciated",
+          "name": "Истощение",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.0ZxDmvsU1HIBzuSP",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "0ZxDmvsU1HIBzuSP"
+        },
+        "JSUTtNDI6xB9TVxB": {
+          "sourceName": "Evil Eye",
+          "name": "Дурной глаз",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.TKGWAFJwwFlB5qhk",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "TKGWAFJwwFlB5qhk"
+        },
+        "0fi3snQ4LBGEyzfV": {
+          "sourceName": "Extra Mouth",
+          "name": "Дополнительный рот",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.6RHQo1l5ulJkpVgn",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "6RHQo1l5ulJkpVgn"
+        },
+        "Ep5cSXghFMhdzoXU": {
+          "sourceName": "Eyestalks",
+          "name": "Глаза-стебельки",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.ejfCuaUgNuJsb5sT",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "ejfCuaUgNuJsb5sT"
+        },
+        "1PtboIggZx1uVS8Y": {
+          "sourceName": "Fleshy Tentacle",
+          "name": "Кожистое щупальце",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.P4kooD6L7C6EOEBE",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "P4kooD6L7C6EOEBE"
+        },
+        "vlibx3TsZUjJ1ahO": {
+          "sourceName": "Foul Odour",
+          "name": "Омерзительный запах",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.P7D3Iuh2ueGNTqdg",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "P7D3Iuh2ueGNTqdg"
+        },
+        "29CV0kuPAwlhggOf": {
+          "sourceName": "Furred Skin",
+          "name": "Звериная шкура",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.1JMeEaM2nDHU5gp7",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "1JMeEaM2nDHU5gp7"
+        },
+        "OHM1hhX20vAEDVya": {
+          "sourceName": "Gills",
+          "name": "Жабры",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.ZuCoMd6USGH0MDfH",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "ZuCoMd6USGH0MDfH"
+        },
+        "MoCSB5kOsWvB71zf": {
+          "sourceName": "Headless",
+          "name": "Безголовый",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.CEkEhklDcsfUCLZR",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "CEkEhklDcsfUCLZR"
+        },
+        "NYhZMxY7C8Vktwp6": {
+          "sourceName": "Hopper",
+          "name": "Жабьи ноги",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.fgcNAGRYoUhE3yb9",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "fgcNAGRYoUhE3yb9"
+        },
+        "GK4xkMPvAZuHYYsY": {
+          "sourceName": "Lolling Tongue",
+          "name": "Длинный язык",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.WpRH3fKU33jGmtUt",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "WpRH3fKU33jGmtUt"
+        },
+        "vVcpZyTh1PcvZ59j": {
+          "sourceName": "Multiple Arms",
+          "name": "Дополнительные руки",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.MT16sKCPRQmiy4MJ",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "MT16sKCPRQmiy4MJ"
+        },
+        "YqkkuBvb4dcput8t": {
+          "sourceName": "Multiple Legs",
+          "name": "Дополнительные ноги",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.0MxaNsefsQObrIQy",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "0MxaNsefsQObrIQy"
+        },
+        "1yHQ1Hez0ujpnH6Q": {
+          "sourceName": "One Eye",
+          "name": "Одноглазый",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.7koQRhc8sEl1XkWN",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "7koQRhc8sEl1XkWN"
+        },
+        "DCBuXvXEMvgIGw17": {
+          "sourceName": "Pin Head",
+          "name": "Маленькая голова",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.F5zx5gSLAGC2hiDE",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "F5zx5gSLAGC2hiDE"
+        },
+        "cgIGnsZEHbvCeUyn": {
+          "sourceName": "Pointed Head",
+          "name": "Остроголовый",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.AjJNwBmIV1VRPtLS",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "AjJNwBmIV1VRPtLS"
+        },
+        "MboI9nI4MYMUmsAx": {
+          "sourceName": "Rearranged Face",
+          "name": "Смещённое лицо",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.OJy15qOyhb81qY2C",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "OJy15qOyhb81qY2C"
+        },
+        "96RfgqzP5s9mmT5R": {
+          "sourceName": "Rotting Flesh",
+          "name": "Гниющая плоть",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.hiNRXBk70tszyUsY",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "hiNRXBk70tszyUsY"
+        },
+        "E7IRGty0WIbXoVOC": {
+          "sourceName": "Short Legs",
+          "name": "Короткие ноги",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.9jsz5qK4tf58DbRz",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "9jsz5qK4tf58DbRz"
+        },
+        "KmvXIJ1AEoQ0LaD2": {
+          "sourceName": "Suckered Hands and Feet",
+          "name": "Липкие руки и ноги",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.sV5gPy9ml87AKeX2",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "sV5gPy9ml87AKeX2"
+        },
+        "x8O8VRxeuCW1KImi": {
+          "sourceName": "Tail",
+          "name": "Хвост",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.VSISxXBnDMIuZFCu",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "VSISxXBnDMIuZFCu"
+        },
+        "tZrvq0dsBXDPXPhr": {
+          "sourceName": "Three Eyes",
+          "name": "Трёхглазый",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.lpBpQGZMy2inQlZq",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "lpBpQGZMy2inQlZq"
+        },
+        "oourskZiwjM8X8tO": {
+          "sourceName": "Transparent Skin",
+          "name": "Прозрачная кожа",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.ZUDKdhab8rGJEL5n",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "ZUDKdhab8rGJEL5n"
+        },
+        "Afexxp3ewsgj2O0n": {
+          "sourceName": "Two Heads",
+          "name": "Двухголовый",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.TDtgI5zFoQGQAhkd",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "TDtgI5zFoQGQAhkd"
+        },
+        "9toYESIZn7YCPkMx": {
+          "sourceName": "Uneven Horns",
+          "name": "Кривые рога",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.yVGqbdebUNijCZ3r",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "yVGqbdebUNijCZ3r"
+        },
+        "JE1uXiqgSjtpyxTe": {
+          "sourceName": "Unusual Skin",
+          "name": "Необычная кожа",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.928Gc6cj8SMR9UvK",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "928Gc6cj8SMR9UvK"
+        },
+        "1ifK59HdxDV9MsPz": {
+          "sourceName": "Webbed Feet",
+          "name": "Перепончатые лапы",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.1Ht88EsWOOkQeCk6",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "1Ht88EsWOOkQeCk6"
+        },
+        "UwHfwQYFZcoD7WKJ": {
+          "sourceName": "Weeping Pus",
+          "name": "Сочащийся гной",
+          "documentUuid": "Compendium.wfrp4e-eis.items.Item.RQIux5somIMmUCGG",
+          "targetCollection": "wfrp4e-eis.items",
+          "targetId": "RQIux5somIMmUCGG"
+        }
+      }
+    },
+    "wfrp4e-wom.tables": {
+      "41A2V7UZBRL1iXEo": {
+        "dFzVSTVxOuXa3a7o": {
+          "sourceName": "Morrslieb",
+          "name": "Моррслиб",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.v4whB0YmfW4XvECg",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "v4whB0YmfW4XvECg"
+        },
+        "JeNOwnJZ8UWZIbcC": {
+          "sourceName": "Morr",
+          "name": "Морр",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.paKrArcnKYSxlCCp",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "paKrArcnKYSxlCCp"
+        },
+        "oWZeq5ijKYQMWhfJ": {
+          "sourceName": "Ulric",
+          "name": "Ульрик",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.D7DnSiEtT2GEuL8t",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "D7DnSiEtT2GEuL8t"
+        },
+        "NuETnlUEbTFECNjs": {
+          "sourceName": "The Tower",
+          "name": "Башня",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.BPFQW2tmHA1EkGka",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "BPFQW2tmHA1EkGka"
+        },
+        "9gg5dyVOxsb4dcMt": {
+          "sourceName": "Sigmar",
+          "name": "Сигмар",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.9793oAuBUMVxmHRB",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "9793oAuBUMVxmHRB"
+        },
+        "hzuf8gx6RnvQEeFh": {
+          "sourceName": "Ace of Hammers",
+          "name": "Туз молотов",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.f0s5cszt6iVXgbs4",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "f0s5cszt6iVXgbs4"
+        },
+        "fbWSSgFf8OvTCzf7": {
+          "sourceName": "Verena",
+          "name": "Верена",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.hJ40g1p7tOHQNzo0",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "hJ40g1p7tOHQNzo0"
+        },
+        "VqpGF6eM1imW7bnl": {
+          "sourceName": "Blitzbeil",
+          "name": "Блитцбейл",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.QQtbnOjalwceJi28",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "QQtbnOjalwceJi28"
+        },
+        "dc1vhQcChlojRxkW": {
+          "sourceName": "The Fortress",
+          "name": "Крепость",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.zrbfXAXvjhzrRYoM",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "zrbfXAXvjhzrRYoM"
+        },
+        "BEFKg3IonwZpipxm": {
+          "sourceName": "The Daemon",
+          "name": "Демон",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.Pi08Cgk6RJQfRfU5",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "Pi08Cgk6RJQfRfU5"
+        }
+      },
+      "6sw8UFrqEpzkVFK2": {
+        "8bQ7tAMoHP60KkVm": {
+          "sourceName": "Vulnerability to Darkness",
+          "name": "Гнетущая тьма",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.XOZ2be8puKPwn6t4",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "XOZ2be8puKPwn6t4"
+        },
+        "2vDKpUHCBlCGctGv": {
+          "sourceName": "Aura of Light",
+          "name": "Аура Света",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.RuFv3L25yEG0gj2J",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "RuFv3L25yEG0gj2J"
+        },
+        "l3E4N5d0yNITWKuh": {
+          "sourceName": "Autoluminescent",
+          "name": "Свечение",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.qSFR7x87OMxhp6xT",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "qSFR7x87OMxhp6xT"
+        },
+        "NFjswmxhX4gVd45H": {
+          "sourceName": "Stoicism",
+          "name": "Стоицизм",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.adVxIWoi4ZVRTbsp",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "adVxIWoi4ZVRTbsp"
+        },
+        "nEuIDAjAm9bG6int": {
+          "sourceName": "Enlightened Condescension",
+          "name": "Просветлённое высокомерие",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.D8grHfNrJTkPrBp4",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "D8grHfNrJTkPrBp4"
+        },
+        "OJtwWULq72zVB4U9": {
+          "sourceName": "White Eyes",
+          "name": "Белые глаза",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.1Cmuim3Hi6dVk1H8",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "1Cmuim3Hi6dVk1H8"
+        },
+        "JGcxP6iPSWU6ctMV": {
+          "sourceName": "Bleaching",
+          "name": "Отбеливание",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.ICGDaBouNxnpDaCY",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "ICGDaBouNxnpDaCY"
+        },
+        "eqT2NRBs0R62gHTc": {
+          "sourceName": "Instant Recall",
+          "name": "Вспышка памяти",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.TjpDqZkgVOLXiRsO",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "TjpDqZkgVOLXiRsO"
+        },
+        "UXngt5wTXIC7HmtE": {
+          "sourceName": "Purging",
+          "name": "Очищение",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.SVms0coab14ho7Gd",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "SVms0coab14ho7Gd"
+        },
+        "h1XLaAtLoow3mOCi": {
+          "sourceName": "Mark of Hysh",
+          "name": "Метка Хиша",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.6hj5T5xamVvjLKDH",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "6hj5T5xamVvjLKDH"
+        }
+      },
+      "9KMUyiuRi0yBbGbY": {
+        "bCtcl34qMUl0TanH": {
+          "sourceName": "Fiery Hair",
+          "name": "Пламенеющие волосы",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.jWajxJa4ypiWDjVG",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "jWajxJa4ypiWDjVG"
+        },
+        "jWIH5kTeTktlf3ce": {
+          "sourceName": "Whiff of Aqshy",
+          "name": "Дуновение Акши",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.ZkG0qaFUzziUCJsq",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "ZkG0qaFUzziUCJsq"
+        },
+        "gT1KgJfWXhMcPDYk": {
+          "sourceName": "Red Mist",
+          "name": "Алый туман",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.aNOf136osSzZLCeD",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "aNOf136osSzZLCeD"
+        },
+        "E90uKo3FDOr2AcGZ": {
+          "sourceName": "Vulnerable to Cold",
+          "name": "Гнетущий холод",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.YLH1RCtTP3Xfayq3",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "YLH1RCtTP3Xfayq3"
+        },
+        "4GMYDIvrZxW9Nz0g": {
+          "sourceName": "Aquaphobic",
+          "name": "Аквафобия",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.gKtmw5NCXpAXT50Q",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "gKtmw5NCXpAXT50Q"
+        },
+        "hbTQk8mhyCS7LM1v": {
+          "sourceName": "Pyromania",
+          "name": "Пиромания",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.jHghFKMYMgOD2S7K",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "jHghFKMYMgOD2S7K"
+        },
+        "HNnV6lsHPEKxku0v": {
+          "sourceName": "Bright Skin",
+          "name": "Сияющая кожа",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.Ug5BFR8WGi8Rg2aW",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "Ug5BFR8WGi8Rg2aW"
+        },
+        "lIU2LG9oCdnAOWUp": {
+          "sourceName": "Feed the Fire",
+          "name": "Подпитка пламени",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.jKbz0xEDWYC8qB2G",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "jKbz0xEDWYC8qB2G"
+        },
+        "ptG02LxKtm46Xrg2": {
+          "sourceName": "Fire Resistant",
+          "name": "Огнестойкость",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.cRZASbPFyUDWFc8P",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "cRZASbPFyUDWFc8P"
+        },
+        "WMdc5vFCwvCFdsno": {
+          "sourceName": "Mark of Aqshy",
+          "name": "Метка Акши",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.wyUrk2GpyA8LJIpH",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "wyUrk2GpyA8LJIpH"
+        }
+      },
+      "B8jmdbK7F1EDg2H4": {
+        "wW3oFsbZhiNVJlSu": {
+          "sourceName": "Vauge",
+          "name": "Невнятность",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.9vsXHT9mJaOdxxpK",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "9vsXHT9mJaOdxxpK"
+        },
+        "VijQzSVptz436eIs": {
+          "sourceName": "Mantle of Mist",
+          "name": "Туманная мантия",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.PzY6V7bSjETXhwKM",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "PzY6V7bSjETXhwKM"
+        },
+        "eBYvpQCeF1COU8Ax": {
+          "sourceName": "Vulnerability to Sunlight",
+          "name": "Гнетущий солнечный свет",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.c6nAmn3fyVqvPlf0",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "c6nAmn3fyVqvPlf0"
+        },
+        "WUP7Mj6sNHfIptcM": {
+          "sourceName": "Animal Aversion",
+          "name": "Неприязнь животных",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.HCucDwJTB5cxPArp",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "HCucDwJTB5cxPArp"
+        },
+        "JD4zEMuT1c9PG8yz": {
+          "sourceName": "Disturbing Eyes",
+          "name": "Тревожный взгляд",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.uQeBb1xf6HBprMq0",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "uQeBb1xf6HBprMq0"
+        },
+        "Eal8vl923rFAoxxX": {
+          "sourceName": "Wilful Shadow",
+          "name": "Своевольная тень",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.itJSX0GDOsXsEleA",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "itJSX0GDOsXsEleA"
+        },
+        "xG4b57erGJso9Zf8": {
+          "sourceName": "Cipher",
+          "name": "Невзрачность",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.pt7U0LXLgU3OF92Z",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "pt7U0LXLgU3OF92Z"
+        },
+        "QB9s9Cg7u7RdUknx": {
+          "sourceName": "Flicker",
+          "name": "Мерцание",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.WC1VpOQA6z7KuRRX",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "WC1VpOQA6z7KuRRX"
+        },
+        "vufDoLGTEEy1lDL3": {
+          "sourceName": "Phantasmal",
+          "name": "Призрачность",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.C1We4ouqENnLgRGr",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "C1We4ouqENnLgRGr"
+        },
+        "JzkFK6miQ0DRCw1c": {
+          "sourceName": "Mark of Ulgu",
+          "name": "Метка Улгу",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.AOqZnYJaA9BZPzFX",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "AOqZnYJaA9BZPzFX"
+        }
+      },
+      "K1fPvqdvHE9WVIAS": {
+        "hP46mDo6usMOL9xa": {
+          "sourceName": "Savage Gaze",
+          "name": "Дикарский взгляд",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.K0pssL8mmKjnFlzj",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "K0pssL8mmKjnFlzj"
+        },
+        "nB2Zm9cNlD57AvvC": {
+          "sourceName": "Claustrophobia",
+          "name": "Клаустрофобия",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.dwhOaRkX01EXbf13",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "dwhOaRkX01EXbf13"
+        },
+        "dmVxANthKNYHzMDB": {
+          "sourceName": "Restless",
+          "name": "Мятущийся",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.8EZ4EZbJkOm4UP8D",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "8EZ4EZbJkOm4UP8D"
+        },
+        "Qhdq8yRhytlW5Wb6": {
+          "sourceName": "Dirty",
+          "name": "Грязный",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.HeXX6GfYCxRRJa1r",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "HeXX6GfYCxRRJa1r"
+        },
+        "mrW8TDRrkVNiBaDD": {
+          "sourceName": "Hairy",
+          "name": "Волосатый",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.g7jnp1vCwqhv9eT5",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "g7jnp1vCwqhv9eT5"
+        },
+        "Uh2Qpzfqn0NnYP5Z": {
+          "sourceName": "Feral",
+          "name": "Одичалый",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.S5JyQfIDzkJyzYlk",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "S5JyQfIDzkJyzYlk"
+        },
+        "QLBCsosfDLXleW11": {
+          "sourceName": "Musk",
+          "name": "Мускус",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.ECC4NaIkLRuXdVIW",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "ECC4NaIkLRuXdVIW"
+        },
+        "0hKf3PdBAi5B9Hdm": {
+          "sourceName": "Hunter's Instincts",
+          "name": "Охотничьи инстинкты",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.rvKF9GPe65Z040Wk",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "rvKF9GPe65Z040Wk"
+        },
+        "8cqx10itjP3luPB2": {
+          "sourceName": "Small Friends",
+          "name": "Маленькие друзья",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.D8AjqOjp30uDDAeK",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "D8AjqOjp30uDDAeK"
+        },
+        "s8xU5K7LMZWpdJel": {
+          "sourceName": "Mark of Ghur",
+          "name": "Метка Гарра",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.0mvIgG2gmqwyEsiJ",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "0mvIgG2gmqwyEsiJ"
+        }
+      },
+      "L02vxFtPJXr87rha": {
+        "poTlxk5RhhQMOVfi": {
+          "sourceName": "Festering Wound",
+          "name": "Нагноение",
+          "documentUuid": "Compendium.wfrp4e-core.items.kKccDTGzWzSXCBOb",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "kKccDTGzWzSXCBOb"
+        },
+        "tOtegSd5r5YAAhZz": {
+          "sourceName": "Itching Pox",
+          "name": "Сыпучая чесотка",
+          "documentUuid": "Compendium.wfrp4e-core.items.UAwTqZ3hqNb7vq9s",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "UAwTqZ3hqNb7vq9s"
+        },
+        "RqUVhc0lGMG9u1jI": {
+          "sourceName": "Galloping Trots",
+          "name": "Бешеная золотуха",
+          "documentUuid": "Compendium.wfrp4e-core.items.txeLd7R13qxSvmsr",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "txeLd7R13qxSvmsr"
+        },
+        "a9G2QoBveBfy4nHy": {
+          "sourceName": "Packer's Pox",
+          "name": "Скорняжная оспа",
+          "documentUuid": "Compendium.wfrp4e-core.items.BC4QyBeYAiw8cRuM",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "BC4QyBeYAiw8cRuM"
+        },
+        "e4OaaNus23vDx3q5": {
+          "sourceName": "The Bloody Flux",
+          "name": "Кровавый понос",
+          "documentUuid": "Compendium.wfrp4e-core.items.herUmN51D9TiL2Vn",
+          "targetCollection": "wfrp4e-core.items",
+          "targetId": "herUmN51D9TiL2Vn"
+        }
+      },
+      "NXeKAuXyv8BOf1Gy": {
+        "iFnTzFC8vMY9poQY": {
+          "sourceName": "Skeletal Frame",
+          "name": "Костлявость",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.K9XCjgQMUgXYLD51",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "K9XCjgQMUgXYLD51"
+        },
+        "SiPh2ZxyZ1ymrQGi": {
+          "sourceName": "Cataracts",
+          "name": "Катаракта",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.xy46I6aA3OKsPP2R",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "xy46I6aA3OKsPP2R"
+        },
+        "qMafYxGvNQcsRHuo": {
+          "sourceName": "Cold Dead Hand",
+          "name": "Хладная рука мертвеца",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.gJkGsRuElwq2ZjXc",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "gJkGsRuElwq2ZjXc"
+        },
+        "0H5yO6X9AZtbAToQ": {
+          "sourceName": "Curse of Age",
+          "name": "Проклятие старения",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.8ghk4FpAztePmdfc",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "8ghk4FpAztePmdfc"
+        },
+        "ed7tLgNDVNO5fjsS": {
+          "sourceName": "Voice of the Dead",
+          "name": "Голос мертвеца",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.lXLZXnxugEgB4Ys6",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "lXLZXnxugEgB4Ys6"
+        },
+        "wEDpDtu9ns6FkUyJ": {
+          "sourceName": "Grave Stench",
+          "name": "Могильный дух",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.xaTDamwtJZZAdimw",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "xaTDamwtJZZAdimw"
+        },
+        "WFUxajfO9DqT0GcX": {
+          "sourceName": "Grim Determination",
+          "name": "Мрачная решимость",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.i3YUzLljmoiQStPZ",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "i3YUzLljmoiQStPZ"
+        },
+        "iCCWe21BBiPIJJJJ": {
+          "sourceName": "I Hear Dead People",
+          "name": "Я слышу мертвецов",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.feuZA5oI5CIBNdbr",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "feuZA5oI5CIBNdbr"
+        },
+        "c0rlJSRSEpUiRJgt": {
+          "sourceName": "Siphon",
+          "name": "Поглощение",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.YA3lCJqf9OK0SMEF",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "YA3lCJqf9OK0SMEF"
+        },
+        "t1ig3auzpsgsyimC": {
+          "sourceName": "Mark of Shyish",
+          "name": "Метка Шаиша",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.9xcmk9xj8CyktrGj",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "9xcmk9xj8CyktrGj"
+        }
+      },
+      "NyD5FOkL6ysD1485": {
+        "lAyAfPKuyC93Zd3F": {
+          "sourceName": "Morrslieb (Reversed)",
+          "name": "Моррслиб (перевёрнутый)",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.AOSacPghzGijHcp3",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "AOSacPghzGijHcp3"
+        },
+        "7OyZUptV35YAMnBh": {
+          "sourceName": "Morr (Reversed)",
+          "name": "Морр (перевёрнутый)",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.QDrIo2dEbFFUV7DE",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "QDrIo2dEbFFUV7DE"
+        },
+        "5dNUg3nB8p796MUd": {
+          "sourceName": "Ulric (Reversed)",
+          "name": "Ульрик (перевёрнутый)",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.0mAPYR9aegqR314U",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "0mAPYR9aegqR314U"
+        },
+        "I6VEzDl6VX2lDdas": {
+          "sourceName": "The Tower (Reversed)",
+          "name": "Башня (перевёрнутая)",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.nTWcKamhElHFmMSE",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "nTWcKamhElHFmMSE"
+        },
+        "Mo5uGMCoUeNQdBPb": {
+          "sourceName": "Sigmar (Reversed)",
+          "name": "Сигмар (перевёрнутый)",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.IDem2tLKmVdQKYl7",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "IDem2tLKmVdQKYl7"
+        },
+        "BZLCZzVsEb0QQPjT": {
+          "sourceName": "Ace of Hammers (Reversed)",
+          "name": "Туз молотов (перевёрнутый)",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.2nxdnQ7M3Ps5YHHU",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "2nxdnQ7M3Ps5YHHU"
+        },
+        "MQXNQE5bFpKySBdh": {
+          "sourceName": "Verena (Reversed)",
+          "name": "Верена (перевёрнутая)",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.lLebZyMlRScwfADI",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "lLebZyMlRScwfADI"
+        },
+        "y8WgDh9kYnts762e": {
+          "sourceName": "Blitzbeil (Reversed)",
+          "name": "Блитцбейл (перевёрнутый)",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.2LCJIhaZ4nCEoH90",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "2LCJIhaZ4nCEoH90"
+        },
+        "TApM2hXOBC3vJrKr": {
+          "sourceName": "The Fortress (Reversed)",
+          "name": "Крепость (перевёрнутая)",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.jIcmoSUc1QEijZd8",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "jIcmoSUc1QEijZd8"
+        },
+        "d8mNXYF7IU2xWTmU": {
+          "sourceName": "The Daemon (Reversed)",
+          "name": "Демон (перевёрнутый)",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.Ynv9BQ8SVsJ5QFOX",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "Ynv9BQ8SVsJ5QFOX"
+        }
+      },
+      "RcRMtjc6O0KZP09A": {
+        "es93QyPMoDcdqGdf": {
+          "sourceName": "Troubling Foresight",
+          "name": "Видения бед",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.QO2BMdsa4grvuPbB",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "QO2BMdsa4grvuPbB"
+        },
+        "ObbDo3hZKuOyVzgH": {
+          "sourceName": "Cerulean Eyes",
+          "name": "Лазурные глаза",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.VDEXMgSnBHon0BZv",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "VDEXMgSnBHon0BZv"
+        },
+        "yjZ1kaCK9OpP0rcG": {
+          "sourceName": "Whispery Voice",
+          "name": "Шепчущий голос",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.F1L03TdyS5rquTrp",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "F1L03TdyS5rquTrp"
+        },
+        "9t0XXiRvQSauTW9Y": {
+          "sourceName": "Insubstantial",
+          "name": "Иллюзорность",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.WEpKT7owhTTosPws",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "WEpKT7owhTTosPws"
+        },
+        "kxWZ9JekinSA2KqW": {
+          "sourceName": "High-minded",
+          "name": "Отвлечённый разум",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.pkrc9TYUDXii8vxD",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "pkrc9TYUDXii8vxD"
+        },
+        "RA8csFfYC9SqqnD5": {
+          "sourceName": "Aura of Tranquility",
+          "name": "Аура спокойствия",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.bFQA8DFnsJcRsEKg",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "bFQA8DFnsJcRsEKg"
+        },
+        "9B7UpTHjBKkJyaKb": {
+          "sourceName": "Wandering Consciousness",
+          "name": "Блуждающее сознание",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.rrXju4i8LTY9HWjP",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "rrXju4i8LTY9HWjP"
+        },
+        "j9WX46mUTPkfKCUL": {
+          "sourceName": "Scentless",
+          "name": "Лишенный запаха",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.YLytygqH8xqXCf5h",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "YLytygqH8xqXCf5h"
+        },
+        "pvRDDqMO1J4UYuuE": {
+          "sourceName": "Stargazer",
+          "name": "Звездочёт",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.wGS3MNHAGe5ofeWi",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "wGS3MNHAGe5ofeWi"
+        },
+        "xLToFpYv8Jcv3caH": {
+          "sourceName": "Mark of Azyr",
+          "name": "Метка Азира",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.y6ar5IsWvCXYqN38",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "y6ar5IsWvCXYqN38"
+        }
+      },
+      "mT0xTkZTfIGweTTe": {
+        "2TZJOyu9QgDsdqQZ": {
+          "sourceName": "Rapid Growth",
+          "name": "Быстрый рост",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.7958WgRnHeKFCYNN",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "7958WgRnHeKFCYNN"
+        },
+        "CsbULh2KN0XSXy71": {
+          "sourceName": "Barefoot",
+          "name": "Босоногий",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.fa7ZqaHL7eCoVorS",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "fa7ZqaHL7eCoVorS"
+        },
+        "bqoT4VPk5jrjKDvq": {
+          "sourceName": "Winter's Nadir",
+          "name": "Зимний упадок",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.tfMhPTvRAM9i2prg",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "tfMhPTvRAM9i2prg"
+        },
+        "2vqSqV8qsFIu08WV": {
+          "sourceName": "Whiff of Ghyran",
+          "name": "Дуновение Гайрана",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.D9crHLlPCYmpMIVG",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "D9crHLlPCYmpMIVG"
+        },
+        "foL6KPQDfmDjPtAk": {
+          "sourceName": "Ghyran Face",
+          "name": "Лицо Гайрана",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.sirYGEQUGasWzdqY",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "sirYGEQUGasWzdqY"
+        },
+        "OcVgIwLvsa8YL8ia": {
+          "sourceName": "Vulnerability to Fire",
+          "name": "Уязвимость к огню",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.vROzImr8rL29JY38",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "vROzImr8rL29JY38"
+        },
+        "whStVDjBvPFPYehl": {
+          "sourceName": "Catalyst",
+          "name": "Катализатор",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.XAiGbEwnJMhH3WPE",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "XAiGbEwnJMhH3WPE"
+        },
+        "tlfcUXVT4XzejEk4": {
+          "sourceName": "Aura of Growth",
+          "name": "Аура роста",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.WLJ6RyFWt4PAP6pm",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "WLJ6RyFWt4PAP6pm"
+        },
+        "sR5WRH3R3YzKVoD1": {
+          "sourceName": "Nemophilist",
+          "name": "Немофилист",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.XmI0RnJtV3S6zxR6",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "XmI0RnJtV3S6zxR6"
+        },
+        "zt5T930qkUcHvDTi": {
+          "sourceName": "Mark of Ghyran",
+          "name": "Метка Гайрана",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.KKangRfBqEIJLXvh",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "KKangRfBqEIJLXvh"
+        }
+      },
+      "nhuJ4dvBy5JWcOG0": {
+        "V6WivY1kNxPrBpA0": {
+          "sourceName": "Quicksilver Tears",
+          "name": "Ртутные слёзы",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.sCXDGITPwtrueQSU",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "sCXDGITPwtrueQSU"
+        },
+        "u6EkERich8CkZWoN": {
+          "sourceName": "Mechanical",
+          "name": "Механический",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.qIxn7JlL5VHGkjWi",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "qIxn7JlL5VHGkjWi"
+        },
+        "Cq0RHt2ilb5oIUhj": {
+          "sourceName": "Forge's Glow",
+          "name": "Свечение кузни",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.idYfdv8iwIX9nPLp",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "idYfdv8iwIX9nPLp"
+        },
+        "HfxquLFbTx7A9jAt": {
+          "sourceName": "Thieves!",
+          "name": "Воры!",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.NLfeLrEwwukx7Zb7",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "NLfeLrEwwukx7Zb7"
+        },
+        "Bl48CalbeEIRWqQq": {
+          "sourceName": "Leaden Tongue",
+          "name": "Свинцовый язык",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.JGvV3KgUaDrsTjtg",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "JGvV3KgUaDrsTjtg"
+        },
+        "lT4DjLgNQz6QyTkl": {
+          "sourceName": "Feeling A Bit Stiff",
+          "name": "Чувство легкой скованности",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.zxcLs9W5bploRtDM",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "zxcLs9W5bploRtDM"
+        },
+        "nchgmpEMyDHKb2aP": {
+          "sourceName": "Shining Orbs",
+          "name": "Блистающие сферы",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.qfzfMXRQT0odbABG",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "qfzfMXRQT0odbABG"
+        },
+        "fMDKSI1cfwEE3DTW": {
+          "sourceName": "Hardness",
+          "name": "Твердость",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.pYinGUImkA7MMKJm",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "pYinGUImkA7MMKJm"
+        },
+        "rEyQUnuJQygl7puK": {
+          "sourceName": "Metallic Affinity",
+          "name": "Сродство с металлом",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.74dfsUeJGivgeRX2",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "74dfsUeJGivgeRX2"
+        },
+        "LPlvt9lf74McJyfW": {
+          "sourceName": "Mark of Chamon",
+          "name": "Метка Шамона",
+          "documentUuid": "Compendium.wfrp4e-wom.items.Item.kErpmYpIJypd0N4T",
+          "targetCollection": "wfrp4e-wom.items",
+          "targetId": "kErpmYpIJypd0N4T"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,2532 @@
+{
+  "label": "Таблицы (Во всеоружии)",
+  "mapping": {
+    "uiaResults": {
+      "path": "results",
+      "converter": "ruOverlayUiaResults"
+    }
+  },
+  "entries": {
+    "8c2yHMHzGNE7ly8Q": {
+      "name": "Травмы рук (Во всеоружии)",
+      "uiaResults": {
+        "table": "8c2yHMHzGNE7ly8Q",
+        "results": {
+          "bCxa5r9fM04pv6qX": {
+            "sourceName": "Jolted Wrist",
+            "name": "Ушиб запястья",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              1,
+              10
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-up-in-arms.items.Item.g58kYoamjqm9WIJq",
+            "description": ""
+          },
+          "FK7UnZ1JAFwwkHBu": {
+            "sourceName": "Jarred Arm",
+            "name": "Онемение руки",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              11,
+              20
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-up-in-arms.items.Item.kkE4Yt01G38yFGwA",
+            "description": ""
+          },
+          "HwxPtCxFp6V4F3If": {
+            "sourceName": "Minor Arm Cut",
+            "name": "Неглубокий порез руки",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              21,
+              25
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.sJU1kEp6yoHPmhIc",
+            "description": ""
+          },
+          "WVvYzf2sGvFH540a": {
+            "sourceName": "Sprain",
+            "name": "Растяжение связок",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              26,
+              40
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.B6lS25BojearuvzW",
+            "description": ""
+          },
+          "VxjSxeiv7JPzSkqb": {
+            "sourceName": "Torn Muscles",
+            "name": "Разрыв мышц",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              41,
+              45
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.ShiLe2LWvvwTIa4o",
+            "description": ""
+          },
+          "m8Unl1NVj32Jc4u4": {
+            "sourceName": "Bleeding hand",
+            "name": "Кровоточащая кисть",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              46,
+              50
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.Z9aSUtiwhqVHENnR",
+            "description": ""
+          },
+          "Scd4eJAN5IGcTZSp": {
+            "sourceName": "Wrenched Arm",
+            "name": "Вывих руки",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              51,
+              55
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.nnPZijQYZGya1NJM",
+            "description": ""
+          },
+          "8j9RAmlJLuEujEWd": {
+            "sourceName": "Gaping Arm Wound",
+            "name": "Зияющая рана руки",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              56,
+              60
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.jvemdUZh3iRF67us",
+            "description": ""
+          },
+          "7OGoD8Gr6J6sSPjc": {
+            "sourceName": "Clean Break",
+            "name": "Закрытый перелом",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              61,
+              75
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.ZE7gT3UWkw7gKeMv",
+            "description": ""
+          },
+          "gOQRYYiV741QA1A4": {
+            "sourceName": "Ruptered Ligament",
+            "name": "Разрыв связок",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              76,
+              80
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.263ic3ulLuR9DPzP",
+            "description": ""
+          },
+          "yqBBjfEUbgE68rJ8": {
+            "sourceName": "Deep Cut",
+            "name": "Глубокая рана",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              81,
+              85
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.Wpsybql9MWbWZUeH",
+            "description": ""
+          },
+          "iotDJjuz49xW7OyW": {
+            "sourceName": "Crushed Elbow",
+            "name": "Раздробленный локоть",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              86,
+              90
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.JKm6YDR88Friuw6h",
+            "description": ""
+          },
+          "HSAb6D4NovpT9KVa": {
+            "sourceName": "Damaged Artery",
+            "name": "Повреждённая артерия",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              91,
+              95
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.zXuy90mI1OLjxCvc",
+            "description": ""
+          },
+          "hqq1z1TIAjL2ll4M": {
+            "sourceName": "Dislocated Shoulder",
+            "name": "Выбитое плечо",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              96,
+              109
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.92vQ9g5DxlWNmD1c",
+            "description": ""
+          },
+          "gQBJjYVkVSmqkcUV": {
+            "sourceName": "Severed Finger",
+            "name": "Отрубленный палец",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              110,
+              115
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.H07sv4W1RPoES06K",
+            "description": ""
+          },
+          "1IB0FdQCD1cAQpTa": {
+            "sourceName": "Cleft Hand",
+            "name": "Разрубленная кисть",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              116,
+              120
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.G8m6k3wEkhuXMjjp",
+            "description": ""
+          },
+          "uZD1bKAjTuEOW534": {
+            "sourceName": "Mauled Bicep",
+            "name": "Разрубленный бицепс",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              121,
+              125
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.9NAkj43qHsH7Xok7",
+            "description": ""
+          },
+          "gpeSfrne87U3MtiI": {
+            "sourceName": "Mangled Hand",
+            "name": "Размозжённая кисть",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              126,
+              130
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.jeXKnpbV7xq8wDkH",
+            "description": ""
+          },
+          "G6L7lxSW6Uiht6bw": {
+            "sourceName": "Sliced Tendons",
+            "name": "Рассечение сухожилий",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              131,
+              135
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.WWdCfTZCgcHK2soX",
+            "description": ""
+          },
+          "qq4bmbZVflQmz3n3": {
+            "sourceName": "Brutal Dismemberment",
+            "name": "Жестокое расчленение",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              136,
+              136
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.tZc5KDSVW36sFx5G",
+            "description": ""
+          }
+        }
+      }
+    },
+    "JPS2HmX63aYQQyBB": {
+      "name": "Травмы торса (Во всеоружии)",
+      "uiaResults": {
+        "table": "JPS2HmX63aYQQyBB",
+        "results": {
+          "ilexUbxqmQyrFbu9": {
+            "sourceName": "Winded",
+            "name": "Сбитое дыхание",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              1,
+              10
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-up-in-arms.items.Item.uHClSevjSROgA0iL",
+            "description": ""
+          },
+          "VIpjlyRWnQAb8V1g": {
+            "sourceName": "Tis But A Scratch!",
+            "name": "Просто царапина!",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              11,
+              20
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.PhCFqJif8iQaiOm0",
+            "description": ""
+          },
+          "q2gthWT0cG57BVsc": {
+            "sourceName": "Gut Blow",
+            "name": "Удар в живот",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              21,
+              25
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.VAKUqXH9nGyBXiGy",
+            "description": ""
+          },
+          "WVvYzf2sGvFH540a": {
+            "sourceName": "Low Blow!",
+            "name": "Удар ниже пояса!",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              26,
+              30
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.l5X3wwVvctgQ4k2Q",
+            "description": ""
+          },
+          "VxjSxeiv7JPzSkqb": {
+            "sourceName": "Twisted Back",
+            "name": "Лёгкая травма спины",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              31,
+              35
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.K0WjEuCqGDUwAPE6",
+            "description": ""
+          },
+          "m8Unl1NVj32Jc4u4": {
+            "sourceName": "Bruised Ribs",
+            "name": "Ушиб рёбер",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              36,
+              40
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.RLBB8XHqLDM4XejE",
+            "description": ""
+          },
+          "Scd4eJAN5IGcTZSp": {
+            "sourceName": "Wrenched Collar Bone",
+            "name": "Вывих ключицы",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              41,
+              45
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.P6opRTvzX1rgzfgE",
+            "description": ""
+          },
+          "8j9RAmlJLuEujEWd": {
+            "sourceName": "Ragged Wound",
+            "name": "Рваная рана",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              46,
+              50
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.S8sbrHd9zxaYiDFJ",
+            "description": ""
+          },
+          "7OGoD8Gr6J6sSPjc": {
+            "sourceName": "Cracked Ribs",
+            "name": "Треснувшие рёбра",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              51,
+              55
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.AXRma6wqpD5jvpuM",
+            "description": ""
+          },
+          "gOQRYYiV741QA1A4": {
+            "sourceName": "Gaping Chest Wound",
+            "name": "Зияющая рана груди",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              56,
+              60
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.GmRF7GF7SZq6qeyj",
+            "description": ""
+          },
+          "yqBBjfEUbgE68rJ8": {
+            "sourceName": "Painful Cut",
+            "name": "Болезненный порез",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              61,
+              65
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.GsBi7iz9z5tj9PiM",
+            "description": ""
+          },
+          "iotDJjuz49xW7OyW": {
+            "sourceName": "Arterial Damage",
+            "name": "Повреждённая артерия",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              66,
+              70
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.sgBDLL1iLenHJ5um",
+            "description": ""
+          },
+          "HSAb6D4NovpT9KVa": {
+            "sourceName": "Pulled Back",
+            "name": "Серьёзная травма спины",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              71,
+              75
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.cWK3kNzvujhWi9jQ",
+            "description": ""
+          },
+          "hqq1z1TIAjL2ll4M": {
+            "sourceName": "Fractured Hip",
+            "name": "Перелом рёбер",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              76,
+              80
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.LdqCjnTAiiRZU1Sq",
+            "description": ""
+          },
+          "gQBJjYVkVSmqkcUV": {
+            "sourceName": "Major Chest Wound",
+            "name": "Обширная травма груди",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              81,
+              85
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.zNzlJWzCqmyLtnFS",
+            "description": ""
+          },
+          "1IB0FdQCD1cAQpTa": {
+            "sourceName": "Gut Wound",
+            "name": "Проникающая травма живота",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              86,
+              90
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.pjJagbErW5tu3LJR",
+            "description": ""
+          },
+          "uZD1bKAjTuEOW534": {
+            "sourceName": "Smashed Rib Cage",
+            "name": "Множественные переломы рёбер",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              91,
+              95
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.MZuAg4zB17prHXaG",
+            "description": ""
+          },
+          "gpeSfrne87U3MtiI": {
+            "sourceName": "Broken Collar Bone",
+            "name": "Перелом ключицы",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              96,
+              110
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.39906D4BcVGzsiQp",
+            "description": ""
+          },
+          "G6L7lxSW6Uiht6bw": {
+            "sourceName": "Internal Bleeding",
+            "name": "Внутреннее кровотечение",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              111,
+              115
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.jma54Iat01N9X4Fb",
+            "description": ""
+          },
+          "qq4bmbZVflQmz3n3": {
+            "sourceName": "Torn Apart",
+            "name": "Располовинивание",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              116,
+              116
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.jY9wCTf7q86zk96P",
+            "description": ""
+          }
+        }
+      }
+    },
+    "QKgYkElhihBHTTfh": {
+      "name": "Повреждения строений",
+      "uiaResults": {
+        "table": "QKgYkElhihBHTTfh",
+        "results": {
+          "G64bIG4Y3LBZlgGo": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "af4b2f91e0c0cd093fc3a28876bbfbbd56e979de48f45a40b1bda963a871636e",
+            "sourceRange": [
+              1,
+              35
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p><strong>Название:</strong><em>Расщепление </em></p><p><strong>Урон: T</strong></p><p><strong>Описание</strong>: случайным образом определяется один персонаж, находящийся либо на строении, либо прячущийся за ним. Он поражается летящими обломками и получает урон, равный рейтингу выносливости самой конструкции.</p>"
+          },
+          "kEHX0YUPwXAVcZqP": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "9371f6edc4a8ad491ee01a9e6347351e45f6bb68ee047a5c1290a40d919e423d",
+            "sourceRange": [
+              36,
+              50
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p><strong>Название:</strong><em>Встряска </em></p><p><strong>Урон: </strong>1</p><p><strong>Описание</strong>: все, находящиея в строении, подвергаются воздействию. Любые персонажи в строении и рядом должны пройти <strong>Лёгкую (+40) проверку атлетики</strong> или оказаться в состоянии @Condition[Surprised].</p>"
+          },
+          "nbZj3aoI7HBqEWqH": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "335b41374d2ed8b3be19fd996b0def05d0f3858db9f18e57180fb9ee2dd88420",
+            "sourceRange": [
+              51,
+              60
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p><strong>Название:</strong><em> Пробоина</em></p><p><strong>Урон:</strong> 1</p><p><strong>Описание</strong>: В сооружении открывается небольшая брешь. Его способность служить укрытием уменьшается: сооружение, обеспечивавшее штраф за укрытие <strong>Непростая (-10)</strong>, теперь обеспечивает лишь штраф <strong>Обычная (-0).</strong></p>"
+          },
+          "qKqFBWUsKFRZGEp0": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "c144ac09f31ff940c57a134cae4b38bb87ad94b4dcb094a9a345451435f60689",
+            "sourceRange": [
+              61,
+              70
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p><strong>Название:</strong><em>Ходить ходуном</em></p><p><strong>Урон: </strong>2</p><p><strong>Описание</strong>: все, находящиея в строении, подвергаются воздействию. Любые персонажи в строении и рядом должны пройти <strong>Заурядную (+20) проверку атлетики</strong> или оказаться в состоянии @Condition[Prone].</p>"
+          },
+          "kkPfMnL59xrMY70y": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "49f85b0e91d9e4bf66d8346a75c88ecd4d2eea5d279af1be60cdfa6da336d791",
+            "sourceRange": [
+              71,
+              80
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p><strong>Название:</strong>Град осколков<em> </em></p><p><strong>Урон: </strong>2</p><p><strong>Описание</strong>: все персонажи, находящийся либо на строении, либо прячущийся за ним, поражаются разлетающимися осколками и получают урон, равный рейтингу выносливости строения.</p>"
+          },
+          "XK5eXa9F9bAkJMDq": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "c3accc99b8c63eb29bc50a8b6d3df5d1977ca9caebe9008882c6b9bcc3826969",
+            "sourceRange": [
+              81,
+              90
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p><strong>Название:</strong><em>Частичное обрушение </em></p><p><strong>Урон: </strong>3</p><p><strong>Описание</strong>: значительная часть строения рушится вбок. Пресонажи внутри строения или рядом с ним должны пройти <strong>Сложную (+0) проверку атлетики</strong>; в случае провала они @UUID[Compendium.wfrp4e-core.journals.NS3YGlJQxwTggjRX.JournalEntryPage.bdfiyhEYtKs7irqc#falling]{падают}. Вместимость конструкции уменьшается вдвое, и если какие-либо орудия превышают лимит вместимости строения, они падают и становятся бесполезными до тех пор, пока не будет произведён ремонт.</p>"
+          },
+          "em5z866gAZJNB1Oy": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "304d1fc262401689f7e1c2f6307a5331817d9a0c22736b88c3ce83c84eea0df0",
+            "sourceRange": [
+              91,
+              95
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p><strong>Название:</strong><em>Брешь </em></p><p><strong>Урон: </strong>3</p><p><strong>Описание</strong>: огромная брешь образуется в строении. Персонажи, находящийся либо на строении, либо прячущийся за ним, поражаются разлетающимися осколками и получают урон, равный рейтингу выносливости строения. Оно больше не обеспечивает укрытие находящимся на нём или внутри него.</p>"
+          },
+          "Oh5IBO5AEVAoJveG": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "eb5323ef0732dd1c239e1d2af62a8aa9192422171478243e405b87c043a9bb01",
+            "sourceRange": [
+              96,
+              100
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p><strong>Название:</strong><em>Обрушение </em></p><p><strong>Урон: </strong>Разрушение</p><p><strong>Описание</strong>: Строение рушится. Персонажи, использующие строение в качестве укрытия, поражаются разлетающимися осколками и получают урон, равный рейтингу выносливости строения. Персонажи на здании и внутри него должны пройти проверку из-за падения, а затем получить урон, как при ударе оружием с силой, равной оставшимся пунктам здоровья сооружения. Любая артиллерия и другое тяжелое снаряжение валятся с конструкции и становятся бесполезными до тех пор, пока не будет произведён ремонт.</p>"
+          }
+        }
+      }
+    },
+    "REVy7IfaFjMXv45K": {
+      "name": "Осечки Залпа",
+      "uiaResults": {
+        "table": "REVy7IfaFjMXv45K",
+        "results": {
+          "ARMNHhMwoAIE1qSi": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "398603cb2be43799234085150075344be1c14455d526921be510645694d1ef5f",
+            "sourceRange": [
+              1,
+              4
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Весь расчёт получает полный урон в свою ведущую руку, используя единицы кубика в качестве УУ попадания. Артиллерийское орудие уничтожено.</p>"
+          },
+          "w4vR4YhOBZqA79g8": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "91994e234ac1bd627b49e902bba826dcc8c0eb985d50d9e53f41b7ccb4988a1a",
+            "sourceRange": [
+              5,
+              7
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Весь расчёт получает полный урон по случайной @Table[hitloc]{зоне попадания}, используя единицы кубика в качестве УУ попадания. Артиллерийское орудие уничтожено.</p>"
+          },
+          "ClOW7BxaA9KZsrkL": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "55ccdb7bd9778777eae7a2d493b3c6c21758b41b2ac99de68a84644902b55685",
+            "sourceRange": [
+              8,
+              9
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>За каждый оставшийся пункт Залпа весь расчёт получает полный урон по случайной @Table[hitloc]{зоне попадания}, используя единицы кубика в качестве УУ попадания. Артиллерийское орудие уничтожено.</p>"
+          },
+          "ZcnGRFEWXddb5g4t": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "6b919a9ac887d87bb36060c6f8898ba8278f717d8b77daa208029d7bdafa5581",
+            "sourceRange": [
+              10,
+              10
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>За каждый оставшийся пункт Залпа производится выстрел в случайном направлении на расстояние [[/r D100]] ярдов. Все персонажи, находящиеся между орудием и точкой случайного попадания, должны пройти <strong>Безумную (-30) проверку уклонения</strong>, чтобы избежать попадания снаряда.</p>"
+          }
+        }
+      }
+    },
+    "SSfxDDBlUvBjmmvB": {
+      "name": "Генератор работы - Цель",
+      "uiaResults": {
+        "table": "SSfxDDBlUvBjmmvB",
+        "results": {
+          "S5n03UHqXazHakNK": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "58b3ed5335be386884bc27a56d59ecc3506cd4a1aeb036c51d87dcd13976c371",
+            "sourceRange": [
+              1,
+              5
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Запертый и очень тяжелый сундук.</p>"
+          },
+          "9ODeviVFVed9KPUQ": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "87910dac5dfd386eaaf16d4f96e436b1ec6a81c06a57a15b9ea5b1184f5dd116",
+            "sourceRange": [
+              6,
+              10
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Несколько мешочков редких специй из Инда.</p>"
+          },
+          "U6hmuzH4O25lhqrG": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "50b0f68f23f32f3fa1a4f0b7cebd6b496106515739273260421663cd92cbed02",
+            "sourceRange": [
+              11,
+              15
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Запечатанный сосуд из Арабии.</p>"
+          },
+          "Kd2GnQW9O5HjpQmW": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "d762a06df1a6e28b987c3c74ea4fac6b1087807dd696dc633085323d8c44ca66",
+            "sourceRange": [
+              16,
+              20
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Золотая табличка, привезённая из Южных земель.</p>"
+          },
+          "lChIqY3UPj76mDn3": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "5e6fc5d788854927a897c8b94e4449dc4c07d8acf14cfc8943c0078280d51c31",
+            "sourceRange": [
+              21,
+              25
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Меч, разломанный на три части.</p>"
+          },
+          "JDb331jvnXItS2jR": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "9f7cbee7dba264ce9cb384822ae48b1eb4a6dcd9d7b3b8e1e401fb92a810a1ea",
+            "sourceRange": [
+              26,
+              30
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Изящное ожерелье из обсидиана.</p>"
+          },
+          "E0m0YHQtrEcQ8MY7": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "5de5703fc1a3f3dbf62fdcf1fd6bbc146aba5c5201892f7c24fd8967c4de4001",
+            "sourceRange": [
+              31,
+              35
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Похищенный дворянин.</p>"
+          },
+          "wo42ot6mfIHZuZln": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "06f365deb2ece9465da5de1c0a1601017c83e660a59d077785fed81503faf057",
+            "sourceRange": [
+              36,
+              40
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Мешочек с порошком злого камня.</p>"
+          },
+          "OE7fGDUfwZ0R7EEW": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "c0325627aacee1a24c8822d5b1017884832c02dae731aea095be3e86624db3a6",
+            "sourceRange": [
+              41,
+              45
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Документы на собственность.</p>"
+          },
+          "h05Ho2sZGy0paMFX": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "b34a6a085d1c93ae4b2c4afaae0c40f4a2399a70661a72284cf809856f49deb0",
+            "sourceRange": [
+              46,
+              50
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Набор аптекарских настроек.</p>"
+          },
+          "hYhxGAWH5oAkUiuK": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "8e8c99943df87cab54328d5037f563fc7893076f2e83f26e1c4a366b123fe7a9",
+            "sourceRange": [
+              51,
+              55
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Заключённый в темницу преступник.</p>"
+          },
+          "sF0EMiXxNaRsjJUP": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "9e3d06ce272b13da2497a9fc48931830dc55e0b62884dc079dd7e4dce222dc35",
+            "sourceRange": [
+              56,
+              60
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Богато украшенный боевой молот жреца Сигмара.</p>"
+          },
+          "dBzjnHksQrg8sLB6": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "61e7478a514e29bad4df339f18d2081d49ddc11ae4a45817b6ee88203f1e7c8f",
+            "sourceRange": [
+              61,
+              65
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Запретный том.</p>"
+          },
+          "63m5Iw7EDW5kQSGV": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "57e720449df8389729328a92f5c8ea64f521c7c14f98d2e60321eac5203e6431",
+            "sourceRange": [
+              66,
+              70
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Гномское огнестрельное оружие.</p>"
+          },
+          "OxRuVWZVfCRF0AsH": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "756fb0670b6c0049cc8684e8a3c1e207355ff3834c8408f1fb213b31b63a8b1b",
+            "sourceRange": [
+              71,
+              75
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Рыдающий пропавший ребёнок.</p>"
+          },
+          "ku8OCz6tGz4afYpy": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "35c4f41fd7d63e6c86358738e41063b9e357744e297f3b7d63c8db0898276b65",
+            "sourceRange": [
+              76,
+              80
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Череп изготовленный, судя по всему, из хрусталя.</p>"
+          },
+          "VoYjP6LIkkI186LC": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "d6e41dfdf9d48dc8c1ff775ae1c3abe12b0f92ef7d552ff90126b81e66e7d009",
+            "sourceRange": [
+              81,
+              85
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Часть доспехов, которые некогда носил прославленный полководец.</p>"
+          },
+          "MinQOiUmLm0jeiJY": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "d158e6bc1149515ff570ff3df65ad5169d13cf73f752d74017a2f96eb85b2b9c",
+            "sourceRange": [
+              86,
+              90
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Нефритовый талисман длинною в палец, испещрённый странными рунами.</p>"
+          },
+          "fkorvrFOzPQ7Y5to": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "653cb3769df62bcd1d9671ca617c838be72ebe4848a20c8c44ea385cc5ae85d6",
+            "sourceRange": [
+              91,
+              95
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Карта с подробным описанием тайных мест.</p>"
+          },
+          "4H0k2hGlk9aZ6vjX": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "4412419e98368e4068e1377d276bd0ee188bd3365e8512c0cafffccbe89dd0c9",
+            "sourceRange": [
+              96,
+              100
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Образчик гномьей инженерии.</p>"
+          }
+        }
+      }
+    },
+    "SURXldLLnQ8Fg9Ko": {
+      "name": "Генератор работы - Личность",
+      "uiaResults": {
+        "table": "SURXldLLnQ8Fg9Ko",
+        "results": {
+          "S5n03UHqXazHakNK": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "7da377d62605e9227e9b8f4678dd3480f9740d68a7194ba6166e085f42221f83",
+            "sourceRange": [
+              1,
+              5
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Безнадёжный романтик.</p>"
+          },
+          "9ODeviVFVed9KPUQ": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "84b8c3b9511ef78f66de9f099cea90bba623e4569fc5ff31bfec29ef48f4f6fb",
+            "sourceRange": [
+              6,
+              10
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Разгневанный гномский инженер.</p>"
+          },
+          "U6hmuzH4O25lhqrG": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "68aee5e6f154956c9aea4a9ed587df72b9b4775812f0a454c52f1028c746cad4",
+            "sourceRange": [
+              11,
+              15
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Распутный аристократ.</p>"
+          },
+          "Kd2GnQW9O5HjpQmW": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "e8673d80aa1547831ee8b73ceaaaf50fee3ce4f14df6278865894a9dd173a9d5",
+            "sourceRange": [
+              16,
+              20
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Отчаянный повар-полурослик.</p>"
+          },
+          "lChIqY3UPj76mDn3": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "59a5a4794362f259656935ca4bd1410ba9e890455978092dfb74f9725296289b",
+            "sourceRange": [
+              21,
+              25
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Лидер культа.</p>"
+          },
+          "JDb331jvnXItS2jR": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "5db2817f82b2e72bb9ebda33a0dd848d5b0e4f2f2c2d46367a980e907c25d43e",
+            "sourceRange": [
+              26,
+              30
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Эльфийский дипломат.</p>"
+          },
+          "E0m0YHQtrEcQ8MY7": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "a9a5130be6473876eac635dc961f3655c0ca675275ccb3eb78ce5305bd2b2567",
+            "sourceRange": [
+              31,
+              35
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Параноидальный крысолов.</p>"
+          },
+          "wo42ot6mfIHZuZln": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "5d95c96783851c5f10b3a2858d07ac196838e1cf30b0b8c96fdad3af03085fa4",
+            "sourceRange": [
+              36,
+              40
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Жалобный сирота.</p>"
+          },
+          "OE7fGDUfwZ0R7EEW": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "ca6fca66750760e777150976861bf5b3e125cde0e90257feba1e7571953387d5",
+            "sourceRange": [
+              41,
+              45
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Дворянин в изгнании.</p>"
+          },
+          "h05Ho2sZGy0paMFX": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "e5199f6e9b8da02441a6f06a9211b755657c56efaea50b93b534124438d7b507",
+            "sourceRange": [
+              46,
+              50
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Яростный истрибитель троллей.</p>"
+          },
+          "hYhxGAWH5oAkUiuK": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "de7de6d73d0dc228a818beaa5eb548f194542c3f5aad6ccdacf1db331ebe3937",
+            "sourceRange": [
+              51,
+              55
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Выдающийся священник.</p>"
+          },
+          "sF0EMiXxNaRsjJUP": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "2d80b49a8ef22df879a9e24ffea3e0287be15955b4eba2f0122ffa049d55d2f9",
+            "sourceRange": [
+              56,
+              60
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Следователь-полурослик.</p>"
+          },
+          "dBzjnHksQrg8sLB6": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "a8911518fc2d3edcd2bfc32f70af2021aa6dd71d2c89a159011654b1c0230652",
+            "sourceRange": [
+              61,
+              65
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Эльф в капюшоне и маске.</p>"
+          },
+          "63m5Iw7EDW5kQSGV": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "103b0fadb634b688ff629af12f6cf1597a3ae768c4f2804429aa5f4c1a5e2361",
+            "sourceRange": [
+              66,
+              70
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Нервный торговец.</p>"
+          },
+          "OxRuVWZVfCRF0AsH": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "d65f397f12e8d32b4d283dd675cc36dd0077234b7b6d2e44e06fd785e0974f12",
+            "sourceRange": [
+              71,
+              75
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Воинственный охотник на ведьм.</p>"
+          },
+          "ku8OCz6tGz4afYpy": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "24623f7ebb28ec557553650deba0ed87f78a62dd864108883a2c3195d43923dc",
+            "sourceRange": [
+              76,
+              80
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Устрашающий преступник.</p>"
+          },
+          "VoYjP6LIkkI186LC": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "33e88fe133e90750d357a6338613056e4f5834de584bfaa521f69598a0fe1571",
+            "sourceRange": [
+              81,
+              85
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Коротышка-следователь.</p>"
+          },
+          "MinQOiUmLm0jeiJY": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "5eddaf35219e434b83938999dde5606b935cdc626ad1fdbaa60a3a9a5eb52eba",
+            "sourceRange": [
+              86,
+              90
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Заброшенный храм Верены.</p>"
+          },
+          "fkorvrFOzPQ7Y5to": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "7e299a4dc5a3cd3bd28912992653c78c40b2480af727972cdaf9481a5d037935",
+            "sourceRange": [
+              91,
+              95
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Полководец, под чьим командованием целая армия.</p>"
+          },
+          "4H0k2hGlk9aZ6vjX": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "8c1da048b935f2283662a5325ec62820812397970bc1fe71d52535d0699697eb",
+            "sourceRange": [
+              96,
+              100
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Имперский посол.</p>"
+          }
+        }
+      }
+    },
+    "U5d5cHQ5gCRHkJXL": {
+      "name": "Травмы ног (Во всеоружии)",
+      "uiaResults": {
+        "table": "U5d5cHQ5gCRHkJXL",
+        "results": {
+          "HFWq7Ehh3ZYHrW9q": {
+            "sourceName": "Stubbed Toe",
+            "name": "Ушиб пальца",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              1,
+              10
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-up-in-arms.items.Item.l6iiqW4XQ7C7rdPa",
+            "description": ""
+          },
+          "3PL1xKGN3gvQMMLd": {
+            "sourceName": "Lost Footing",
+            "name": "Потеря равновесия",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              11,
+              20
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-up-in-arms.items.Item.K884HpZT9sZ28nqO",
+            "description": ""
+          },
+          "q2gthWT0cG57BVsc": {
+            "sourceName": "Twisted Ankle",
+            "name": "Растяжение лодыжки",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              21,
+              25
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.9j0KwH1Je1RiuZX2",
+            "description": ""
+          },
+          "WVvYzf2sGvFH540a": {
+            "sourceName": "Minor Leg Cut",
+            "name": "Неглубокий порез ноги",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              26,
+              40
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.wTGR340dwvAgwA9v",
+            "description": ""
+          },
+          "VxjSxeiv7JPzSkqb": {
+            "sourceName": "Thigh Strike",
+            "name": "Удар в бедро",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              41,
+              45
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.2ibzDR7EeMEq2QAe",
+            "description": ""
+          },
+          "m8Unl1NVj32Jc4u4": {
+            "sourceName": "Sprained Ankle",
+            "name": "Вывих лодыжки",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              46,
+              50
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.wbbDM7rUetyWYgLt",
+            "description": ""
+          },
+          "Scd4eJAN5IGcTZSp": {
+            "sourceName": "Twisted Knee",
+            "name": "Ушиб колена",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              51,
+              55
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.wnYgHZm503oOERSf",
+            "description": ""
+          },
+          "8j9RAmlJLuEujEWd": {
+            "sourceName": "Badly Cut Toe",
+            "name": "Серьёзная травма пальца",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              56,
+              60
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.9UjOMeBtKdoL5S34",
+            "description": ""
+          },
+          "7OGoD8Gr6J6sSPjc": {
+            "sourceName": "Bad Cut",
+            "name": "Глубокий порез",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              61,
+              65
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.JcAgEHxuY9hwB4y5",
+            "description": ""
+          },
+          "gOQRYYiV741QA1A4": {
+            "sourceName": "Badly Twisted Knee",
+            "name": "Вывих колена",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              66,
+              70
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.TxXIUDqoon9TivpO",
+            "description": ""
+          },
+          "yqBBjfEUbgE68rJ8": {
+            "sourceName": "Hacked Leg",
+            "name": "Глубокая рана ноги",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              71,
+              75
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.uU2ibNRgeEjuSN7e",
+            "description": ""
+          },
+          "iotDJjuz49xW7OyW": {
+            "sourceName": "Torn Thigh",
+            "name": "Рассечение бедра",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              76,
+              80
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.AUZLQkyu9kiqmzsq",
+            "description": ""
+          },
+          "HSAb6D4NovpT9KVa": {
+            "sourceName": "Ruptured Tendon",
+            "name": "Разрыв сухожилия",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              81,
+              85
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.9MKzpUh761nGa76M",
+            "description": ""
+          },
+          "Ru63AURf4MNsqbOx": {
+            "sourceName": "Carved Shin",
+            "name": "Травма голени",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              86,
+              90
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.heJZbvL0uXqKbljR",
+            "description": ""
+          },
+          "gQBJjYVkVSmqkcUV": {
+            "sourceName": "Broken Knee",
+            "name": "Перелом колена",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              91,
+              95
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.njocSqK1sMPTi5K4",
+            "description": ""
+          },
+          "1IB0FdQCD1cAQpTa": {
+            "sourceName": "Dislocated Knee",
+            "name": "Выбитое колено",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              96,
+              105
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.8GrHGyhYlbdxqluu",
+            "description": ""
+          },
+          "uZD1bKAjTuEOW534": {
+            "sourceName": "Crushed Foot",
+            "name": "Раздробленная стопа",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              106,
+              115
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.NPhLsxsUV8wwdKWj",
+            "description": ""
+          },
+          "gpeSfrne87U3MtiI": {
+            "sourceName": "Severed Foot",
+            "name": "Оторванная стопа",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              115,
+              120
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.BzIaW1w6eTUFWgkk",
+            "description": ""
+          },
+          "G6L7lxSW6Uiht6bw": {
+            "sourceName": "Cut Tendon",
+            "name": "Рассечение сухожилий",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              121,
+              125
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.9s7eE2U30R774sxO",
+            "description": ""
+          },
+          "qq4bmbZVflQmz3n3": {
+            "sourceName": "Shattered Pelvis",
+            "name": "Размозжение таза",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              126,
+              126
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.F9aFPBvoCdxg8oFJ",
+            "description": ""
+          }
+        }
+      }
+    },
+    "Wa9WKuv28FlrQmcw": {
+      "name": "Физические особенности",
+      "uiaResults": {
+        "table": "Wa9WKuv28FlrQmcw",
+        "results": {
+          "kp1LwwcLn5VcHCeM": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "2be9e3446733cf2efb17997b8b00299053d2cc17e75303345496d910b1396ae1",
+            "sourceRange": [
+              1,
+              6
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Наёмник выглядит непримечательно"
+          },
+          "t0bJPuqS9UaRNwMZ": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "cdf1eb54d23aa575356356c87b376671fb269404a639ecc4d51ea37b97a2758e",
+            "sourceRange": [
+              7,
+              8
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Носит вместо отсутствующей руки @UUID[Compendium.wfrp4e-core.items.YivL32R2L3J098VD]{крюк}"
+          },
+          "5MASlApCTbhpxOUZ": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "461797f40d0776681286d0b0c497d893b2cec1b5901e7fc381dee25a4c61fa1f",
+            "sourceRange": [
+              9,
+              10
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Отсутствует одна нога ниже колена, поэтому ходит с @UUID[Compendium.wfrp4e-core.items.lJ6Av6wQfORR4mnu]{искусственной ногой}."
+          },
+          "bdzFwb7J8BA9enrZ": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "1befcae833f0c35cfdcc97cccd5aa1ffc28b59dfc99e170b2ffbaa9596bb0cdc",
+            "sourceRange": [
+              11,
+              12
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Одноглазый"
+          },
+          "g76711LhlxeSHacI": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "7283cc35e247aeb928a231e70bb1cd0654639ccb7aecdcec0cdcea2a03f4fef4",
+            "sourceRange": [
+              13,
+              13
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Медленно развивается мутация. Изменения происходят небыстро, но через [[/r 1d10]] месяцев оно полностью проявится. "
+          },
+          "ScgXSVvnYgJYyvmn": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "0c4ca189905bc4efce14ef7fcbb167ef42feeaf28e0a9bf3192df7d4a6ad58c6",
+            "sourceRange": [
+              14,
+              19
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Низкорослый, коренастый и волосатый. Временами его принимают за гнома."
+          },
+          "UfJ2sQfy5beKxGkY": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "6d498b8ec604fa83757cb9214095fef20468219b2e59a2361f08e73534ab0406",
+            "sourceRange": [
+              20,
+              25
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Высокий, худощавый, с таинственной аурой и необычной грацией. Временами его принимают за эльфа."
+          },
+          "5INFAY3wNb0R4A1P": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "b01241a918efe18069380de4a9d31103d62882c9d90f9d02d917acb4ad9709c5",
+            "sourceRange": [
+              26,
+              29
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Слюнявый. Не способен говорить долго, не окропляя окружающих брызгами слюны."
+          },
+          "zyqL0UUL9dgwPQOx": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "170bea937c04bb9f84c85792b12363978b1af2c9094323660c99aa81e8c3a2b6",
+            "sourceRange": [
+              30,
+              32
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Высокий и скрипучий голос."
+          },
+          "Et2qOGr6nzVZ0JX2": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "90e570d4c29d174aa90b2418a5d017fabedcccf795f871fa043d6ed533bea496",
+            "sourceRange": [
+              33,
+              38
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Невероятно привлекательный."
+          },
+          "Ir7QUszU7cjeLKmi": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "51e91668847148d21419cd4e6b15842ba9de5c5ba941ea1317ffe5a55c219a8a",
+            "sourceRange": [
+              39,
+              44
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Хохотун. Постоянно ухмыляется и хихикает, и всё становится только хуже, если его просят быть посерьезнее."
+          },
+          "kw5adtphmGeoCAIe": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "d20f1f4bd12ce06cae6bc86805cc00d307e9f56a87ea25600139cd44e7ecfc52",
+            "sourceRange": [
+              45,
+              55
+            ],
+            "sourceDocumentUuid": null,
+            "description": "По его коже очевидно, что он смог пережить чёрную оспу."
+          },
+          "LvgtfP2ef50CYIaB": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "e276c87bb3b0ebf27423533fc597108aba602ba9d3a61a0ece5e87224aa120b9",
+            "sourceRange": [
+              56,
+              60
+            ],
+            "sourceDocumentUuid": null,
+            "description": "От него так смердит, что, кажется, никакие попытки замаскировать или избавиться от запаха не помогут."
+          },
+          "WB8GdLfOwf3oMwXm": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "ab569e7744dbf27bf87ab86f061f35d9e647e9ffec6739a2cb0c418313e05323",
+            "sourceRange": [
+              61,
+              65
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Высокий и грузный. Видимый размер не значит, что они на самом деле сильны и выносливы."
+          },
+          "HZqeiRcHWU775LO2": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "50e1d47dd8b0296ad679b5dd8962570b91335cac9c16ec16cfbd85f08902edc0",
+            "sourceRange": [
+              66,
+              70
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Больше половины зубов отсутствует, а оставшиеся не внушают доверия."
+          },
+          "jFmGiifYqzavDnBk": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "862a756167d19395ad1708f0a5c60fd0fb14744d892a3f7921cdd3c86627ddfc",
+            "sourceRange": [
+              71,
+              75
+            ],
+            "sourceDocumentUuid": null,
+            "description": "По его виду и говору всегда кажется, что он разъярен, независимо от его истинного настроения."
+          },
+          "idflwWVByvocecG3": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "3b4da5b3cb61d35e03cad6409d10db65d6e4ecda29ba43d05f858120e5b9c9bb",
+            "sourceRange": [
+              76,
+              79
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Выглядит совсем не по годам: молодым, даже если он в годах, и пожившим, даже если на самом деле молод."
+          },
+          "hoWqhXRJn1JUvGTN": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "8602a879333d01300d3777c252bf325bfac861286a9b5643d39d2c0e991d28ef",
+            "sourceRange": [
+              80,
+              83
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Татуировка магического символа на руке. Отказывается обсуждать, где, когда и по какой причине она была сделана."
+          },
+          "2OIVYCPxGKbtOaQm": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "e0020012f6db3d312a13adfc7c01c1ebcffe06e40ab39db4f3d16ee65a42bf47",
+            "sourceRange": [
+              84,
+              89
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Пышные усы, густая длинная борода или необычная яркая причёска."
+          },
+          "ERVaCq9ihkkYjRg5": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "f4b3b1946b282a52c9dfcbede5808c0f09d690616ea2f3450502b529fe7f9f12",
+            "sourceRange": [
+              90,
+              94
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Носит много дешёвых украшений."
+          },
+          "f1y2nTBSSd0qCzKi": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "c49e22b109d6ff94f7a46c1c7fbba0e665102f5994113c4e947562150a31c4d1",
+            "sourceRange": [
+              95,
+              99
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Огромный коричневый жировик на носу или щеке."
+          },
+          "4kh61dTbaupDreCf": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "001476895b5e501708344e5d8b6dc10434ed4a3711d89ef152e8ea7a339f79aa",
+            "sourceRange": [
+              100,
+              100
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Имеет сверхъестественное сходство с кем-то, кого знают персонажи."
+          }
+        }
+      }
+    },
+    "jOb65cpRUyokmSj4": {
+      "name": "Зоны попадания - Четвероногие",
+      "uiaResults": {
+        "table": "jOb65cpRUyokmSj4",
+        "results": {
+          "oVUDbvYHQhToBaQM": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "9bb0aacc6d51f1408ed983b84c42e941fca204de70ff5595a4d1b7cff8b22815",
+            "sourceRange": [
+              1,
+              16
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Голова"
+          },
+          "kmRcfCxMs8dZosT8": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9",
+            "sourceRange": [
+              17,
+              56
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Туловище"
+          },
+          "xSpgeWRfKdXAJOqY": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "34c67221ca9508a27bd336b5b5f46d173c29043b3bf7013e4c502cfe0ff29273",
+            "sourceRange": [
+              57,
+              67
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Передняя левая нога"
+          },
+          "CkBEI2tvddTPHxAm": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "96d15ce6a749f811362b73abc1c6268094cb7f5c5f2362a94081c1cdf8669bc9",
+            "sourceRange": [
+              68,
+              78
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Передняя правая нога"
+          },
+          "TBDgsjLhyXD2JnbC": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "38a9df970f36c00a7a5587af51d419bfe82dc363754320faf1ed685b0625ed29",
+            "sourceRange": [
+              79,
+              89
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Задняя левая нога"
+          },
+          "5whWpykKnGVuQzM4": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "055b87cf096523fad0221dfb2d6b85a974dd1aed6717ba3c18658dfec49eb909",
+            "sourceRange": [
+              90,
+              100
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Задняя правая нога"
+          }
+        }
+      }
+    },
+    "jUFAj5Ce88f7IGey": {
+      "name": "Генератор работы - Место",
+      "uiaResults": {
+        "table": "jUFAj5Ce88f7IGey",
+        "results": {
+          "S5n03UHqXazHakNK": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "3455fbb8198f4eab44c328ee2fc6f1ae18f10d06170a37f3cf2bceb3dab6550f",
+            "sourceRange": [
+              1,
+              5
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Зловещий дом на опушке леса.</p>"
+          },
+          "9ODeviVFVed9KPUQ": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "854719c119848163bb6c65db0d5c6f3729e0e3b4e38727f639a47eedda9adea8",
+            "sourceRange": [
+              6,
+              10
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Дешёвая скотобойня.</p>"
+          },
+          "U6hmuzH4O25lhqrG": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "4752f8e6d29f1bc8aeb1e05c08756472eb003c2c56d588b82092cf94db7c503a",
+            "sourceRange": [
+              11,
+              15
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Пасека, заполненная весьма радеющими за свою территорию пчёлами.</p>"
+          },
+          "Kd2GnQW9O5HjpQmW": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "38fd2e4c24c1bf7c02518908e1d5a903b1cee808b43f1e2678bfcdcce52285fa",
+            "sourceRange": [
+              16,
+              20
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Склад, провонявший порохом.</p>"
+          },
+          "lChIqY3UPj76mDn3": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "ffc8a2c97dc3d139196ff416f084a9b4adfafde99c5e99f5fadd5d5ec915cffb",
+            "sourceRange": [
+              21,
+              25
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Имперская сигнальная башня.</p>"
+          },
+          "JDb331jvnXItS2jR": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "5fd4e1ec27546a9d4095a67872c337a7a1be75d430585020469db522ba3ac166",
+            "sourceRange": [
+              26,
+              30
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Постоялый двор с избыточным количеством блюд из свинины.</p>"
+          },
+          "E0m0YHQtrEcQ8MY7": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "a5f5d45111842e2e3f228a5919795a9b10ff8626e512b1a947a911af3abaf31b",
+            "sourceRange": [
+              31,
+              35
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Большой городской дом в штирландском стиле в необычайно плотными шторами.</p>"
+          },
+          "wo42ot6mfIHZuZln": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "f29759f89d18ba19496f84162e0a77546d4105963bca5b33c9d6023ec1dada04",
+            "sourceRange": [
+              36,
+              40
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Военный лагерь.</p>"
+          },
+          "OE7fGDUfwZ0R7EEW": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "f974f8bec9b129e5a9a83d30444855a034e2a006122594573aa8daae4b4eb05c",
+            "sourceRange": [
+              41,
+              45
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Отличная конюшна с парой очень агрессивных жеребцов.</p>"
+          },
+          "h05Ho2sZGy0paMFX": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "21ec5125780d9c31b843da04226428530732f8cbca61fd1413cf9010069ae154",
+            "sourceRange": [
+              46,
+              50
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Скотный двор с сворой голодных собак.</p>"
+          },
+          "hYhxGAWH5oAkUiuK": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "404a83c2a98a3ad29951a38701832ed16ceabbc7b6bb80988ce3dc217cb62a66",
+            "sourceRange": [
+              51,
+              55
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Канализация, источающая поистине жуткие запахи.</p>"
+          },
+          "sF0EMiXxNaRsjJUP": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "a0dfd663bc60416831f99eec8bc910140eca5f116b24e5de80d908e0b244eab7",
+            "sourceRange": [
+              56,
+              60
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Кабинет, полный бумаг и масляных светильников.</p>"
+          },
+          "dBzjnHksQrg8sLB6": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "2be7f00c765245cf797b07b10939732bfc3227211ab4d18f252312875fd95644",
+            "sourceRange": [
+              61,
+              65
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Поляна на холме с большим стоячим камнем.</p>"
+          },
+          "63m5Iw7EDW5kQSGV": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "ee707562dfcb1a8011c52b30ba4f622008a9235e7ca9da9caa58f7111acc2e7e",
+            "sourceRange": [
+              66,
+              70
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Действующая бойцовая яма.</p>"
+          },
+          "OxRuVWZVfCRF0AsH": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "93e87367bfd70b5d6c6fac31557931acad301423b4e1cc495e31034aa38ec0f4",
+            "sourceRange": [
+              71,
+              75
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Пещера, заваленная осколками костей.</p>"
+          },
+          "ku8OCz6tGz4afYpy": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "a98b52c75a91c7dd0dcac4a5ac26ddc64d2fe8bd742a87ec0283e81361af69f9",
+            "sourceRange": [
+              76,
+              80
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Кладбище с несколькими потревоженными захоронениями.</p>"
+          },
+          "VoYjP6LIkkI186LC": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "f226b5226a6bc72d20dde2a6b70284ca6cdc32ac97a3ab5c74230e49f847f5b3",
+            "sourceRange": [
+              81,
+              85
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Башня волшебника, первый этаж которой покрыт чем-то необычным.</p>"
+          },
+          "MinQOiUmLm0jeiJY": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "0403e1a16146be905f78ab5ee7c9d4a3c41f6f74e0ac9faf19e550327768e189",
+            "sourceRange": [
+              86,
+              90
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Заброшенный храм Верены.</p>"
+          },
+          "fkorvrFOzPQ7Y5to": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "8111b4066b6cb3e5562afb1b81eef6bedcf4f427e12c43e190c0f721aa55a2ef",
+            "sourceRange": [
+              91,
+              95
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Подвал, используемый как тайное место встреч.</p>"
+          },
+          "4H0k2hGlk9aZ6vjX": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "79ee69d686fcaf49b69c42c139bf92fa8af8989104ca078bcaee75be81f0622b",
+            "sourceRange": [
+              96,
+              100
+            ],
+            "sourceDocumentUuid": null,
+            "description": "<p>Причал, прогнивший в нескольких местах.</p>"
+          }
+        }
+      }
+    },
+    "qNLaEddW9poR1fMy": {
+      "name": "Травмы головы (Во всеоружии)",
+      "uiaResults": {
+        "table": "qNLaEddW9poR1fMy",
+        "results": {
+          "e6yksXZnCcJfNSm1": {
+            "sourceName": "Dramatic Injury",
+            "name": "Эффектная рана",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              1,
+              3
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-up-in-arms.items.Item.9iZhTYysrv5QaRAL",
+            "description": ""
+          },
+          "VIpjlyRWnQAb8V1g": {
+            "sourceName": "Rattling Blow",
+            "name": "Ошеломляющий удар",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              4,
+              6
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-up-in-arms.items.Item.M15Fg1Wdl047rD8L",
+            "description": ""
+          },
+          "q2gthWT0cG57BVsc": {
+            "sourceName": "Poked Eye",
+            "name": "Тычок в глаз",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              7,
+              9
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.3B3QEz9ImmloEQxv",
+            "description": ""
+          },
+          "WVvYzf2sGvFH540a": {
+            "sourceName": "Ear Bash",
+            "name": "Удар по уху",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              10,
+              15
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.cJ6raCFuP1diIXsy",
+            "description": ""
+          },
+          "VxjSxeiv7JPzSkqb": {
+            "sourceName": "Minor Head Cut",
+            "name": "Неглубокий порез головы",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              16,
+              20
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.btDTVsPFsOtBNpgF",
+            "description": ""
+          },
+          "m8Unl1NVj32Jc4u4": {
+            "sourceName": "Black Eye",
+            "name": "Подбитый глаз",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              21,
+              25
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.KB58O2LWcrzIb6do",
+            "description": ""
+          },
+          "Scd4eJAN5IGcTZSp": {
+            "sourceName": "Sliced Ear",
+            "name": "Рассечение уха",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              26,
+              30
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.IZkWdvSwQPrnjdsD",
+            "description": ""
+          },
+          "8j9RAmlJLuEujEWd": {
+            "sourceName": "Struck Forehead",
+            "name": "Рассечение лба",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              31,
+              35
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.GHa0StLRCchw6dQ0",
+            "description": ""
+          },
+          "7OGoD8Gr6J6sSPjc": {
+            "sourceName": "Fractured Jaw",
+            "name": "Трещина в челюсти",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              36,
+              40
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.bAafQaKO9PdKQB8R",
+            "description": ""
+          },
+          "gOQRYYiV741QA1A4": {
+            "sourceName": "Major Eye Wound",
+            "name": "Серьёзная травма глаза",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              41,
+              45
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.Ioxf9osVNGNyzIZA",
+            "description": ""
+          },
+          "yqBBjfEUbgE68rJ8": {
+            "sourceName": "Major Ear Wound",
+            "name": "Серьёзная травма уха",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              46,
+              50
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.GWGaNV2kGRTlMlG7",
+            "description": ""
+          },
+          "iotDJjuz49xW7OyW": {
+            "sourceName": "Broken Nose",
+            "name": "Сломанный нос",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              51,
+              55
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.fIjnRUF4xplU2mhP",
+            "description": ""
+          },
+          "HSAb6D4NovpT9KVa": {
+            "sourceName": "Broken Jaw",
+            "name": "Сломанная челюсть",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              56,
+              60
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.nZK8CBZTlWTQG2K8",
+            "description": ""
+          },
+          "hqq1z1TIAjL2ll4M": {
+            "sourceName": "Mangled Ear",
+            "name": "Изувеченное ухо",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              61,
+              65
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.XqxT8WjUbhsibhWd",
+            "description": ""
+          },
+          "gQBJjYVkVSmqkcUV": {
+            "sourceName": "Smashed Mouth",
+            "name": "Выбитые зубы",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              66,
+              75
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.LZ8ThwJsGDgiPkAd",
+            "description": ""
+          },
+          "1IB0FdQCD1cAQpTa": {
+            "sourceName": "Concussive Blow",
+            "name": "Сильное сотрясение",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              76,
+              80
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.3Tk4cX1ri20oUoBh",
+            "description": ""
+          },
+          "uZD1bKAjTuEOW534": {
+            "sourceName": "Devastated Eye",
+            "name": "Выбитый глаз",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              81,
+              85
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.GBaH4wyVes6ds7Wv",
+            "description": ""
+          },
+          "gpeSfrne87U3MtiI": {
+            "sourceName": "Disfiguring Blow",
+            "name": "Безобразная рана",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              86,
+              94
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.8WkGfg1oUsR16K3J",
+            "description": ""
+          },
+          "G6L7lxSW6Uiht6bw": {
+            "sourceName": "Mangled Jaw",
+            "name": "Изувеченная челюсть",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              95,
+              99
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-core.items.qWJ2HWWj2411KSau",
+            "description": ""
+          },
+          "WWVTC4TCfzIYvo8f": {
+            "sourceName": "Shattered Skull",
+            "name": "Расколотый череп",
+            "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sourceRange": [
+              100,
+              100
+            ],
+            "sourceDocumentUuid": "Compendium.wfrp4e-up-in-arms.items.Item.5ywbKOuJ7dRkuac0",
+            "description": ""
+          }
+        }
+      }
+    },
+    "sUSNlR4s6FZVVlTB": {
+      "name": "Особенности личности",
+      "uiaResults": {
+        "table": "sUSNlR4s6FZVVlTB",
+        "results": {
+          "KNoEQeUvGd0CCkjm": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "36e2876a7fdf529404f3cba6f101eb27ce588c3d4c6ac35664430f018bd22f2e",
+            "sourceRange": [
+              1,
+              5
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Наёмник не имеет особенностей и обладает уравновешенным характером."
+          },
+          "bM0qM6VdhqPK9t7v": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "0838b04c5c89c272b0e549a63051d1e415c296287c7c0c59932ce1186f139268",
+            "sourceRange": [
+              6,
+              10
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Постоянно ищет внимания, ставя себе в заслугу любые успешные затеи и сваливая на других неудачи. "
+          },
+          "Wh92S2CC7AQUusFb": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "b83aca6dbe6c03d54ad9acb94d5689704f49bf28edd58f8a5f51769deddec8f4",
+            "sourceRange": [
+              11,
+              14
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Счастлив и оживлён при первой встрече, после он будет унылым и критиканствующим."
+          },
+          "Nvf5FayCiwxhVMgp": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "57352b731d2e99455e1594a26de987d4652ce322a6e6398767fa1d18ba9116a5",
+            "sourceRange": [
+              15,
+              19
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Порывается совершать мелкие преступления. Если попадёт под обвинение, немедленно свалит вину на ближайшего полурослика."
+          },
+          "72aQGr5QfyGLE0Oh": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "25051aba6909f9bce1c02e27e59fa7b7fd958c70d658a945df4baa2d450dc940",
+            "sourceRange": [
+              20,
+              24
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Благочестивый верущий; следует предписаниям и заповедям почитаемого божества больше, чем этого можно было бы ожидать от верховного жреца. Не останется на службе того, чьи ценности расходятся с его верой."
+          },
+          "g6EFcPVS0XRpV6VD": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "2bbb83bdfddc87cc2e53f37d099e1d9370d74b435e982da35392862b0b161cc6",
+            "sourceRange": [
+              25,
+              28
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Не уважает личное пространство"
+          },
+          "i5xe7HHpZ7yrQPeF": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "45fbca09ccbe195773696d899c5a28d97272bdac023f26874a3fc9c6afaa5545",
+            "sourceRange": [
+              29,
+              32
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Не затыкаясь, говорит о мидденболе. Угадайте, кого Южные тюремщики пригласили на следующий сезон? Вольфгарда Хоффстеддера! Как это изменит их знаменитую четвёрку наступальных построений, а? Разговор идёт чтобы добавить немного шарма! Тренер Инженеров лишится сна, я гарантирую, думая что этому противопоставить, понимаешь? Мидденбол, мидденбол, мидденбол!"
+          },
+          "9R5Zz2RmUiDR1HYb": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "b9a1d322bcb0e9d8cbdc2e8c34b377e486d25e272ecf014b4033c23b72793962",
+            "sourceRange": [
+              33,
+              36
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Помешан на военной истории. Читает о конфликтак, полководцах и полях сражений при первой возможности. Знает названия 16 разновидностей алебард. Мнит себя гением стратегии. Тактически мыслит на уровне репы."
+          },
+          "0wDY0KFAGeYKFcSJ": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "54e3358f76d5765c18db01e3355bea6bdfd9940592f43c32cec6d77c52b3176b",
+            "sourceRange": [
+              37,
+              40
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Семейный человек. Скучает по детям. Проводит свободное время, задумчиво глядя на портрет своей половинки, которое он хранит в серебряном медальоне. "
+          },
+          "h8KnBOHp0j7dgD9I": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "f6ea42a2b1e3a7a392f80ea1a0b93ed772ad5b0abfcb6ea1a9d6a479b82aa8cb",
+            "sourceRange": [
+              41,
+              45
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Страдает от @Table[mutatemental]{ментальной мутации}."
+          },
+          "080107Xlvm1R1sqd": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "67e6d120fca089c7d6b8fd3ef9f2462b11e9f6456191fd2f7c4bdbe1d4c285a7",
+            "sourceRange": [
+              46,
+              50
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Скряга. Не слишком заботясь о том, чтобы заработать больше, он, тем не менее, не может расстаться с тем, что заработал."
+          },
+          "FJzrEbe5ILEvq5WW": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "d86947b482f55b3f12e9dc758a595aacc3458aa4fd0d5cd9d8de9486250528e8",
+            "sourceRange": [
+              51,
+              55
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Весьма надёжен, если не выйдет из строя по какой-либо причине. Справляется с травмой, принимая Чудной корень, и раньше он справлялся с этой привычкой."
+          },
+          "znKWALUinYFU7IsE": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "d857e91c0b0d519f06205b2be0a564e481e99ea9f74ab97c20fd8dcaaa2ab204",
+            "sourceRange": [
+              56,
+              60
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Интеллектуально претенциозен. Цитирует Леонардо ди Миральяно и Джакопо Таррадаша при любом удобном случае. Предлагает отправится в чужие края не потому, что это принесет денег, а по причине наслышанности о великолепности тамошней кухни."
+          },
+          "EsnTFX1wRDCsujIv": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "653b51a9bce80feb68588ca013123d1ae3d62e8b2fd51a9c4203846fec8284be",
+            "sourceRange": [
+              61,
+              65
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Громко высказывается по актуальным социальным вопросам, которые его интересуют."
+          },
+          "oXJuG6FBvblzdUh7": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "34c19d518a2befc0792eb54596e8483bc7a537566042a2201e8d34613ffa4aae",
+            "sourceRange": [
+              66,
+              71
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Имеет дешёвую лютню, которая кажется никогда не была настроена. Достаёт её для 'пения' при любом удобном случае."
+          },
+          "rwki1CLBAlIFepwJ": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "8710254d10acf6004183f51ac558326995f8460d9676be5505f53ee7d5847e7a",
+            "sourceRange": [
+              72,
+              75
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Патологический врун, боящийся признаться в любом проступке и смотрящий на всех свысока."
+          },
+          "jNqUC2plcUQnyG6S": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "3d226167af6cc92a598a549736cd1183170e73d00de787a17100754024fda27b",
+            "sourceRange": [
+              76,
+              79
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Неспособен ничем руководить, но всё время даёт бесполезные советы настоящим руководителям."
+          },
+          "5Kk0raUtUSqsjfRr": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "fa810665229f0d340d002ffd72898d03d4e1ccc99c6f7454820485806ce68832",
+            "sourceRange": [
+              80,
+              86
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Полон энтузиазма и творчества, вечно фонтанирующий идеями. Хоть идеи и не всегда полезны, иногда они оказываются весьма толковы; а мыслитель искренне радуется когда идеи принимаются товарищами и не ожидает за это никаких вознаграждений."
+          },
+          "iWrZ6Obiyyepij7e": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "1f03c325bcc493d966d5f6bc39d4eba034dae366d82bd052718de447a2d4820f",
+            "sourceRange": [
+              87,
+              92
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Безбожник и гордится этим. Не уважает духовных идей окружающих, постоянно подвергает циничному обсмеиванию любые разговоры о заповедях и принципах."
+          },
+          "zLdXkxt7l9Mo0Lf7": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "51b497fc5a58bac44bec7c6ac4d01d1149c23d82a368707ca53c89eec92f1069",
+            "sourceRange": [
+              93,
+              96
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Дерзок и насмешлив ко всем окружающим. Полагает что обиженным нужно быть не такими нежными. Однако он, в свою очередь, очень раним и любую насмешку в свой адрес считает передешдшей все границы."
+          },
+          "CHdJ0NGUeARGs1aP": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "f428315c107a757098d904868239b0c4753ef2996321d963ff394dac54746708",
+            "sourceRange": [
+              97,
+              100
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Безразличен к опасностям и лишениям. Видел это всё не единожды, и любой может убедиться в этом, заметив его взгляд в тысячу ярдов."
+          }
+        }
+      }
+    },
+    "v0OxdvLz4iAzwlDR": {
+      "name": "Шаблоны наёмников",
+      "uiaResults": {
+        "table": "v0OxdvLz4iAzwlDR",
+        "results": {
+          "P2e7Yx98bK3u110a": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "ea35dba74195aba79cb3050d1dffbe5184811bcefbdeb4b0f5842de85365f7d6",
+            "sourceRange": [
+              1,
+              25
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Наёмник соответствует ожиданиям, не применяйте шаблон"
+          },
+          "iuMp3KLaMT2WCmie": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "773848412ff07ab4ef313c8441fca4dbd07acf472b73b15a1747ff9eb6a58235",
+            "sourceRange": [
+              26,
+              40
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Наёмник имеет опыт и знает как позаботиться о себе. Примените шаблон @UUID[Compendium.wfrp4e-up-in-arms.items.4s01nHFKVKTEZd3B]{бывалый}."
+          },
+          "RBuYcT5tppwcmnC5": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "d7af9efe0ff82a9bb50b55a98e85d37f80530f5627bdd6af292e961b16bc850d",
+            "sourceRange": [
+              41,
+              55
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Наемник, к сожалению, хил, немощен или иным образом негоден, хотя не показывает этого потенциальным нанимателям. Примените шаблон @UUID[Compendium.wfrp4e-up-in-arms.items.h3yuJDWnixliXeBG]{немощный}."
+          },
+          "vcGpNwNbhvfzVveQ": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "9d273412dd71392e53f7708c936b2a427e69d895c80f3c55f90bc0d22269fb90",
+            "sourceRange": [
+              56,
+              69
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Наёмник оказывается необычайно сообразителен. Примените шаблон @UUID[Compendium.wfrp4e-up-in-arms.items.7QrsbofccMOE1YsF]{умник}."
+          },
+          "jmhKZy0w9TzkEK9c": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "2dd96a937e5ba56b6fd5db7c1f96d3011db0282eb11e51710e63ba84280b9349",
+            "sourceRange": [
+              70,
+              85
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Наёмник за плечами имеет тёмное прошлое. Примените шаблон @UUID[Compendium.wfrp4e-up-in-arms.items.scVTPVyDDbli4WZL]{Завязавший преступник}"
+          },
+          "9Byj6k7SmdTYis2V": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "7e0136170f477861875cc10ffeb3701d86255678d810e66ff61935e11870035f",
+            "sourceRange": [
+              86,
+              95
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Наёмник много времени провёл в море. Примените шаблон @UUID[Compendium.wfrp4e-up-in-arms.items.4Cd7Dknee2WjReOo]{морской волк}."
+          },
+          "laJwc2l9tzJPgaaJ": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "cb7f2d3b58f1ce71ffda8d69bcf5c59993f8ede8873ca93bdefffedab3acbc54",
+            "sourceRange": [
+              96,
+              99
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Наёмник непроверен, но обладает серьезным потенциалом. Примените шаблон @UUID[Compendium.wfrp4e-up-in-arms.items.2hJ2a5YjbwZWWYrd]{Самородок}."
+          }
+        }
+      }
+    },
+    "yxphiHiwYkLfYpWG": {
+      "name": "Отношение к работе",
+      "uiaResults": {
+        "table": "yxphiHiwYkLfYpWG",
+        "results": {
+          "3m7cOp2hdhqsRNDN": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "e0c1d115d3b9cf2d6867fbc92e861430de7ae4d8c1854ee4645bc28e9a805ec3",
+            "sourceRange": [
+              1,
+              25
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Наемник честно выполняет дневную работу за честную дневную плату."
+          },
+          "NlUfoIxcPwlOCoZi": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "9da39c9f79672803d15db17073181fa3f4557ce5d65e0cbab2a752d5fe81ff55",
+            "sourceRange": [
+              26,
+              30
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Будет работать только в месте найма; не желает никуда ездить."
+          },
+          "h6MiPovjosqB98V1": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "68e71b343149d5e49b2f4a0fc338f71d108cebbaf077acdfb3cfa146d69540ce",
+            "sourceRange": [
+              31,
+              36
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Если наниматель вызывает ожидание длительной работы, но потом прерывает найм, наёмник будет сильно возмущен и попытается очернить репутацию нанимателя."
+          },
+          "FRgaPZsQEvQUgPlC": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "cbf0ec684fdef14f9b2d7559359f78e852e64dfe795685a0a62d3d2534b796b1",
+            "sourceRange": [
+              37,
+              40
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Амбициозен и старателен. Всегда хорошо выполняет свои обязанности и ищет возможность взять дополнительные обязанности и развиваться."
+          },
+          "1rDvRX42oEq9Db3q": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "7e784f9d7b7317bd3190238e7c5b7b389c1537c625861994c88b42bd2a05f97b",
+            "sourceRange": [
+              41,
+              55
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Негодует если его заставляют работать в Марктаг и Фестаг. Требует двойную оплату за работу в эти дни."
+          },
+          "BUrO9x0CTaoUODC2": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "e137aaa32cd9fd84c832d8776a5ca201a2c4a435fc5c59f506a9a7db05932c90",
+            "sourceRange": [
+              56,
+              60
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Наёмник - мошенник, требующий деньги вперёд. Независимо от того, получил он деньги или нет, он не окажется рядом с вами, когда надо будет делать настоящее дело."
+          },
+          "oh1DjHFaYhfyQPpV": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "c7c456b7d98b0bd20c489f95fadd3dc1c945df6a72024aec025cc185fc522151",
+            "sourceRange": [
+              61,
+              72
+            ],
+            "sourceDocumentUuid": null,
+            "description": "У наёмника завышенное представление о своей ценности, и он требует на 10% больше, чем просят другие такие наёмники."
+          },
+          "7tcr14NBMEL1HiCY": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "6fd4db96bc666c08987983785e0ec3d7c43962456108da6f9b50032c327d6662",
+            "sourceRange": [
+              73,
+              85
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Наёмник - скучный буквоед и формалист. Если наниматель не проходит <strong>Тяжелую (-20) проверку лидерства</strong> при раздаче указаний, наёмник будет стремится профилонить при любой возможности."
+          },
+          "me150cODQaUmUs2M": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "1adc3080a890428f919112b28287634afaa83d7eeaa3b56809c1ce8678f8f7f1",
+            "sourceRange": [
+              86,
+              89
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Жуткий бюрократ и крючкотвор. Хочет изложения всего вокруг в письменном виде, прежде чем согласиться взяться за работу. Даже если он неграмотен."
+          },
+          "XWE6kQwcDoSVtHyT": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "96f29f5b5490886ca380f84d7917b5e9b5842b3574248dcf80640993371f2bd6",
+            "sourceRange": [
+              90,
+              95
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Живёт с ощущением, что работа, несмотря на свою важность, имеет меньший приоритет, чем собственная жизнь. Вполне может отказаться от обязанностей, если найдется на что отвлечься."
+          },
+          "LMNB0NPZ62SsrtO6": {
+            "sourceName": "",
+            "name": "",
+            "sourceDescriptionSha256": "7ba42b4b63487dc07169c26b348ee461b38b6b0dddf8011c4326e3026c2790ac",
+            "sourceRange": [
+              96,
+              100
+            ],
+            "sourceDocumentUuid": null,
+            "description": "Перестаёт работать сразу-же, как только наниматель переключается на что-то другое."
+          }
+        }
+      }
+    }
+  }
+}

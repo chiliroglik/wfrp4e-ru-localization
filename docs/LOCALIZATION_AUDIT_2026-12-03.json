@@ -1,0 +1,1074 @@
+{
+  "date": "2026-12-03",
+  "version": "0.3.0-dev.56",
+  "baselineVersion": "9.5.3.1",
+  "collections": 44,
+  "sourceRootDocumentsInAuditedCollections": 3964,
+  "sourceTextPages": 1284,
+  "installedFileDifferences": [],
+  "nodeTestsPassed": 69,
+  "pythonTestsPassed": 41,
+  "runtimeTestedInThisAudit": false,
+  "modules": [
+    {
+      "number": 1,
+      "id": "wfrp4e-core",
+      "name": "Книга правил",
+      "version": "7.2.0",
+      "counts": {
+        "Actor": 62,
+        "Item": 1564,
+        "JournalEntry": 12,
+        "RollTable": 56
+      },
+      "textPages": 272,
+      "status": "Overlay + базовый русификатор; приёмка механик отдельно"
+    },
+    {
+      "number": 2,
+      "id": "wfrp4e-archives1",
+      "name": "Архивы Империи I",
+      "version": "7.2.0",
+      "counts": {
+        "Actor": 13,
+        "JournalEntry": 7
+      },
+      "textPages": 59,
+      "status": "Основные коллекции есть; сцены исключены из задач владельцем"
+    },
+    {
+      "number": 3,
+      "id": "wfrp4e-archives2",
+      "name": "Архивы Империи II",
+      "version": "7.2.0",
+      "counts": {
+        "Actor": 15,
+        "Item": 107,
+        "JournalEntry": 7,
+        "RollTable": 26
+      },
+      "textPages": 60,
+      "status": "Основные коллекции есть; сцены исключены из задач владельцем"
+    },
+    {
+      "number": 4,
+      "id": "wfrp4e-archives3",
+      "name": "Архивы Империи III",
+      "version": "7.2.0",
+      "counts": {
+        "Actor": 22,
+        "Item": 109,
+        "JournalEntry": 9,
+        "RollTable": 5
+      },
+      "textPages": 45,
+      "status": "Основные коллекции покрыты; полная игровая приёмка отдельно"
+    },
+    {
+      "number": 5,
+      "id": "wfrp4e-wom",
+      "name": "Ветра магии",
+      "version": "7.2.0",
+      "counts": {
+        "Actor": 21,
+        "Item": 428,
+        "JournalEntry": 15,
+        "RollTable": 46,
+        "Macro": 2
+      },
+      "textPages": 107,
+      "status": "Основные коллекции покрыты; полная игровая приёмка отдельно"
+    },
+    {
+      "number": 6,
+      "id": "wfrp4e-helf",
+      "name": "Высшие эльфы",
+      "version": "7.2.0",
+      "counts": {
+        "Actor": 38,
+        "Item": 153,
+        "JournalEntry": 12,
+        "RollTable": 18,
+        "Scene": 3
+      },
+      "textPages": 149,
+      "status": "Основные коллекции покрыты; полная игровая приёмка отдельно"
+    },
+    {
+      "number": 7,
+      "id": "wfrp4e-eis",
+      "name": "Враг в тени",
+      "version": "7.2.0",
+      "counts": {
+        "Actor": 154,
+        "Item": 154,
+        "JournalEntry": 23,
+        "RollTable": 34,
+        "Scene": 17
+      },
+      "textPages": 221,
+      "status": "Основные коллекции покрыты; полная игровая приёмка отдельно"
+    },
+    {
+      "number": 8,
+      "id": "wfrp4e-dotr",
+      "name": "Смерть на Рейке",
+      "version": "7.2.0",
+      "counts": {
+        "Actor": 178,
+        "Item": 121,
+        "JournalEntry": 26,
+        "RollTable": 11,
+        "Scene": 19
+      },
+      "textPages": 242,
+      "status": "Основные коллекции покрыты; полная игровая приёмка отдельно"
+    },
+    {
+      "number": 9,
+      "id": "wfrp4e-tribes",
+      "name": "Племена и бедствия",
+      "version": "7.2.0",
+      "counts": {
+        "Actor": 49,
+        "Item": 61,
+        "JournalEntry": 10,
+        "RollTable": 6,
+        "Scene": 1
+      },
+      "textPages": 64,
+      "status": "Основные коллекции покрыты; полная игровая приёмка отдельно"
+    },
+    {
+      "number": 10,
+      "id": "wfrp4e-up-in-arms",
+      "name": "Во всеоружии",
+      "version": "7.2.0",
+      "counts": {
+        "Actor": 9,
+        "Item": 209,
+        "JournalEntry": 12,
+        "RollTable": 14
+      },
+      "textPages": 65,
+      "status": "Основные коллекции покрыты; полная игровая приёмка отдельно"
+    },
+    {
+      "number": 11,
+      "id": "wfrp4e-dslf",
+      "name": "Ловкие шаги и лёгкие пальцы",
+      "version": "7.2.0",
+      "counts": {
+        "Item": 106
+      },
+      "textPages": 0,
+      "status": "Только Items в overlay; остальное не закрыто"
+    },
+    {
+      "number": 12,
+      "id": "wfrp4e-dwarfs",
+      "name": "Dwarf Bundle",
+      "version": "7.2.0",
+      "counts": {},
+      "textPages": 0,
+      "status": "Нет собственного блока overlay; базовые словари не найдены"
+    },
+    {
+      "number": 13,
+      "id": "wfrp4e-empire-ruins",
+      "name": "Empire in Ruins",
+      "version": "7.2.0",
+      "counts": {},
+      "textPages": 0,
+      "status": "Нет собственного блока overlay; базовый перевод покрывает отдельные коллекции"
+    },
+    {
+      "number": 14,
+      "id": "wfrp4e-horned-rat",
+      "name": "The Horned Rat",
+      "version": "7.2.0",
+      "counts": {},
+      "textPages": 0,
+      "status": "Нет собственного блока overlay; базовый перевод покрывает отдельные коллекции"
+    },
+    {
+      "number": 15,
+      "id": "wfrp4e-lustria",
+      "name": "Lustria",
+      "version": "7.2.0",
+      "counts": {},
+      "textPages": 0,
+      "status": "Нет собственного блока overlay; базовые словари не найдены"
+    },
+    {
+      "number": 16,
+      "id": "wfrp4e-middenheim",
+      "name": "Middenheim",
+      "version": "7.2.0",
+      "counts": {},
+      "textPages": 0,
+      "status": "Нет собственного блока overlay; базовый перевод покрывает отдельные коллекции"
+    },
+    {
+      "number": 17,
+      "id": "wfrp4e-rnhd",
+      "name": "Rough Nights & Hard Days",
+      "version": "7.2.0",
+      "counts": {},
+      "textPages": 0,
+      "status": "Нет собственного блока overlay; базовый перевод покрывает отдельные коллекции"
+    },
+    {
+      "number": 18,
+      "id": "wfrp4e-salzenmund",
+      "name": "Salzenmund",
+      "version": "7.2.0",
+      "counts": {},
+      "textPages": 0,
+      "status": "Нет собственного блока overlay; базовый перевод покрывает отдельные коллекции"
+    },
+    {
+      "number": 19,
+      "id": "wfrp4e-soc",
+      "name": "Sea of Claws",
+      "version": "7.2.0",
+      "counts": {},
+      "textPages": 0,
+      "status": "Нет собственного блока overlay; базовые словари не найдены"
+    },
+    {
+      "number": 20,
+      "id": "wfrp4e-zoo",
+      "name": "Imperial Zoo",
+      "version": "7.2.0",
+      "counts": {},
+      "textPages": 0,
+      "status": "Нет собственного блока overlay; базовый перевод покрывает отдельные коллекции"
+    }
+  ],
+  "baselineCoverage": [
+    {
+      "collection": "wfrp4e-core.items",
+      "overlayMissing": 702,
+      "coveredByBaseline": 702,
+      "uncovered": []
+    },
+    {
+      "collection": "wfrp4e-core.tables",
+      "overlayMissing": 49,
+      "coveredByBaseline": 49,
+      "uncovered": []
+    }
+  ],
+  "baselineAdditionalCollections": [
+    {
+      "collection": "wfrp4e-core.scenes",
+      "nativeDocuments": 3,
+      "baseMatchedNames": 3,
+      "baselineExists": true,
+      "uncoveredNames": []
+    },
+    {
+      "collection": "wfrp4e-archives1.items",
+      "nativeDocuments": 35,
+      "baseMatchedNames": 35,
+      "baselineExists": true,
+      "uncoveredNames": []
+    },
+    {
+      "collection": "wfrp4e-archives1.tables",
+      "nativeDocuments": 3,
+      "baseMatchedNames": 3,
+      "baselineExists": true,
+      "uncoveredNames": []
+    },
+    {
+      "collection": "wfrp4e-archives1.scenes",
+      "nativeDocuments": 2,
+      "baseMatchedNames": 0,
+      "baselineExists": false,
+      "uncoveredNames": [
+        "The Mootland",
+        "The Laurelorn"
+      ]
+    },
+    {
+      "collection": "wfrp4e-archives2.macros",
+      "nativeDocuments": 5,
+      "baseMatchedNames": 5,
+      "baselineExists": true,
+      "uncoveredNames": []
+    },
+    {
+      "collection": "wfrp4e-archives2.scenes",
+      "nativeDocuments": 2,
+      "baseMatchedNames": 0,
+      "baselineExists": false,
+      "uncoveredNames": [
+        "The Great Hospice",
+        "The Great Hospice Interiors"
+      ]
+    }
+  ],
+  "links": {
+    "unique": 3930,
+    "missingTargets": [
+      {
+        "uuid": "Compendium.wfrp4e-core.journals.NS3YGlJQxwTggjRX.Journal",
+        "usedBy": [
+          "wfrp4e-eis.tables"
+        ]
+      }
+    ],
+    "absentModules": [
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.85UN6bKPTfGEBtBb.JournalEntryPage.zH91GyRZYb536WSK",
+        "usedBy": [
+          "wfrp4e-archives1.actors"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.85UN6bKPTfGEBtBb",
+        "usedBy": [
+          "wfrp4e-archives1.actors",
+          "wfrp4e-eis.actors"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.cDOlXEpTvnuaOJ0P.JournalEntryPage.Sk2zs5EOYGYzywSq",
+        "usedBy": [
+          "wfrp4e-archives1.actors",
+          "wfrp4e-archives1.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.EmhvOkkzAir6pzCB.JournalEntryPage.E5g3x091ECljn1LL",
+        "usedBy": [
+          "wfrp4e-archives1.actors"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.cDOlXEpTvnuaOJ0P.JournalEntryPage.H8Ms2RAB5ocarR5o",
+        "usedBy": [
+          "wfrp4e-archives1.actors",
+          "wfrp4e-core.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-starter-set.journals.TSyoR9nSk7cehypG.JournalEntryPage.cQvTuhJqYQxXRqbC",
+        "usedBy": [
+          "wfrp4e-archives1.actors"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-starter-set.journals.TSyoR9nSk7cehypG.JournalEntryPage.U4xIUC3CfKZAgVSR",
+        "usedBy": [
+          "wfrp4e-archives1.actors"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-starter-set.journals.70sJnVPsNmeNnqdC.JournalEntryPage.depCha3wADmJNilH",
+        "usedBy": [
+          "wfrp4e-archives1.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-starter-set.journals.70sJnVPsNmeNnqdC.JournalEntryPage.2vUSJ8EdMkQ6WYxl",
+        "usedBy": [
+          "wfrp4e-archives1.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-ua2.actors.KHU4UeFIP5yokI6u",
+        "usedBy": [
+          "wfrp4e-archives1.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-pbtt.actors.czIY275tUC4VGDWp",
+        "usedBy": [
+          "wfrp4e-archives1.journals",
+          "wfrp4e-dotr.journals",
+          "wfrp4e-eis.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-pbtt.actors.VqvKKvGm7y1XzDUe",
+        "usedBy": [
+          "wfrp4e-archives1.journals",
+          "wfrp4e-eis.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.85UN6bKPTfGEBtBb.JournalEntryPage.HYkHeQZtD2AML3oG",
+        "usedBy": [
+          "wfrp4e-archives1.journals",
+          "wfrp4e-archives2.items",
+          "wfrp4e-core.journals",
+          "wfrp4e-up-in-arms.journals",
+          "wfrp4e-wom.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-starter-set.journals.TSyoR9nSk7cehypG.JournalEntryPage.wht9BofyQGmtinWN",
+        "usedBy": [
+          "wfrp4e-archives1.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-starter-set.journals.TSyoR9nSk7cehypG.JournalEntryPage.A4x3cKwa1h875OlK",
+        "usedBy": [
+          "wfrp4e-archives1.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.rSRadYoaNXkEq8gs.JournalEntryPage.jisr4ys6obOel7r1#the-hooks",
+        "usedBy": [
+          "wfrp4e-archives2.items"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.cDOlXEpTvnuaOJ0P.JournalEntryPage.ulseg2IAlTWy7m3s",
+        "usedBy": [
+          "wfrp4e-archives2.journals",
+          "wfrp4e-core.journals",
+          "wfrp4e-wom.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-starter-set.journals.JournalEntry.TSyoR9nSk7cehypG",
+        "usedBy": [
+          "wfrp4e-archives3.actors",
+          "wfrp4e-archives3.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.JournalEntry.cDOlXEpTvnuaOJ0P.JournalEntryPage.6ButW4RbzJ5UN9SL",
+        "usedBy": [
+          "wfrp4e-archives3.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-starter-set.journals.JournalEntry.TSyoR9nSk7cehypG.JournalEntryPage.FZ6VFcaXq1EzHmXF#town-council",
+        "usedBy": [
+          "wfrp4e-archives3.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.JournalEntry.W4LFOIduFZoqSNsN.JournalEntryPage.e1vvDKWEn2EYw0gZ#the-untersuchung",
+        "usedBy": [
+          "wfrp4e-archives3.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-ua2.journals.JournalEntry.jMtLvCUR8HkJtqpI.JournalEntryPage.TRZcW4cIpmwLwbDA#the-residents",
+        "usedBy": [
+          "wfrp4e-archives3.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.JournalEntry.rSRadYoaNXkEq8gs",
+        "usedBy": [
+          "wfrp4e-archives3.journals",
+          "wfrp4e-tribes.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-pbtt.actors.Actor.bUILl7b6hxsVqIqu",
+        "usedBy": [
+          "wfrp4e-archives3.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-pbtt.actors.Actor.0Z49f8xUPns5OkTA",
+        "usedBy": [
+          "wfrp4e-archives3.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.JournalEntry.cDOlXEpTvnuaOJ0P",
+        "usedBy": [
+          "wfrp4e-archives3.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.JournalEntry.cDOlXEpTvnuaOJ0P.JournalEntryPage.7vI2gXjiyjfMdzDW",
+        "usedBy": [
+          "wfrp4e-archives3.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.JournalEntry.cDOlXEpTvnuaOJ0P.JournalEntryPage.vAaOO6oeV2wrtLsL",
+        "usedBy": [
+          "wfrp4e-archives3.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.JournalEntry.85UN6bKPTfGEBtBb",
+        "usedBy": [
+          "wfrp4e-archives3.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.JournalEntry.85UN6bKPTfGEBtBb.JournalEntryPage.HYkHeQZtD2AML3oG",
+        "usedBy": [
+          "wfrp4e-archives3.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.JournalEntry.EmhvOkkzAir6pzCB",
+        "usedBy": [
+          "wfrp4e-archives3.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.JournalEntry.EmhvOkkzAir6pzCB.JournalEntryPage.LqyTrO7VNeMDukKY",
+        "usedBy": [
+          "wfrp4e-archives3.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.JournalEntry.EmhvOkkzAir6pzCB.JournalEntryPage.CmXd0fr5bgHLuksH",
+        "usedBy": [
+          "wfrp4e-archives3.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.JournalEntry.EmhvOkkzAir6pzCB.JournalEntryPage.XhWgwj2BstdmYY95",
+        "usedBy": [
+          "wfrp4e-archives3.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.EmhvOkkzAir6pzCB.JournalEntryPage.OiAVm63T9JEFsVfR",
+        "usedBy": [
+          "wfrp4e-core.journals",
+          "wfrp4e-eis.actors",
+          "wfrp4e-wom.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-ua1.actors.uh6p3jclCNX8C7RD",
+        "usedBy": [
+          "wfrp4e-core.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-ua1.journals.FQW8EIplgUDGyVMj",
+        "usedBy": [
+          "wfrp4e-core.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.EmhvOkkzAir6pzCB.JournalEntryPage.LqyTrO7VNeMDukKY",
+        "usedBy": [
+          "wfrp4e-core.journals",
+          "wfrp4e-wom.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-starter-set.journals.70sJnVPsNmeNnqdC.JournalEntryPage.Dltz7FyeTVWKArL7",
+        "usedBy": [
+          "wfrp4e-core.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.85UN6bKPTfGEBtBb.JournalEntryPage.dfNHApRxdK6yAJqY",
+        "usedBy": [
+          "wfrp4e-core.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-starter-set.journals.TSyoR9nSk7cehypG.JournalEntryPage.Exvp9RN8shcIHrFm",
+        "usedBy": [
+          "wfrp4e-core.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-starter-set.journals.TSyoR9nSk7cehypG",
+        "usedBy": [
+          "wfrp4e-core.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-starter-set.journals.TSyoR9nSk7cehypG.JournalEntryPage.yJlaZDmJgb5rIkHM",
+        "usedBy": [
+          "wfrp4e-core.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-starter-set.journals.70sJnVPsNmeNnqdC.JournalEntryPage.7Gdm2AkGTqgjkatM",
+        "usedBy": [
+          "wfrp4e-core.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.rSRadYoaNXkEq8gs",
+        "usedBy": [
+          "wfrp4e-core.journals",
+          "wfrp4e-eis.journals",
+          "wfrp4e-wom.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.EmhvOkkzAir6pzCB.JournalEntryPage.evwJowYieFwJnCZ4",
+        "usedBy": [
+          "wfrp4e-core.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.cDOlXEpTvnuaOJ0P.JournalEntryPage.bFFqkmyvhafX7wKt",
+        "usedBy": [
+          "wfrp4e-core.journals",
+          "wfrp4e-eis.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.actors.UmZAdFkHAx4hdeJy",
+        "usedBy": [
+          "wfrp4e-core.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.actors.0iIYujrb3QnJus7c",
+        "usedBy": [
+          "wfrp4e-core.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.EmhvOkkzAir6pzCB.JournalEntryPage.KqKtDY3LmZnH9qmn",
+        "usedBy": [
+          "wfrp4e-core.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.EmhvOkkzAir6pzCB.JournalEntryPage.DZjpSLYGD7mTKNmP",
+        "usedBy": [
+          "wfrp4e-core.journals",
+          "wfrp4e-wom.actors",
+          "wfrp4e-wom.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.cDOlXEpTvnuaOJ0P.JournalEntryPage.44n0CpZHJpQKvWOw",
+        "usedBy": [
+          "wfrp4e-core.journals",
+          "wfrp4e-eis.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.W4LFOIduFZoqSNsN.JournalEntryPage.e1vvDKWEn2EYw0gZ",
+        "usedBy": [
+          "wfrp4e-core.journals",
+          "wfrp4e-eis.journals",
+          "wfrp4e-wom.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.actors.YA2Wi0B3FBO4qMGS",
+        "usedBy": [
+          "wfrp4e-core.journals",
+          "wfrp4e-eis.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.EmhvOkkzAir6pzCB.JournalEntryPage.XhWgwj2BstdmYY95",
+        "usedBy": [
+          "wfrp4e-core.journals",
+          "wfrp4e-up-in-arms.journals",
+          "wfrp4e-wom.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.cDOlXEpTvnuaOJ0P.JournalEntryPage.TwV8JKaTUnfo3ipT",
+        "usedBy": [
+          "wfrp4e-dotr.journals",
+          "wfrp4e-wom.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-pbtt.actors.54rz079B0PFUaDWp",
+        "usedBy": [
+          "wfrp4e-dotr.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.EmhvOkkzAir6pzCB.JournalEntryPage.msCj2r9nBQyj7D8g",
+        "usedBy": [
+          "wfrp4e-dotr.journals",
+          "wfrp4e-wom.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-starter-set.journals.d8nvgs2H5MmtKhdM.JournalEntryPage.L5gV9pgaWXB3floP#the-shifting-grasp",
+        "usedBy": [
+          "wfrp4e-eis.actors",
+          "wfrp4e-eis.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-starter-set.journals.d8nvgs2H5MmtKhdM.JournalEntryPage.L5gV9pgaWXB3floP#the-faceless-ones",
+        "usedBy": [
+          "wfrp4e-eis.actors"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-starter-set.actors.aUTBY5s6vCJhZsZp",
+        "usedBy": [
+          "wfrp4e-eis.actors"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.EmhvOkkzAir6pzCB.JournalEntryPage.c4jnHFGihvRaqHA1",
+        "usedBy": [
+          "wfrp4e-eis.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.cDOlXEpTvnuaOJ0P.JournalEntryPage.ZjjxA8CwgMLUI0Dp",
+        "usedBy": [
+          "wfrp4e-eis.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.actors.wkR7O1KYE9qaXntF",
+        "usedBy": [
+          "wfrp4e-eis.journals",
+          "wfrp4e-wom.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-pbtt.actors.dfVVZJ41NVDpWkNy",
+        "usedBy": [
+          "wfrp4e-eis.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.cDOlXEpTvnuaOJ0P.JournalEntryPage.ITXeNwaJo1u2UfCc",
+        "usedBy": [
+          "wfrp4e-eis.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-starter-set.journals.TSyoR9nSk7cehypG.JournalEntryPage.U5fSG8wDw2ZCLIWG",
+        "usedBy": [
+          "wfrp4e-eis.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-starter-set.journals.d8nvgs2H5MmtKhdM.JournalEntryPage.L5gV9pgaWXB3floP#the-fractured-eye",
+        "usedBy": [
+          "wfrp4e-eis.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.rSRadYoaNXkEq8gs.JournalEntryPage.jisr4ys6obOel7r1#the-fish",
+        "usedBy": [
+          "wfrp4e-eis.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-owb3.journals.JournalEntry.WOq1Q9zIAnmhDmC5.JournalEntryPage.gMkG1Jc9YqT8XfU2#canal-lock",
+        "usedBy": [
+          "wfrp4e-eis.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.EmhvOkkzAir6pzCB.JournalEntryPage.vI5JjfDoKBO3LTl5",
+        "usedBy": [
+          "wfrp4e-helf.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-owb1.journals.12QHS8dyGj5a0NA6",
+        "usedBy": [
+          "wfrp4e-up-in-arms.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.6TQJhPM0O7GgIPw9.JournalEntryPage.LdCC0S0HTG8I5D6t",
+        "usedBy": [
+          "wfrp4e-wom.actors",
+          "wfrp4e-wom.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-pbtt.journals.gX4TCKy0TPwS68ba.JournalEntryPage.MOIADJ2A0ZOzDGEp",
+        "usedBy": [
+          "wfrp4e-wom.actors",
+          "wfrp4e-wom.items"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.EmhvOkkzAir6pzCB.JournalEntryPage.LCEiXpNXK9clKNyh",
+        "usedBy": [
+          "wfrp4e-wom.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.M2FsYF7rleu1ngDD.JournalEntryPage.ipXxAmjlS5lkIJTy",
+        "usedBy": [
+          "wfrp4e-wom.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.rSRadYoaNXkEq8gs.JournalEntryPage.TI4OYQf3PM6HNU65#the-league-of-karl-franz",
+        "usedBy": [
+          "wfrp4e-wom.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.items.9RDceZkxCmcsAnmy",
+        "usedBy": [
+          "wfrp4e-wom.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.EmhvOkkzAir6pzCB.JournalEntryPage.okUSd5mPWGgjTqpZ",
+        "usedBy": [
+          "wfrp4e-wom.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.EmhvOkkzAir6pzCB.JournalEntryPage.CmXd0fr5bgHLuksH",
+        "usedBy": [
+          "wfrp4e-wom.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.rSRadYoaNXkEq8gs.JournalEntryPage.TI4OYQf3PM6HNU65#the-inkies-league",
+        "usedBy": [
+          "wfrp4e-wom.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.6TQJhPM0O7GgIPw9.JournalEntryPage.gaYyVk8hf4vJ069c",
+        "usedBy": [
+          "wfrp4e-wom.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-owb1.actors.afDl84wg5WYU37Vf",
+        "usedBy": [
+          "wfrp4e-wom.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-pbtt.journals.qnddoqf7stZdPo0E.JournalEntryPage.Q6j1wVRrCC2DhUDo#the-illuminations-(konigstag,-angestag,-festag,-9–11:00-p.m.)",
+        "usedBy": [
+          "wfrp4e-wom.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.EmhvOkkzAir6pzCB.JournalEntryPage.fdJoVarskd5N7VJ9",
+        "usedBy": [
+          "wfrp4e-wom.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.EmhvOkkzAir6pzCB.JournalEntryPage.DHks3ARe0UQkVZPy",
+        "usedBy": [
+          "wfrp4e-wom.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-ua1.journals.AonLHi09EgfzdXpF.JournalEntryPage.XasdU7mOKmIZ7mEI",
+        "usedBy": [
+          "wfrp4e-wom.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-ua1.actors.UcCdrNkDrjGUXbj5",
+        "usedBy": [
+          "wfrp4e-wom.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.cDOlXEpTvnuaOJ0P.JournalEntryPage.f0xhK1BwBUPmVvYN",
+        "usedBy": [
+          "wfrp4e-wom.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-pbtt.actors.ZVVaOEUN9ArYrYnM",
+        "usedBy": [
+          "wfrp4e-wom.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.rSRadYoaNXkEq8gs.JournalEntryPage.IedMJf8kVeLmn63R#lady-of-the-commandery-yabo-chao,-weijins-venerable-ambassador",
+        "usedBy": [
+          "wfrp4e-wom.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.EmhvOkkzAir6pzCB.JournalEntryPage.Fb3OQZlEGiDufND9",
+        "usedBy": [
+          "wfrp4e-wom.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.rSRadYoaNXkEq8gs.JournalEntryPage.F6TqV2NzkEUQYOcg#plant",
+        "usedBy": [
+          "wfrp4e-wom.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.rSRadYoaNXkEq8gs.JournalEntryPage.457VrmfWthhbO0G1",
+        "usedBy": [
+          "wfrp4e-wom.journals"
+        ]
+      },
+      {
+        "uuid": "Compendium.wfrp4e-altdorf.journals.EmhvOkkzAir6pzCB.JournalEntryPage.Fp4H6KTNkCF5P5JN",
+        "usedBy": [
+          "wfrp4e-wom.journals"
+        ]
+      }
+    ],
+    "readErrors": [],
+    "anchorsNotChecked": true
+  },
+  "tableEnglishCandidates": {
+    "wfrp4e-archives2.tables": {
+      "count": 0,
+      "examples": []
+    },
+    "wfrp4e-archives3.tables": {
+      "count": 0,
+      "examples": []
+    },
+    "wfrp4e-core.tables": {
+      "count": 0,
+      "examples": []
+    },
+    "wfrp4e-dotr.tables": {
+      "count": 0,
+      "examples": []
+    },
+    "wfrp4e-eis.tables": {
+      "count": 446,
+      "examples": [
+        {
+          "path": ".5iBRldFY9PmS1f7G.results.Y0RW4cC3iT5D92l9",
+          "name": "Bear Head"
+        },
+        {
+          "path": ".5iBRldFY9PmS1f7G.results.lKv3VdWnfsIQBi6h",
+          "name": "Boar Head"
+        },
+        {
+          "path": ".5iBRldFY9PmS1f7G.results.j5srihczZrtnuyCi",
+          "name": "Bull Head"
+        },
+        {
+          "path": ".5iBRldFY9PmS1f7G.results.ftqiLjigdnvb9I7o",
+          "name": "Dog Head"
+        },
+        {
+          "path": ".5iBRldFY9PmS1f7G.results.AdCSMC7rR7ksl0kz",
+          "name": "Eagle Head"
+        },
+        {
+          "path": ".5iBRldFY9PmS1f7G.results.fKed4wxzTCIzz5XG",
+          "name": "Goat Head"
+        },
+        {
+          "path": ".5iBRldFY9PmS1f7G.results.vo85v2nPqOyAX0pE",
+          "name": "Wolf Head"
+        },
+        {
+          "path": ".5iBRldFY9PmS1f7G.results.CC8vtoAJzAX4m54j",
+          "name": "Snake Head"
+        },
+        {
+          "path": ".6oQSawzDAUfAAFSH.results.k3IqEDsV5KGLuHII",
+          "name": "Animalistic Legs"
+        },
+        {
+          "path": ".6oQSawzDAUfAAFSH.results.SFFcvCYD9KUKg1ew",
+          "name": "Acid Blood"
+        },
+        {
+          "path": ".6oQSawzDAUfAAFSH.results.WnjdXXBaslOhs46k",
+          "name": "Beaked Face"
+        },
+        {
+          "path": ".6oQSawzDAUfAAFSH.results.NAFZVIref75L7a1q",
+          "name": "Beast Head"
+        }
+      ]
+    },
+    "wfrp4e-helf.tables": {
+      "count": 0,
+      "examples": []
+    },
+    "wfrp4e-tribes.tables": {
+      "count": 0,
+      "examples": []
+    },
+    "wfrp4e-up-in-arms.tables": {
+      "count": 0,
+      "examples": []
+    },
+    "wfrp4e-wom.tables": {
+      "count": 10,
+      "examples": [
+        {
+          "path": ".41A2V7UZBRL1iXEo.results.fbWSSgFf8OvTCzf7",
+          "name": "Verena"
+        },
+        {
+          "path": ".6sw8UFrqEpzkVFK2.results.JGcxP6iPSWU6ctMV",
+          "name": "Bleaching"
+        },
+        {
+          "path": ".9KMUyiuRi0yBbGbY.results.HNnV6lsHPEKxku0v",
+          "name": "Bright Skin"
+        },
+        {
+          "path": ".B8jmdbK7F1EDg2H4.results.xG4b57erGJso9Zf8",
+          "name": "Cipher"
+        },
+        {
+          "path": ".K1fPvqdvHE9WVIAS.results.QLBCsosfDLXleW11",
+          "name": "Musk"
+        },
+        {
+          "path": ".NXeKAuXyv8BOf1Gy.results.WFUxajfO9DqT0GcX",
+          "name": "Grim Determination"
+        },
+        {
+          "path": ".NyD5FOkL6ysD1485.results.MQXNQE5bFpKySBdh",
+          "name": "Verena (Reversed)"
+        },
+        {
+          "path": ".RcRMtjc6O0KZP09A.results.9B7UpTHjBKkJyaKb",
+          "name": "Wandering Consciousness"
+        },
+        {
+          "path": ".mT0xTkZTfIGweTTe.results.whStVDjBvPFPYehl",
+          "name": "Catalyst"
+        },
+        {
+          "path": ".nhuJ4dvBy5JWcOG0.results.nchgmpEMyDHKb2aP",
+          "name": "Shining Orbs"
+        }
+      ]
+    }
+  },
+  "ownerScope": {
+    "translateScenes": false,
+    "note": "Owner excluded scene localization after the audit."
+  },
+  "followUpDev58": {
+    "version": "0.3.0-dev.58",
+    "resolvedEnglishResultNames": {
+      "wfrp4e-eis.tables": 446,
+      "wfrp4e-wom.tables": 105
+    },
+    "runtimeConverterChecked": 551,
+    "runtimeErrors": 0,
+    "chatRollsTested": false
+  }
+}

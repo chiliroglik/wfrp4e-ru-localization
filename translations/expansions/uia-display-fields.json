@@ -1,0 +1,6231 @@
+{
+  "entries": {
+    "0DZId3hIjSAzxo6l": {
+      "type": "weapon",
+      "sourceName": "Swivel Gun",
+      "nativeRecordSha256": "3ef19ed50ee45c682a30a73382dfd2353b3853bd50ce9e84672d4122f407f73e",
+      "fields": {
+        "range.value": {
+          "source": "30",
+          "translation": "30"
+        }
+      }
+    },
+    "0Qfj9Swv75b9bCUH": {
+      "type": "ammunition",
+      "sourceName": "Grapple",
+      "nativeRecordSha256": "47ec6719dc168c772983648fcfccb409d6ba17e750932cd51d2f721a278c754a",
+      "fields": {
+        "range.value": {
+          "source": "Half Weapon",
+          "translation": "Половина дальности оружия"
+        }
+      }
+    },
+    "0eKbR2wfLKc2UNyS": {
+      "type": "prayer",
+      "sourceName": "Shieldmaiden's Devotion",
+      "nativeRecordSha256": "da0d20782b264cb6dfb2527715c987813d4a5fd68fb52aaa6e9e725d06f16cb1",
+      "fields": {
+        "range.value": {
+          "source": "Self",
+          "translation": "На себя"
+        },
+        "target.value": {
+          "source": "Willpower yards",
+          "translation": "Сила воли ярдов"
+        },
+        "duration.value": {
+          "source": "4 Rounds",
+          "translation": "4 раунда"
+        }
+      }
+    },
+    "0urTZ2ggGZzXx4zD": {
+      "type": "career",
+      "sourceName": "Artillerist Captain",
+      "nativeRecordSha256": "68edd16e6c51a476320251ead2474e669e1cb6e6ce3e454744ed786daaefa158",
+      "fields": {
+        "skills": {
+          "source": [
+            "Animal Care",
+            "Cool",
+            "Drive",
+            "Endurance",
+            "Evaluate",
+            "Language (Battle)",
+            "Melee (Basic)",
+            "Navigation",
+            "Perception",
+            "Ranged (Blackpowder or Catapult or Crossbow or Engineering)",
+            "Consume Alcohol",
+            "Gamble",
+            "Gossip",
+            "Outdoor Survival",
+            "Ranged (Blackpowder or Catapult or Crossbow or Engineering)",
+            "Trade (Carpenter or Gunsmith)",
+            "Leadership",
+            "Lore (Artillery)",
+            "Ride (Horse)",
+            "Intuition"
+          ],
+          "translation": [
+            "Обращение с животными",
+            "Хладнокровие",
+            "Вождение",
+            "Стойкость",
+            "Оценка",
+            "Язык (боевой арго)",
+            "Рукопашный бой (основное)",
+            "Ориентирование",
+            "Наблюдательность",
+            "Стрельба (пороховое, катапульты, арбалеты или инженерное)",
+            "Кутёж",
+            "Азартные игры",
+            "Сплетничество",
+            "Выживание",
+            "Стрельба (пороховое, катапульты, арбалеты или инженерное)",
+            "Ремесло (плотник или ружейник)",
+            "Лидерство",
+            "Знание (артиллерия)",
+            "Верховая езда (лошади)",
+            "Интуиция"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Combat Aware",
+            "Read/Write",
+            "Tinker",
+            "Unshakable"
+          ],
+          "translation": [
+            "Бдительность",
+            "Грамотность",
+            "Мастер на все руки",
+            "Стреляный боец"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Symbol of Rank",
+            "Quality Uniform"
+          ],
+          "translation": [
+            "Знак звания",
+            "Добротный мундир"
+          ]
+        },
+        "class.value": {
+          "source": "Academics",
+          "translation": "Книгочеи"
+        },
+        "careergroup.value": {
+          "source": "Artillerist",
+          "translation": "Артиллерист"
+        }
+      }
+    },
+    "21Y4fnXtMdIQ0zNg": {
+      "type": "career",
+      "sourceName": "Seasoned Scavenger",
+      "nativeRecordSha256": "940e79d99791d3940b9974588d9c490f45fbd46210154b57ddb5f724efce5e79",
+      "fields": {
+        "skills": {
+          "source": [
+            "Charm",
+            "Consume Alcohol",
+            "Dodge",
+            "Entertain (Any)",
+            "Gossip",
+            "Haggle",
+            "Melee (Any)",
+            "Outdoor Survival",
+            "Perception",
+            "Perform (Dance)",
+            "Athletics",
+            "Bribery",
+            "Endurance",
+            "Gamble",
+            "Ranged (Any)",
+            "Stealth (Rural)",
+            "Cool",
+            "Intimidate",
+            "Intuition",
+            "Language (Any)"
+          ],
+          "translation": [
+            "Обаяние",
+            "Кутёж",
+            "Уклонение",
+            "Артистизм (любой)",
+            "Сплетничество",
+            "Торговля",
+            "Рукопашный бой (любой)",
+            "Выживание",
+            "Наблюдательность",
+            "Выступление (танец)",
+            "Атлетика",
+            "Подкуп",
+            "Стойкость",
+            "Азартные игры",
+            "Стрельба (на выбор)",
+            "Скрытность (сельская местность)",
+            "Хладнокровие",
+            "Запугивание",
+            "Интуиция",
+            "Язык (любой)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Seasoned Traveller",
+            "Sturdy",
+            "Unshakable",
+            "Very Resilient"
+          ],
+          "translation": [
+            "Бывалый путешественник",
+            "Бугай",
+            "Стреляный боец",
+            "Закалка"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Quality Clothing"
+          ],
+          "translation": [
+            "Добротная одежда"
+          ]
+        },
+        "class.value": {
+          "source": "Rangers",
+          "translation": "Странники"
+        },
+        "careergroup.value": {
+          "source": "Camp Follower",
+          "translation": "Маркитант"
+        }
+      }
+    },
+    "2hJ2a5YjbwZWWYrd": {
+      "type": "template",
+      "sourceName": "Diamond in the Rough",
+      "nativeRecordSha256": "09ade4ba1e71b785d6faba0cc7350974b642e07928088012ae653f922503156b",
+      "fields": {
+        "skills.list": {
+          "source": [],
+          "translation": []
+        },
+        "talents.list": {
+          "source": [],
+          "translation": []
+        },
+        "trappings.options": {
+          "source": [],
+          "translation": []
+        }
+      }
+    },
+    "2hdBYV1uH62i4csv": {
+      "type": "ammunition",
+      "sourceName": "Bomb",
+      "nativeRecordSha256": "639e7005d67dadd240009a8befaf2ce06fb0d1b9a8b75a02a3d5a96b74609ef5",
+      "fields": {
+        "range.value": {
+          "source": "As weapon",
+          "translation": "как у оружия"
+        }
+      }
+    },
+    "3pnK66EDBJXs5hai": {
+      "type": "weapon",
+      "sourceName": "Matchlock Blunderbuss",
+      "nativeRecordSha256": "903db81b39ac79765b6ea3f1611b0d9ce6fc9dde078494fe9291069218f642ac",
+      "fields": {
+        "range.value": {
+          "source": "20",
+          "translation": "20"
+        }
+      }
+    },
+    "4Cd7Dknee2WjReOo": {
+      "type": "template",
+      "sourceName": "Old Salt",
+      "nativeRecordSha256": "2b5211793f104c317bf794daab128d75792eba1032e99c2f9d9d24af014530b8",
+      "fields": {
+        "skills.list": {
+          "source": [
+            {
+              "name": "Consume Alcohol",
+              "advances": 10,
+              "group": null,
+              "specialisations": null
+            },
+            {
+              "name": "Row",
+              "advances": 10,
+              "group": null,
+              "specialisations": null
+            },
+            {
+              "name": "Sail",
+              "advances": 10,
+              "group": null,
+              "specialisations": null
+            },
+            {
+              "name": "Swim",
+              "advances": 10,
+              "group": null,
+              "specialisations": null
+            }
+          ],
+          "translation": [
+            {
+              "name": "Кутёж",
+              "advances": 10,
+              "group": null,
+              "specialisations": null
+            },
+            {
+              "name": "Гребля",
+              "advances": 10,
+              "group": null,
+              "specialisations": null
+            },
+            {
+              "name": "Хождение под парусом",
+              "advances": 10,
+              "group": null,
+              "specialisations": null
+            },
+            {
+              "name": "Плавание",
+              "advances": 10,
+              "group": null,
+              "specialisations": null
+            }
+          ]
+        },
+        "talents.list": {
+          "source": [],
+          "translation": []
+        },
+        "trappings.options": {
+          "source": [],
+          "translation": []
+        }
+      }
+    },
+    "4QBQvmOTtqeH4gUS": {
+      "type": "weapon",
+      "sourceName": "Helblaster Volley Gun",
+      "nativeRecordSha256": "25cd1083b94b3f1c3de48abafa71683a98b3ff8c165d6f8b9fbd3510646da3eb",
+      "fields": {
+        "range.value": {
+          "source": "100",
+          "translation": "100"
+        }
+      }
+    },
+    "4s01nHFKVKTEZd3B": {
+      "type": "template",
+      "sourceName": "Veteran of Adventures",
+      "nativeRecordSha256": "e3b41331453299fee705d5e50a7e3fb1fa5f2c86e83028e7cdf37ffb76a9289b",
+      "fields": {
+        "skills.list": {
+          "source": [
+            {
+              "name": "Cool",
+              "advances": 10,
+              "group": null,
+              "specialisations": null
+            },
+            {
+              "name": "Dodge",
+              "advances": 10,
+              "group": null,
+              "specialisations": null
+            },
+            {
+              "name": "Melee (Basic)",
+              "advances": 10,
+              "group": 1,
+              "specialisations": null
+            },
+            {
+              "name": "Melee (Polearm)",
+              "advances": 10,
+              "group": 1,
+              "specialisations": null
+            }
+          ],
+          "translation": [
+            {
+              "name": "Хладнокровие",
+              "advances": 10,
+              "group": null,
+              "specialisations": null
+            },
+            {
+              "name": "Уклонение",
+              "advances": 10,
+              "group": null,
+              "specialisations": null
+            },
+            {
+              "name": "Рукопашный бой (основное)",
+              "advances": 10,
+              "group": 1,
+              "specialisations": null
+            },
+            {
+              "name": "Рукопашный бой (древковое)",
+              "advances": 10,
+              "group": 1,
+              "specialisations": null
+            }
+          ]
+        },
+        "talents.list": {
+          "source": [
+            {
+              "name": "Combat Reflexes",
+              "advances": null,
+              "group": null
+            }
+          ],
+          "translation": [
+            {
+              "name": "Быстрая реакция",
+              "advances": null,
+              "group": null
+            }
+          ]
+        },
+        "trappings.options": {
+          "source": [
+            {
+              "type": "item",
+              "id": "kumDochtdZNT7HaW",
+              "name": "Leather Jack",
+              "documentId": "OjcHE0VOGr1aRdy9",
+              "diff": {},
+              "idType": "id",
+              "filters": []
+            },
+            {
+              "type": "item",
+              "id": "Vl7LavDMoGEt0M3j",
+              "name": "Leather Leggings",
+              "documentId": "MzppW5E5c3by9iBU",
+              "diff": {},
+              "idType": "id",
+              "filters": []
+            },
+            {
+              "type": "item",
+              "id": "H52XNfD3S80b8DSs",
+              "name": "Leather Skullcap",
+              "documentId": "0W0kEpa2kNEcRGK0",
+              "diff": {},
+              "idType": "id",
+              "filters": []
+            },
+            {
+              "type": "item",
+              "id": "iuWwrF7cM5zNo5b8",
+              "name": "Hand Weapon",
+              "documentId": "1zaqojk0Oq1m8vYv",
+              "diff": {},
+              "idType": "id",
+              "filters": []
+            },
+            {
+              "type": "item",
+              "id": "WtycQKHipx1DALtB",
+              "name": "Spear",
+              "documentId": "zIuarD5mB0EF0ji0",
+              "diff": {},
+              "idType": "id",
+              "filters": []
+            },
+            {
+              "type": "item",
+              "name": "Shield",
+              "id": "AYd4Sq305ul0njeW",
+              "idType": "id",
+              "documentId": "8nJ9R8tbhW42VGhr",
+              "diff": {},
+              "filters": []
+            }
+          ],
+          "translation": [
+            {
+              "type": "item",
+              "id": "kumDochtdZNT7HaW",
+              "name": "Кожаная куртка",
+              "documentId": "OjcHE0VOGr1aRdy9",
+              "diff": {},
+              "idType": "id",
+              "filters": []
+            },
+            {
+              "type": "item",
+              "id": "Vl7LavDMoGEt0M3j",
+              "name": "Кожаные штаны",
+              "documentId": "MzppW5E5c3by9iBU",
+              "diff": {},
+              "idType": "id",
+              "filters": []
+            },
+            {
+              "type": "item",
+              "id": "H52XNfD3S80b8DSs",
+              "name": "Кожаная шапочка",
+              "documentId": "0W0kEpa2kNEcRGK0",
+              "diff": {},
+              "idType": "id",
+              "filters": []
+            },
+            {
+              "type": "item",
+              "id": "iuWwrF7cM5zNo5b8",
+              "name": "Ручное оружие",
+              "documentId": "1zaqojk0Oq1m8vYv",
+              "diff": {},
+              "idType": "id",
+              "filters": []
+            },
+            {
+              "type": "item",
+              "id": "WtycQKHipx1DALtB",
+              "name": "Копье",
+              "documentId": "zIuarD5mB0EF0ji0",
+              "diff": {},
+              "idType": "id",
+              "filters": []
+            },
+            {
+              "type": "item",
+              "name": "Щит",
+              "id": "AYd4Sq305ul0njeW",
+              "idType": "id",
+              "documentId": "8nJ9R8tbhW42VGhr",
+              "diff": {},
+              "filters": []
+            }
+          ]
+        }
+      }
+    },
+    "5qTyjz1aZVqrQlut": {
+      "type": "ammunition",
+      "sourceName": "Rocket",
+      "nativeRecordSha256": "210b6d39151f81fad5079dcc6d5d160fd211348151d1b2f67c4b2f37cdcda4ef",
+      "fields": {
+        "range.value": {
+          "source": "As weapon",
+          "translation": "как у оружия"
+        }
+      }
+    },
+    "6SogQian0pqK2DIV": {
+      "type": "career",
+      "sourceName": "Reiver",
+      "nativeRecordSha256": "57e6395a8672318db5899f443490c9a5bd18e5799aece779ec805aa2f8b51406",
+      "fields": {
+        "skills": {
+          "source": [
+            "Animal Care",
+            "Dodge",
+            "Endurance",
+            "Haggle",
+            "Heal",
+            "Language (Battle)",
+            "Melee (Basic)",
+            "Outdoor Survival",
+            "Ranged (Throwing)",
+            "Ride (Horse)"
+          ],
+          "translation": [
+            "Обращение с животными",
+            "Уклонение",
+            "Стойкость",
+            "Торговля",
+            "Лечение",
+            "Язык (боевой арго)",
+            "Рукопашный бой (основное)",
+            "Выживание",
+            "Стрельба (метательное)",
+            "Верховая езда (лошади)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Etiquette (Mercenaries)",
+            "Field Dressing",
+            "Crack the Whip",
+            "Strong Back"
+          ],
+          "translation": [
+            "Этикет (наёмники)",
+            "Полевая перевязка",
+            "Щелчок кнутом",
+            "Сильная спина"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Shield or Buckler",
+            "Leather Jack",
+            "Riding Horse with Saddle and Tack",
+            "Javelin"
+          ],
+          "translation": [
+            "Щит или баклер",
+            "Кожаная куртка",
+            "Верховая лошадь с седлом и снаряжением",
+            "Метательное копьё"
+          ]
+        },
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Light Cavalry",
+          "translation": "Лёгкий всадник"
+        }
+      }
+    },
+    "6snqiJEmmAXtE6lW": {
+      "type": "career",
+      "sourceName": "Knight",
+      "nativeRecordSha256": "2ff72db949ee607596ee731dbdf6aebd5eabd0b539c9783c77607bc9b864b51c",
+      "fields": {
+        "skills": {
+          "source": [
+            "Athletics",
+            "Animal Care",
+            "Charm Animal",
+            "Heal",
+            "Language (Classical)",
+            "Lore (Heraldry)",
+            "Lore (Any)",
+            "Melee (Basic)",
+            "Melee (Cavalry)",
+            "Ride (Horse)",
+            "Cool",
+            "Dodge",
+            "Endurance",
+            "Intimidate",
+            "Language (Battle)",
+            "Melee (Any)",
+            "Lore (Warfare)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Обращение с животными",
+            "Усмирение животных",
+            "Лечение",
+            "Язык (классический)",
+            "Знание (геральдика)",
+            "Знание (любое)",
+            "Рукопашный бой (основное)",
+            "Рукопашный бой (кавалерийское)",
+            "Верховая езда (лошади)",
+            "Хладнокровие",
+            "Уклонение",
+            "Стойкость",
+            "Запугивание",
+            "Язык (боевой арго)",
+            "Рукопашный бой (любой)",
+            "Знание (военное дело)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Etiquette (Any)",
+            "Seasoned Traveller",
+            "Shieldsman",
+            "Strike to Injure"
+          ],
+          "translation": [
+            "Этикет (на выбор)",
+            "Бывалый путешественник",
+            "Щитоносец",
+            "Безжалостный удар"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Destrier with Saddle and Tack",
+            "Melee Weapon (Any)",
+            "Lance",
+            "Plate Armour and Helm"
+          ],
+          "translation": [
+            "Дестриэ с седлом и сбруей",
+            "Оружие ближнего боя (на выбор)",
+            "Командир копья",
+            "Латный доспех и шлем"
+          ]
+        },
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Knight of the Blazing Sun",
+          "translation": "Рыцарь Сияющего Солнца"
+        }
+      }
+    },
+    "6zjMJEZOeDC5Z68G": {
+      "type": "prayer",
+      "sourceName": "On Deadly Ground",
+      "nativeRecordSha256": "d13d5a9c0cbd7d2d069354b0a247ebf1f76b5c9e006b65cd8188e7c4d721fe3c",
+      "fields": {
+        "range.value": {
+          "source": "Self",
+          "translation": "На себя"
+        },
+        "target.value": {
+          "source": "WIllpower yards",
+          "translation": "Сила воли ярдов"
+        },
+        "duration.value": {
+          "source": "Willpower Bonus Rounds",
+          "translation": "Бонус Силы воли раундов"
+        }
+      }
+    },
+    "70w0XqGKEernlb6f": {
+      "type": "career",
+      "sourceName": "Master Artillerist",
+      "nativeRecordSha256": "07385470469ba33cbb3a7e30766f022eba33fd5f59e24f58a3df8a0ce0a8c0eb",
+      "fields": {
+        "skills": {
+          "source": [
+            "Animal Care",
+            "Cool",
+            "Drive",
+            "Endurance",
+            "Evaluate",
+            "Language (Battle)",
+            "Melee (Basic)",
+            "Navigation",
+            "Perception",
+            "Ranged (Blackpowder or Catapult or Crossbow or Engineering)",
+            "Consume Alcohol",
+            "Gamble",
+            "Gossip",
+            "Outdoor Survival",
+            "Ranged (Blackpowder or Catapult or Crossbow or Engineering)",
+            "Trade (Carpenter or Gunsmith)",
+            "Leadership",
+            "Lore (Artillery)",
+            "Ride (Horse)",
+            "Charm",
+            "Lore (Warfare)",
+            "Intuition"
+          ],
+          "translation": [
+            "Обращение с животными",
+            "Хладнокровие",
+            "Вождение",
+            "Стойкость",
+            "Оценка",
+            "Язык (боевой арго)",
+            "Рукопашный бой (основное)",
+            "Ориентирование",
+            "Наблюдательность",
+            "Стрельба (пороховое, катапульты, арбалеты или инженерное)",
+            "Кутёж",
+            "Азартные игры",
+            "Сплетничество",
+            "Выживание",
+            "Стрельба (пороховое, катапульты, арбалеты или инженерное)",
+            "Ремесло (плотник или ружейник)",
+            "Лидерство",
+            "Знание (артиллерия)",
+            "Верховая езда (лошади)",
+            "Обаяние",
+            "Знание (военное дело)",
+            "Интуиция"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Inspiring",
+            "Public Speaker",
+            "Seasoned Traveller",
+            "Stout-hearted"
+          ],
+          "translation": [
+            "Боевое рвение",
+            "Оратор",
+            "Бывалый путешественник",
+            "Отважное сердце"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Artillery piece and Limber",
+            "Letter of Commission",
+            "Light Warhorse with Saddle and Tack",
+            "Map",
+            "Symbol of Rank"
+          ],
+          "translation": [
+            "Артиллерийское орудие и передок",
+            "Патент на службу",
+            "Лёгкая боевая лошадь с седлом и сбруей",
+            "Карта",
+            "Знак звания"
+          ]
+        },
+        "class.value": {
+          "source": "Academics",
+          "translation": "Книгочеи"
+        },
+        "careergroup.value": {
+          "source": "Artillerist",
+          "translation": "Артиллерист"
+        }
+      }
+    },
+    "7G8beOBs6V4E3PXJ": {
+      "type": "prayer",
+      "sourceName": "Dismay Foe",
+      "nativeRecordSha256": "bb5d4eec68aa2484883114a79c8c288fdca02674beb86a18af74742fcaf9d777",
+      "fields": {
+        "range.value": {
+          "source": "You",
+          "translation": "Вы"
+        },
+        "target.value": {
+          "source": "You",
+          "translation": "Вы"
+        },
+        "duration.value": {
+          "source": "1 Round",
+          "translation": "1 раунд"
+        }
+      }
+    },
+    "7QrsbofccMOE1YsF": {
+      "type": "template",
+      "sourceName": "Bright Spark",
+      "nativeRecordSha256": "ca8626ec3808d9559286b170991b24f64db6c63cec59821a767b5eb2ed198366",
+      "fields": {
+        "skills.list": {
+          "source": [
+            {
+              "name": "Intuition",
+              "advances": 10,
+              "group": null,
+              "specialisations": null
+            },
+            {
+              "name": "Lore (Local)",
+              "advances": 10,
+              "group": null,
+              "specialisations": null
+            },
+            {
+              "name": "Perception",
+              "advances": 10,
+              "group": null,
+              "specialisations": null
+            }
+          ],
+          "translation": [
+            {
+              "name": "Интуиция",
+              "advances": 10,
+              "group": null,
+              "specialisations": null
+            },
+            {
+              "name": "Знание (местные края)",
+              "advances": 10,
+              "group": null,
+              "specialisations": null
+            },
+            {
+              "name": "Наблюдательность",
+              "advances": 10,
+              "group": null,
+              "specialisations": null
+            }
+          ]
+        },
+        "talents.list": {
+          "source": [],
+          "translation": []
+        },
+        "trappings.options": {
+          "source": [
+            {
+              "type": "item",
+              "id": "PehycIVNoH7MGmDC",
+              "name": "Mail Chausses",
+              "documentId": "XWlkZVUhzO0CwaiJ",
+              "diff": {},
+              "idType": "id",
+              "filters": []
+            },
+            {
+              "type": "item",
+              "id": "foWBxvDhE6dVPCPQ",
+              "name": "Mail Coat",
+              "documentId": "i76oPVM2eFEs5IBh",
+              "diff": {},
+              "idType": "id",
+              "filters": []
+            },
+            {
+              "type": "item",
+              "id": "WrwIxT22o6Gd8jcz",
+              "name": "Mail Coif",
+              "documentId": "4xV16ttsxCa311vl",
+              "diff": {},
+              "idType": "id",
+              "filters": []
+            },
+            {
+              "type": "item",
+              "name": "Hand Weapon",
+              "id": "6yfFzDHLa1tFl8hk",
+              "idType": "id",
+              "documentId": "1zaqojk0Oq1m8vYv",
+              "diff": {},
+              "filters": []
+            }
+          ],
+          "translation": [
+            {
+              "type": "item",
+              "id": "PehycIVNoH7MGmDC",
+              "name": "Кольчужные чулки",
+              "documentId": "XWlkZVUhzO0CwaiJ",
+              "diff": {},
+              "idType": "id",
+              "filters": []
+            },
+            {
+              "type": "item",
+              "id": "foWBxvDhE6dVPCPQ",
+              "name": "Кольчуга",
+              "documentId": "i76oPVM2eFEs5IBh",
+              "diff": {},
+              "idType": "id",
+              "filters": []
+            },
+            {
+              "type": "item",
+              "id": "WrwIxT22o6Gd8jcz",
+              "name": "Кольчужный капюшон",
+              "documentId": "4xV16ttsxCa311vl",
+              "diff": {},
+              "idType": "id",
+              "filters": []
+            },
+            {
+              "type": "item",
+              "name": "Ручное оружие",
+              "id": "6yfFzDHLa1tFl8hk",
+              "idType": "id",
+              "documentId": "1zaqojk0Oq1m8vYv",
+              "diff": {},
+              "filters": []
+            }
+          ]
+        }
+      }
+    },
+    "7dlIuK5XNRdi8IFU": {
+      "type": "career",
+      "sourceName": "Cartographer",
+      "nativeRecordSha256": "7a53d354fd7ba8fa3f40595736c09763ab6cf1695fda9178ecf63c2e13aac374",
+      "fields": {
+        "skills": {
+          "source": [
+            "Art (Cartography)",
+            "Climb",
+            "Evaluate",
+            "Lore (Geography)",
+            "Melee (Basic)",
+            "Navigation",
+            "Outdoor Survival",
+            "Perception",
+            "Stealth (Rural)",
+            "Trade (Cartography)",
+            "Charm",
+            "Endurance",
+            "Gossip",
+            "Haggle",
+            "Lore (Heraldry)",
+            "Ride (Horse)"
+          ],
+          "translation": [
+            "Искусство (картография)",
+            "Лазание",
+            "Оценка",
+            "Знание (география)",
+            "Рукопашный бой (основное)",
+            "Ориентирование",
+            "Выживание",
+            "Наблюдательность",
+            "Скрытность (сельская местность)",
+            "Ремесло (картография)",
+            "Обаяние",
+            "Стойкость",
+            "Сплетничество",
+            "Торговля",
+            "Знание (геральдика)",
+            "Верховая езда (лошади)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Coolheaded",
+            "Flee!",
+            "Seasoned Traveller",
+            "Strider (Any)"
+          ],
+          "translation": [
+            "Самообладание",
+            "Поспешное бегство",
+            "Бывалый путешественник",
+            "Проходимец (на выбор)"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Horse with Saddle and Tack",
+            "Theodolite"
+          ],
+          "translation": [
+            "Лошадь с седлом и сбруей",
+            "Теодолит"
+          ]
+        },
+        "class.value": {
+          "source": "Academics",
+          "translation": "Книгочеи"
+        },
+        "careergroup.value": {
+          "source": "Cartographer",
+          "translation": "Картограф"
+        }
+      }
+    },
+    "7fUGyC5jt2u20mjs": {
+      "type": "career",
+      "sourceName": "Captain",
+      "nativeRecordSha256": "478e99543532a099147fa911ab580906c7eae494d58476375e91984c07da5b1a",
+      "fields": {
+        "skills": {
+          "source": [
+            "Animal Care",
+            "Dodge",
+            "Endurance",
+            "Haggle",
+            "Heal",
+            "Language (Battle)",
+            "Melee (Basic)",
+            "Outdoor Survival",
+            "Ranged (Throwing)",
+            "Ride (Horse)",
+            "Charm",
+            "Consume Alcohol",
+            "Gamble",
+            "Gossip",
+            "Melee (Cavalry)",
+            "Ranged (Bow)",
+            "Drive",
+            "Intuition",
+            "Leadership",
+            "Lore (Warfare)",
+            "Lore (Law or Heraldry)",
+            "Ranged (Blackpowder)"
+          ],
+          "translation": [
+            "Обращение с животными",
+            "Уклонение",
+            "Стойкость",
+            "Торговля",
+            "Лечение",
+            "Язык (боевой арго)",
+            "Рукопашный бой (основное)",
+            "Выживание",
+            "Стрельба (метательное)",
+            "Верховая езда (лошади)",
+            "Обаяние",
+            "Кутёж",
+            "Азартные игры",
+            "Сплетничество",
+            "Рукопашный бой (кавалерийское)",
+            "Стрельба (луки)",
+            "Вождение",
+            "Интуиция",
+            "Лидерство",
+            "Знание (военное дело)",
+            "Знание (право или геральдика)",
+            "Стрельба (пороховое)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Commanding Presence",
+            "Dealmaker",
+            "Inspiring",
+            "War Leader"
+          ],
+          "translation": [
+            "Аура величия",
+            "Коммерсант",
+            "Боевое рвение",
+            "Военачальник"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Brace of Pistols with Gunpowder and Ammunition or Bow with Quiver of 10 Arrows",
+            "Breastplate",
+            "Flamboyant Clothing",
+            "Warhorse"
+          ],
+          "translation": [
+            "Пара пистолетов с порохом и боеприпасами или лук с колчаном и 10 стрелами",
+            "Латная кираса",
+            "Броская одежда",
+            "Боевая лошадь"
+          ]
+        },
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Light Cavalry",
+          "translation": "Лёгкий всадник"
+        }
+      }
+    },
+    "8BFuW6timifRDI3u": {
+      "type": "career",
+      "sourceName": "Novice",
+      "nativeRecordSha256": "79c584eba63d81101331dcb638f05a94ad37226ee3d4300c9dbc4288316cc9c8",
+      "fields": {
+        "skills": {
+          "source": [
+            "Athletics",
+            "Animal Care",
+            "Charm Animal",
+            "Heal",
+            "Language (Classical)",
+            "Lore (Heraldry)",
+            "Lore (Any)",
+            "Melee (Basic)",
+            "Melee (Cavalry)",
+            "Ride (Horse)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Обращение с животными",
+            "Усмирение животных",
+            "Лечение",
+            "Язык (классический)",
+            "Знание (геральдика)",
+            "Знание (любое)",
+            "Рукопашный бой (основное)",
+            "Рукопашный бой (кавалерийское)",
+            "Верховая езда (лошади)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Noble Blood",
+            "Read/Write",
+            "Sturdy",
+            "Warrior Born"
+          ],
+          "translation": [
+            "Благородная кровь",
+            "Грамотность",
+            "Бугай",
+            "Прирождённый воин"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Leather Jack",
+            "Mail Shirt",
+            "Riding Horse with Saddle and Tack",
+            "Shield",
+            "Trade Tools (Farrier)",
+            "Religious Symbol (Myrmidia)"
+          ],
+          "translation": [
+            "Кожаная куртка",
+            "Кольчужная рубаха",
+            "Верховая лошадь с седлом и снаряжением",
+            "Щит",
+            "Рабочие инструменты (коваль)",
+            "Религиозный символ (Мирмидия)"
+          ]
+        },
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Knight of the Blazing Sun",
+          "translation": "Рыцарь Сияющего Солнца"
+        }
+      }
+    },
+    "8Zyc8e60wzrC0AAi": {
+      "type": "ammunition",
+      "sourceName": "Scrap and Powder",
+      "nativeRecordSha256": "5e82262a3cdfcd40287823d2366a702c98cd2a205cee313f390063f1144f2611",
+      "fields": {
+        "range.value": {
+          "source": "Half Weapon",
+          "translation": "Половина дальности оружия"
+        }
+      }
+    },
+    "8lK53VidqWiIpseW": {
+      "type": "career",
+      "sourceName": "Halberdier Recruit",
+      "nativeRecordSha256": "395320ad704ea02ce89391ad31e6443ba9405add7c7641afc5b8733068da46ee",
+      "fields": {
+        "skills": {
+          "source": [
+            "Athletics",
+            "Consume Alcohol",
+            "Cool",
+            "Dodge",
+            "Endurance",
+            "Language (Battle)",
+            "Melee (Basic)",
+            "Melee (Polearm)",
+            "Perform (Parade)",
+            "Play (Drum)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Кутёж",
+            "Хладнокровие",
+            "Уклонение",
+            "Стойкость",
+            "Язык (боевой арго)",
+            "Рукопашный бой (основное)",
+            "Рукопашный бой (древковое)",
+            "Лицедейство (строевые выступления)",
+            "Музыка (барабан)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Diceman",
+            "Drilled",
+            "Strong Back",
+            "Warrior Born"
+          ],
+          "translation": [
+            "Игрок в кости",
+            "Строевая подготовка",
+            "Сильная спина",
+            "Прирождённый воин"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Halberd",
+            "Leather Breastplate",
+            "Uniform"
+          ],
+          "translation": [
+            "Алебарда",
+            "Кожаная кираса",
+            "Ливрея/мундир/форменная одежда"
+          ]
+        },
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Halberdier",
+          "translation": "Алебардист"
+        }
+      }
+    },
+    "8tZewzwHYmAYMfxG": {
+      "type": "career",
+      "sourceName": "Handgunner Captain",
+      "nativeRecordSha256": "7017509c57ff00a08c92ba59263dd0d50d458871c26ec7b2efd226ea31a4b7d3",
+      "fields": {
+        "skills": {
+          "source": [
+            "Athletics",
+            "Consume Alcohol",
+            "Cool",
+            "Dodge",
+            "Endurance",
+            "Language (Battle)",
+            "Melee (Basic)",
+            "Perception",
+            "Play (Flute)",
+            "Ranged (Blackpowder)",
+            "Climb",
+            "Gamble",
+            "Gossip",
+            "Intuition",
+            "Outdoor Survival",
+            "Trade (Gunsmith)",
+            "Leadership",
+            "Navigation",
+            "Ranged (Engineer)",
+            "Ride (Horse)",
+            "Charm",
+            "Lore (Warfare)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Кутёж",
+            "Хладнокровие",
+            "Уклонение",
+            "Стойкость",
+            "Язык (боевой арго)",
+            "Рукопашный бой (основное)",
+            "Наблюдательность",
+            "Музицирование (флейта)",
+            "Стрельба (пороховое)",
+            "Лазание",
+            "Азартные игры",
+            "Сплетничество",
+            "Интуиция",
+            "Выживание",
+            "Ремесло (ружейник)",
+            "Лидерство",
+            "Ориентирование",
+            "Стрельба (инженерное)",
+            "Верховая езда (лошади)",
+            "Обаяние",
+            "Знание (военное дело)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Inspiring",
+            "Seasoned Traveller",
+            "Stout-hearted",
+            "War Leader"
+          ],
+          "translation": [
+            "Боевое рвение",
+            "Бывалый путешественник",
+            "Отважное сердце",
+            "Военачальник"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Letter of Commission",
+            "Light Warhorse with Saddle and Tack",
+            "Symbol of Rank"
+          ],
+          "translation": [
+            "Патент на службу",
+            "Лёгкая боевая лошадь с седлом и сбруей",
+            "Знак звания"
+          ]
+        },
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Handgunner",
+          "translation": "Аркебузир"
+        }
+      }
+    },
+    "8uvnXuEdOZTitbgc": {
+      "type": "weapon",
+      "sourceName": "Cannon (medium)",
+      "nativeRecordSha256": "372e998fbdaac3825a410922258bd544bd53f0562deb5acef2008a64d0d345ab",
+      "fields": {
+        "range.value": {
+          "source": "125",
+          "translation": "125"
+        }
+      }
+    },
+    "9CAkY3SQjQxRTlNJ": {
+      "type": "talent",
+      "sourceName": "Roughrider",
+      "nativeRecordSha256": "cdea4c1ae4b3d81d4a37dc7624d7c7b24ce6a03c33ec06c7e9b1fb785f418471",
+      "fields": {
+        "tests.value": {
+          "source": "Ride Tests when in combat",
+          "translation": "Верховая езда в бою"
+        }
+      }
+    },
+    "A9QGISjhQq3w9uhK": {
+      "type": "ammunition",
+      "sourceName": "Bomb",
+      "nativeRecordSha256": "a5c766a8d80067e040755606d87ca5383c5836f5aec008b1702a55e77c82ef23",
+      "fields": {
+        "range.value": {
+          "source": "As Weapon",
+          "translation": "Как у оружия"
+        }
+      }
+    },
+    "AVq36qlbbEupids8": {
+      "type": "career",
+      "sourceName": "Sapper",
+      "nativeRecordSha256": "d39b9efb24128ed8d234d9a6db90db214c02dac3adc84a13569f1b88d74060b7",
+      "fields": {
+        "skills": {
+          "source": [
+            "Athletics",
+            "Climb",
+            "Consume Alcohol",
+            "Endurance",
+            "Gamble",
+            "Gossip",
+            "Language (Battle)",
+            "Melee (Basic)",
+            "Outdoor Survival",
+            "Ranged (Crossbow)",
+            "Intuition",
+            "Lore (Engineering)",
+            "Melee (Two-handed)",
+            "Perception",
+            "Set Trap",
+            "Trade (Miner)",
+            "Leadership",
+            "Ranged (Catapult)",
+            "Ranged (Engineering)",
+            "Trade (Explosives)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Лазание",
+            "Кутёж",
+            "Стойкость",
+            "Азартные игры",
+            "Сплетничество",
+            "Язык (боевой арго)",
+            "Рукопашный бой (основное)",
+            "Выживание",
+            "Стрельба (арбалеты)",
+            "Интуиция",
+            "Знание (инженерное дело)",
+            "Рукопашный бой (двуручное)",
+            "Наблюдательность",
+            "Обращение с ловушками",
+            "Ремесло (горняк)",
+            "Лидерство",
+            "Стрельба (катапульты)",
+            "Стрельба (инженерное)",
+            "Ремесло (взрывчатые вещества)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Accurate Shot",
+            "Craftsman (Explosives)",
+            "Gunner",
+            "Unshakable"
+          ],
+          "translation": [
+            "Точный выстрел",
+            "Умелец (взрывчатка)",
+            "Стрелковая подготовка",
+            "Стреляный боец"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Book of Ballistics Tables",
+            "Set of Six  60-second Fuses",
+            "Plate Breastplate",
+            "Pistol with Bullets and Ammunition",
+            "Trade Tools (Engineer)"
+          ],
+          "translation": [
+            "Книга баллистических таблиц",
+            "Набор из шести 60-секундных запалов",
+            "Латная кираса",
+            "Пистолет с пулями и боеприпасами",
+            "Инструменты ремесленника (инженер)"
+          ]
+        },
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Siege Specialist",
+          "translation": "Специалист по осадам"
+        }
+      }
+    },
+    "AcL9KS6PCEl3NRyV": {
+      "type": "ammunition",
+      "sourceName": "Small Shot and Powder",
+      "nativeRecordSha256": "3b9ada09202f48b7af1a1181c8f5a1323ee50f03aceb70a232c8539e570f75e5",
+      "fields": {
+        "range.value": {
+          "source": "As Weapon",
+          "translation": "Как у оружия"
+        }
+      }
+    },
+    "BJDcsaKX4rNkOetn": {
+      "type": "career",
+      "sourceName": "Knight",
+      "nativeRecordSha256": "26b08597bb5d90b8908153145e21414fe127502ae12fd29d348cbf28235d6d5f",
+      "fields": {
+        "skills": {
+          "source": [
+            "Athletics",
+            "Animal Care",
+            "Charm Animal",
+            "Heal",
+            "Lore (Heraldry)",
+            "Melee (Basic)",
+            "Melee (Cavalry)",
+            "Outdoor Survival",
+            "Ride (Horse)",
+            "Trade (Farrier)",
+            "Cool",
+            "Dodge",
+            "Endurance",
+            "Intimidate",
+            "Language (Battle)",
+            "Melee (Any)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Обращение с животными",
+            "Усмирение животных",
+            "Лечение",
+            "Знание (геральдика)",
+            "Рукопашный бой (основное)",
+            "Рукопашный бой (кавалерийское)",
+            "Выживание",
+            "Верховая езда (лошади)",
+            "Ремесло (коваль)",
+            "Хладнокровие",
+            "Уклонение",
+            "Стойкость",
+            "Запугивание",
+            "Язык (боевой арго)",
+            "Рукопашный бой (любой)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Menacing",
+            "Seasoned Traveller",
+            "Strike Mighty Blow",
+            "Strike to Injure"
+          ],
+          "translation": [
+            "Угрожающий",
+            "Бывалый путешественник",
+            "Сильный удар",
+            "Безжалостный удар"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Destrier with Saddle and Tack",
+            "Plate Armour",
+            "Wolfskin Cloak"
+          ],
+          "translation": [
+            "Дестриэ с седлом и сбруей",
+            "Латный доспех",
+            "Плащ из волчьей шкуры"
+          ]
+        },
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Knight of the White Wolf",
+          "translation": "Рыцарь Белого Волка"
+        }
+      }
+    },
+    "BWMij7uxEbvyrA4z": {
+      "type": "ammunition",
+      "sourceName": "Pebble",
+      "nativeRecordSha256": "36f2bc06a44c99457de03775a3a5cfe3728878ad94bb1f79e406ad6355139b10",
+      "fields": {
+        "range.value": {
+          "source": "-10",
+          "translation": "-10"
+        }
+      }
+    },
+    "BmkeLC0U7pWYTmH0": {
+      "type": "weapon",
+      "sourceName": "Catapult (small)",
+      "nativeRecordSha256": "cb5cd2022f52eeb543741a81696285c9fb7312db9d705f1a1e90ae82ed97ee54",
+      "fields": {
+        "range.value": {
+          "source": "75",
+          "translation": "75"
+        }
+      }
+    },
+    "BnZHzyuGLyPqrA4K": {
+      "type": "career",
+      "sourceName": "Greatsword Cadet",
+      "nativeRecordSha256": "541f642c8e283886b14d4a00a62aa194ad0a994cd676e16fcfe3b50e02efc346",
+      "fields": {
+        "skills": {
+          "source": [
+            "Athletics",
+            "Consume Alcohol",
+            "Cool",
+            "Dodge",
+            "Endurance",
+            "Gossip",
+            "Language (Battle)",
+            "Melee (Basic)",
+            "Melee (Two-handed)",
+            "Play (Drum)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Кутёж",
+            "Хладнокровие",
+            "Уклонение",
+            "Стойкость",
+            "Сплетничество",
+            "Язык (боевой арго)",
+            "Рукопашный бой (основное)",
+            "Рукопашный бой (двуручное)",
+            "Музыка (барабан)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Coolheaded",
+            "Drilled",
+            "Strong Back",
+            "Warrior Born"
+          ],
+          "translation": [
+            "Самообладание",
+            "Строевая подготовка",
+            "Сильная спина",
+            "Прирождённый воин"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Metal Breastplate",
+            "Uniform",
+            "Zweihänder"
+          ],
+          "translation": [
+            "Металлическая кираса",
+            "Ливрея/мундир/форменная одежда",
+            "Цвайхендер"
+          ]
+        },
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Greatsword",
+          "translation": "Доппельзольднер"
+        }
+      }
+    },
+    "CO138OlIIzhkoori": {
+      "type": "career",
+      "sourceName": "Halberdier Captain",
+      "nativeRecordSha256": "d0d245d95e2d87de9093ee8559d6d08fec0d6c1cd99bb20ca54ede51cb354708",
+      "fields": {
+        "skills": {
+          "source": [
+            "Athletics",
+            "Consume Alcohol",
+            "Cool",
+            "Dodge",
+            "Endurance",
+            "Language (Battle)",
+            "Melee (Basic)",
+            "Melee (Polearm)",
+            "Perform (Parade)",
+            "Play (Drum)",
+            "Climb",
+            "Gamble",
+            "Gossip",
+            "Intimidate",
+            "Outdoor Survival",
+            "Perception",
+            "Intuition",
+            "Leadership",
+            "Navigation",
+            "Ride (Horse)",
+            "Charm",
+            "Lore (Warfare)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Кутёж",
+            "Хладнокровие",
+            "Уклонение",
+            "Стойкость",
+            "Язык (боевой арго)",
+            "Рукопашный бой (основное)",
+            "Рукопашный бой (древковое)",
+            "Лицедейство (строевые выступления)",
+            "Музыка (барабан)",
+            "Лазание",
+            "Азартные игры",
+            "Сплетничество",
+            "Запугивание",
+            "Выживание",
+            "Наблюдательность",
+            "Интуиция",
+            "Лидерство",
+            "Ориентирование",
+            "Верховая езда (лошади)",
+            "Обаяние",
+            "Знание (военное дело)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Inspiring",
+            "Public Speaker",
+            "Seasoned Traveller",
+            "Commanding Presence"
+          ],
+          "translation": [
+            "Боевое рвение",
+            "Оратор",
+            "Бывалый путешественник",
+            "Аура величия"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Letter of Commission",
+            "Light Warhorse with Saddle and Tack",
+            "Quality Sword",
+            "Symbol of Rank"
+          ],
+          "translation": [
+            "Патент на службу",
+            "Лёгкая боевая лошадь с седлом и сбруей",
+            "Качественный меч",
+            "Знак звания"
+          ]
+        },
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Halberdier",
+          "translation": "Алебардист"
+        }
+      }
+    },
+    "CaKGc16UUiVO9NJY": {
+      "type": "career",
+      "sourceName": "File Leader",
+      "nativeRecordSha256": "e525ab016e90a32c6f2c96708e09f6cb3d3b612d07a4f1909fcea27fd0d9c835",
+      "fields": {
+        "skills": {
+          "source": [
+            "Athletics",
+            "Climb",
+            "Consume Alcohol",
+            "Dodge",
+            "Endurance",
+            "Gamble",
+            "Language (Battle)",
+            "Language (Tilean)",
+            "Melee (Basic)",
+            "Melee (Polearm)",
+            "Cool",
+            "Gossip",
+            "Heal",
+            "Intimidate",
+            "Lore (Warfare)",
+            "Outdoor Survival",
+            "Haggle",
+            "Intuition",
+            "Leadership",
+            "Perception"
+          ],
+          "translation": [
+            "Атлетика",
+            "Лазание",
+            "Кутёж",
+            "Уклонение",
+            "Стойкость",
+            "Азартные игры",
+            "Язык (боевой арго)",
+            "Язык (тилейский)",
+            "Рукопашный бой (основное)",
+            "Рукопашный бой (древковое)",
+            "Хладнокровие",
+            "Сплетничество",
+            "Лечение",
+            "Запугивание",
+            "Знание (военное дело)",
+            "Выживание",
+            "Торговля",
+            "Интуиция",
+            "Лидерство",
+            "Наблюдательность"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Combat Aware",
+            "Combat Reflexes",
+            "Field Dressing",
+            "Robust"
+          ],
+          "translation": [
+            "Бдительность",
+            "Быстрая реакция",
+            "Полевая перевязка",
+            "Живучесть"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Plate Breastplate",
+            "Sash of Rank"
+          ],
+          "translation": [
+            "Латная кираса",
+            "Командирская перевязь"
+          ]
+        },
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Pikeman",
+          "translation": "Пикенёр"
+        }
+      }
+    },
+    "DQtxITVRh2pd8hxp": {
+      "type": "weapon",
+      "sourceName": "Blunderbuss",
+      "nativeRecordSha256": "437a7ebca25ea706b79eb43e5db883a3afb4575b368d22a77cd0fb260f23d6e9",
+      "fields": {
+        "range.value": {
+          "source": "20",
+          "translation": "20"
+        }
+      }
+    },
+    "EgwOsWGCr4zFCqlU": {
+      "type": "career",
+      "sourceName": "Artillerist",
+      "nativeRecordSha256": "3721c9339a9f38fb551c3cdc2c29cbcaea37c04f4426cfce53473a82c5e99f10",
+      "fields": {
+        "skills": {
+          "source": [
+            "Animal Care",
+            "Cool",
+            "Drive",
+            "Endurance",
+            "Evaluate",
+            "Language (Battle)",
+            "Melee (Basic)",
+            "Navigation",
+            "Perception",
+            "Ranged (Blackpowder or Catapult or Crossbow or Engineering)",
+            "Consume Alcohol",
+            "Gamble",
+            "Gossip",
+            "Outdoor Survival",
+            "Ranged (Blackpowder or Catapult or Crossbow or Engineering)",
+            "Trade (Carpenter or Gunsmith)"
+          ],
+          "translation": [
+            "Обращение с животными",
+            "Хладнокровие",
+            "Вождение",
+            "Стойкость",
+            "Оценка",
+            "Язык (боевой арго)",
+            "Рукопашный бой (основное)",
+            "Ориентирование",
+            "Наблюдательность",
+            "Стрельба (пороховое, катапульты, арбалеты или инженерное)",
+            "Кутёж",
+            "Азартные игры",
+            "Сплетничество",
+            "Выживание",
+            "Стрельба (пороховое, катапульты, арбалеты или инженерное)",
+            "Ремесло (плотник или ружейник)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Crew Commander",
+            "Etiquette (Soldiers)",
+            "Orientation",
+            "Sniper"
+          ],
+          "translation": [
+            "Командир расчёта",
+            "Этикет (солдаты)",
+            "Чувство направления",
+            "Снайпер"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Weapon (Any)",
+            "Telescope",
+            "Tools",
+            "Uniform"
+          ],
+          "translation": [
+            "Оружие (на выбор)",
+            "Зрительная труба",
+            "Инструменты",
+            "Ливрея/мундир/форменная одежда"
+          ]
+        },
+        "class.value": {
+          "source": "Academics",
+          "translation": "Книгочеи"
+        },
+        "careergroup.value": {
+          "source": "Artillerist",
+          "translation": "Артиллерист"
+        }
+      }
+    },
+    "EhIolRLkPSsRoRLl": {
+      "type": "career",
+      "sourceName": "Recruit",
+      "nativeRecordSha256": "9ec68bb2dab860888cc79169783ba13d508290a2783ba96293ef8405fdffc74c",
+      "fields": {
+        "skills": {
+          "source": [
+            "Athletics",
+            "Climb",
+            "Consume Alcohol",
+            "Dodge",
+            "Endurance",
+            "Gamble",
+            "Language (Battle)",
+            "Language (Tilean)",
+            "Melee (Basic)",
+            "Melee (Polearm)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Лазание",
+            "Кутёж",
+            "Уклонение",
+            "Стойкость",
+            "Азартные игры",
+            "Язык (боевой арго)",
+            "Язык (тилейский)",
+            "Рукопашный бой (основное)",
+            "Рукопашный бой (древковое)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Drilled",
+            "Reaction Strike",
+            "Very Strong",
+            "Warrior Born"
+          ],
+          "translation": [
+            "Строевая подготовка",
+            "Упреждающий удар",
+            "Силач",
+            "Прирождённый воин"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Leather Breastplate",
+            "Leather Skullcap",
+            "Pike",
+            "Uniform in Unit Colours"
+          ],
+          "translation": [
+            "Кожаная кираса",
+            "Кожаная шапочка",
+            "Пика",
+            "Мундир в цветах подразделения"
+          ]
+        },
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Pikeman",
+          "translation": "Пикенёр"
+        }
+      }
+    },
+    "EkSz6Ky4ycv2SSi7": {
+      "type": "career",
+      "sourceName": "Siege Master",
+      "nativeRecordSha256": "eb259eb50c305e912d312a58b0a52a9af2ae4fd70825bea441120b8290fe0cb3",
+      "fields": {
+        "skills": {
+          "source": [
+            "Athletics",
+            "Climb",
+            "Consume Alcohol",
+            "Endurance",
+            "Gamble",
+            "Gossip",
+            "Language (Battle)",
+            "Melee (Basic)",
+            "Outdoor Survival",
+            "Ranged (Crossbow)",
+            "Intuition",
+            "Lore (Engineering)",
+            "Melee (Two-handed)",
+            "Perception",
+            "Set Trap",
+            "Trade (Miner)",
+            "Leadership",
+            "Ranged (Catapult)",
+            "Ranged (Engineering)",
+            "Trade (Explosives)",
+            "Lore (Law)",
+            "Ride (Horse)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Лазание",
+            "Кутёж",
+            "Стойкость",
+            "Азартные игры",
+            "Сплетничество",
+            "Язык (боевой арго)",
+            "Рукопашный бой (основное)",
+            "Выживание",
+            "Стрельба (арбалеты)",
+            "Интуиция",
+            "Знание (инженерное дело)",
+            "Рукопашный бой (двуручное)",
+            "Наблюдательность",
+            "Обращение с ловушками",
+            "Ремесло (горняк)",
+            "Лидерство",
+            "Стрельба (катапульты)",
+            "Стрельба (инженерное)",
+            "Ремесло (взрывчатые вещества)",
+            "Знание (закон)",
+            "Верховая езда (лошади)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Combat Aware",
+            "Master Tradesman  (Engineering)",
+            "Savvy",
+            "War Leader"
+          ],
+          "translation": [
+            "Бдительность",
+            "Мастер (инженерное дело)",
+            "Смекалка",
+            "Военачальник"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Quality Clothes",
+            "Light Warhorse",
+            "Pavilion Tent with Body Servant"
+          ],
+          "translation": [
+            "Качественная одежда",
+            "Боевой конь",
+            "Шатёр и личный слуга"
+          ]
+        },
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Siege Specialist",
+          "translation": "Специалист по осадам"
+        }
+      }
+    },
+    "FXHBR7QAnqqTWl2f": {
+      "type": "career",
+      "sourceName": "Chartered Cartographer",
+      "nativeRecordSha256": "df5968220299828caa2bfef5b680a73b91553e2f1900848330d46ddd1f464c91",
+      "fields": {
+        "skills": {
+          "source": [
+            "Art (Cartography)",
+            "Climb",
+            "Evaluate",
+            "Lore (Geography)",
+            "Melee (Basic)",
+            "Navigation",
+            "Outdoor Survival",
+            "Perception",
+            "Stealth (Rural)",
+            "Trade (Cartography)",
+            "Charm",
+            "Endurance",
+            "Gossip",
+            "Haggle",
+            "Lore (Heraldry)",
+            "Ride (Horse)",
+            "Intuition",
+            "Language (Guilder)",
+            "Research",
+            "Secret Signs (Guilder)"
+          ],
+          "translation": [
+            "Искусство (картография)",
+            "Лазание",
+            "Оценка",
+            "Знание (география)",
+            "Рукопашный бой (основное)",
+            "Ориентирование",
+            "Выживание",
+            "Наблюдательность",
+            "Скрытность (сельская местность)",
+            "Ремесло (картография)",
+            "Обаяние",
+            "Стойкость",
+            "Сплетничество",
+            "Торговля",
+            "Знание (геральдика)",
+            "Верховая езда (лошади)",
+            "Интуиция",
+            "Язык (гильдейский)",
+            "Книжные изыскания",
+            "Тайные знаки (одна из гильдий)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Bookish",
+            "Etiquette (Guilders)",
+            "Nimble Fingered",
+            "Unshakable"
+          ],
+          "translation": [
+            "Книжный червь",
+            "Этикет (гильдейцы)",
+            "Ловкие пальцы",
+            "Стреляный боец"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Letter of Charter",
+            "Quality Travel Clothes"
+          ],
+          "translation": [
+            "Патент",
+            "Качественная дорожная одежда"
+          ]
+        },
+        "class.value": {
+          "source": "Academics",
+          "translation": "Книгочеи"
+        },
+        "careergroup.value": {
+          "source": "Cartographer",
+          "translation": "Картограф"
+        }
+      }
+    },
+    "FiWEly2b6xLssXTQ": {
+      "type": "weapon",
+      "sourceName": "Catapult (medium)",
+      "nativeRecordSha256": "140264807dd11aeba56f736581b92aac95cd744af6fb780a236b34bef5da2cf0",
+      "fields": {
+        "range.value": {
+          "source": "100",
+          "translation": "100"
+        }
+      }
+    },
+    "H4cGoQW1d6dvWrB6": {
+      "type": "ammunition",
+      "sourceName": "Sharp Stick",
+      "nativeRecordSha256": "2100f9db4bb368ec2d1a934029176b2f523501dedefee9389e9a061c25a19948",
+      "fields": {
+        "range.value": {
+          "source": "Half weapon",
+          "translation": "Половина дальности оружия"
+        }
+      }
+    },
+    "HRowgW9PxG7ap7JP": {
+      "type": "ammunition",
+      "sourceName": "Ball and Powder",
+      "nativeRecordSha256": "af6ac3fc0400bf6ccbfed864ed3ce93895ed06a5af08f91bcfd8f27bd0e7440b",
+      "fields": {
+        "range.value": {
+          "source": "As weapon",
+          "translation": "как у оружия"
+        }
+      }
+    },
+    "HblRPlASKOI73aOE": {
+      "type": "weapon",
+      "sourceName": "Arquebus",
+      "nativeRecordSha256": "3bf2d87139195879740a3742fe14dc50be6bca79c5a9bf62817f7d2307d9b9fb",
+      "fields": {
+        "range.value": {
+          "source": "40",
+          "translation": "40"
+        }
+      }
+    },
+    "IAbJcyuWfEzJbhF8": {
+      "type": "career",
+      "sourceName": "Bowman",
+      "nativeRecordSha256": "5bb3171f8c0efa35e93f014905d5a88e99fd0012ed78a8996b682bd2bf95de23",
+      "fields": {
+        "skills": {
+          "source": [
+            "Athletics",
+            "Climb",
+            "Consume Alcohol",
+            "Dodge",
+            "Endurance",
+            "Language (Battle)",
+            "Perception",
+            "Play (Horn)",
+            "Ranged (Bow)",
+            "Stealth (Rural)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Лазание",
+            "Кутёж",
+            "Уклонение",
+            "Стойкость",
+            "Язык (боевой арго)",
+            "Наблюдательность",
+            "Музицирование (рожок)",
+            "Стрельба (луки)",
+            "Скрытность (сельская местность)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Accurate Shot",
+            "Fast Shot",
+            "Strong Back",
+            "Warrior Born"
+          ],
+          "translation": [
+            "Точный выстрел",
+            "Быстрый выстрел",
+            "Сильная спина",
+            "Прирождённый воин"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Quiver and 10 Arrows",
+            "Bow",
+            "Pack",
+            "Uniform"
+          ],
+          "translation": [
+            "Колчан и 10 стрел",
+            "Лук",
+            "Рюкзак",
+            "Ливрея/мундир/форменная одежда"
+          ]
+        },
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Archer",
+          "translation": "Лучник"
+        }
+      }
+    },
+    "IT3s7rmQFGNzIfYq": {
+      "type": "talent",
+      "sourceName": "Shieldsman",
+      "nativeRecordSha256": "788dc3ab0a2e6e089fbec66e2782b156879926d59718d8268822eb1d88281e27",
+      "fields": {
+        "tests.value": {
+          "source": "Any Test to defend with a shield",
+          "translation": "Любая проверка защиты щитом"
+        }
+      }
+    },
+    "Isir3duZW3XqMtyU": {
+      "type": "career",
+      "sourceName": "Company Commander (Inner Circle)",
+      "nativeRecordSha256": "d202fa5ee656174b3410fcc6d112d49770930ee827f213cdc4e4a14b7fe65bd7",
+      "fields": {
+        "skills": {
+          "source": [
+            "Athletics",
+            "Animal Care",
+            "Charm Animal",
+            "Heal",
+            "Lore (Heraldry)",
+            "Melee (Basic)",
+            "Melee (Cavalry)",
+            "Outdoor Survival",
+            "Ride (Horse)",
+            "Trade (Farrier)",
+            "Cool",
+            "Dodge",
+            "Endurance",
+            "Intimidate",
+            "Language (Battle)",
+            "Melee (Any)",
+            "Consume Alcohol",
+            "Leadership",
+            "Lore (Warfare)",
+            "Perception",
+            "Lore (Any)",
+            "Secret Signs (Ulric)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Обращение с животными",
+            "Усмирение животных",
+            "Лечение",
+            "Знание (геральдика)",
+            "Рукопашный бой (основное)",
+            "Рукопашный бой (кавалерийское)",
+            "Выживание",
+            "Верховая езда (лошади)",
+            "Ремесло (коваль)",
+            "Хладнокровие",
+            "Уклонение",
+            "Стойкость",
+            "Запугивание",
+            "Язык (боевой арго)",
+            "Рукопашный бой (любой)",
+            "Кутёж",
+            "Лидерство",
+            "Знание (военное дело)",
+            "Наблюдательность",
+            "Знание (любое)",
+            "Тайные знаки (Ульрик)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Iron Will",
+            "Inspiring",
+            "Coolheaded",
+            "Implacable"
+          ],
+          "translation": [
+            "Железная воля",
+            "Боевое рвение",
+            "Самообладание",
+            "Суровый"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Novice",
+            "Company of White Wolf knights"
+          ],
+          "translation": [
+            "Послушник",
+            "Рота рыцарей Белого Волка"
+          ]
+        },
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Knight of the White Wolf",
+          "translation": "Рыцарь Белого Волка"
+        }
+      }
+    },
+    "ItimnREThkG9dR4P": {
+      "type": "weapon",
+      "sourceName": "Helstorm Rocket Battery",
+      "nativeRecordSha256": "02f80be124d4b3b982bfb093f462f2258f0044d9766e67a931be31f9c9f262c0",
+      "fields": {
+        "range.value": {
+          "source": "185",
+          "translation": "185"
+        }
+      }
+    },
+    "J9MK0AIaTbvd5oF6": {
+      "type": "talent",
+      "sourceName": "Drilled",
+      "nativeRecordSha256": "63f8920c55236c24f29dbedc9b14a4b85b70ad336a0e296c8f03cd2c746416af",
+      "fields": {
+        "tests.value": {
+          "source": "Melee Tests when beside an ally with Drilled",
+          "translation": "Рукопашный бой (рядом с союзником с талантом Строевая подготовка)"
+        }
+      }
+    },
+    "KctE2XqiliGL054j": {
+      "type": "weapon",
+      "sourceName": "Cane Pistol",
+      "nativeRecordSha256": "f3c744ec7aaab5f84d01dbbcaa78aaeb2f03f75114e950415e8a12981d6662c7",
+      "fields": {
+        "range.value": {
+          "source": "10",
+          "translation": "10"
+        }
+      }
+    },
+    "KdUFJ81k4xUwzdmL": {
+      "type": "prayer",
+      "sourceName": "Quick Strike",
+      "nativeRecordSha256": "5ee8f27818c4082a7d3dcbabc99bd3499d495bfb9be825d74e6d0eb88b91fff0",
+      "fields": {
+        "range.value": {
+          "source": "You",
+          "translation": "Вы"
+        },
+        "target.value": {
+          "source": "You",
+          "translation": "Вы"
+        },
+        "duration.value": {
+          "source": "3 Rounds",
+          "translation": "3 раунда"
+        }
+      }
+    },
+    "KrDAJBXWWh48XxgC": {
+      "type": "ammunition",
+      "sourceName": "Aqshy-Infused Powder",
+      "nativeRecordSha256": "70748b73297c9e74851d167ab4e8d2731440347874d45b5b43abbb1a0d8a02de",
+      "fields": {
+        "range.value": {
+          "source": "+10",
+          "translation": "+10"
+        }
+      }
+    },
+    "L1MoarOIAlia1Ti4": {
+      "type": "talent",
+      "sourceName": "Beat Blade",
+      "nativeRecordSha256": "14ed600896968c16704ccdd27b55b2d209d9450d6f7f47cdfb4bef373745d85c",
+      "fields": {
+        "tests.value": {
+          "source": "Melee for a Beat Blade",
+          "translation": "Рукопашный бой (сбивание клинка)"
+        }
+      }
+    },
+    "LhKJZ1s73CaHghvt": {
+      "type": "weapon",
+      "sourceName": "Volley Gun",
+      "nativeRecordSha256": "f87856ca576e2664e31c8163cfb7935acd84a8b95f0cefe059d14602fddb550a",
+      "fields": {
+        "range.value": {
+          "source": "50",
+          "translation": "50"
+        }
+      }
+    },
+    "MQV1cMMZQZnyzZx2": {
+      "type": "ammunition",
+      "sourceName": "Incendiary",
+      "nativeRecordSha256": "225a190356290dfab87ca0924cb1d91ecb7af4f9557f6dde14a71680626497ad",
+      "fields": {
+        "range.value": {
+          "source": "Half weapon",
+          "translation": "Половина дальности оружия"
+        }
+      }
+    },
+    "MZtveReSuCj0eEDA": {
+      "type": "career",
+      "sourceName": "Ribaud",
+      "nativeRecordSha256": "ab39e3c51d4e42b014ed9254cf4232cdd3f6ed501d354a2426c4840e266972e3",
+      "fields": {
+        "skills": {
+          "source": [
+            "Charm",
+            "Consume Alcohol",
+            "Dodge",
+            "Entertain (Any)",
+            "Gossip",
+            "Haggle",
+            "Melee (Any)",
+            "Outdoor Survival",
+            "Perception",
+            "Perform (Dance)"
+          ],
+          "translation": [
+            "Обаяние",
+            "Кутёж",
+            "Уклонение",
+            "Артистизм (любой)",
+            "Сплетничество",
+            "Торговля",
+            "Рукопашный бой (любой)",
+            "Выживание",
+            "Наблюдательность",
+            "Выступление (танец)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Attractive",
+            "Beneath Notice",
+            "Blather",
+            "Dirty Fighting"
+          ],
+          "translation": [
+            "Привлекательность",
+            "Простолюдин",
+            "Трёп",
+            "Грязные приёмы"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Bed Roll",
+            "Pack"
+          ],
+          "translation": [
+            "Спальный мешок",
+            "Рюкзак"
+          ]
+        },
+        "class.value": {
+          "source": "Rangers",
+          "translation": "Странники"
+        },
+        "careergroup.value": {
+          "source": "Camp Follower",
+          "translation": "Маркитант"
+        }
+      }
+    },
+    "MoCFzp8mXWvBOxgL": {
+      "type": "ammunition",
+      "sourceName": "Animal Carcass",
+      "nativeRecordSha256": "5d3826d20261012100b420f6b92b71a9826a4e0a0c59b065407c31c354b20404",
+      "fields": {
+        "range.value": {
+          "source": "Half weapon",
+          "translation": "Половина дальности оружия"
+        }
+      }
+    },
+    "MoiYSfJRPHu7SZCQ": {
+      "type": "talent",
+      "sourceName": "Distract",
+      "nativeRecordSha256": "bc30952897cfd04f03a52cdecf66b210ab10b290731a855aa0a47c995ac92f95",
+      "fields": {
+        "tests.value": {
+          "source": "Athletics to Distract",
+          "translation": "Атлетика (отвлечение внимания)"
+        }
+      }
+    },
+    "Neriv2FSubZWLTTq": {
+      "type": "weapon",
+      "sourceName": "Repeater Pistol",
+      "nativeRecordSha256": "64593acf804c3c5638dea9ebe25cb609dacdd2809cc7f07bedfb929b9dd9ea26",
+      "fields": {
+        "range.value": {
+          "source": "10",
+          "translation": "10"
+        }
+      }
+    },
+    "PFUozVSLLO2MLjA1": {
+      "type": "weapon",
+      "sourceName": "Hochland Long Rifle",
+      "nativeRecordSha256": "fc0941aab93dccb85d5055603eb066daa7d9d57bcd736acf927c25b19170210f",
+      "fields": {
+        "range.value": {
+          "source": "100",
+          "translation": "100"
+        }
+      }
+    },
+    "PinFSQuQvxqaobSf": {
+      "type": "ammunition",
+      "sourceName": "Grapeshot and Powder",
+      "nativeRecordSha256": "4768a72f6bd63d74ce58e190c8d74e92fcb73d7cbcc2f0714ba360338ad0a821",
+      "fields": {
+        "range.value": {
+          "source": "Quarter weapon",
+          "translation": "Четверть дальности оружия"
+        }
+      }
+    },
+    "QolNfSUkezLoAcky": {
+      "type": "talent",
+      "sourceName": "Reversal",
+      "nativeRecordSha256": "db37b99c037dddd1174bd2f45b8f45f4da738da4c26b812a61232e37a4078beb",
+      "fields": {
+        "tests.value": {
+          "source": "Melee when defending",
+          "translation": "Рукопашный бой (защита)"
+        }
+      }
+    },
+    "R8L5ZeyfYdK2G3qy": {
+      "type": "career",
+      "sourceName": "Freelance Knight",
+      "nativeRecordSha256": "5309a3020ca458929349154490671fb2a6783a1528bfcbf50307d6a29bbfa094",
+      "fields": {
+        "skills": {
+          "source": [
+            "Athletics",
+            "Animal Care",
+            "Charm Animal",
+            "Consume Alcohol",
+            "Heal",
+            "Gossip",
+            "Melee (Cavalry)",
+            "Outdoor Survival",
+            "Ride (Horse)",
+            "Trade (Farrier)",
+            "Charm",
+            "Cool",
+            "Dodge",
+            "Endurance",
+            "Intimidate",
+            "Intuition",
+            "Melee (Any)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Обращение с животными",
+            "Усмирение животных",
+            "Кутёж",
+            "Лечение",
+            "Сплетничество",
+            "Рукопашный бой (кавалерийское)",
+            "Выживание",
+            "Верховая езда (лошади)",
+            "Ремесло (коваль)",
+            "Обаяние",
+            "Хладнокровие",
+            "Уклонение",
+            "Стойкость",
+            "Запугивание",
+            "Интуиция",
+            "Рукопашный бой (любой)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Etiquette (Any)",
+            "Seasoned Traveller",
+            "Strike Mighty Blow",
+            "Stone Soup"
+          ],
+          "translation": [
+            "Этикет (на выбор)",
+            "Бывалый путешественник",
+            "Сильный удар",
+            "Каменный суп"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Destrier with Saddle and Tack",
+            "Melee Weapon (Any)",
+            "Plate Armour and Helm",
+            "Personal Heraldry"
+          ],
+          "translation": [
+            "Дестриэ с седлом и сбруей",
+            "Оружие ближнего боя (на выбор)",
+            "Латный доспех и шлем",
+            "Личный герб"
+          ]
+        },
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Freelance",
+          "translation": "Вольный рыцарь"
+        }
+      }
+    },
+    "SJa0gHlkDLXGA1Kz": {
+      "type": "career",
+      "sourceName": "Siege Specialist",
+      "nativeRecordSha256": "67adfe613b8ce4af3f06549690a8bb5fd2275dbef48a1e60cfa9cc99ceff3450",
+      "fields": {
+        "skills": {
+          "source": [
+            "Athletics",
+            "Climb",
+            "Consume Alcohol",
+            "Endurance",
+            "Gamble",
+            "Gossip",
+            "Language (Battle)",
+            "Melee (Basic)",
+            "Outdoor Survival",
+            "Ranged (Crossbow)",
+            "Intuition",
+            "Lore (Engineering)",
+            "Melee (Two-handed)",
+            "Perception",
+            "Set Trap",
+            "Trade (Miner)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Лазание",
+            "Кутёж",
+            "Стойкость",
+            "Азартные игры",
+            "Сплетничество",
+            "Язык (боевой арго)",
+            "Рукопашный бой (основное)",
+            "Выживание",
+            "Стрельба (арбалеты)",
+            "Интуиция",
+            "Знание (инженерное дело)",
+            "Рукопашный бой (двуручное)",
+            "Наблюдательность",
+            "Обращение с ловушками",
+            "Ремесло (горняк)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Enclosed Fighter",
+            "Hardy",
+            "Orientation",
+            "Tunnel Rat"
+          ],
+          "translation": [
+            "Тесный контакт",
+            "Здоровяк",
+            "Чувство направления",
+            "Тоннельная крыса"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Two-handed Pick",
+            "Shovel"
+          ],
+          "translation": [
+            "Двуручная кирка",
+            "Лопата"
+          ]
+        },
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Siege Specialist",
+          "translation": "Специалист по осадам"
+        }
+      }
+    },
+    "TBb0fPkva4EPBn9W": {
+      "type": "prayer",
+      "sourceName": "Vengeful Wrath",
+      "nativeRecordSha256": "02e2927a6671a9f03dec8c3e072a7f934443a7228e7d8dcbd5fd26c3c7720ed8",
+      "fields": {
+        "range.value": {
+          "source": "You",
+          "translation": "Вы"
+        },
+        "target.value": {
+          "source": "You",
+          "translation": "Вы"
+        },
+        "duration.value": {
+          "source": "6 Rounds",
+          "translation": "6 раундов"
+        }
+      }
+    },
+    "TFBXbxzcvuPcPCY7": {
+      "type": "career",
+      "sourceName": "Novice",
+      "nativeRecordSha256": "081b9a78954458e1e26eec8c09a9b9c1acc679279f3d9f3dfb3c26d096d18640",
+      "fields": {
+        "skills": {
+          "source": [
+            "Athletics",
+            "Animal Care",
+            "Charm Animal",
+            "Heal",
+            "Lore (Heraldry)",
+            "Melee (Basic)",
+            "Melee (Cavalry)",
+            "Outdoor Survival",
+            "Ride (Horse)",
+            "Trade (Farrier)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Обращение с животными",
+            "Усмирение животных",
+            "Лечение",
+            "Знание (геральдика)",
+            "Рукопашный бой (основное)",
+            "Рукопашный бой (кавалерийское)",
+            "Выживание",
+            "Верховая езда (лошади)",
+            "Ремесло (коваль)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Roughrider",
+            "Sturdy",
+            "Warrior Born",
+            "Hardy"
+          ],
+          "translation": [
+            "Выездка",
+            "Бугай",
+            "Прирождённый воин",
+            "Здоровяк"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Leather Jack",
+            "Mail Shirt",
+            "Riding Horse with Saddle and Tack",
+            "Cavalry Hammer",
+            "Trade Tools (Farrier)",
+            "Religious Symbol (Ulric)"
+          ],
+          "translation": [
+            "Кожаная куртка",
+            "Кольчужная рубаха",
+            "Верховая лошадь с седлом и снаряжением",
+            "Кавалерийский молот",
+            "Рабочие инструменты (коваль)",
+            "Религиозный символ (Ульрик)"
+          ]
+        },
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Knight of the White Wolf",
+          "translation": "Рыцарь Белого Волка"
+        }
+      }
+    },
+    "TLx7hxFsMrlI5cUs": {
+      "type": "career",
+      "sourceName": "Squire",
+      "nativeRecordSha256": "678a5888cab39077a2945b99af21570918c0438b380057730a2bd21607066fe0",
+      "fields": {
+        "skills": {
+          "source": [
+            "Athletics",
+            "Animal Care",
+            "Charm Animal",
+            "Consume Alcohol",
+            "Heal",
+            "Gossip",
+            "Melee (Cavalry)",
+            "Outdoor Survival",
+            "Ride (Horse)",
+            "Trade (Farrier)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Обращение с животными",
+            "Усмирение животных",
+            "Кутёж",
+            "Лечение",
+            "Сплетничество",
+            "Рукопашный бой (кавалерийское)",
+            "Выживание",
+            "Верховая езда (лошади)",
+            "Ремесло (коваль)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Roughrider",
+            "Sturdy",
+            "Warrior Born",
+            "Combat Aware"
+          ],
+          "translation": [
+            "Выездка",
+            "Бугай",
+            "Прирождённый воин",
+            "Бдительность"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Leather Jack",
+            "Mail Shirt",
+            "Riding Horse with Saddle and Tack",
+            "Shield",
+            "Trade Tools (Farrier)"
+          ],
+          "translation": [
+            "Кожаная куртка",
+            "Кольчужная рубаха",
+            "Верховая лошадь с седлом и снаряжением",
+            "Щит",
+            "Рабочие инструменты (коваль)"
+          ]
+        },
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Freelance",
+          "translation": "Вольный рыцарь"
+        }
+      }
+    },
+    "TepA5f5OV0ZxlPza": {
+      "type": "career",
+      "sourceName": "Greatsword Captain",
+      "nativeRecordSha256": "019c74e9440c2eaecd36c555540a70f65da24b3ef1c54701e2f236423005f4d1",
+      "fields": {
+        "skills": {
+          "source": [
+            "Athletics",
+            "Consume Alcohol",
+            "Cool",
+            "Dodge",
+            "Endurance",
+            "Gossip",
+            "Language (Battle)",
+            "Melee (Basic)",
+            "Melee (Two-handed)",
+            "Play (Drum)",
+            "Gamble",
+            "Intimidate",
+            "Lore (Heraldry)",
+            "Melee (Any)",
+            "Outdoor Survival",
+            "Perception",
+            "Intuition",
+            "Leadership",
+            "Navigation",
+            "Ride (Horse)",
+            "Charm",
+            "Lore (Warfare)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Кутёж",
+            "Хладнокровие",
+            "Уклонение",
+            "Стойкость",
+            "Сплетничество",
+            "Язык (боевой арго)",
+            "Рукопашный бой (основное)",
+            "Рукопашный бой (двуручное)",
+            "Музыка (барабан)",
+            "Азартные игры",
+            "Запугивание",
+            "Знание (геральдика)",
+            "Рукопашный бой (любой)",
+            "Выживание",
+            "Наблюдательность",
+            "Интуиция",
+            "Лидерство",
+            "Ориентирование",
+            "Верховая езда (лошади)",
+            "Обаяние",
+            "Знание (военное дело)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Commanding Presence",
+            "Inspiring",
+            "Public Speaker",
+            "Stout-hearted"
+          ],
+          "translation": [
+            "Аура величия",
+            "Боевое рвение",
+            "Оратор",
+            "Отважное сердце"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Letter of Commission",
+            "Light Warhorse with Saddle and Tack",
+            "Quality Uniform",
+            "Symbol of Rank"
+          ],
+          "translation": [
+            "Патент на службу",
+            "Лёгкая боевая лошадь с седлом и сбруей",
+            "Добротный мундир",
+            "Знак звания"
+          ]
+        },
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Greatsword",
+          "translation": "Доппельзольднер"
+        }
+      }
+    },
+    "TkIHEyN4Ndet5JX1": {
+      "type": "career",
+      "sourceName": "Pikeman",
+      "nativeRecordSha256": "c927bcf4fdfa8cdf5a44cf56092f65410b58a827acaeb3122911a849976d8b06",
+      "fields": {
+        "skills": {
+          "source": [
+            "Athletics",
+            "Climb",
+            "Consume Alcohol",
+            "Dodge",
+            "Endurance",
+            "Gamble",
+            "Language (Battle)",
+            "Language (Tilean)",
+            "Melee (Basic)",
+            "Melee (Polearm)",
+            "Cool",
+            "Gossip",
+            "Heal",
+            "Intimidate",
+            "Lore (Warfare)",
+            "Outdoor Survival"
+          ],
+          "translation": [
+            "Атлетика",
+            "Лазание",
+            "Кутёж",
+            "Уклонение",
+            "Стойкость",
+            "Азартные игры",
+            "Язык (боевой арго)",
+            "Язык (тилейский)",
+            "Рукопашный бой (основное)",
+            "Рукопашный бой (древковое)",
+            "Хладнокровие",
+            "Сплетничество",
+            "Лечение",
+            "Запугивание",
+            "Знание (военное дело)",
+            "Выживание"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Diceman",
+            "Enclosed Fighter",
+            "Etiquette  (Mercenaries)",
+            "Fearless (Cavalry)"
+          ],
+          "translation": [
+            "Игрок в кости",
+            "Тесный контакт",
+            "Этикет (наёмники)",
+            "Бесстрашие (кавалерия)"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Dice",
+            "Mail Coat",
+            "Open Helm"
+          ],
+          "translation": [
+            "Игральные кости",
+            "Кольчуга",
+            "Открытый шлем"
+          ]
+        },
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Pikeman",
+          "translation": "Пикенёр"
+        }
+      }
+    },
+    "U1IWLLQeCXVPAo5C": {
+      "type": "weapon",
+      "sourceName": "Cannon (small)",
+      "nativeRecordSha256": "cabc8416caab783bc23716364d894ccf5bd7fdf90b8015b3a7950989ca683489",
+      "fields": {
+        "range.value": {
+          "source": "100",
+          "translation": "100"
+        }
+      }
+    },
+    "UBqjWR96AHSKilMP": {
+      "type": "weapon",
+      "sourceName": "Gun Halberd",
+      "nativeRecordSha256": "98f60766810dba20eae6d05459c3b62dd438d40353063552eca919bc6da31117",
+      "fields": {
+        "range.value": {
+          "source": "30",
+          "translation": "30"
+        }
+      }
+    },
+    "VkvYRSrcObPz0D7z": {
+      "type": "prayer",
+      "sourceName": "In Good Order",
+      "nativeRecordSha256": "d025bbbdab8deac7b7556d06ae8f54d6aa0d49f77e8bebe5bdbbe06524fbddf2",
+      "fields": {
+        "range.value": {
+          "source": "Self",
+          "translation": "На себя"
+        },
+        "target.value": {
+          "source": "Willpower yards",
+          "translation": "Сила воли ярдов"
+        },
+        "duration.value": {
+          "source": "Willpower Bonus Rounds",
+          "translation": "Бонус Силы воли раундов"
+        }
+      }
+    },
+    "VolhFfiQ1sDycqNt": {
+      "type": "career",
+      "sourceName": "Crossbowman",
+      "nativeRecordSha256": "df618155b6786364af3ca15576c736d628af1d3aaf71aec4e92cbe6cf9f934c3",
+      "fields": {
+        "skills": {
+          "source": [
+            "Athletics",
+            "Climb",
+            "Consume Alcohol",
+            "Endurance",
+            "Gamble",
+            "Gossip",
+            "Language (Battle)",
+            "Melee (Basic)",
+            "Outdoor Survival",
+            "Ranged (Crossbow)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Лазание",
+            "Кутёж",
+            "Стойкость",
+            "Азартные игры",
+            "Сплетничество",
+            "Язык (боевой арго)",
+            "Рукопашный бой (основное)",
+            "Выживание",
+            "Стрельба (арбалеты)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Etiquette (Mercenaries)",
+            "Marksman",
+            "Rapid Reload",
+            "Strong Back"
+          ],
+          "translation": [
+            "Этикет (наёмники)",
+            "Меткость",
+            "Быстрая перезарядка",
+            "Сильная спина"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Crossbow and Ammunition",
+            "Pavise",
+            "Leather Jack and Skullcap",
+            "Feathered Hat"
+          ],
+          "translation": [
+            "Арбалет и боеприпасы",
+            "Павеза",
+            "Кожаная куртка и подшлемник",
+            "Шляпа с пером"
+          ]
+        },
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Siege Specialist",
+          "translation": "Специалист по осадам"
+        }
+      }
+    },
+    "Vy8VtrIWbvJrHzg0": {
+      "type": "career",
+      "sourceName": "Priest Captain",
+      "nativeRecordSha256": "de57e5e16d24e9345cc93daae418f202878eedfa0cdce0cd1c997bd8114f0638",
+      "fields": {
+        "skills": {
+          "source": [
+            "Cool",
+            "Dodge",
+            "Language (Battle)",
+            "Leadership",
+            "Lore (Warfare)",
+            "Lore (Theology)",
+            "Melee (Basic)",
+            "Melee (Polearm)",
+            "Perception",
+            "Pray",
+            "Charm",
+            "Entertain (Speeches)",
+            "Heal",
+            "Intuition",
+            "Melee (Any)",
+            "Ranged (Any)",
+            "Lore (Any)",
+            "Melee (Any)",
+            "Research",
+            "Trade (Weaponsmith or Armourer)",
+            "Animal Care",
+            "Ride (Horse)"
+          ],
+          "translation": [
+            "Хладнокровие",
+            "Уклонение",
+            "Язык (боевой арго)",
+            "Лидерство",
+            "Знание (военное дело)",
+            "Знание (теология)",
+            "Рукопашный бой (основное)",
+            "Рукопашный бой (древковое)",
+            "Наблюдательность",
+            "Молитвословие",
+            "Обаяние",
+            "Артистизм (речи)",
+            "Лечение",
+            "Интуиция",
+            "Рукопашный бой (любой)",
+            "Стрельба (на выбор)",
+            "Знание (любое)",
+            "Рукопашный бой (любой)",
+            "Книжные изыскания",
+            "Ремесло (оружейник или бронник)",
+            "Обращение с животными",
+            "Верховая езда (лошади)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Combat Master",
+            "Combat Reflexes",
+            "Fearless (Any)",
+            "War Leader"
+          ],
+          "translation": [
+            "Бывалый воин",
+            "Быстрая реакция",
+            "Бесстрашие (на выбор)",
+            "Военачальник"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Religious Relic (Myrmidian)"
+          ],
+          "translation": [
+            "Реликвия (Мирмидия)"
+          ]
+        },
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Priest of Myrmidia",
+          "translation": "Жрец Мирмидии"
+        }
+      }
+    },
+    "WDftUsNxdABIhk4O": {
+      "type": "career",
+      "sourceName": "Greatsword Sergeant",
+      "nativeRecordSha256": "26af0caddac5609cf9f4cf811291d447294a60bfd859f073064921b1b6cb4216",
+      "fields": {
+        "skills": {
+          "source": [
+            "Athletics",
+            "Consume Alcohol",
+            "Cool",
+            "Dodge",
+            "Endurance",
+            "Gossip",
+            "Language (Battle)",
+            "Melee (Basic)",
+            "Melee (Two-handed)",
+            "Play (Drum)",
+            "Gamble",
+            "Intimidate",
+            "Lore (Heraldry)",
+            "Melee (Any)",
+            "Outdoor Survival",
+            "Perception",
+            "Intuition",
+            "Leadership",
+            "Navigation",
+            "Ride (Horse)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Кутёж",
+            "Хладнокровие",
+            "Уклонение",
+            "Стойкость",
+            "Сплетничество",
+            "Язык (боевой арго)",
+            "Рукопашный бой (основное)",
+            "Рукопашный бой (двуручное)",
+            "Музыка (барабан)",
+            "Азартные игры",
+            "Запугивание",
+            "Знание (геральдика)",
+            "Рукопашный бой (любой)",
+            "Выживание",
+            "Наблюдательность",
+            "Интуиция",
+            "Лидерство",
+            "Ориентирование",
+            "Верховая езда (лошади)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Combat Aware",
+            "Enclosed Fighter",
+            "Unshakable",
+            "War Leader"
+          ],
+          "translation": [
+            "Бдительность",
+            "Тесный контакт",
+            "Стреляный боец",
+            "Военачальник"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Manual on the art of Zweihänder fighting",
+            "Quality Zweihänder",
+            "Symbol of Rank"
+          ],
+          "translation": [
+            "Руководство по искусству боя цвайхендером",
+            "Качественный цвайхендер",
+            "Знак звания"
+          ]
+        },
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Greatsword",
+          "translation": "Доппельзольднер"
+        }
+      }
+    },
+    "X9gMKwTIqt78pRwU": {
+      "type": "talent",
+      "sourceName": "Crew Commander",
+      "nativeRecordSha256": "88ce30f400d1e4cbf73ba73e33670dfedb00fe4d7b600975aff5e115c60caec8",
+      "fields": {
+        "tests.value": {
+          "source": "Ranged Skill tests when firing a weapon with the Crewed Flaw",
+          "translation": "Стрельба при использовании оружия с изъяном «Расчёт»"
+        }
+      }
+    },
+    "XOR3LT02nGwRw8Cc": {
+      "type": "career",
+      "sourceName": "Handgunner Recruit",
+      "nativeRecordSha256": "2f75f8c91c3da9d5ed89e343247334ec2772c0b9c96e681b95ffe2007b68fe9e",
+      "fields": {
+        "skills": {
+          "source": [
+            "Athletics",
+            "Consume Alcohol",
+            "Cool",
+            "Dodge",
+            "Endurance",
+            "Language (Battle)",
+            "Melee (Basic)",
+            "Perception",
+            "Play (Flute)",
+            "Ranged (Blackpowder)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Кутёж",
+            "Хладнокровие",
+            "Уклонение",
+            "Стойкость",
+            "Язык (боевой арго)",
+            "Рукопашный бой (основное)",
+            "Наблюдательность",
+            "Музицирование (флейта)",
+            "Стрельба (пороховое)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Accurate Shot",
+            "Gunner",
+            "Marksman",
+            "Sniper"
+          ],
+          "translation": [
+            "Точный выстрел",
+            "Стрелковая подготовка",
+            "Меткость",
+            "Снайпер"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Handgun",
+            "Uniform"
+          ],
+          "translation": [
+            "Ружье",
+            "Ливрея/мундир/форменная одежда"
+          ]
+        },
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Handgunner",
+          "translation": "Аркебузир"
+        }
+      }
+    },
+    "YKEauvsS7QRvDKFQ": {
+      "type": "career",
+      "sourceName": "Camp Follower",
+      "nativeRecordSha256": "779326d9192fcfe625940128264f5d15c88c7f65f7f70b7742efff8054779d55",
+      "fields": {
+        "skills": {
+          "source": [
+            "Charm",
+            "Consume Alcohol",
+            "Dodge",
+            "Entertain (Any)",
+            "Gossip",
+            "Haggle",
+            "Melee (Any)",
+            "Outdoor Survival",
+            "Perception",
+            "Perform (Dance)",
+            "Athletics",
+            "Bribery",
+            "Endurance",
+            "Gamble",
+            "Ranged (Any)",
+            "Stealth (Rural)"
+          ],
+          "translation": [
+            "Обаяние",
+            "Кутёж",
+            "Уклонение",
+            "Артистизм (любой)",
+            "Сплетничество",
+            "Торговля",
+            "Рукопашный бой (любой)",
+            "Выживание",
+            "Наблюдательность",
+            "Выступление (танец)",
+            "Атлетика",
+            "Подкуп",
+            "Стойкость",
+            "Азартные игры",
+            "Стрельба (на выбор)",
+            "Скрытность (сельская местность)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Diceman",
+            "Etiquette (Soldiers)",
+            "Rover",
+            "Stone Soup"
+          ],
+          "translation": [
+            "Игрок в кости",
+            "Этикет (солдаты)",
+            "Скиталец",
+            "Каменный суп"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Tent",
+            "Quality Hat"
+          ],
+          "translation": [
+            "Палатка",
+            "Добротная шляпа"
+          ]
+        },
+        "class.value": {
+          "source": "Rangers",
+          "translation": "Странники"
+        },
+        "careergroup.value": {
+          "source": "Camp Follower",
+          "translation": "Маркитант"
+        }
+      }
+    },
+    "YTRf8aiEvED9gwYF": {
+      "type": "weapon",
+      "sourceName": "Catapult (large)",
+      "nativeRecordSha256": "d1060ed2f1a33d1aa35d5879ae7bcc243f983d285f26fa37bedd2aa6f8b5cf54",
+      "fields": {
+        "range.value": {
+          "source": "175",
+          "translation": "175"
+        }
+      }
+    },
+    "Ymuuf4HyF8t9h13M": {
+      "type": "ammunition",
+      "sourceName": "Bolt",
+      "nativeRecordSha256": "af7c52ccc19a4b7777ec80447e6aec49b87c5ba2f51053f46370fd17697fedad",
+      "fields": {
+        "range.value": {
+          "source": "As weapon",
+          "translation": "как у оружия"
+        }
+      }
+    },
+    "Ysoz4nQcEe9Vckv6": {
+      "type": "weapon",
+      "sourceName": "Double-barrelled Handgun",
+      "nativeRecordSha256": "b17868a795c2d2c789514c4554e30632f3983379ad5edb006f0b1b7607aabd36",
+      "fields": {
+        "range.value": {
+          "source": "50",
+          "translation": "50"
+        }
+      }
+    },
+    "aJ9ZQtevOQaMyWDO": {
+      "type": "career",
+      "sourceName": "Greatsword",
+      "nativeRecordSha256": "42d75e317f23d96bfec2f9c2301ed1261f4c784f6f3ec359a102142d09a50e9d",
+      "fields": {
+        "skills": {
+          "source": [
+            "Athletics",
+            "Consume Alcohol",
+            "Cool",
+            "Dodge",
+            "Endurance",
+            "Gossip",
+            "Language (Battle)",
+            "Melee (Basic)",
+            "Melee (Two-handed)",
+            "Play (Drum)",
+            "Gamble",
+            "Intimidate",
+            "Lore (Heraldry)",
+            "Melee (Any)",
+            "Outdoor Survival",
+            "Perception"
+          ],
+          "translation": [
+            "Атлетика",
+            "Кутёж",
+            "Хладнокровие",
+            "Уклонение",
+            "Стойкость",
+            "Сплетничество",
+            "Язык (боевой арго)",
+            "Рукопашный бой (основное)",
+            "Рукопашный бой (двуручное)",
+            "Музыка (барабан)",
+            "Азартные игры",
+            "Запугивание",
+            "Знание (геральдика)",
+            "Рукопашный бой (любой)",
+            "Выживание",
+            "Наблюдательность"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Combat Reflexes",
+            "Etiquette (Soldiers)",
+            "Fearless (Any)",
+            "Strike Mighty Blow"
+          ],
+          "translation": [
+            "Быстрая реакция",
+            "Этикет (солдаты)",
+            "Бесстрашие (на выбор)",
+            "Сильный удар"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Full Plate Armour",
+            "Large Feathered Hat"
+          ],
+          "translation": [
+            "Полный латный доспех",
+            "Большая шляпа с пером"
+          ]
+        },
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Greatsword",
+          "translation": "Доппельзольднер"
+        }
+      }
+    },
+    "aWJRA4gUyJLviOcb": {
+      "type": "career",
+      "sourceName": "Apprentice Artillerist",
+      "nativeRecordSha256": "0fb46fad600822e69ec8a9905b6f5b257e690d733370684127ca8c76e3018db0",
+      "fields": {
+        "skills": {
+          "source": [
+            "Animal Care",
+            "Cool",
+            "Drive",
+            "Endurance",
+            "Evaluate",
+            "Language (Battle)",
+            "Melee (Basic)",
+            "Navigation",
+            "Perception",
+            "Ranged (Blackpowder or Catapult or Crossbow or Engineering)"
+          ],
+          "translation": [
+            "Обращение с животными",
+            "Хладнокровие",
+            "Вождение",
+            "Стойкость",
+            "Оценка",
+            "Язык (боевой арго)",
+            "Рукопашный бой (основное)",
+            "Ориентирование",
+            "Наблюдательность",
+            "Стрельба (пороховое, катапульты, арбалеты или инженерное)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Marksman",
+            "Rapid Reload",
+            "Strong Back",
+            "Warrior Born"
+          ],
+          "translation": [
+            "Меткость",
+            "Быстрая перезарядка",
+            "Сильная спина",
+            "Прирождённый воин"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Leather Apron"
+          ],
+          "translation": [
+            "Кожаный фартук"
+          ]
+        },
+        "class.value": {
+          "source": "Academics",
+          "translation": "Книгочеи"
+        },
+        "careergroup.value": {
+          "source": "Artillerist",
+          "translation": "Артиллерист"
+        }
+      }
+    },
+    "ab5Ol9OFI1bgHmbV": {
+      "type": "career",
+      "sourceName": "Knight",
+      "nativeRecordSha256": "91ae9308e31d4ae82b842242722caff8434c0cebafe5a6447b8f19555b085180",
+      "fields": {
+        "skills": {
+          "source": [
+            "Athletics",
+            "Animal Care",
+            "Charm Animal",
+            "Heal",
+            "Lore (Empire)",
+            "Lore (Heraldry)",
+            "Melee (Basic)",
+            "Melee (Cavalry)",
+            "Ride (Horse)",
+            "Trade (Farrier)",
+            "Cool",
+            "Dodge",
+            "Endurance",
+            "Intimidate",
+            "Language (Battle)",
+            "Melee (Any)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Обращение с животными",
+            "Усмирение животных",
+            "Лечение",
+            "Знание (Империя)",
+            "Знание (геральдика)",
+            "Рукопашный бой (основное)",
+            "Рукопашный бой (кавалерийское)",
+            "Верховая езда (лошади)",
+            "Ремесло (коваль)",
+            "Хладнокровие",
+            "Уклонение",
+            "Стойкость",
+            "Запугивание",
+            "Язык (боевой арго)",
+            "Рукопашный бой (любой)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Menacing",
+            "Shieldsman",
+            "Strike Mighty Blow",
+            "Coolheaded"
+          ],
+          "translation": [
+            "Угрожающий",
+            "Щитоносец",
+            "Сильный удар",
+            "Самообладание"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Great Cat Pelt",
+            "Destrier with Saddle and Tack",
+            "Melee Weapon (Sword)",
+            "Lance",
+            "Plate Armour and Great Helm with Bestial Crest",
+            "Ring or Medallion with Panther emblem"
+          ],
+          "translation": [
+            "Шкура большой кошки",
+            "Дестриэ с седлом и сбруей",
+            "Оружие ближнего боя (меч)",
+            "Командир копья",
+            "Латный доспех и большой шлем со звериным навершием",
+            "Кольцо или медальон с эмблемой пантеры"
+          ]
+        },
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Knight Panther",
+          "translation": "Рыцарь Пантеры"
+        }
+      }
+    },
+    "amfDBNVcLgd2maYo": {
+      "type": "weapon",
+      "sourceName": "Cannon (large)",
+      "nativeRecordSha256": "777f0c494200917ad2d0a599abf36f2f876179e4b019c52b06d9fae9356f73a9",
+      "fields": {
+        "range.value": {
+          "source": "175",
+          "translation": "175"
+        }
+      }
+    },
+    "awdCSBTUTRqaGFM8": {
+      "type": "ammunition",
+      "sourceName": "Small Shot and Powder (Swivel Gun)",
+      "nativeRecordSha256": "7246d991126cfdd417e398a8e6a5de3cfdc95b8d420396d9b0ba12bb1f3ba458",
+      "fields": {
+        "range.value": {
+          "source": "As weapon",
+          "translation": "как у оружия"
+        }
+      }
+    },
+    "d2LzU8hNCH97njsK": {
+      "type": "weapon",
+      "sourceName": "Mortar",
+      "nativeRecordSha256": "2fa38cb7bca76c0d054a20bd09368d9a7bb21bbad6a687d53b3105941b13879f",
+      "fields": {
+        "range.value": {
+          "source": "150",
+          "translation": "150"
+        }
+      }
+    },
+    "deWTeeNXk6B75Ko2": {
+      "type": "career",
+      "sourceName": "Master Cartographer",
+      "nativeRecordSha256": "490a0763a4798dc6566edbd2e394210e0980e7e9b6d5fe59128cb9898a0e455c",
+      "fields": {
+        "skills": {
+          "source": [
+            "Art (Cartography)",
+            "Climb",
+            "Evaluate",
+            "Lore (Geography)",
+            "Melee (Basic)",
+            "Navigation",
+            "Outdoor Survival",
+            "Perception",
+            "Stealth (Rural)",
+            "Trade (Cartography)",
+            "Charm",
+            "Endurance",
+            "Gossip",
+            "Haggle",
+            "Lore (Heraldry)",
+            "Ride (Horse)",
+            "Intuition",
+            "Language (Guilder)",
+            "Research",
+            "Secret Signs (Guilder)",
+            "Language (Any)",
+            "Lore (Any)"
+          ],
+          "translation": [
+            "Искусство (картография)",
+            "Лазание",
+            "Оценка",
+            "Знание (география)",
+            "Рукопашный бой (основное)",
+            "Ориентирование",
+            "Выживание",
+            "Наблюдательность",
+            "Скрытность (сельская местность)",
+            "Ремесло (картография)",
+            "Обаяние",
+            "Стойкость",
+            "Сплетничество",
+            "Торговля",
+            "Знание (геральдика)",
+            "Верховая езда (лошади)",
+            "Интуиция",
+            "Язык (гильдейский)",
+            "Книжные изыскания",
+            "Тайные знаки (одна из гильдий)",
+            "Язык (любой)",
+            "Знание (любое)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Dealmaker",
+            "Stout-hearted",
+            "Master Tradesman (Cartography)",
+            "Magnum Opus"
+          ],
+          "translation": [
+            "Коммерсант",
+            "Отважное сердце",
+            "Мастер (картография)",
+            "Великое творение"
+          ]
+        },
+        "trappings": {
+          "source": [
+            ""
+          ],
+          "translation": [
+            ""
+          ]
+        },
+        "class.value": {
+          "source": "Academics",
+          "translation": "Книгочеи"
+        },
+        "careergroup.value": {
+          "source": "Cartographer",
+          "translation": "Картограф"
+        }
+      }
+    },
+    "erSqxXirN1npr834": {
+      "type": "career",
+      "sourceName": "Templar Sergeant",
+      "nativeRecordSha256": "4fa3f135bbb9b921206970fc6585eb711e3f224411e822741250c066c2b82b07",
+      "fields": {
+        "skills": {
+          "source": [
+            "Athletics",
+            "Animal Care",
+            "Charm Animal",
+            "Heal",
+            "Lore (Heraldry)",
+            "Melee (Basic)",
+            "Melee (Cavalry)",
+            "Outdoor Survival",
+            "Ride (Horse)",
+            "Trade (Farrier)",
+            "Cool",
+            "Dodge",
+            "Endurance",
+            "Intimidate",
+            "Language (Battle)",
+            "Melee (Any)",
+            "Consume Alcohol",
+            "Leadership",
+            "Lore (Warfare)",
+            "Perception"
+          ],
+          "translation": [
+            "Атлетика",
+            "Обращение с животными",
+            "Усмирение животных",
+            "Лечение",
+            "Знание (геральдика)",
+            "Рукопашный бой (основное)",
+            "Рукопашный бой (кавалерийское)",
+            "Выживание",
+            "Верховая езда (лошади)",
+            "Ремесло (коваль)",
+            "Хладнокровие",
+            "Уклонение",
+            "Стойкость",
+            "Запугивание",
+            "Язык (боевой арго)",
+            "Рукопашный бой (любой)",
+            "Кутёж",
+            "Лидерство",
+            "Знание (военное дело)",
+            "Наблюдательность"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Furious Assault",
+            "Unshakable",
+            "Fearless (Any)",
+            "War Leader"
+          ],
+          "translation": [
+            "Яростный натиск",
+            "Стреляный боец",
+            "Бесстрашие (на выбор)",
+            "Военачальник"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Barding",
+            "Small Unit of White Wolf knights"
+          ],
+          "translation": [
+            "Конский доспех",
+            "Малый отряд рыцарей Белого Волка"
+          ]
+        },
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Knight of the White Wolf",
+          "translation": "Рыцарь Белого Волка"
+        }
+      }
+    },
+    "fIrReaJPxcCObh05": {
+      "type": "career",
+      "sourceName": "Knight of the Inner Circle",
+      "nativeRecordSha256": "41f6c3eefbdd4520cbf92fba8f2dddd25f22a27031cd1fb96ecb0acd4722928f",
+      "fields": {
+        "skills": {
+          "source": [
+            "Athletics",
+            "Animal Care",
+            "Charm Animal",
+            "Heal",
+            "Language (Classical)",
+            "Lore (Heraldry)",
+            "Lore (Any)",
+            "Melee (Basic)",
+            "Melee (Cavalry)",
+            "Ride (Horse)",
+            "Cool",
+            "Dodge",
+            "Endurance",
+            "Intimidate",
+            "Language (Battle)",
+            "Melee (Any)",
+            "Lore (Warfare)",
+            "Charm",
+            "Ranged (Any)",
+            "Leadership",
+            "Research",
+            "Secret Signs (Blazing Sun)",
+            "Lore (Any)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Обращение с животными",
+            "Усмирение животных",
+            "Лечение",
+            "Язык (классический)",
+            "Знание (геральдика)",
+            "Знание (любое)",
+            "Рукопашный бой (основное)",
+            "Рукопашный бой (кавалерийское)",
+            "Верховая езда (лошади)",
+            "Хладнокровие",
+            "Уклонение",
+            "Стойкость",
+            "Запугивание",
+            "Язык (боевой арго)",
+            "Рукопашный бой (любой)",
+            "Знание (военное дело)",
+            "Обаяние",
+            "Стрельба (на выбор)",
+            "Лидерство",
+            "Книжные изыскания",
+            "Тайные знаки (Сияющее Солнце)",
+            "Знание (любое)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Inspiring",
+            "Stout-hearted",
+            "Wealthy",
+            "Strike Mighty Blow"
+          ],
+          "translation": [
+            "Боевое рвение",
+            "Отважное сердце",
+            "Богач",
+            "Сильный удар"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Great Helm with Sun emblem",
+            "Squire",
+            "Large Unit of Knights or Several Small Units of Knights"
+          ],
+          "translation": [
+            "Большой шлем с эмблемой солнца",
+            "Оруженосец",
+            "Большой рыцарский отряд или несколько малых рыцарских отрядов"
+          ]
+        },
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Knight of the Blazing Sun",
+          "translation": "Рыцарь Сияющего Солнца"
+        }
+      }
+    },
+    "fUkza08rg5nl8XET": {
+      "type": "career",
+      "sourceName": "Freelance Captain",
+      "nativeRecordSha256": "2e1be5d7a3c6aac77495da950acf6ebb2a27d30af08dc16e56c85c95976421a2",
+      "fields": {
+        "skills": {
+          "source": [
+            "Athletics",
+            "Animal Care",
+            "Charm Animal",
+            "Consume Alcohol",
+            "Heal",
+            "Gossip",
+            "Melee (Cavalry)",
+            "Outdoor Survival",
+            "Ride (Horse)",
+            "Trade (Farrier)",
+            "Charm",
+            "Cool",
+            "Dodge",
+            "Endurance",
+            "Intimidate",
+            "Intuition",
+            "Melee (Any)",
+            "Haggle",
+            "Gamble",
+            "Leadership",
+            "Lore (Warfare)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Обращение с животными",
+            "Усмирение животных",
+            "Кутёж",
+            "Лечение",
+            "Сплетничество",
+            "Рукопашный бой (кавалерийское)",
+            "Выживание",
+            "Верховая езда (лошади)",
+            "Ремесло (коваль)",
+            "Обаяние",
+            "Хладнокровие",
+            "Уклонение",
+            "Стойкость",
+            "Запугивание",
+            "Интуиция",
+            "Рукопашный бой (любой)",
+            "Торговля",
+            "Азартные игры",
+            "Лидерство",
+            "Знание (военное дело)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Combat Master",
+            "Stout-hearted",
+            "Unshakable",
+            "War Leader"
+          ],
+          "translation": [
+            "Бывалый воин",
+            "Отважное сердце",
+            "Стреляный боец",
+            "Военачальник"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Barding",
+            "Small Retinue of Followers"
+          ],
+          "translation": [
+            "Конский доспех",
+            "Небольшая свита последователей"
+          ]
+        },
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Freelance",
+          "translation": "Вольный рыцарь"
+        }
+      }
+    },
+    "gCRiirLG9h9yxKzp": {
+      "type": "ammunition",
+      "sourceName": "Incendiary",
+      "nativeRecordSha256": "3409ed80f26cfd4657482fc0404fe5ae53c82700c26c4dc96ef33e330a12f957",
+      "fields": {
+        "range.value": {
+          "source": "As Weapon",
+          "translation": "Как у оружия"
+        }
+      }
+    },
+    "gCnCMl8nQVDdgsFj": {
+      "type": "career",
+      "sourceName": "Banner Captain",
+      "nativeRecordSha256": "8fb89d68b7832dd33614bb3db7427432d464c221ab6800117dbdf98f9c002d03",
+      "fields": {
+        "skills": {
+          "source": [
+            "Athletics",
+            "Climb",
+            "Consume Alcohol",
+            "Dodge",
+            "Endurance",
+            "Gamble",
+            "Language (Battle)",
+            "Language (Tilean)",
+            "Melee (Basic)",
+            "Melee (Polearm)",
+            "Cool",
+            "Gossip",
+            "Heal",
+            "Intimidate",
+            "Lore (Warfare)",
+            "Outdoor Survival",
+            "Haggle",
+            "Intuition",
+            "Leadership",
+            "Perception",
+            "Lore (Law)",
+            "Ride (Horse)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Лазание",
+            "Кутёж",
+            "Уклонение",
+            "Стойкость",
+            "Азартные игры",
+            "Язык (боевой арго)",
+            "Язык (тилейский)",
+            "Рукопашный бой (основное)",
+            "Рукопашный бой (древковое)",
+            "Хладнокровие",
+            "Сплетничество",
+            "Лечение",
+            "Запугивание",
+            "Знание (военное дело)",
+            "Выживание",
+            "Торговля",
+            "Интуиция",
+            "Лидерство",
+            "Наблюдательность",
+            "Знание (закон)",
+            "Верховая езда (лошади)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Inspiring",
+            "Unshakable",
+            "Very Resilient",
+            "War Leader"
+          ],
+          "translation": [
+            "Боевое рвение",
+            "Стреляный боец",
+            "Закалка",
+            "Военачальник"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Baton of Rank",
+            "Banner-Bearer",
+            "Light Warhorse",
+            "Quality Uniform",
+            "Plate Bracers and Leggings",
+            "Unit Banner"
+          ],
+          "translation": [
+            "Жезл командующего",
+            "Знаменосец",
+            "Боевой конь",
+            "Добротный мундир",
+            "Латные наручи и поножи",
+            "Знамя подразделения"
+          ]
+        },
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Pikeman",
+          "translation": "Пикенёр"
+        }
+      }
+    },
+    "h3yuJDWnixliXeBG": {
+      "type": "template",
+      "sourceName": "Infirm",
+      "nativeRecordSha256": "d76d57679b108a5240729f1c2a935b47a448edf46dcff680dddc16c3fd6d953d",
+      "fields": {
+        "skills.list": {
+          "source": [],
+          "translation": []
+        },
+        "talents.list": {
+          "source": [],
+          "translation": []
+        },
+        "trappings.options": {
+          "source": [],
+          "translation": []
+        }
+      }
+    },
+    "hRXoLcdkE97BBJlL": {
+      "type": "weapon",
+      "sourceName": "Hand Mortar",
+      "nativeRecordSha256": "ba9305225fffeec1ca61af75333c1a17d7562bf6bb0388d74da8a50e3ca4986c",
+      "fields": {
+        "range.value": {
+          "source": "30",
+          "translation": "30"
+        }
+      }
+    },
+    "ivuGhpoG9e9fN3Ks": {
+      "type": "weapon",
+      "sourceName": "Handgun",
+      "nativeRecordSha256": "8e01e5626ac7fe8e5f72216c09cd3bf82ded584d7c514f5904aba00386f05fea",
+      "fields": {
+        "range.value": {
+          "source": "50",
+          "translation": "50"
+        }
+      }
+    },
+    "jVXLYH6RexF1SUnP": {
+      "type": "weapon",
+      "sourceName": "Griffonsfoot Pistol",
+      "nativeRecordSha256": "33838758a49f3d8503f29faa905a046a66378d4791553a74160083633c6cb69a",
+      "fields": {
+        "range.value": {
+          "source": "10",
+          "translation": "10"
+        }
+      }
+    },
+    "jg9aBz9Jme3W5Mfi": {
+      "type": "career",
+      "sourceName": "Squire",
+      "nativeRecordSha256": "b041d34f01ee18e07cc2162d553de055710b509ab785b077702d307e30faebb5",
+      "fields": {
+        "skills": {
+          "source": [
+            "Athletics",
+            "Animal Care",
+            "Charm Animal",
+            "Heal",
+            "Lore (Empire)",
+            "Lore (Heraldry)",
+            "Melee (Basic)",
+            "Melee (Cavalry)",
+            "Ride (Horse)",
+            "Trade (Farrier)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Обращение с животными",
+            "Усмирение животных",
+            "Лечение",
+            "Знание (Империя)",
+            "Знание (геральдика)",
+            "Рукопашный бой (основное)",
+            "Рукопашный бой (кавалерийское)",
+            "Верховая езда (лошади)",
+            "Ремесло (коваль)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Etiquette (any)",
+            "Roughrider",
+            "Sturdy",
+            "Warrior Born"
+          ],
+          "translation": [
+            "Этикет (на выбор)",
+            "Выездка",
+            "Бугай",
+            "Прирождённый воин"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Leather Jack",
+            "Mail Shirt",
+            "Riding Horse with Saddle and Tack",
+            "Shield",
+            "Trade Tools (Farrier)"
+          ],
+          "translation": [
+            "Кожаная куртка",
+            "Кольчужная рубаха",
+            "Верховая лошадь с седлом и снаряжением",
+            "Щит",
+            "Рабочие инструменты (коваль)"
+          ]
+        },
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Knight Panther",
+          "translation": "Рыцарь Пантеры"
+        }
+      }
+    },
+    "jrFIFLhyOYwcyMUl": {
+      "type": "talent",
+      "sourceName": "Flee!",
+      "nativeRecordSha256": "36802b111a2e2eef9036d9ea1446422bb8a538bc7797ff990ec0ecf68b12002e",
+      "fields": {
+        "tests.value": {
+          "source": "Athletics when fleeing or when the Quarry in a pursuit",
+          "translation": "Атлетика при бегстве или в роли беглеца в погоне"
+        }
+      }
+    },
+    "jye5iBx4DNdOtqfB": {
+      "type": "weapon",
+      "sourceName": "Ballista",
+      "nativeRecordSha256": "70d2ec6d4bca814f2818f013f3092f9a13f7d603fe2ea26394125ffbe722ab0d",
+      "fields": {
+        "range.value": {
+          "source": "150",
+          "translation": "150"
+        }
+      }
+    },
+    "kIxfFhzCZIBsn2Y7": {
+      "type": "career",
+      "sourceName": "Lance",
+      "nativeRecordSha256": "dab2e2f2f343634018c09cae8c969421b0138bda930e5377c4607be9ee69daa7",
+      "fields": {
+        "skills": {
+          "source": [
+            "Animal Care",
+            "Dodge",
+            "Endurance",
+            "Haggle",
+            "Heal",
+            "Language (Battle)",
+            "Melee (Basic)",
+            "Outdoor Survival",
+            "Ranged (Throwing)",
+            "Ride (Horse)",
+            "Charm",
+            "Consume Alcohol",
+            "Gamble",
+            "Gossip",
+            "Melee (Cavalry)",
+            "Ranged (Bow)",
+            "Drive",
+            "Intuition",
+            "Leadership",
+            "Lore (Warfare)"
+          ],
+          "translation": [
+            "Обращение с животными",
+            "Уклонение",
+            "Стойкость",
+            "Торговля",
+            "Лечение",
+            "Язык (боевой арго)",
+            "Рукопашный бой (основное)",
+            "Выживание",
+            "Стрельба (метательное)",
+            "Верховая езда (лошади)",
+            "Обаяние",
+            "Кутёж",
+            "Азартные игры",
+            "Сплетничество",
+            "Рукопашный бой (кавалерийское)",
+            "Стрельба (луки)",
+            "Вождение",
+            "Интуиция",
+            "Лидерство",
+            "Знание (военное дело)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Combat Reflexes",
+            "Rapid Reload",
+            "Seasoned Traveller",
+            "Trick Riding"
+          ],
+          "translation": [
+            "Быстрая реакция",
+            "Быстрая перезарядка",
+            "Бывалый путешественник",
+            "Лихой наездник"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Lance",
+            "Mail Chausses",
+            "Squire",
+            "Page"
+          ],
+          "translation": [
+            "Командир копья",
+            "Кольчужные чулки",
+            "Оруженосец",
+            "Паж"
+          ]
+        },
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Light Cavalry",
+          "translation": "Лёгкий всадник"
+        }
+      }
+    },
+    "kWVF7ciQmvzs9LxV": {
+      "type": "career",
+      "sourceName": "Halberdier",
+      "nativeRecordSha256": "9f198891c136edf27639cf0dc0eb5c6bd9675ae81e6349563236378d6917088f",
+      "fields": {
+        "skills": {
+          "source": [
+            "Athletics",
+            "Consume Alcohol",
+            "Cool",
+            "Dodge",
+            "Endurance",
+            "Language (Battle)",
+            "Melee (Basic)",
+            "Melee (Polearm)",
+            "Perform (Parade)",
+            "Play (Drum)",
+            "Climb",
+            "Gamble",
+            "Gossip",
+            "Intimidate",
+            "Outdoor Survival",
+            "Perception"
+          ],
+          "translation": [
+            "Атлетика",
+            "Кутёж",
+            "Хладнокровие",
+            "Уклонение",
+            "Стойкость",
+            "Язык (боевой арго)",
+            "Рукопашный бой (основное)",
+            "Рукопашный бой (древковое)",
+            "Лицедейство (строевые выступления)",
+            "Музыка (барабан)",
+            "Лазание",
+            "Азартные игры",
+            "Сплетничество",
+            "Запугивание",
+            "Выживание",
+            "Наблюдательность"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Enclosed Fighter",
+            "Etiquette (Soldiers)",
+            "Fearless (any)",
+            "Strike Mighty Blow"
+          ],
+          "translation": [
+            "Тесный контакт",
+            "Этикет (солдаты)",
+            "Бесстрашие (на выбор)",
+            "Сильный удар"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Metal Breastplate",
+            "Helmet",
+            "Quality Halberd"
+          ],
+          "translation": [
+            "Металлическая кираса",
+            "Шлем",
+            "Качественная алебарда"
+          ]
+        },
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Halberdier",
+          "translation": "Алебардист"
+        }
+      }
+    },
+    "lFmeSv4eJBnoODzG": {
+      "type": "career",
+      "sourceName": "Archer",
+      "nativeRecordSha256": "ba76b820ddae60c47b5a4ce9da5763872a39aa300d6f77d4f4bfbc3550cb2299",
+      "fields": {
+        "skills": {
+          "source": [
+            "Athletics",
+            "Climb",
+            "Consume Alcohol",
+            "Dodge",
+            "Endurance",
+            "Language (Battle)",
+            "Perception",
+            "Play (Horn)",
+            "Ranged (Bow)",
+            "Stealth (Rural)",
+            "Gamble",
+            "Gossip",
+            "Melee (Basic)",
+            "Outdoor Survival",
+            "Track",
+            "Trade (Fletcher)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Лазание",
+            "Кутёж",
+            "Уклонение",
+            "Стойкость",
+            "Язык (боевой арго)",
+            "Наблюдательность",
+            "Музицирование (рожок)",
+            "Стрельба (луки)",
+            "Скрытность (сельская местность)",
+            "Азартные игры",
+            "Сплетничество",
+            "Рукопашный бой (основное)",
+            "Выживание",
+            "Выслеживание",
+            "Ремесло (стрелодел)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Drilled",
+            "Etiquette (Soldiers)",
+            "Marksman",
+            "Sure Shot"
+          ],
+          "translation": [
+            "Строевая подготовка",
+            "Этикет (солдаты)",
+            "Меткость",
+            "Верный выстрел"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Headgear",
+            "Sword",
+            "Quality Bow"
+          ],
+          "translation": [
+            "Головной убор",
+            "Меч",
+            "Качественный лук"
+          ]
+        },
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Archer",
+          "translation": "Лучник"
+        }
+      }
+    },
+    "lN4K2kCeInZf6wIL": {
+      "type": "ammunition",
+      "sourceName": "Large Bullet and Powder",
+      "nativeRecordSha256": "d69ea96e4993ecf6d6427f82c51c6efce4f1e05a8d8fd7a99cd272282a4d9885",
+      "fields": {
+        "range.value": {
+          "source": "As Weapon",
+          "translation": "Как у оружия"
+        }
+      }
+    },
+    "lQQZZ46r7KYujIWs": {
+      "type": "ammunition",
+      "sourceName": "Stone",
+      "nativeRecordSha256": "b0a96610f75b07f34dec124e69b043c55fcf77ea72e9082d36210174a697150b",
+      "fields": {
+        "range.value": {
+          "source": "As weapon",
+          "translation": "как у оружия"
+        }
+      }
+    },
+    "lRhNbgNbAQiPkO4w": {
+      "type": "career",
+      "sourceName": "Handgunner Sergeant",
+      "nativeRecordSha256": "8c48683a6b5442af225ed98462fe25f3f1880615e04a44997044ecf43f20d03b",
+      "fields": {
+        "skills": {
+          "source": [
+            "Athletics",
+            "Consume Alcohol",
+            "Cool",
+            "Dodge",
+            "Endurance",
+            "Language (Battle)",
+            "Melee (Basic)",
+            "Perception",
+            "Play (Flute)",
+            "Ranged (Blackpowder)",
+            "Climb",
+            "Gamble",
+            "Gossip",
+            "Intuition",
+            "Outdoor Survival",
+            "Trade (Gunsmith)",
+            "Leadership",
+            "Navigation",
+            "Ranged (Engineer)",
+            "Ride (Horse)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Кутёж",
+            "Хладнокровие",
+            "Уклонение",
+            "Стойкость",
+            "Язык (боевой арго)",
+            "Рукопашный бой (основное)",
+            "Наблюдательность",
+            "Музицирование (флейта)",
+            "Стрельба (пороховое)",
+            "Лазание",
+            "Азартные игры",
+            "Сплетничество",
+            "Интуиция",
+            "Выживание",
+            "Ремесло (ружейник)",
+            "Лидерство",
+            "Ориентирование",
+            "Стрельба (инженерное)",
+            "Верховая езда (лошади)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Combat Aware",
+            "Sharpshooter",
+            "Sure Shot",
+            "Unshakable"
+          ],
+          "translation": [
+            "Бдительность",
+            "Отличный стрелок",
+            "Верный выстрел",
+            "Стреляный боец"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Symbol of Rank",
+            "Quality Uniform"
+          ],
+          "translation": [
+            "Знак звания",
+            "Добротный мундир"
+          ]
+        },
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Handgunner",
+          "translation": "Аркебузир"
+        }
+      }
+    },
+    "lvE2Z9UrcqBPSCYC": {
+      "type": "career",
+      "sourceName": "Archer Sergeant",
+      "nativeRecordSha256": "d67eb0f2689b2eb8df138bd6688529dabb19d812a77f16cc38d2e115d6477dad",
+      "fields": {
+        "skills": {
+          "source": [
+            "Athletics",
+            "Climb",
+            "Consume Alcohol",
+            "Dodge",
+            "Endurance",
+            "Language (Battle)",
+            "Perception",
+            "Play (Horn)",
+            "Ranged (Bow)",
+            "Stealth (Rural)",
+            "Gamble",
+            "Gossip",
+            "Melee (Basic)",
+            "Outdoor Survival",
+            "Track",
+            "Trade (Fletcher)",
+            "Cool",
+            "Leadership",
+            "Navigation",
+            "Ride (Horse)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Лазание",
+            "Кутёж",
+            "Уклонение",
+            "Стойкость",
+            "Язык (боевой арго)",
+            "Наблюдательность",
+            "Музицирование (рожок)",
+            "Стрельба (луки)",
+            "Скрытность (сельская местность)",
+            "Азартные игры",
+            "Сплетничество",
+            "Рукопашный бой (основное)",
+            "Выживание",
+            "Выслеживание",
+            "Ремесло (стрелодел)",
+            "Хладнокровие",
+            "Лидерство",
+            "Ориентирование",
+            "Верховая езда (лошади)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Combat Aware",
+            "Sharpshooter",
+            "Sniper",
+            "Unshakable"
+          ],
+          "translation": [
+            "Бдительность",
+            "Отличный стрелок",
+            "Снайпер",
+            "Стреляный боец"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Symbol of Rank",
+            "Quality Uniform"
+          ],
+          "translation": [
+            "Знак звания",
+            "Добротный мундир"
+          ]
+        },
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Archer",
+          "translation": "Лучник"
+        }
+      }
+    },
+    "n5Bd11UJlw3h4TUN": {
+      "type": "career",
+      "sourceName": "Handgunner",
+      "nativeRecordSha256": "af130a993d5bba988d4e65160f1c875aac76d5b2762b64da040d426c2ef252ea",
+      "fields": {
+        "skills": {
+          "source": [
+            "Athletics",
+            "Consume Alcohol",
+            "Cool",
+            "Dodge",
+            "Endurance",
+            "Language (Battle)",
+            "Melee (Basic)",
+            "Perception",
+            "Play (Flute)",
+            "Ranged (Blackpowder)",
+            "Climb",
+            "Gamble",
+            "Gossip",
+            "Intuition",
+            "Outdoor Survival",
+            "Trade (Gunsmith)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Кутёж",
+            "Хладнокровие",
+            "Уклонение",
+            "Стойкость",
+            "Язык (боевой арго)",
+            "Рукопашный бой (основное)",
+            "Наблюдательность",
+            "Музицирование (флейта)",
+            "Стрельба (пороховое)",
+            "Лазание",
+            "Азартные игры",
+            "Сплетничество",
+            "Интуиция",
+            "Выживание",
+            "Ремесло (ружейник)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Drilled",
+            "Etiquette (Soldiers)",
+            "Fast Shot",
+            "Rapid Reload"
+          ],
+          "translation": [
+            "Строевая подготовка",
+            "Этикет (солдаты)",
+            "Быстрый выстрел",
+            "Быстрая перезарядка"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Large Feathered Hat",
+            "Quality Handgun"
+          ],
+          "translation": [
+            "Большая шляпа с пером",
+            "Качественное ружьё"
+          ]
+        },
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Handgunner",
+          "translation": "Аркебузир"
+        }
+      }
+    },
+    "nW5qFb9xhneMwxsF": {
+      "type": "prayer",
+      "sourceName": "Command the Legion",
+      "nativeRecordSha256": "afab641948992a5b3b3098222a80d3663197635c3b6eb50c6631e3cf45f204fe",
+      "fields": {
+        "range.value": {
+          "source": "See text",
+          "translation": "См. текст"
+        },
+        "target.value": {
+          "source": "Any ally",
+          "translation": "любой союзник"
+        },
+        "duration.value": {
+          "source": "Instant",
+          "translation": "Мгновенно"
+        }
+      }
+    },
+    "oagaHJdFVzKVuhyx": {
+      "type": "career",
+      "sourceName": "Camp Chief",
+      "nativeRecordSha256": "7d464a34a73c916045938ca6305a357eb8a765fe082719a1458557ff17757e5c",
+      "fields": {
+        "skills": {
+          "source": [
+            "Charm",
+            "Consume Alcohol",
+            "Dodge",
+            "Entertain (Any)",
+            "Gossip",
+            "Haggle",
+            "Melee (Any)",
+            "Outdoor Survival",
+            "Perception",
+            "Perform (Dance)",
+            "Athletics",
+            "Bribery",
+            "Endurance",
+            "Gamble",
+            "Ranged (Any)",
+            "Stealth (Rural)",
+            "Cool",
+            "Intimidate",
+            "Intuition",
+            "Language (Any)",
+            "Evaluate",
+            "Leadership"
+          ],
+          "translation": [
+            "Обаяние",
+            "Кутёж",
+            "Уклонение",
+            "Артистизм (любой)",
+            "Сплетничество",
+            "Торговля",
+            "Рукопашный бой (любой)",
+            "Выживание",
+            "Наблюдательность",
+            "Выступление (танец)",
+            "Атлетика",
+            "Подкуп",
+            "Стойкость",
+            "Азартные игры",
+            "Стрельба (на выбор)",
+            "Скрытность (сельская местность)",
+            "Хладнокровие",
+            "Запугивание",
+            "Интуиция",
+            "Язык (любой)",
+            "Оценка",
+            "Лидерство"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Inspiring",
+            "Public Speaker",
+            "Stout-hearted",
+            "Strong-Minded"
+          ],
+          "translation": [
+            "Боевое рвение",
+            "Оратор",
+            "Отважное сердце",
+            "Твёрдая воля"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Riding Horse with Saddle and Tack",
+            "Ring of Camp Followers"
+          ],
+          "translation": [
+            "Верховая лошадь с седлом и снаряжением",
+            "Круг маркитантов"
+          ]
+        },
+        "class.value": {
+          "source": "Rangers",
+          "translation": "Странники"
+        },
+        "careergroup.value": {
+          "source": "Camp Follower",
+          "translation": "Маркитант"
+        }
+      }
+    },
+    "oxYPBR9zZdyBSAQL": {
+      "type": "career",
+      "sourceName": "Warrior Priest",
+      "nativeRecordSha256": "b90b9953af42beaf05c24c3af6df13db872019d8952e29030cb94b22e1ede842",
+      "fields": {
+        "skills": {
+          "source": [
+            "Cool",
+            "Dodge",
+            "Language (Battle)",
+            "Leadership",
+            "Lore (Warfare)",
+            "Lore (Theology)",
+            "Melee (Basic)",
+            "Melee (Polearm)",
+            "Perception",
+            "Pray",
+            "Charm",
+            "Entertain (Speeches)",
+            "Heal",
+            "Intuition",
+            "Melee (Any)",
+            "Ranged (Any)"
+          ],
+          "translation": [
+            "Хладнокровие",
+            "Уклонение",
+            "Язык (боевой арго)",
+            "Лидерство",
+            "Знание (военное дело)",
+            "Знание (теология)",
+            "Рукопашный бой (основное)",
+            "Рукопашный бой (древковое)",
+            "Наблюдательность",
+            "Молитвословие",
+            "Обаяние",
+            "Артистизм (речи)",
+            "Лечение",
+            "Интуиция",
+            "Рукопашный бой (любой)",
+            "Стрельба (на выбор)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Drilled",
+            "Inspiring",
+            "Invoke (Myrmidia)",
+            "Shieldsman"
+          ],
+          "translation": [
+            "Строевая подготовка",
+            "Боевое рвение",
+            "Божественное вмешательство (Мирмидия)",
+            "Щитоносец"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Breastplate & Helmet",
+            "Shield"
+          ],
+          "translation": [
+            "Кираса и шлем",
+            "Щит"
+          ]
+        },
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Priest of Myrmidia",
+          "translation": "Жрец Мирмидии"
+        }
+      }
+    },
+    "pGDlyeqgEQpmyXgo": {
+      "type": "career",
+      "sourceName": "Priest Sergeant",
+      "nativeRecordSha256": "6e1deeb7ece34639528af50a35d854b1025ac61cbed86d91445cd98014cc209e",
+      "fields": {
+        "skills": {
+          "source": [
+            "Cool",
+            "Dodge",
+            "Language (Battle)",
+            "Leadership",
+            "Lore (Warfare)",
+            "Lore (Theology)",
+            "Melee (Basic)",
+            "Melee (Polearm)",
+            "Perception",
+            "Pray",
+            "Charm",
+            "Entertain (Speeches)",
+            "Heal",
+            "Intuition",
+            "Melee (Any)",
+            "Ranged (Any)",
+            "Lore (Any)",
+            "Melee (Any)",
+            "Research",
+            "Trade (Weaponsmith or Armourer)"
+          ],
+          "translation": [
+            "Хладнокровие",
+            "Уклонение",
+            "Язык (боевой арго)",
+            "Лидерство",
+            "Знание (военное дело)",
+            "Знание (теология)",
+            "Рукопашный бой (основное)",
+            "Рукопашный бой (древковое)",
+            "Наблюдательность",
+            "Молитвословие",
+            "Обаяние",
+            "Артистизм (речи)",
+            "Лечение",
+            "Интуиция",
+            "Рукопашный бой (любой)",
+            "Стрельба (на выбор)",
+            "Знание (любое)",
+            "Рукопашный бой (любой)",
+            "Книжные изыскания",
+            "Ремесло (оружейник или бронник)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Bookish",
+            "Holy Visions",
+            "Pure Soul",
+            "Stout-hearted"
+          ],
+          "translation": [
+            "Книжный червь",
+            "Видения свыше",
+            "Духовная чистота",
+            "Отважное сердце"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Full Plate Armour"
+          ],
+          "translation": [
+            "Полный латный доспех"
+          ]
+        },
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Priest of Myrmidia",
+          "translation": "Жрец Мирмидии"
+        }
+      }
+    },
+    "pu2OkOWm15zEqWzz": {
+      "type": "weapon",
+      "sourceName": "Pistol",
+      "nativeRecordSha256": "50611a9abec456148d73ba84c6d86362ebb47e3e6c95cade66e78bec26b4ed76",
+      "fields": {
+        "range.value": {
+          "source": "20",
+          "translation": "20"
+        }
+      }
+    },
+    "s0mBvaAbe6PLUPZb": {
+      "type": "weapon",
+      "sourceName": "Pepperbox",
+      "nativeRecordSha256": "4b7107e8e26f1be3efb914cfe7709b9f4cee53c9f59e4f4af73c64dd0cea25c9",
+      "fields": {
+        "range.value": {
+          "source": "10",
+          "translation": "10"
+        }
+      }
+    },
+    "sABssWnXtXiBn3kS": {
+      "type": "career",
+      "sourceName": "Surveyor",
+      "nativeRecordSha256": "de4c0ff545336ef42c3e91fcb2f556c3aef6128a672ceaa869a9ebc2f41e51ce",
+      "fields": {
+        "skills": {
+          "source": [
+            "Art (Cartography)",
+            "Climb",
+            "Evaluate",
+            "Lore (Geography)",
+            "Melee (Basic)",
+            "Navigation",
+            "Outdoor Survival",
+            "Perception",
+            "Stealth (Rural)",
+            "Trade (Cartography)"
+          ],
+          "translation": [
+            "Искусство (картография)",
+            "Лазание",
+            "Оценка",
+            "Знание (география)",
+            "Рукопашный бой (основное)",
+            "Ориентирование",
+            "Выживание",
+            "Наблюдательность",
+            "Скрытность (сельская местность)",
+            "Ремесло (картография)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Artistic",
+            "Orientation",
+            "Read/Write",
+            "Rover"
+          ],
+          "translation": [
+            "Искусник",
+            "Чувство направления",
+            "Грамотность",
+            "Скиталец"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Vellum",
+            "Writing Kit"
+          ],
+          "translation": [
+            "Велень",
+            "Писчий набор"
+          ]
+        },
+        "class.value": {
+          "source": "Academics",
+          "translation": "Книгочеи"
+        },
+        "careergroup.value": {
+          "source": "Cartographer",
+          "translation": "Картограф"
+        }
+      }
+    },
+    "scVTPVyDDbli4WZL": {
+      "type": "template",
+      "sourceName": "Reformed Rogue",
+      "nativeRecordSha256": "5055bcc7b1b491437c5616f2f51e05125e5a853a0fac4063ff75b1fb46dd5445",
+      "fields": {
+        "skills.list": {
+          "source": [
+            {
+              "name": "Perception",
+              "advances": 10,
+              "group": null,
+              "specialisations": null
+            },
+            {
+              "name": "Sleight of Hand",
+              "advances": 10,
+              "group": null,
+              "specialisations": null
+            },
+            {
+              "name": "Stealth (Urban)",
+              "advances": 10,
+              "group": null,
+              "specialisations": null
+            }
+          ],
+          "translation": [
+            {
+              "name": "Наблюдательность",
+              "advances": 10,
+              "group": null,
+              "specialisations": null
+            },
+            {
+              "name": "Ловкость рук",
+              "advances": 10,
+              "group": null,
+              "specialisations": null
+            },
+            {
+              "name": "Скрытность (города)",
+              "advances": 10,
+              "group": null,
+              "specialisations": null
+            }
+          ]
+        },
+        "talents.list": {
+          "source": [
+            {
+              "name": "Criminal",
+              "advances": null,
+              "group": null
+            },
+            {
+              "name": "Etiquette (Criminals)",
+              "advances": null,
+              "group": null
+            }
+          ],
+          "translation": [
+            {
+              "name": "Преступник",
+              "advances": null,
+              "group": null
+            },
+            {
+              "name": "Этикет (преступники)",
+              "advances": null,
+              "group": null
+            }
+          ]
+        },
+        "trappings.options": {
+          "source": [
+            {
+              "type": "item",
+              "id": "fW99W5eojsCNypFY",
+              "name": "Rope, 10 yards",
+              "documentId": "horFAtaDz0EbuY3R",
+              "diff": {},
+              "idType": "id",
+              "filters": []
+            },
+            {
+              "type": "item",
+              "id": "sERuuGYg8722ly3g",
+              "name": "Lock Picks",
+              "documentId": "oGzxLBKOwJ8C0q3E",
+              "diff": {},
+              "idType": "id",
+              "filters": []
+            },
+            {
+              "type": "item",
+              "name": "Mask",
+              "id": "odTY4gVrxPa5JEsl",
+              "idType": "id",
+              "documentId": "ZLIG9CAgCgIa38hU",
+              "diff": {},
+              "filters": []
+            }
+          ],
+          "translation": [
+            {
+              "type": "item",
+              "id": "fW99W5eojsCNypFY",
+              "name": "Верёвка (10 ярдов)",
+              "documentId": "horFAtaDz0EbuY3R",
+              "diff": {},
+              "idType": "id",
+              "filters": []
+            },
+            {
+              "type": "item",
+              "id": "sERuuGYg8722ly3g",
+              "name": "Набор отмычек",
+              "documentId": "oGzxLBKOwJ8C0q3E",
+              "diff": {},
+              "idType": "id",
+              "filters": []
+            },
+            {
+              "type": "item",
+              "name": "Маска",
+              "id": "odTY4gVrxPa5JEsl",
+              "idType": "id",
+              "documentId": "ZLIG9CAgCgIa38hU",
+              "diff": {},
+              "filters": []
+            }
+          ]
+        }
+      }
+    },
+    "tJub0gWg0ra3KmCU": {
+      "type": "career",
+      "sourceName": "First Eagle",
+      "nativeRecordSha256": "375df7c8f6f2a9c0a4e86ee58464d9eb48e292b6fb7abfe1d14bdbf8022890bd",
+      "fields": {
+        "skills": {
+          "source": [
+            "Cool",
+            "Dodge",
+            "Language (Battle)",
+            "Leadership",
+            "Lore (Warfare)",
+            "Lore (Theology)",
+            "Melee (Basic)",
+            "Melee (Polearm)",
+            "Perception",
+            "Pray"
+          ],
+          "translation": [
+            "Хладнокровие",
+            "Уклонение",
+            "Язык (боевой арго)",
+            "Лидерство",
+            "Знание (военное дело)",
+            "Знание (теология)",
+            "Рукопашный бой (основное)",
+            "Рукопашный бой (древковое)",
+            "Наблюдательность",
+            "Молитвословие"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Bless (Myrmidia)",
+            "Combat Aware",
+            "Etiquette (Cultists)",
+            "Read/Write",
+            ""
+          ],
+          "translation": [
+            "Благословение (Мирмидия)",
+            "Бдительность",
+            "Этикет (культисты)",
+            "Грамотность",
+            ""
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Myrmidian Holy Book",
+            "Leather Jerkin",
+            "Myrmidian Icon",
+            "White Robes",
+            "Spear"
+          ],
+          "translation": [
+            "Священная книга Мирмидии",
+            "Кожаная жилетка",
+            "Образ Мирмидии",
+            "Белые одеяния",
+            "Копье"
+          ]
+        },
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Priest of Myrmidia",
+          "translation": "Жрец Мирмидии"
+        }
+      }
+    },
+    "tRj53wr26l4JCtjB": {
+      "type": "career",
+      "sourceName": "First Knight",
+      "nativeRecordSha256": "0a4790870043b25c260dbbefe922710408e0117f785f3fb1a2260a908c32db2d",
+      "fields": {
+        "skills": {
+          "source": [
+            "Athletics",
+            "Animal Care",
+            "Charm Animal",
+            "Heal",
+            "Lore (Empire)",
+            "Lore (Heraldry)",
+            "Melee (Basic)",
+            "Melee (Cavalry)",
+            "Ride (Horse)",
+            "Trade (Farrier)",
+            "Cool",
+            "Dodge",
+            "Endurance",
+            "Intimidate",
+            "Language (Battle)",
+            "Melee (Any)",
+            "Charm",
+            "Language (Any)",
+            "Leadership",
+            "Lore (Warfare)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Обращение с животными",
+            "Усмирение животных",
+            "Лечение",
+            "Знание (Империя)",
+            "Знание (геральдика)",
+            "Рукопашный бой (основное)",
+            "Рукопашный бой (кавалерийское)",
+            "Верховая езда (лошади)",
+            "Ремесло (коваль)",
+            "Хладнокровие",
+            "Уклонение",
+            "Стойкость",
+            "Запугивание",
+            "Язык (боевой арго)",
+            "Рукопашный бой (любой)",
+            "Обаяние",
+            "Язык (любой)",
+            "Лидерство",
+            "Знание (военное дело)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Fearless (Chaos)",
+            "Stout-hearted",
+            "Unshakable",
+            "War Leader"
+          ],
+          "translation": [
+            "Бесстрашие (Хаос)",
+            "Отважное сердце",
+            "Стреляный боец",
+            "Военачальник"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Barding",
+            "Small Unit of Knights Panther"
+          ],
+          "translation": [
+            "Конский доспех",
+            "Малый отряд рыцарей Пантеры"
+          ]
+        },
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Knight Panther",
+          "translation": "Рыцарь Пантеры"
+        }
+      }
+    },
+    "uflB9xOi4e9rlbdc": {
+      "type": "prayer",
+      "sourceName": "Know Your Enemy",
+      "nativeRecordSha256": "85197f0db8f67f5bfd8895bcd2eb311476375eaee6be3c94463d36165f22d4a2",
+      "fields": {
+        "range.value": {
+          "source": "Willpower Yards",
+          "translation": "Сила воли ярдов"
+        },
+        "target.value": {
+          "source": "1",
+          "translation": "1"
+        },
+        "duration.value": {
+          "source": "Instant",
+          "translation": "Мгновенно"
+        }
+      }
+    },
+    "umOvfObukES6LRvT": {
+      "type": "weapon",
+      "sourceName": "Gun Axe",
+      "nativeRecordSha256": "1ca5beb160bd584e99bb0f8d459c4ab6acf60e326975903cd077b9e5c06b9f4b",
+      "fields": {
+        "range.value": {
+          "source": "30",
+          "translation": "30"
+        }
+      }
+    },
+    "vdRsYrOg7AEUOY1B": {
+      "type": "career",
+      "sourceName": "Hochmeister",
+      "nativeRecordSha256": "476e9daaad5d4ab179b705fda9a680e3f8515f0d8b957747705b5662ad540660",
+      "fields": {
+        "skills": {
+          "source": [
+            "Athletics",
+            "Animal Care",
+            "Charm Animal",
+            "Heal",
+            "Language (Classical)",
+            "Lore (Heraldry)",
+            "Lore (Any)",
+            "Melee (Basic)",
+            "Melee (Cavalry)",
+            "Ride (Horse)",
+            "Cool",
+            "Dodge",
+            "Endurance",
+            "Intimidate",
+            "Language (Battle)",
+            "Melee (Any)",
+            "Lore (Warfare)",
+            "Charm",
+            "Ranged (Any)",
+            "Leadership",
+            "Research"
+          ],
+          "translation": [
+            "Атлетика",
+            "Обращение с животными",
+            "Усмирение животных",
+            "Лечение",
+            "Язык (классический)",
+            "Знание (геральдика)",
+            "Знание (любое)",
+            "Рукопашный бой (основное)",
+            "Рукопашный бой (кавалерийское)",
+            "Верховая езда (лошади)",
+            "Хладнокровие",
+            "Уклонение",
+            "Стойкость",
+            "Запугивание",
+            "Язык (боевой арго)",
+            "Рукопашный бой (любой)",
+            "Знание (военное дело)",
+            "Обаяние",
+            "Стрельба (на выбор)",
+            "Лидерство",
+            "Книжные изыскания"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Fearless (Any)",
+            "War Leader",
+            "Disarm",
+            "Unshakable"
+          ],
+          "translation": [
+            "Бесстрашие (на выбор)",
+            "Военачальник",
+            "Разоружение",
+            "Стреляный боец"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Barding",
+            "Small Unit of Blazing Sun knights"
+          ],
+          "translation": [
+            "Конский доспех",
+            "Малый отряд рыцарей Сияющего Солнца"
+          ]
+        },
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Knight of the Blazing Sun",
+          "translation": "Рыцарь Сияющего Солнца"
+        }
+      }
+    },
+    "vwvprQOKH9Rtti4b": {
+      "type": "weapon",
+      "sourceName": "Repeater Handgun",
+      "nativeRecordSha256": "7a93490d0d8ae2e0f29bf0ab05adcf949484588eea88524f433b800def801544",
+      "fields": {
+        "range.value": {
+          "source": "30",
+          "translation": "30"
+        }
+      }
+    },
+    "xQ9JREArZkDHi5g0": {
+      "type": "career",
+      "sourceName": "Company Commander (Inner Circle)",
+      "nativeRecordSha256": "1a2444a6cd22ba5a0447b8f031ef8596f7e686420ac22427c606249babaa12c4",
+      "fields": {
+        "skills": {
+          "source": [
+            "Athletics",
+            "Animal Care",
+            "Charm Animal",
+            "Heal",
+            "Lore (Empire)",
+            "Lore (Heraldry)",
+            "Melee (Basic)",
+            "Melee (Cavalry)",
+            "Ride (Horse)",
+            "Trade (Farrier)",
+            "Cool",
+            "Dodge",
+            "Endurance",
+            "Intimidate",
+            "Language (Battle)",
+            "Melee (Any)",
+            "Charm",
+            "Language (Any)",
+            "Leadership",
+            "Lore (Warfare)",
+            "Secret Signs (Knights Panther)",
+            "Lore (Any)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Обращение с животными",
+            "Усмирение животных",
+            "Лечение",
+            "Знание (Империя)",
+            "Знание (геральдика)",
+            "Рукопашный бой (основное)",
+            "Рукопашный бой (кавалерийское)",
+            "Верховая езда (лошади)",
+            "Ремесло (коваль)",
+            "Хладнокровие",
+            "Уклонение",
+            "Стойкость",
+            "Запугивание",
+            "Язык (боевой арго)",
+            "Рукопашный бой (любой)",
+            "Обаяние",
+            "Язык (любой)",
+            "Лидерство",
+            "Знание (военное дело)",
+            "Тайные знаки (рыцари Пантеры)",
+            "Знание (любое)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Disarm",
+            "Inspiring",
+            "Iron Will",
+            "Strike to Injure"
+          ],
+          "translation": [
+            "Разоружение",
+            "Боевое рвение",
+            "Железная воля",
+            "Безжалостный удар"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Squire",
+            "Large Unit of Knights Panther or Several Small Units of Knights"
+          ],
+          "translation": [
+            "Оруженосец",
+            "Большой отряд рыцарей Пантеры или несколько малых рыцарских отрядов"
+          ]
+        },
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Knight Panther",
+          "translation": "Рыцарь Пантеры"
+        }
+      }
+    },
+    "xvMebzMBlcfjWGEa": {
+      "type": "ammunition",
+      "sourceName": "Improvised Shot and Powder",
+      "nativeRecordSha256": "c5af6dd1b2cd2472e5a1db3419548517c94d6a9515d1f814a6bec78485c5d51a",
+      "fields": {
+        "range.value": {
+          "source": "Half weapon",
+          "translation": "Половина дальности оружия"
+        }
+      }
+    },
+    "xzX2um8gc1xonixU": {
+      "type": "career",
+      "sourceName": "Light Cavalry",
+      "nativeRecordSha256": "c779959766f4f84eb3c7dc972e491ceb77051150564ec5dbe840555c16f72aa4",
+      "fields": {
+        "skills": {
+          "source": [
+            "Animal Care",
+            "Dodge",
+            "Endurance",
+            "Haggle",
+            "Heal",
+            "Language (Battle)",
+            "Melee (Basic)",
+            "Outdoor Survival",
+            "Ranged (Throwing)",
+            "Ride (Horse)",
+            "Charm",
+            "Consume Alcohol",
+            "Gamble",
+            "Gossip",
+            "Melee (Cavalry)",
+            "Ranged (Bow)"
+          ],
+          "translation": [
+            "Обращение с животными",
+            "Уклонение",
+            "Стойкость",
+            "Торговля",
+            "Лечение",
+            "Язык (боевой арго)",
+            "Рукопашный бой (основное)",
+            "Выживание",
+            "Стрельба (метательное)",
+            "Верховая езда (лошади)",
+            "Обаяние",
+            "Кутёж",
+            "Азартные игры",
+            "Сплетничество",
+            "Рукопашный бой (кавалерийское)",
+            "Стрельба (луки)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Combat Aware",
+            "Orientation",
+            "Rover",
+            "Roughrider"
+          ],
+          "translation": [
+            "Бдительность",
+            "Чувство направления",
+            "Скиталец",
+            "Выездка"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Light Warhorse",
+            "Mail Coat",
+            "Open Helm"
+          ],
+          "translation": [
+            "Боевой конь",
+            "Кольчуга",
+            "Открытый шлем"
+          ]
+        },
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Light Cavalry",
+          "translation": "Лёгкий всадник"
+        }
+      }
+    },
+    "yD8HN0IqfpNPwHaS": {
+      "type": "career",
+      "sourceName": "Halberdier Sergeant",
+      "nativeRecordSha256": "24345ec7c781854fce21a26314549cfdb3b0c925091a69fc19578bc33b3cfe7a",
+      "fields": {
+        "skills": {
+          "source": [
+            "Athletics",
+            "Consume Alcohol",
+            "Cool",
+            "Dodge",
+            "Endurance",
+            "Language (Battle)",
+            "Melee (Basic)",
+            "Melee (Polearm)",
+            "Perform (Parade)",
+            "Play (Drum)",
+            "Climb",
+            "Gamble",
+            "Gossip",
+            "Intimidate",
+            "Outdoor Survival",
+            "Perception",
+            "Intuition",
+            "Leadership",
+            "Navigation",
+            "Ride (Horse)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Кутёж",
+            "Хладнокровие",
+            "Уклонение",
+            "Стойкость",
+            "Язык (боевой арго)",
+            "Рукопашный бой (основное)",
+            "Рукопашный бой (древковое)",
+            "Лицедейство (строевые выступления)",
+            "Музыка (барабан)",
+            "Лазание",
+            "Азартные игры",
+            "Сплетничество",
+            "Запугивание",
+            "Выживание",
+            "Наблюдательность",
+            "Интуиция",
+            "Лидерство",
+            "Ориентирование",
+            "Верховая езда (лошади)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Combat Aware",
+            "Unshakable",
+            "Stout-hearted",
+            "War Leader"
+          ],
+          "translation": [
+            "Бдительность",
+            "Стреляный боец",
+            "Отважное сердце",
+            "Военачальник"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Symbol of Rank",
+            "Quality Uniform"
+          ],
+          "translation": [
+            "Знак звания",
+            "Добротный мундир"
+          ]
+        },
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Halberdier",
+          "translation": "Алебардист"
+        }
+      }
+    },
+    "yeEUFcS607PPA1Y0": {
+      "type": "career",
+      "sourceName": "Knight Commander",
+      "nativeRecordSha256": "999f75e6dce6494b330aa45ec4c623de19af2c6d09751e7d55dcfdd130d55f5f",
+      "fields": {
+        "skills": {
+          "source": [
+            "Athletics",
+            "Animal Care",
+            "Charm Animal",
+            "Consume Alcohol",
+            "Heal",
+            "Gossip",
+            "Melee (Cavalry)",
+            "Outdoor Survival",
+            "Ride (Horse)",
+            "Trade (Farrier)",
+            "Charm",
+            "Cool",
+            "Dodge",
+            "Endurance",
+            "Intimidate",
+            "Intuition",
+            "Melee (Any)",
+            "Haggle",
+            "Gamble",
+            "Leadership",
+            "Lore (Warfare)",
+            "Language (Battle)",
+            "Lore (Any)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Обращение с животными",
+            "Усмирение животных",
+            "Кутёж",
+            "Лечение",
+            "Сплетничество",
+            "Рукопашный бой (кавалерийское)",
+            "Выживание",
+            "Верховая езда (лошади)",
+            "Ремесло (коваль)",
+            "Обаяние",
+            "Хладнокровие",
+            "Уклонение",
+            "Стойкость",
+            "Запугивание",
+            "Интуиция",
+            "Рукопашный бой (любой)",
+            "Торговля",
+            "Азартные игры",
+            "Лидерство",
+            "Знание (военное дело)",
+            "Язык (боевой арго)",
+            "Знание (любое)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Luck",
+            "Disarm",
+            "Iron Will",
+            "Inspiring"
+          ],
+          "translation": [
+            "Фортуна",
+            "Разоружение",
+            "Железная воля",
+            "Боевое рвение"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Company of knights",
+            "Squire"
+          ],
+          "translation": [
+            "Рота рыцарей",
+            "Оруженосец"
+          ]
+        },
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Freelance",
+          "translation": "Вольный рыцарь"
+        }
+      }
+    },
+    "zBLAGOs47AWb20a8": {
+      "type": "prayer",
+      "sourceName": "Skill of Combat",
+      "nativeRecordSha256": "6099ce44a820995f0b71a13df53944310a80fc15ae8de43dddd3bf35bae33cda",
+      "fields": {
+        "range.value": {
+          "source": "Self",
+          "translation": "На себя"
+        },
+        "target.value": {
+          "source": "Willpower yards",
+          "translation": "Сила воли ярдов"
+        },
+        "duration.value": {
+          "source": "4 Rounds",
+          "translation": "4 раунда"
+        }
+      }
+    },
+    "zPLhsJUl4X8UlnT7": {
+      "type": "ammunition",
+      "sourceName": "Bullets and Powder (Swivel Gun)",
+      "nativeRecordSha256": "86adf5970872e1673eeca7c8e391c78a2fa851207fe1276deb0ac4b257daaa19",
+      "fields": {
+        "range.value": {
+          "source": "As weapon",
+          "translation": "как у оружия"
+        }
+      }
+    },
+    "zcn4bYbkz5N4PZJv": {
+      "type": "weapon",
+      "sourceName": "Matchlock Handgun",
+      "nativeRecordSha256": "ed09577dabb01a75db9b2f70da1d70c1fc0b7dec597c9d244675e1f58a517596",
+      "fields": {
+        "range.value": {
+          "source": "50",
+          "translation": "50"
+        }
+      }
+    },
+    "zykgcP6A9NUsu0dx": {
+      "type": "career",
+      "sourceName": "Archer Captain",
+      "nativeRecordSha256": "7b82a78fc2f6ac8be739a831f3896cd6cf48e7e59fc3b14517c00212266b0fb6",
+      "fields": {
+        "skills": {
+          "source": [
+            "Athletics",
+            "Climb",
+            "Consume Alcohol",
+            "Dodge",
+            "Endurance",
+            "Language (Battle)",
+            "Perception",
+            "Play (Horn)",
+            "Ranged (Bow)",
+            "Stealth (Rural)",
+            "Gamble",
+            "Gossip",
+            "Melee (Basic)",
+            "Outdoor Survival",
+            "Track",
+            "Trade (Fletcher)",
+            "Cool",
+            "Leadership",
+            "Navigation",
+            "Ride (Horse)",
+            "Lore (Warfare)",
+            "Secret Signs (Scout)"
+          ],
+          "translation": [
+            "Атлетика",
+            "Лазание",
+            "Кутёж",
+            "Уклонение",
+            "Стойкость",
+            "Язык (боевой арго)",
+            "Наблюдательность",
+            "Музицирование (рожок)",
+            "Стрельба (луки)",
+            "Скрытность (сельская местность)",
+            "Азартные игры",
+            "Сплетничество",
+            "Рукопашный бой (основное)",
+            "Выживание",
+            "Выслеживание",
+            "Ремесло (стрелодел)",
+            "Хладнокровие",
+            "Лидерство",
+            "Ориентирование",
+            "Верховая езда (лошади)",
+            "Знание (военное дело)",
+            "Тайные знаки (разведчики)"
+          ]
+        },
+        "talents": {
+          "source": [
+            "Inspiring",
+            "Seasoned Traveller",
+            "Stout-hearted",
+            "War Leader"
+          ],
+          "translation": [
+            "Боевое рвение",
+            "Бывалый путешественник",
+            "Отважное сердце",
+            "Военачальник"
+          ]
+        },
+        "trappings": {
+          "source": [
+            "Letter of Commission",
+            "Light Warhorse with Saddle and Tack",
+            "Symbol of Rank"
+          ],
+          "translation": [
+            "Патент на службу",
+            "Лёгкая боевая лошадь с седлом и сбруей",
+            "Знак звания"
+          ]
+        },
+        "class.value": {
+          "source": "Warriors",
+          "translation": "Воины"
+        },
+        "careergroup.value": {
+          "source": "Archer",
+          "translation": "Лучник"
+        }
+      }
+    }
+  },
+  "collection": "wfrp4e-up-in-arms.items",
+  "sourceVersion": "7.2.0"
+}

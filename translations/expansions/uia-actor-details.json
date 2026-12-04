@@ -1,0 +1,109 @@
+{
+  "collection": "wfrp4e-up-in-arms.actors",
+  "sourceVersion": "7.2.0",
+  "entries": {
+    "2cuFdwtSf05YqAAB": {
+      "sourceName": "Local Scout",
+      "name": "Местный разведчик",
+      "type": "npc",
+      "nativeRecordSha256": "737d66b1064e2d1437f4c3f253ceee2c9bbb424be2202745e6521db1d8f4c4c9",
+      "fields": {
+        "gmnotes": {
+          "sourceSha256": "367d8b187e645752aa31b9784bc59c7c1056d305fef14682903eae46294d607b",
+          "value": "<p></p><blockquote class=\"foundry-note\"><p>Чтобы создать наёмника, добавь шаблон @UUID[Compendium.wfrp4e-up-in-arms.items.gjtcCTmRPxTL4oAL]{«Наёмник»}.</p><p>Подробности см. в разделе @UUID[JournalEntry.wt3pKdkmXuAHrVyl.JournalEntryPage.QD3EDNjFCIcnaoZw]{«Шаблоны наёмников»}.</p></blockquote>"
+        }
+      }
+    },
+    "DeVqxMfNjki7ytr8": {
+      "sourceName": "Doktor",
+      "name": "Доктор",
+      "type": "npc",
+      "nativeRecordSha256": "b12bb042c133692beba7b844aef60ea62d6febbf91ee6341ad5cdf1df7768945",
+      "fields": {
+        "gmnotes": {
+          "sourceSha256": "367d8b187e645752aa31b9784bc59c7c1056d305fef14682903eae46294d607b",
+          "value": "<p></p><blockquote class=\"foundry-note\"><p>Чтобы создать наёмника, добавь шаблон @UUID[Compendium.wfrp4e-up-in-arms.items.gjtcCTmRPxTL4oAL]{«Наёмник»}.</p><p>Подробности см. в разделе @UUID[JournalEntry.wt3pKdkmXuAHrVyl.JournalEntryPage.QD3EDNjFCIcnaoZw]{«Шаблоны наёмников»}.</p></blockquote>"
+        }
+      }
+    },
+    "IjNH91erF0qBOfoM": {
+      "sourceName": "Seasoned Mercenary",
+      "name": "Бывалый наёмник",
+      "type": "npc",
+      "nativeRecordSha256": "cc5b61063b93ccb343a203dd37a9f953d4894fe93d7ddad524a145bc4c6628e2",
+      "fields": {
+        "gmnotes": {
+          "sourceSha256": "367d8b187e645752aa31b9784bc59c7c1056d305fef14682903eae46294d607b",
+          "value": "<p></p><blockquote class=\"foundry-note\"><p>Чтобы создать наёмника, добавь шаблон @UUID[Compendium.wfrp4e-up-in-arms.items.gjtcCTmRPxTL4oAL]{«Наёмник»}.</p><p>Подробности см. в разделе @UUID[JournalEntry.wt3pKdkmXuAHrVyl.JournalEntryPage.QD3EDNjFCIcnaoZw]{«Шаблоны наёмников»}.</p></blockquote>"
+        }
+      }
+    },
+    "OaODR2wDFVLfY5np": {
+      "sourceName": "Lawyer",
+      "name": "Законник",
+      "type": "npc",
+      "nativeRecordSha256": "4a498860c55f6a3ec87b80c48a3a628c7033910ec4767fd29b214e7ae94dc90b",
+      "fields": {
+        "gmnotes": {
+          "sourceSha256": "367d8b187e645752aa31b9784bc59c7c1056d305fef14682903eae46294d607b",
+          "value": "<p></p><blockquote class=\"foundry-note\"><p>Чтобы создать наёмника, добавь шаблон @UUID[Compendium.wfrp4e-up-in-arms.items.gjtcCTmRPxTL4oAL]{«Наёмник»}.</p><p>Подробности см. в разделе @UUID[JournalEntry.wt3pKdkmXuAHrVyl.JournalEntryPage.QD3EDNjFCIcnaoZw]{«Шаблоны наёмников»}.</p></blockquote>"
+        }
+      }
+    },
+    "SvY5jKrtcsmLJqPy": {
+      "sourceName": "Demigryph Mount",
+      "name": "Скакун-демигриф",
+      "type": "creature",
+      "nativeRecordSha256": "db53c33450eea4f4bc9426c91ad8f63ef9bec62dce0724cb567c3dc121c75147",
+      "fields": {}
+    },
+    "VhdI2DUAbHadGBcN": {
+      "sourceName": "Porter",
+      "name": "Носильщик",
+      "type": "npc",
+      "nativeRecordSha256": "42b669ba259a7537fbaa3e817b2321c0ed0948d6b165d34be0fe369e38e04821",
+      "fields": {
+        "gmnotes": {
+          "sourceSha256": "367d8b187e645752aa31b9784bc59c7c1056d305fef14682903eae46294d607b",
+          "value": "<p></p><blockquote class=\"foundry-note\"><p>Чтобы создать наёмника, добавь шаблон @UUID[Compendium.wfrp4e-up-in-arms.items.gjtcCTmRPxTL4oAL]{«Наёмник»}.</p><p>Подробности см. в разделе @UUID[JournalEntry.wt3pKdkmXuAHrVyl.JournalEntryPage.QD3EDNjFCIcnaoZw]{«Шаблоны наёмников»}.</p></blockquote>"
+        }
+      }
+    },
+    "Wj9adJV0oXhajOns": {
+      "sourceName": "Destrier",
+      "name": "Дестриэ",
+      "type": "creature",
+      "nativeRecordSha256": "4533aff04e94969faed0a1645542a9500b236a80a9c5d4e1599015b2941a6bd3",
+      "fields": {
+        "biography": {
+          "sourceSha256": "c61790856d8d4cde55f0ac4a722cdcc87baf2d39686708df9ecabaef11c37838",
+          "value": "<section id=\"secret-KVVskb3Id1ELGbjT\" class=\"secret\"><p>Лошадей разводят для самых разных задач: быстрые скакуны служат гонцам, крепкие боевые кони — рыцарям, а могучие тяжеловозы — крестьянам. Лошади настолько полезны, что торговля ими в Рейкланде почти стала состязательным видом спорта. Бесчестные барышники охотно наживаются на неосведомлённых покупателях: красят и подпиливают зубы старых лошадей или набивают им ноздри тряпками, чтобы впитать слизь. Неопытному покупателю следует быть настороже.</p></section>"
+        }
+      }
+    },
+    "Zmri0YUwubVPY2qu": {
+      "sourceName": "Scribe",
+      "name": "Писец",
+      "type": "npc",
+      "nativeRecordSha256": "2d09f99bda465a36ec4ccce38b8ad1cad1d6b26534784bde50426581a8666ee4",
+      "fields": {
+        "gmnotes": {
+          "sourceSha256": "367d8b187e645752aa31b9784bc59c7c1056d305fef14682903eae46294d607b",
+          "value": "<p></p><blockquote class=\"foundry-note\"><p>Чтобы создать наёмника, добавь шаблон @UUID[Compendium.wfrp4e-up-in-arms.items.gjtcCTmRPxTL4oAL]{«Наёмник»}.</p><p>Подробности см. в разделе @UUID[JournalEntry.wt3pKdkmXuAHrVyl.JournalEntryPage.QD3EDNjFCIcnaoZw]{«Шаблоны наёмников»}.</p></blockquote>"
+        }
+      }
+    },
+    "v0yZmihHC6CQG1Xa": {
+      "sourceName": "Riding Horse",
+      "name": "Верховая лошадь",
+      "type": "creature",
+      "nativeRecordSha256": "ea5e9c24f954fffb58152ca4ac371f39711d975825eba505c9caace6652adcf4",
+      "fields": {
+        "biography": {
+          "sourceSha256": "c61790856d8d4cde55f0ac4a722cdcc87baf2d39686708df9ecabaef11c37838",
+          "value": "<section id=\"secret-KVVskb3Id1ELGbjT\" class=\"secret\"><p>Лошадей разводят для самых разных задач: быстрые скакуны служат гонцам, крепкие боевые кони — рыцарям, а могучие тяжеловозы — крестьянам. Лошади настолько полезны, что торговля ими в Рейкланде почти стала состязательным видом спорта. Бесчестные барышники охотно наживаются на неосведомлённых покупателях: красят и подпиливают зубы старых лошадей или набивают им ноздри тряпками, чтобы впитать слизь. Неопытному покупателю следует быть настороже.</p></section>"
+        }
+      }
+    }
+  }
+}

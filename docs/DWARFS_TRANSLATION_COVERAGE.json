@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-04",
+  "status": "assembled-runtime-unverified",
+  "sourceVersion": "7.2.0",
+  "readyTextPages": 217,
+  "pendingTextPages": 0,
+  "journals": [
+    {
+      "journalId": "5JH6XpITwd4rczzQ",
+      "sourceName": "Runesmithing",
+      "ready": 3,
+      "total": 3
+    },
+    {
+      "journalId": "CwdNF1WtjgkaDnkd",
+      "sourceName": "Karaz Ankor",
+      "ready": 46,
+      "total": 46
+    },
+    {
+      "journalId": "GXEMd5SV3d5TNx5h",
+      "sourceName": "Dwarf-Focused Campaigns",
+      "ready": 13,
+      "total": 13
+    },
+    {
+      "journalId": "IldFepr9ROKB7i1H",
+      "sourceName": "The Dwarf Kingdoms",
+      "ready": 5,
+      "total": 5
+    },
+    {
+      "journalId": "TIBTC2eAzMRwtQH0",
+      "sourceName": "Steel And Fire",
+      "ready": 16,
+      "total": 16
+    },
+    {
+      "journalId": "UkIU8sCEdw5FxjQv",
+      "sourceName": "Adventuring Underground",
+      "ready": 10,
+      "total": 10
+    },
+    {
+      "journalId": "WTaIe2hU9Twx1Z3Y",
+      "sourceName": "Skaven In The Grey Mountains",
+      "ready": 7,
+      "total": 7
+    },
+    {
+      "journalId": "X9EaU484Z5FrafT2",
+      "sourceName": "Careers",
+      "ready": 44,
+      "total": 44
+    },
+    {
+      "journalId": "l8Dfc2VoBsDPXHE3",
+      "sourceName": "Dwarf Realms Between Adventures",
+      "ready": 11,
+      "total": 11
+    },
+    {
+      "journalId": "pyLjl6GJot2iGvd0",
+      "sourceName": "Honoured Ancestors",
+      "ready": 10,
+      "total": 10
+    },
+    {
+      "journalId": "sOWwTqRz7RIvFgVi",
+      "sourceName": "Karak Norn",
+      "ready": 46,
+      "total": 46
+    },
+    {
+      "journalId": "wFX0favgNCHBtMtB",
+      "sourceName": "Children Of Grungni",
+      "ready": 6,
+      "total": 6
+    }
+  ],
+  "pending": [],
+  "systemTextFields": 4067,
+  "tableTextFields": 1201
+}

@@ -1,0 +1,39 @@
+/* Up in Arms layout only. Typography inherits the active WFRP theme like other books. */
+.ru-uia-journal .journal-entry-content :is(h1,h2,h3,h4) { overflow-wrap: anywhere; }
+.ru-uia-journal .journal-entry-content a.content-link {
+  white-space: normal;
+  overflow-wrap: break-word;
+  box-decoration-break: clone;
+}
+.ru-uia-journal .journal-entry-content table {
+  display: table;
+  width: 100% !important;
+  max-width: 100%;
+  height: auto !important;
+  table-layout: fixed;
+  border-collapse: collapse;
+  margin: 1em 0;
+}
+.ru-uia-journal .journal-entry-content table :is(tr,td,th) { height: auto !important; }
+.ru-uia-journal .journal-entry-content table :is(td,th) {
+  width: auto !important;
+  padding: 0.4em 0.45em;
+  vertical-align: top;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.ru-uia-journal .journal-entry-content table p { margin: 0.15em 0; }
+.ru-uia-journal .uia-source-illustrations { display: flex; flex-wrap: wrap; justify-content: center; gap: 1em; margin: 1.3em 0; }
+.ru-uia-journal .uia-source-illustrations img { max-width: 100%; width: auto; height: auto; max-height: 420px; object-fit: contain; }
+.ru-uia-journal .uia-related-links { display: flex; flex-wrap: wrap; gap: 0.45em 0.65em; border-top: 1px solid #8b795d; padding-top: 0.8em; margin-top: 1.25em; }
+.ru-uia-journal .uia-related-links-label { flex-basis: 100%; font-weight: bold; }
+.ru-uia-journal .uia-related-links > span:not(.uia-related-links-label) { max-width: 100%; }
+.ru-uia-journal .journal-image.float-right { float: none; max-width: 100%; margin: 1em auto; text-align: center; }
+
+/* Headings retain the book typography; italic emphasis belongs to prose. */
+.ru-uia-journal .journal-entry-content :is(h1,h2,h3,h4,h5,h6),
+.ru-uia-journal .journal-entry-content :is(h1,h2,h3,h4,h5,h6) :is(em,strong) {
+  text-transform: none !important;
+  font-variant: normal;
+  font-style: normal !important;
+}

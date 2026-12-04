@@ -1,0 +1,2 @@
+import {translateUiaSystem,translateUiaEffects,translateUiaActorItems,translateUiaJournalPages,translateUiaTokenName,translateUiaResults} from './uia-display-translation.mjs';
+Hooks.once('init',()=>game.babele.registerConverters({ruOverlayUiaSystem:{translate:translateUiaSystem},ruOverlayUiaEffects:{translate:translateUiaEffects},ruOverlayUiaActorItems:{translate:translateUiaActorItems},ruOverlayUiaJournalPages:{translate:translateUiaJournalPages},ruOverlayUiaTokenName:{translate:translateUiaTokenName},ruOverlayUiaResults:{translate:translateUiaResults}}));

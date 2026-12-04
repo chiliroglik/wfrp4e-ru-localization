@@ -28,11 +28,11 @@
     "wfrp4e-wom.items.json": "9d0d9b2e683cc70d78a1421935df4b87eb37ac93b2e28e89820106fa7123bb70",
     "wfrp4e-wom.journals.json": "de061dbc9ff6e1ee4c18527eba5938c937d5ba87337ce4c97279cb3049afd28d",
     "wfrp4e-wom.macros.json": "7aaa4263f65a0fdd0f59e56aae6d572e3423f508751138588a53040ef76739a3",
-    "wfrp4e-wom.tables.json": "7acdd457b0e124d45c5fa8ad21248b09f13b780f0737c6c43f2badf1b9972888",
+    "wfrp4e-wom.tables.json": "18b7dc66218657ea08e7ce7e0a759033552619ab0a1d732dfca33b266512b1db",
     "wfrp4e-eis.journals.json": "20e8f94a40c073fd7966fece40cbeeebabfde396447ebec29c12f4a19dc559cc",
     "wfrp4e-eis.items.json": "c5db2947c8471d5c895853afcaa1957252f102effdc8818fd040f5a2093d89fc",
     "wfrp4e-eis.actors.json": "545234dcd27bdda437cff2b09511f092567ff5bdc1ed65f835f1534d0be81971",
-    "wfrp4e-eis.tables.json": "fc6c6ce39fa307eda824abdd65e39756d668f9ad2e0a9f1ae23bde0c32365c89",
+    "wfrp4e-eis.tables.json": "868607900669cace53c0bc5de16aaa3d6aa4e16d1fd965390f01d568fc01d4cd",
     "wfrp4e-eis.scenes.json": "dc7920e0472aa4ee5aae21fd04c6c183d7a16c2b69bdd7760b63f3a7280e2dc0",
     "wfrp4e-dotr.actors.json": "01c3829dad949f3a065ec53f188d57d54bca317dd7255b97e0fdff044db02d8c",
     "wfrp4e-dotr.items.json": "9cbc5c475236c5809c167c6232cf068663fa586325cf19f32fdfe66937f99ae8",
@@ -43,7 +43,15 @@
     "wfrp4e-tribes.items.json": "0fd688d1195d0ed707b0dda7103b2d19d11e704a27ade2c3cdaf3deb3eeb6373",
     "wfrp4e-tribes.journals.json": "11b22f5ff4eeae4c5439bc48cad656662a19e3c560394944a07e52c5b04979d0",
     "wfrp4e-tribes.scenes.json": "d4c3a5f28c282879a64cbad94369ae45203a4d48121634621fc326fa195f5762",
-    "wfrp4e-tribes.tables.json": "6365eedc82dc3bee121553ff23b285b51453b954c1c9e6796583f384477aa121"
+    "wfrp4e-tribes.tables.json": "6365eedc82dc3bee121553ff23b285b51453b954c1c9e6796583f384477aa121",
+    "wfrp4e-up-in-arms.actors.json": "7ef49c725d7147399ddfa9916e76689aac9d79d2b524f81e1b9d53479485c013",
+    "wfrp4e-up-in-arms.items.json": "58c88a02dfd5ecba164e67481f224850b6664281baabd459c72b44407dc65e3d",
+    "wfrp4e-up-in-arms.journals.json": "8e8e1b93944110319944550ccae409681adac4b2f065fbec9144ce3db1cc5d27",
+    "wfrp4e-up-in-arms.tables.json": "c243c01cd110aaf2a28d29bef7ecc110d9fe6bbf1abe12350fa6af3a4a36b959",
+    "wfrp4e-dwarfs.actors.json": "b54347011ce7dc8bead6e181e55260c5163f3bce9d5f7fb1c18648c48e09a1d3",
+    "wfrp4e-dwarfs.items.json": "c02282088ccfefcb8bc20ee2a9e3eeeb591b9f7c2c457da57af329cd070cfe2d",
+    "wfrp4e-dwarfs.journals.json": "71993c41dea711315c90abc8ace8fb197b515a3a15de5a811b2b181a8f436771",
+    "wfrp4e-dwarfs.tables.json": "a2909ef2a075201f32439822f00f96dc0bd412d8d51b105e70872f69054b2dfe"
   },
   "copiedRuntimeFiles": 61,
   "originalWorldsOrOfficialModulesIncluded": false,
@@ -79,14 +87,109 @@
       "file": "data/eis-folders.json",
       "after": "d2c4c3d7da231f7517ddf87f6b1490734c51b80051798d10b2a204b8c93d1217",
       "scope": "Owner reported English folders after EIS import: 9 Folder ID labels with 154 native Item UUID/folder guards; memory-only localization."
+    },
+    {
+      "version": "0.3.0-dev.51",
+      "file": "wfrp4e-up-in-arms.actors.json",
+      "after": "7ef49c725d7147399ddfa9916e76689aac9d79d2b524f81e1b9d53479485c013",
+      "scope": "Requested complete Up in Arms localization; native IDs and mechanics preserved."
+    },
+    {
+      "version": "0.3.0-dev.51",
+      "file": "wfrp4e-up-in-arms.items.json",
+      "after": "58c88a02dfd5ecba164e67481f224850b6664281baabd459c72b44407dc65e3d",
+      "scope": "Requested complete Up in Arms localization; native IDs and mechanics preserved."
+    },
+    {
+      "version": "0.3.0-dev.51",
+      "file": "wfrp4e-up-in-arms.journals.json",
+      "after": "c2ffd8dde3c7020619f0982e8d39edde8989d3310ce52ed7b891076dcc2d6b63",
+      "scope": "Requested complete Up in Arms localization; native IDs and mechanics preserved."
+    },
+    {
+      "version": "0.3.0-dev.51",
+      "file": "wfrp4e-up-in-arms.tables.json",
+      "after": "c243c01cd110aaf2a28d29bef7ecc110d9fe6bbf1abe12350fa6af3a4a36b959",
+      "scope": "Requested complete Up in Arms localization; native IDs and mechanics preserved."
+    },
+    {
+      "version": "0.3.0-dev.51",
+      "file": "data/eis-folders.json",
+      "before": "65b00f5b3a7f7f9476f038047093c2b549dc23489bc81f02bbf639b16d18ade3",
+      "after": "9ce994aa5c21b357834fda2062ea53fa748db29a4ad9c60e911df9c878dc0e4a",
+      "scope": "Add only Up in Arms labels and 11 native-ID folder bindings."
+    },
+    {
+      "version": "0.3.0-dev.51",
+      "file": "data/package-display-bindings.json",
+      "before": "3e5831948e905e8e8bc2fcd4f288cc60a36c31e48ca07f319d47a4a707b20dff",
+      "after": "31cd6f13d449643972fe3cd722e5bf5972bd657ed997e5c6694354ee67e96cb0",
+      "scope": "Add only Up in Arms labels and 11 native-ID folder bindings."
+    },
+    {
+      "version": "0.3.0-dev.52",
+      "file": "wfrp4e-up-in-arms.journals.json",
+      "before": "c2ffd8dde3c7020619f0982e8d39edde8989d3310ce52ed7b891076dcc2d6b63",
+      "after": "f022233f0a8f06e35ccebe6169879b58b781414aee1f01d9d5ee738aecfda0c5",
+      "scope": "Owner requested journal typography/navigation review: fix heading roles, timeline paragraphs, context links and ten native-ID-bound world links. No rules/statistics changed."
+    },
+    {
+      "version": "0.3.0-dev.54",
+      "file": "wfrp4e-up-in-arms.journals.json",
+      "before": "f022233f0a8f06e35ccebe6169879b58b781414aee1f01d9d5ee738aecfda0c5",
+      "after": "1ecfe47c78958167d7c29c94b6452a921334d14fc68c9c9ba20cb4662b790211",
+      "scope": "Owner screenshots: restore injury prose/sidebar, remove duplicate PDF mount profile in favour of native Actor card, repair Tilean paragraph fragments, translate condition captions without changing commands."
+    },
+    {
+      "version": "0.3.0-dev.55",
+      "file": "wfrp4e-up-in-arms.journals.json",
+      "before": "1ecfe47c78958167d7c29c94b6452a921334d14fc68c9c9ba20cb4662b790211",
+      "after": "f54df5aed9014168114a37906f382df5138b45e86e466f41108562f8d31a7904",
+      "scope": "Owner requested sentence-case italic journal headings; command IDs, dates and mechanics unchanged."
+    },
+    {
+      "version": "0.3.0-dev.56",
+      "file": "wfrp4e-up-in-arms.journals.json",
+      "before": "f54df5aed9014168114a37906f382df5138b45e86e466f41108562f8d31a7904",
+      "after": "8e8e1b93944110319944550ccae409681adac4b2f065fbec9144ce3db1cc5d27",
+      "scope": "Owner clarification: upright headings; uppercase prose terms become ordinary case with italic emphasis. Preserve abbreviation IDs and executable inline commands."
+    },
+    {
+      "version": "0.3.0-dev.57",
+      "file": "wfrp4e-eis.tables.json",
+      "before": "fc6c6ce39fa307eda824abdd65e39756d668f9ad2e0a9f1ae23bde0c32365c89",
+      "after": "550b79e6cbb93b5fb23ddf8daaf8b1507a6d32c16b957edba9296f0872bc43cc",
+      "scope": "Owner-authorized repair of one inherited broken UUID; other prose, commands and mechanical data unchanged."
+    },
+    {
+      "version": "0.3.0-dev.58",
+      "file": "wfrp4e-eis.tables.json",
+      "before": "550b79e6cbb93b5fb23ddf8daaf8b1507a6d32c16b957edba9296f0872bc43cc",
+      "after": "868607900669cace53c0bc5de16aaa3d6aa4e16d1fd965390f01d568fc01d4cd",
+      "scope": "Owner requested audit item 5: replace English document-result names with approved Russian names of exact UUID-bound target Items; preserve descriptions, ranges, weights and references."
+    },
+    {
+      "version": "0.3.0-dev.58",
+      "file": "wfrp4e-wom.tables.json",
+      "before": "7acdd457b0e124d45c5fa8ad21248b09f13b780f0737c6c43f2badf1b9972888",
+      "after": "18b7dc66218657ea08e7ce7e0a759033552619ab0a1d732dfca33b266512b1db",
+      "scope": "Owner requested audit item 5: replace English document-result names with approved Russian names of exact UUID-bound target Items; preserve descriptions, ranges, weights and references."
+    },
+    {
+      "version": "0.3.0-dev.59",
+      "scope": "Complete owner-requested Dwarf Bundle localization: four ID-bound dictionaries, source heading anchors, four verified link repairs, rune skill compatibility; scenes excluded.",
+      "sourceVersion": "7.2.0"
     }
   ],
   "displayBindingHashes": {
-    "data/eis-folders.json": "65b00f5b3a7f7f9476f038047093c2b549dc23489bc81f02bbf639b16d18ade3",
-    "data/package-display-bindings.json": "3e5831948e905e8e8bc2fcd4f288cc60a36c31e48ca07f319d47a4a707b20dff"
+    "data/eis-folders.json": "373868af12296383cb82ed664c33125fff503b41f75bdf3cfefb72868c3af76f",
+    "data/package-display-bindings.json": "e31b0c9cbdf9c1277b89ca5fa35faaacd167a31d2bc9146bf86e4bad1020034f",
+    "data/dwarfs-compatibility.json": "11c4c47140b5ddcffb90488d10c6bc6608b304055663e9e514dd45256529b493"
   },
   "dotrVersion": "0.3.0-dev.48",
   "dotrNativeVersion": "7.2.0",
   "tribesVersion": "0.3.0-dev.49",
-  "tribesNativeVersion": "7.2.0"
+  "tribesNativeVersion": "7.2.0",
+  "uiaVersion": "0.3.0-dev.51",
+  "uiaNativeVersion": "7.2.0"
 }

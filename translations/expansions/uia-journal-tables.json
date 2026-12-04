@@ -1,0 +1,3247 @@
+{
+  "entries": {
+    "1i3Y6jOqCTmlbVeo": [
+      {
+        "index": 0,
+        "sourceTableSha256": "02c0859cef12de54794053279e3e8b70779df8f15b6531bc23d130011b0b12c8",
+        "cells": [
+          [
+            "<p>ББ</p>",
+            "<p>ДБ</p>",
+            "<p>С</p>",
+            "<p>В</p>",
+            "<p>И</p>",
+            "<p>Пр</p>",
+            "<p>Л</p>",
+            "<p>Инт</p>",
+            "<p>СВ</p>",
+            "<p>Х</p>"
+          ],
+          [
+            "<p>✠</p>",
+            "<p>♟</p>",
+            "<p> </p>",
+            "<p>✠</p>",
+            "<p> </p>",
+            "<p>✠</p>",
+            "<p> </p>",
+            "<p>♛</p>",
+            "<p> </p>",
+            "<p>♜</p>"
+          ]
+        ]
+      }
+    ],
+    "mGMZSWoJnbnRze1h": [
+      {
+        "index": 0,
+        "sourceTableSha256": "80afdeb1fa3c8fad816cc08c301f09d5e06990dfa8dbae7609729b72bd3d425d",
+        "cells": [
+          [
+            "<p>ББ</p>",
+            "<p>ДБ</p>",
+            "<p>С</p>",
+            "<p>В</p>",
+            "<p>И</p>",
+            "<p>Пр</p>",
+            "<p>Л</p>",
+            "<p>Инт</p>",
+            "<p>СВ</p>",
+            "<p>Х</p>"
+          ],
+          [
+            "<p>✠</p>",
+            "<p> </p>",
+            "<p>✠</p>",
+            "<p>✠</p>",
+            "<p>♟</p>",
+            "<p> </p>",
+            "<p> </p>",
+            "<p> </p>",
+            "<p>♜</p>",
+            "<p><strong>♛</strong></p>"
+          ]
+        ]
+      }
+    ],
+    "mcdsHRtcQToDaN82": [
+      {
+        "index": 0,
+        "sourceTableSha256": "0665254fa81636ea0712fc39cf84a5b479f574d4704c7fc604fa1dcbe673746a",
+        "cells": [
+          [
+            "<p>ББ</p>",
+            "<p>ДБ</p>",
+            "<p>С</p>",
+            "<p>В</p>",
+            "<p>И</p>",
+            "<p>Пр</p>",
+            "<p>Л</p>",
+            "<p>Инт</p>",
+            "<p>СВ</p>",
+            "<p>Х</p>"
+          ],
+          [
+            "<p>✠</p>",
+            "<p>✠</p>",
+            "<p>✠</p>",
+            "<p> </p>",
+            "<p> </p>",
+            "<p>♟</p>",
+            "<p> </p>",
+            "<p>♜</p>",
+            "<p> </p>",
+            "<p>♛</p>"
+          ]
+        ]
+      }
+    ],
+    "0MZP6yceR7wdKxtG": [
+      {
+        "index": 0,
+        "sourceTableSha256": "b6dc4b0d9f9f3b906040f47f1a761239c1e9865bc622512f7d6bc7dd302b7c90",
+        "cells": [
+          [
+            "\n<p><strong>Оружие</strong></p>\n",
+            "\n<p><strong>Цена</strong></p>\n",
+            "\n<p><strong>Вес</strong></p>\n",
+            "\n<p><strong>Доступность</strong></p>\n",
+            "\n<p><strong>Длина</strong></p>\n",
+            "\n<p><strong>Урон</strong></p>\n"
+          ],
+          [
+            "\n<p>@UUID[Compendium.wfrp4e-up-in-arms.items.juO2goU5t5n0i7Xb]{Шипастая рукавица}</p>\n",
+            "\n<p>2 КР</p>\n",
+            "1",
+            "Редкое",
+            "Вплотную",
+            "\n<p>+РС+3</p>\n"
+          ],
+          [
+            "\n<p>@UUID[Compendium.wfrp4e-up-in-arms.items.erQvZYGF2HQB2QEB]{Багор}</p>\n",
+            "\n<p>6/–</p>\n",
+            "0",
+            "Обычное",
+            "Короткое",
+            "\n<p>+РС+4</p>\n"
+          ],
+          [
+            "\n<p>@UUID[Compendium.wfrp4e-up-in-arms.items.y5J2E2PKlgJVqzV0]{Гаротта}</p>\n",
+            "\n<p>1/–</p>\n",
+            "0",
+            "Очень редкое",
+            "Вплотную",
+            "\n<p>+РС+2</p>\n"
+          ],
+          [
+            "\n<p>@UUID[Compendium.wfrp4e-up-in-arms.items.HYJSv2QxaS3c3Jvb]{Кастет}</p>\n",
+            "\n<p>2/6</p>\n",
+            "0",
+            "Обычное",
+            "\n<p>Вплотную</p>\n",
+            "\n<p>+РС+2</p>\n"
+          ],
+          [
+            "\n<p>@UUID[Compendium.wfrp4e-up-in-arms.items.roA3bgpj0F8pWsL6]{Запирающаяся рукавица}</p>\n",
+            "\n<p>1 КР</p>\n",
+            "1",
+            "Редкое",
+            "\n<p>Вплотную</p>\n",
+            "\n<p>+РС+2</p>\n"
+          ],
+          [
+            "\n<p>@UUID[Compendium.wfrp4e-core.items.KlT5qZzI1bsdvoHv]{Безоружная атака}</p>\n",
+            "\n<p>—</p>\n",
+            "0",
+            "–",
+            "\n<p>Вплотную</p>\n",
+            "\n<p>+РС+0</p>\n"
+          ],
+          [
+            "\n<p>@UUID[Compendium.wfrp4e-up-in-arms.items.klWLo0BI8V7lUkrd]{Слеппер}</p>\n",
+            "\n<p>1/–</p>\n",
+            "0",
+            "Очень редкое",
+            "\n<p>Вплотную</p>\n",
+            "\n<p>+РС+1</p>\n"
+          ]
+        ]
+      }
+    ],
+    "CfWXi1pOBsuf5URq": [
+      {
+        "index": 0,
+        "sourceTableSha256": "433c295954d05562158075a44dbd30aeb3fda31a60628cb2799ae279f2d2fe7e",
+        "cells": [
+          [
+            "<strong>Предмет</strong>",
+            "<strong>Стоимость</strong>",
+            "<strong>Вес</strong>",
+            "<strong>Доступность</strong>"
+          ],
+          [
+            "@UUID[Compendium.wfrp4e-up-in-arms.items.hRuxOzVGn2czCxHg]{Теодолит}",
+            "6 КР",
+            "3",
+            "Экзотическое"
+          ],
+          [
+            "@UUID[Compendium.wfrp4e-up-in-arms.items.GGIp6i3pbvnkp9VW]{Страусиное перо}",
+            "3/–",
+            "0",
+            "Очень редкое"
+          ],
+          [
+            "@UUID[Compendium.wfrp4e-up-in-arms.items.yqQHzGAY57NjGDTd]{Компас}",
+            "10/–",
+            "0",
+            "Редкое"
+          ],
+          [
+            "@UUID[Compendium.wfrp4e-up-in-arms.items.eDTA7JOUB5XTiRbI]{Бандольер}",
+            "6/–",
+            "1",
+            "Обычное"
+          ],
+          [
+            "@UUID[Compendium.wfrp4e-up-in-arms.items.YlF95ajdNcoPH0EB]{Фитиль}",
+            "2 МП / ярд",
+            "1",
+            "Редкое"
+          ],
+          [
+            "@UUID[Compendium.wfrp4e-up-in-arms.items.eh02s8MmaSLPDAMY]{Запал}",
+            "3 МП / ярд",
+            "1",
+            "Обычное"
+          ],
+          [
+            "@UUID[Compendium.wfrp4e-up-in-arms.items.RKjHcjn71lPT06Rj]{Тетива для лука}",
+            "4/–",
+            "0",
+            "Обычное"
+          ],
+          [
+            "@UUID[Compendium.wfrp4e-up-in-arms.items.fSGA02E0zcCfA6C7]{Точильный камень}",
+            "2/6",
+            "0",
+            "Редкое"
+          ],
+          [
+            "@UUID[Compendium.wfrp4e-up-in-arms.items.gdCHAYJjNXcjdxsX]{Тюленья шкура}",
+            "30/–",
+            "1",
+            "Редкое"
+          ],
+          [
+            "@UUID[Compendium.wfrp4e-up-in-arms.items.Ox4yptGb9pIxBxk5]{Шелковое исподнее}",
+            "1GC",
+            "0",
+            "Редкое"
+          ],
+          [
+            "@UUID[Compendium.wfrp4e-up-in-arms.items.sGnHloIvMJwcmfSJ]{Мультипечь капитана Брауна}",
+            "10/–",
+            "3",
+            "Редкое"
+          ],
+          [
+            "@UUID[Compendium.wfrp4e-up-in-arms.items.6QqNTTDzdkqYRttW]{Скороварка капитана Брауна}",
+            "6/–",
+            "2",
+            "Редкое"
+          ]
+        ]
+      }
+    ],
+    "He5f7GR0TCAduanp": [
+      {
+        "index": 0,
+        "sourceTableSha256": "3c1ee0156c9b8f92ea5014f04983f2d4fe8b9689b17f4770c53be305b1d71bb0",
+        "cells": [
+          [
+            "<p><strong>Оружие</strong></p>",
+            "<p><strong>Цена</strong></p>",
+            "<p><strong>Вес</strong></p>",
+            "<p><strong>Доступность</strong></p>",
+            "<p><strong>Дальность</strong></p>",
+            "<p><strong>Урон</strong></p>"
+          ],
+          [
+            "<p style=\"font-family:CaslonAntique;font-size:var(--font-size-18);margin:0px;text-align:center\"><span style=\"font-family:CaslonAntique\"><strong>ЛУК</strong></span></p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-core.items.6GNNpWIGxO9CkTCR]{Стрела (12)}</p>",
+            "<p>5/–</p>",
+            "<p>0</p>",
+            "<p>Обычное</p>",
+            "<p>Как у оружия</p>",
+            "<p>–</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.aR4Yg3dEL5FdEW0q]{Зазубренная стрела (12)}</p>",
+            "<p>8/–</p>",
+            "<p>0</p>",
+            "<p>Редкое</p>",
+            "<p>Как у оружия</p>",
+            "<p>–</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.T2V8bJAbtwYlvOPT]{Бронебойная стрела (12)}</p>",
+            "<p>8/–</p>",
+            "<p>0</p>",
+            "<p>Редкое</p>",
+            "<p>Как у оружия</p>",
+            "<p>–</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-core.items.NQ4OVp1ZfinJ7lQH]{Эльфийская стрела}</p>",
+            "<p>6/–</p>",
+            "<p>0</p>",
+            "<p>Экзотическое</p>",
+            "<p>+50</p>",
+            "<p>+1</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.H4cGoQW1d6dvWrB6]{Заострённая палка}</p>",
+            "<p>—</p>",
+            "<p>0</p>",
+            "<p>Обычное</p>",
+            "<p>Половина дальности оружия</p>",
+            "<p>-2</p>"
+          ],
+          [
+            "<p style=\"font-family:CaslonAntique;font-size:var(--font-size-18);margin:0px;text-align:center\"><span style=\"font-family:CaslonAntique\"><strong>АРБАЛЕТ</strong></span></p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-core.items.kFROfGFdExfyJTg9]{Болт (12)}</p>",
+            "<p>5/–</p>",
+            "<p>0</p>",
+            "<p>Обычное</p>",
+            "<p>Как у оружия</p>",
+            "<p>–</p>"
+          ],
+          [
+            "<p style=\"font-family:CaslonAntique;font-size:var(--font-size-18);margin:0px;text-align:center\"><span style=\"font-family:CaslonAntique\"><strong>ПРАЩА</strong></span></p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-core.items.4hV1PpYm9Q2pyUNf]{Свинцовые пули (12)}</p>",
+            "<p>4d</p>",
+            "<p>0</p>",
+            "<p>Обычное</p>",
+            "<p>-10</p>",
+            "<p>+1</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.BWMij7uxEbvyrA4z]{Камушек}</p>",
+            "<p>—</p>",
+            "<p>0</p>",
+            "<p>Обычное</p>",
+            "<p>-10</p>",
+            "<p>-2</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-core.items.mik7s6AqS8SMSaJ8]{Каменные пули (12)}</p>",
+            "<p>2d</p>",
+            "<p>0</p>",
+            "<p>Обычное</p>",
+            "<p>Как у оружия</p>",
+            "<p>–</p>"
+          ]
+        ]
+      }
+    ],
+    "KZRzJtXSU5M2CmqK": [
+      {
+        "index": 0,
+        "sourceTableSha256": "0a2772fef5ee76bab55104162dde0433669c3fbde4c17bbbfca61bd14c85e2d1",
+        "cells": [
+          [
+            "\n<p><strong>Оружие</strong></p>\n",
+            "\n<p><strong>Цена</strong></p>\n",
+            "\n<p><strong>Вес</strong></p>\n",
+            "\n<p><strong>Доступность</strong></p>\n",
+            "\n<p><strong>Длина</strong></p>\n",
+            "\n<p><strong>Урон</strong></p>\n"
+          ],
+          [
+            "\n<p>@UUID[Compendium.wfrp4e-core.items.J9sVeK9nbQLFyUMU]{Щит (баклер)}</p>\n",
+            "\n<p>18/2</p>\n",
+            "0",
+            "\n<p>Обычное</p>\n",
+            "\n<p>Вплотную</p>\n",
+            "\n<p>+РС+1</p>\n"
+          ],
+          [
+            "\n<p>@UUID[Compendium.wfrp4e-core.items.8nJ9R8tbhW42VGhr]{Щит}</p>\n",
+            "\n<p>2 КР</p>\n",
+            "1",
+            "\n<p>Обычное</p>\n",
+            "\n<p>Очень короткое</p>\n",
+            "\n<p>+РС+2</p>\n"
+          ],
+          [
+            "\n<p>@UUID[Compendium.wfrp4e-core.items.CYkA9Ax6BN7eiTvf]{Щит (большой)}</p>\n",
+            "\n<p>3 КР</p>\n",
+            "3",
+            "\n<p>Обычное</p>\n",
+            "\n<p>Очень короткое</p>\n",
+            "\n<p>+РС+3</p>\n"
+          ],
+          [
+            "\n<p>@UUID[Compendium.wfrp4e-up-in-arms.items.Af9lywXZb4jSg3Go]{Павеза}</p>\n",
+            "\n<p>3 КР 15/–</p>\n",
+            "4",
+            "\n<p>Очень редкое</p>\n",
+            "\n<p>—</p>\n",
+            "\n<p>+РС+2</p>\n"
+          ]
+        ]
+      }
+    ],
+    "OajTWST0DmOrnXBa": [
+      {
+        "index": 0,
+        "sourceTableSha256": "cf92e2ef1c7a3c4fd5d0e7f14ceddab1301edc34bdd046f155bc37ae20bcc647",
+        "cells": [
+          [
+            "\n<p><strong>Оружие</strong></p>\n",
+            "\n<p><strong>Цена</strong></p>\n",
+            "\n<p><strong>Вес</strong></p>\n",
+            "\n<p><strong>Доступность</strong></p>\n",
+            "\n<p><strong>Длина</strong></p>\n",
+            "\n<p><strong>Урон</strong></p>\n"
+          ],
+          [
+            "\n<p>@UUID[Compendium.wfrp4e-up-in-arms.items.2elmPYTaMSQ1J4JJ]{Плащ}</p>\n",
+            "10/-",
+            "1",
+            "Обычное",
+            "Короткое",
+            "+РС+0"
+          ],
+          [
+            "\n<p>@UUID[Compendium.wfrp4e-up-in-arms.items.mY6RyN2rn7h6uaeB]{Дага}</p>\n",
+            "1GC",
+            "0",
+            "Очень редкое",
+            "Очень короткое",
+            "+РС+2"
+          ],
+          [
+            "\n<p>@UUID[Compendium.wfrp4e-up-in-arms.items.25ADcz6sayrk2264]{Мечелом}</p>\n",
+            "1 КР 2/6",
+            "1",
+            "Редкое",
+            "Короткое",
+            "+РС+1"
+          ],
+          [
+            "\n<p>@UUID[Compendium.wfrp4e-up-in-arms.items.H0YxLOodgGKBTQck]{Утяжеленная сеть}</p>\n",
+            "1GC 10/-",
+            "1",
+            "Очень редкое",
+            "Короткое",
+            "+РС+0"
+          ]
+        ]
+      }
+    ],
+    "PTLXsUIGwfnKpE5N": [
+      {
+        "index": 0,
+        "sourceTableSha256": "2c1d48d10f0c9793d3f9a40b1ccbaf070f80b50cd8a716f67e280267a4abe552",
+        "cells": [
+          [
+            "<p><strong>Оружие</strong></p>",
+            "<p><strong>Цена</strong></p>",
+            "<p><strong>Вес</strong></p>",
+            "<p><strong>Доступность</strong></p>",
+            "<p><strong>Длина</strong></p>",
+            "<p><strong>Урон</strong></p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.AMxngrqWtoeUGVt4]{Альшпис}</p>",
+            "<p>2 КР</p>",
+            "<p>2</p>",
+            "<p>Редкое</p>",
+            "<p>Очень длинное</p>",
+            "<p>+РС+3</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.TMpP9Zppd14MNPwe]{Билль}</p>",
+            "<p>2 КР</p>",
+            "<p>3</p>",
+            "<p>Редкое</p>",
+            "<p>Длинное</p>",
+            "<p>+РС+4</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.jxTsO0vrf53pCxCb]{Алебарда}</p>",
+            "<p>2 КР</p>",
+            "<p>3</p>",
+            "<p>Обычное</p>",
+            "<p>Длинное</p>",
+            "<p>+РС+4</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.VDXhEK2KWgCGt2SV]{Боевой ухват}</p>",
+            "<p>2 КР</p>",
+            "<p>3</p>",
+            "<p>Очень редкое</p>",
+            "<p>Длинное</p>",
+            "<p>+РС+2</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.miQuUfezjlRKNRyp]{Протазан/Глефа}</p>",
+            "<p>2 КР</p>",
+            "<p>3</p>",
+            "<p>Редкое</p>",
+            "<p>Длинное</p>",
+            "<p>+РС+4</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.7N3TrPYcO9cNNgsd]{Полэкс}</p>",
+            "<p>2 КР</p>",
+            "<p>3</p>",
+            "<p>Редкое</p>",
+            "<p>Длинное</p>",
+            "<p>+РС+4</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.HxOhYpAxqdcyoSje]{Копье}</p>",
+            "<p>15/–</p>",
+            "<p>2</p>",
+            "<p>Обычное</p>",
+            "<p>Очень длинное</p>",
+            "<p>+РС+4</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.5vIukO3mtUXaLy7G]{Пика}</p>",
+            "<p>18/–</p>",
+            "<p>4</p>",
+            "<p>Очень редкое</p>",
+            "<p>Огромное</p>",
+            "<p>+РС+4</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.Dk3jOsooVXua0GSi]{Посох}</p>",
+            "<p>3/–</p>",
+            "<p>2</p>",
+            "<p>Обычное</p>",
+            "<p>Длинное</p>",
+            "<p>+РС+4</p>"
+          ]
+        ]
+      }
+    ],
+    "SGWjMaw6OrZ06Nbp": [
+      {
+        "index": 0,
+        "sourceTableSha256": "cb835bf6185425c4c958884fc65443208a2b87c081ea079486fd9804f322938f",
+        "cells": [
+          [
+            "<p><strong>Оружие</strong></p>",
+            "<p><strong>Цена</strong></p>",
+            "<p><strong>Вес</strong></p>",
+            "<p><strong>Доступность</strong></p>",
+            "<p><strong>Дальность</strong></p>",
+            "<p><strong>Урон</strong></p>"
+          ],
+          [
+            "<p style=\"font-family:CaslonAntique;font-size:var(--font-size-18);margin:0px;text-align:center\"><span style=\"font-family:CaslonAntique\"><strong>ПОРОХОВОЕ*</strong></span></p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.DQtxITVRh2pd8hxp]{Мушкетон}</p>",
+            "<p>2 КР</p>",
+            "<p>1</p>",
+            "<p>Редкое</p>",
+            "<p>20</p>",
+            "<p>+8</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.PFUozVSLLO2MLjA1]{Хохландская длинноствольная винтовка}</p>",
+            "<p>50 КР</p>",
+            "<p>3</p>",
+            "<p>Экзотическое</p>",
+            "<p>100</p>",
+            "<p>+9</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.ivuGhpoG9e9fN3Ks]{Ружье}</p>",
+            "<p>4 КР</p>",
+            "<p>2</p>",
+            "<p>Редкое</p>",
+            "<p>50</p>",
+            "<p>+9</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.pu2OkOWm15zEqWzz]{Пистолет}</p>",
+            "<p>8 КР</p>",
+            "<p>0</p>",
+            "<p>Очень редкое</p>",
+            "<p>20</p>",
+            "<p>+8</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.zcn4bYbkz5N4PZJv]{Фитильное ружье}</p>",
+            "<p>2 КР</p>",
+            "<p>2</p>",
+            "<p>Очень редкое</p>",
+            "<p>50</p>",
+            "<p>+8</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.3pnK66EDBJXs5hai]{Фитильный мушкетон}</p>",
+            "<p>1 КР</p>",
+            "<p>1</p>",
+            "<p>Очень редкое</p>",
+            "<p>20</p>",
+            "<p>+7</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.HblRPlASKOI73aOE]{Аркебуза}</p>",
+            "<p>5 КР</p>",
+            "<p>3</p>",
+            "<p>Экзотическое</p>",
+            "<p>40</p>",
+            "<p>+9</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.Ysoz4nQcEe9Vckv6]{Двуствольное ружьё}</p>",
+            "<p>7 КР</p>",
+            "<p>3</p>",
+            "<p>Экзотическое</p>",
+            "<p>50</p>",
+            "<p>+9</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.jVXLYH6RexF1SUnP]{Пистолет 'Грифонья лапа'}</p>",
+            "<p>20 ЗК</p>",
+            "<p>1</p>",
+            "<p>Экзотическое</p>",
+            "<p>10</p>",
+            "<p>+7</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.umOvfObukES6LRvT]{Ружьё-топор}</p>",
+            "<p>8 КР</p>",
+            "<p>1</p>",
+            "<p>Экзотическое</p>",
+            "<p>30</p>",
+            "<p>+9</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.UBqjWR96AHSKilMP]{Ружье-алебарда}</p>",
+            "<p>10 КР</p>",
+            "<p>3</p>",
+            "<p>Экзотическое</p>",
+            "<p>30</p>",
+            "<p>+9</p>"
+          ],
+          [
+            "<p style=\"font-family:CaslonAntique;font-size:var(--font-size-18);margin:0px;text-align:center\"><span style=\"font-family:CaslonAntique\"><strong>ИНЖЕНЕРНОЕ</strong></span></p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.vwvprQOKH9Rtti4b]{Многозарядное ружье}</p>",
+            "<p>10 КР</p>",
+            "<p>3</p>",
+            "<p>Очень редкое</p>",
+            "<p>30</p>",
+            "<p>+9</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.Neriv2FSubZWLTTq]{Многозарядный пистолет}</p>",
+            "<p>15 КР</p>",
+            "<p>1</p>",
+            "<p>Очень редкое</p>",
+            "<p>10</p>",
+            "<p>+8</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.s0mBvaAbe6PLUPZb]{Многоствольный пистолет 'Перечница'}</p>",
+            "<p>12 КР</p>",
+            "<p>1</p>",
+            "<p>Очень редкое</p>",
+            "<p>10</p>",
+            "<p>+8</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.hRXoLcdkE97BBJlL]{Ручная мортира}</p>",
+            "<p>50 КР</p>",
+            "<p>3</p>",
+            "<p>Экзотическое</p>",
+            "<p>30</p>",
+            "<p>+7</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.KctE2XqiliGL054j]{Пистолет-трость}</p>",
+            "<p>15 КР</p>",
+            "<p>1</p>",
+            "<p>Экзотическое</p>",
+            "<p>10</p>",
+            "<p>+8</p>"
+          ]
+        ]
+      },
+      {
+        "index": 1,
+        "sourceTableSha256": "c42e371888b1d58952a8b449e7e268a82e89d32c1f194297036264fb757629eb",
+        "cells": [
+          [
+            "<p><strong>Боеприпасы</strong></p>",
+            "<p><strong>Цена</strong></p>",
+            "<p><strong>Вес</strong></p>",
+            "<p><strong>Доступность</strong></p>",
+            "<p><strong>Дальность</strong></p>",
+            "<p><strong>Урон</strong></p>"
+          ],
+          [
+            "<p style=\"font-family:CaslonAntique;font-size:var(--font-size-18);margin:0px;text-align:center\"><span style=\"font-family:CaslonAntique\"><strong>ПОРОХОВОЕ И ИНЖЕНЕРНОЕ</strong></span></p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.Bjewc1ehUeeQTnXs]{Пуля и порох (12 зарядов)}</p>",
+            "<p>3/3</p>",
+            "<p>0</p>",
+            "<p>Обычное</p>",
+            "<p>Как у оружия</p>",
+            "<p>+1</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.WVAWy4XCobfFdSeR]{Бумажный патрон (12)}</p>",
+            "<p>5/-</p>",
+            "<p>0</p>",
+            "<p>Редкое</p>",
+            "<p>Как у оружия</p>",
+            "<p>+1</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.KrDAJBXWWh48XxgC]{Зачарованный Акши порох (12)}</p>",
+            "<p>1 КР</p>",
+            "<p>0</p>",
+            "<p>Экзотическое</p>",
+            "<p>+10</p>",
+            "<p>+2</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.VlzGxkiCI1q4aa5c]{Качественные пуля и порох}</p>",
+            "<p>3/-</p>",
+            "<p>0</p>",
+            "<p>Обычное</p>",
+            "<p>Как у оружия</p>",
+            "<p>+1</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.xvMebzMBlcfjWGEa]{Импровизированная дробь и порох}</p>",
+            "<p>3d</p>",
+            "<p>0</p>",
+            "<p>Обычное</p>",
+            "<p>Половина дальности оружия</p>",
+            "<p>-</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.AcL9KS6PCEl3NRyV]{Свинцовая дробь и порох (12)}</p>",
+            "<p>3/3</p>",
+            "<p>0</p>",
+            "<p>Обычное</p>",
+            "<p>Как у оружия</p>",
+            "<p>-</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.8Zyc8e60wzrC0AAi]{Железные обрезки и порох (12)}</p>",
+            "<p>2/-</p>",
+            "<p>0</p>",
+            "<p>Обычное</p>",
+            "<p>Половина дальности оружия</p>",
+            "<p>-1</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.lN4K2kCeInZf6wIL]{Крупнокалиберная пуля и порох (12)}</p>",
+            "<p>1 КР</p>",
+            "<p>0</p>",
+            "<p>Редкое</p>",
+            "<p>Как у оружия</p>",
+            "<p>+2</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.2hdBYV1uH62i4csv]{Бомба}</p>",
+            "<p>3 КР</p>",
+            "<p>0</p>",
+            "<p>Очень редкое</p>",
+            "<p>Как у оружия</p>",
+            "<p>+5</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.MQV1cMMZQZnyzZx2]{Зажигательная бомба}</p>",
+            "<p>1 КР</p>",
+            "<p>0</p>",
+            "<p>Редкое</p>",
+            "<p>Как у оружия</p>",
+            "<p>особая</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.0Qfj9Swv75b9bCUH]{Крюк и трос}</p>",
+            "<p>2 КР</p>",
+            "<p>1</p>",
+            "<p>Редкое</p>",
+            "<p>Половина дальности оружия</p>",
+            "<p>+2</p>"
+          ]
+        ]
+      }
+    ],
+    "a9u3cTRcHxajG9qd": [
+      {
+        "index": 0,
+        "sourceTableSha256": "606d62ce07868c9085c94e45011048402fb9f9587494ad216641cd6e78d29ba3",
+        "cells": [
+          [
+            "\n<p><strong>Оружие</strong></p>\n",
+            "\n<p><strong>Цена</strong></p>\n",
+            "\n<p><strong>Вес</strong></p>\n",
+            "\n<p><strong>Доступность</strong></p>\n",
+            "\n<p><strong>Длина</strong></p>\n",
+            "\n<p><strong>Урон</strong></p>\n"
+          ],
+          [
+            "\n<p>@UUID[Compendium.wfrp4e-up-in-arms.items.wZlAownYMsDtEDEj]{Кавалерийский молот}</p>\n",
+            "\n<p>3GC</p>\n",
+            "\n<p>3</p>\n",
+            "\n<p>Редкое</p>\n",
+            "\n<p>Длинное</p>\n",
+            "\n<p>+РС+5</p>\n"
+          ],
+          [
+            "\n<p>@UUID[Compendium.wfrp4e-up-in-arms.items.0qCZUJSuLyReber6]{Короткое кавалерийское копье}</p>\n",
+            "\n<p>1GC</p>\n",
+            "\n<p>2</p>\n",
+            "\n<p>Редкое</p>\n",
+            "\n<p>Длинное</p>\n",
+            "\n<p>+РС+5</p>\n"
+          ],
+          [
+            "\n<p>@UUID[Compendium.wfrp4e-up-in-arms.items.efk3W6z1CMAA8NrB]{Командир копья}</p>\n",
+            "\n<p>1GC</p>\n",
+            "\n<p>3</p>\n",
+            "\n<p>Редкое</p>\n",
+            "\n<p>Очень длинное</p>\n",
+            "\n<p>+РС+6</p>\n"
+          ],
+          [
+            "\n<p>@UUID[Compendium.wfrp4e-up-in-arms.items.TizGrV1DZgCr6zJE]{Сабля}</p>\n",
+            "\n<p>2GC</p>\n",
+            "\n<p>1</p>\n",
+            "\n<p>Редкое</p>\n",
+            "\n<p>Среднее</p>\n",
+            "\n<p>+РС+4</p>\n"
+          ]
+        ]
+      }
+    ],
+    "dwrLSc19HN6S9m0N": [
+      {
+        "index": 0,
+        "sourceTableSha256": "c7ff96e673be09c1af4bc55319919f9b52144dfd04330259674ece7284899df0",
+        "cells": [
+          [
+            "<p><strong>Оружие</strong></p>",
+            "<p><strong>Цена</strong></p>",
+            "<p><strong>Вес</strong></p>",
+            "<p><strong>Доступность</strong></p>",
+            "<p><strong>Длина</strong></p>",
+            "<p><strong>Урон</strong></p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.SQakHYxBYiPbHi3i]{Рапира}</p>",
+            "<p>5GC</p>",
+            "<p>1</p>",
+            "<p>Редкое</p>",
+            "<p>Среднее</p>",
+            "<p>+РС+3</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.nGlyGodgPB9Pkbmf]{Шпага}</p>",
+            "<p>5GC</p>",
+            "<p>1</p>",
+            "<p>Редкое</p>",
+            "<p>Длинное</p>",
+            "<p>+РС+4</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.9rAN3doTsoqG0Vih]{Рапира-дворянка}</p>",
+            "<p>4GC</p>",
+            "<p>1</p>",
+            "<p>Редкое</p>",
+            "<p>Короткое</p>",
+            "<p>+РС+2</p>"
+          ]
+        ]
+      }
+    ],
+    "rAAVe7W6GEFdj2kJ": [
+      {
+        "index": 0,
+        "sourceTableSha256": "640fab2817d86833c55fec36d98ba501bf9e6dd5fd6d086df8c7d98718f212c1",
+        "cells": [
+          [
+            "<p><strong>Оружие</strong></p>",
+            "<p><strong>Цена</strong></p>",
+            "<p><strong>Вес</strong></p>",
+            "<p><strong>Доступность</strong></p>",
+            "<p><strong>Длина</strong></p>",
+            "<p><strong>Урон</strong></p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.mqw3beNHRdw7qih5]{Меч-бастард}</p>",
+            "<p>8 КР</p>",
+            "<p>3</p>",
+            "<p>Редкое</p>",
+            "<p>Длинное</p>",
+            "<p>+РС+5</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.jAy9klfNkrQuL1Ru]{Двуручный топор}</p>",
+            "<p>4 КР</p>",
+            "<p>3</p>",
+            "<p>Обычное</p>",
+            "<p>Длинное</p>",
+            "<p>+РС+6</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.mTCkJbatTseLJ0QL]{Двуручный фламберг}</p>",
+            "<p>30 КР</p>",
+            "<p>3</p>",
+            "<p>Экзотическое</p>",
+            "<p>Длинное</p>",
+            "<p>+РС+5</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.EDYwxeZKY90zq2Nx]{Кирка}</p>",
+            "<p>9/–</p>",
+            "<p>3</p>",
+            "<p>Обычное</p>",
+            "<p>Среднее</p>",
+            "<p>+РС+5</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.9chPZw59vJ4dKjaC]{Двуручный боевой молот}</p>",
+            "<p>3 КР</p>",
+            "<p>3</p>",
+            "<p>Обычное</p>",
+            "<p>Среднее</p>",
+            "<p>+РС+6</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.YRcG9dzmzLvdEKPc]{Двуручный меч}</p>",
+            "<p>10 КР</p>",
+            "<p>3</p>",
+            "<p>Редкое</p>",
+            "<p>Длинное</p>",
+            "<p>+РС+5</p>"
+          ]
+        ]
+      }
+    ],
+    "riY3u7R7J5Cr8q3y": [
+      {
+        "index": 0,
+        "sourceTableSha256": "84373cf11af3105fd5dc6f281032d59dd4dcce6d221651c94236ee026456f64c",
+        "cells": [
+          [
+            "<p><strong>Оружие</strong></p>",
+            "<p><strong>Цена</strong></p>",
+            "<p><strong>Вес</strong></p>",
+            "<p><strong>Доступность</strong></p>",
+            "<p><strong>Длина</strong></p>",
+            "<p><strong>Урон</strong></p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.FaPOAjXnBXWLjQBl]{Топор}</p>",
+            "<p>10/–</p>",
+            "<p>1</p>",
+            "<p>Обычное</p>",
+            "<p>Среднее</p>",
+            "<p>+РС+4</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.AyhuzfJxwZGIKhsI]{Кинжал-баллок}</p>",
+            "<p>16/–</p>",
+            "<p>0</p>",
+            "<p>Редкое</p>",
+            "<p>Очень короткое</p>",
+            "<p>+РС+1</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.XvvHQ8amxyhTaORs]{Дубина}</p>",
+            "<p>4/–</p>",
+            "<p>1</p>",
+            "<p>Обычное</p>",
+            "<p>Среднее</p>",
+            "<p>+РС+4</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.UlL4mHSgBW3nYh2a]{Кинжал}</p>",
+            "<p>16/–</p>",
+            "<p>0</p>",
+            "<p>Обычное</p>",
+            "<p>Очень короткое</p>",
+            "<p>+РС+2</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.okPRj8ixa55d9ETF]{Импровизированное оружие}</p>",
+            "<p>—</p>",
+            "<p>Различается</p>",
+            "<p>—</p>",
+            "<p>Различается</p>",
+            "<p>+РС+1</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.orISaVdapDMJsCJI]{Нож}</p>",
+            "<p>8/–</p>",
+            "<p>0</p>",
+            "<p>Обычное</p>",
+            "<p>Очень короткое</p>",
+            "<p>+РС+1</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.WEaLo54C3fOeRomT]{Булава}</p>",
+            "<p>15/–</p>",
+            "<p>1</p>",
+            "<p>Обычное</p>",
+            "<p>Среднее</p>",
+            "<p>+РС+4</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.9AzTzNF9yVMsGcpC]{Клевец}</p>",
+            "<p>15/–</p>",
+            "<p>1</p>",
+            "<p>Редкое</p>",
+            "<p>Среднее</p>",
+            "<p>+РС+4</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.zaHNTPP1nVT8EEYL]{Скимитар}</p>",
+            "<p>1 КР</p>",
+            "<p>1</p>",
+            "<p>Редкое</p>",
+            "<p>Короткое</p>",
+            "<p>+РС+4</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.erX8o1o0IcXHTX2r]{Меч}</p>",
+            "<p>1 КР</p>",
+            "<p>1</p>",
+            "<p>Обычное</p>",
+            "<p>Среднее</p>",
+            "<p>+РС+4</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.4K8ai0xrndckUr0e]{Двуручный боевой молот}</p>",
+            "<p>1 КР</p>",
+            "<p>1</p>",
+            "<p>Редкое</p>",
+            "<p>Среднее</p>",
+            "<p>+РС+4</p>"
+          ]
+        ]
+      }
+    ],
+    "ym3UmYyv9jmQ0MvE": [
+      {
+        "index": 0,
+        "sourceTableSha256": "4cca1d0fe1111b566c06a7e72bbdb4a85e80bd243681fa36b88863c1db1161fc",
+        "cells": [
+          [
+            "\n<p><strong>Оружие</strong></p>\n",
+            "\n<p><strong>Цена</strong></p>\n",
+            "\n<p><strong>Вес</strong></p>\n",
+            "\n<p><strong>Доступность</strong></p>\n",
+            "\n<p><strong>Длина</strong></p>\n",
+            "\n<p><strong>Урон</strong></p>\n"
+          ],
+          [
+            "\n<p>@UUID[Compendium.wfrp4e-up-in-arms.items.29BZiQUmNboB1Ebn]{Молотило}</p>\n",
+            "10/-",
+            "1",
+            "Обычное",
+            "Среднее",
+            "+РС+3"
+          ],
+          [
+            "\n<p>@UUID[Compendium.wfrp4e-up-in-arms.items.Qi8gXIjgUSsNLf1Z]{Цеп}</p>\n",
+            "2GC",
+            "1",
+            "Редкое",
+            "Среднее",
+            "+РС+5"
+          ],
+          [
+            "\n<p>@UUID[Compendium.wfrp4e-up-in-arms.items.sVIALrzjX22wUef9]{Боевой цеп}</p>\n",
+            "3GC",
+            "2",
+            "Очень редкое",
+            "Длинное",
+            "+РС+6"
+          ]
+        ]
+      }
+    ],
+    "KmlgmcrPqOBCfmML": [
+      {
+        "index": 0,
+        "sourceTableSha256": "8434e494fcae26643a56b2ff0bf288870072853316fe4c2204f3b894c3da2267",
+        "cells": [
+          [
+            "<p><strong>Город</strong></p>",
+            "<p><strong>Форма правления</strong></p>",
+            "<p><strong>Нынешний правитель</strong></p>"
+          ],
+          [
+            "<p>Луччини</p>",
+            "<p>Княжество. Правящие князья традиционно возводят свою родословную к одному из двух легендарных основателей города: Лукану или Луччине. Между этими двумя династиями не раз вспыхивали кровопролитные гражданские войны.</p>",
+            "<p>Лоренцо Лупо, утверждающий, что является потомком обоих основателей - и Лукана, и Луччины.</p>"
+          ],
+          [
+            "<p>Миральяно</p>",
+            "<p>Княжество. После смерти князя Борджио его вдова, Дольчеллата Белладонна, правит городом в качестве регента при поддержке совета, состоящего из старейшин нескольких купеческих семей.</p>",
+            "<p>Вдовствующая княгиня Дольчеллата Белладонна</p>"
+          ],
+          [
+            "<p>Павона</p>",
+            "<p>Княжество. Нынешняя правительница — неоднократно овдовевшая Лукреция Белладонна, которую молва называет колдуньей и отравительницей.</p>",
+            "<p>Вдовствующая княгиня Лукреция Белладонна</p>"
+          ],
+          [
+            "<p>Ремас</p>",
+            "<p>Республика. В Совете Пятидесяти, законодательном собрании Ремаса, представлены все самые влиятельные купеческие семьи города. Ежегодно случайным образом выбираются трое членов совета, которые образуют правящий триумвират.</p>",
+            "<p>Триумвират, в настоящее время это влиятельный Альфео Ромео, всё более тираничный Марко Телли и Имельда Мондо, потомок последнего истинного принца Ремаса.</p>"
+          ],
+          [
+            "<p>Сартоза</p>",
+            "<p>Здесь действуют пиратские законы, запрещающие воровство и карающие смертью убийц, воров, мошенников и предателей. Каждый год капитаны, находящиеся в порту, проводят выборы, чтобы признать одного из своих верховным правителем.</p>",
+            "<p>«Пиратская принцесса»</p>"
+          ],
+          [
+            "<p>Тобаро</p>",
+            "<p>Тобаро — княжество, несмотря на попытки социальных революций. Здесь нет единой правящей династии — вместо этого, князя выбирают из числа полукоролевских купеческих домов.</p>",
+            "<p>Князь Тибальд Марсарий ди Вела, патриарх банкирского дома ди Вела.</p>"
+          ],
+          [
+            "<p>Трантио</p>",
+            "<p>Княжество. После победы Марко Колумбо над продажной республикой, свергнувшей князя Орландо, местные правители должны сочетать коммерческую хватку с монаршей представительностью.</p>",
+            "<p>Торговый князь Этторе Ринальдо</p>"
+          ],
+          [
+            "<p>Вереццо</p>",
+            "<p>Республика. Различные купеческие семьи разделены на фракции, различающиеся по цветам голосования (Красные, Зелёные, Синие и Жёлтые). Нынешний глава фракции Жёлтых — Торговый князь Грокколо, хотя после того, как собранное им золото для оплаты крупного наёмного войска исчезло, а армия взбунтовалась, его положение пошатнулось. Несмотря на неудачи, Жёлтые цепляются за власть, но Бастино Батта из Красных набирает всё большую популярность среди торговых князей.</p>",
+            "<p>Жёлтые</p>"
+          ]
+        ]
+      },
+      {
+        "index": 1,
+        "sourceTableSha256": "838106a110f29616da38d769a53c879b738af670b47fe5ab80ad168c43e64831",
+        "cells": [
+          [
+            "<p><em><strong>Поселение</strong></em></p>",
+            "<p><em><strong>Размер</strong></em></p>",
+            "<p><em><strong>Правитель</strong></em></p>",
+            "<p><em><strong>Население</strong></em></p>",
+            "<p><em><strong>W</strong></em></p>",
+            "<p><em><strong>Производство</strong></em></p>",
+            "<p><em><strong>Гарнизон/ополчение</strong></em></p>",
+            "<p><em><strong>Примечания</strong></em></p>"
+          ],
+          [
+            "<p><em><strong>ЛУЧЧИНИ</strong></em></p>",
+            "<p><em>4</em></p>",
+            "<p><em>Князь Лоренцо Лупо</em></p>",
+            "<p><em>30,000</em></p>",
+            "<p><em>4</em></p>",
+            "<p><em>Торговля, бюрократия, зерно, шерсть, предметы роскоши (сыр)</em></p>",
+            "<p><em>300a, 600b/300b, 1000c</em></p>",
+            "<p><em>Старейший город в Тилеи</em></p>"
+          ],
+          [
+            "<p><em>Андуччи</em></p>",
+            "<p><em>1</em></p>",
+            "<p><em>Князь Лоренцо Лупо</em></p>",
+            "<p><em>88</em></p>",
+            "<p><em>1</em></p>",
+            "<p><em>Солёная рыба</em></p>",
+            "<p><em>–/2b, 8c</em></p>",
+            "<p><em>Из-за исторической обиды, эльфам здесь не рады</em><br /><em></em></p>"
+          ],
+          [
+            "<p><em>Паттио</em></p>",
+            "<p><em>2</em></p>",
+            "<p><em>Князь Лоренцо Лупо</em></p>",
+            "<p><em>250</em></p>",
+            "<p><em>1</em></p>",
+            "<p><em>Солёная рыба</em></p>",
+            "<p><em>50b/75c</em></p>",
+            "<p><em>-</em></p>"
+          ],
+          [
+            "<p><em><strong>МИРАЛЬЯНО</strong></em></p>",
+            "<p><em>4</em></p>",
+            "<p><em>Вдовствующая княгиня Долкеллата Белладонна</em></p>",
+            "<p><em>25,000</em></p>",
+            "<p><em>4</em></p>",
+            "<p><em>Торговля, предметы роскоши (жемчуг), бюрократия, солёная рыба</em></p>",
+            "<p><em>550a, 1800b/900b, 3000c</em></p>",
+            "<p><em>Славен своими искусными арбалетчиками. Миральяно настиг упадок после смерти князя Борджио и вспышки жёлтой малярии</em></p>"
+          ],
+          [
+            "<p><em>Амато</em></p>",
+            "<p><em>1</em></p>",
+            "<p><em>Долкеллата Белладонна</em></p>",
+            "<p><em>260</em></p>",
+            "<p><em>1</em></p>",
+            "<p><em>Торговля</em></p>",
+            "<p><em>50b/25c</em></p>",
+            "<p><em>Край чистых родников</em></p>"
+          ],
+          [
+            "<p><em>Кампогротта</em></p>",
+            "<p><em>2</em></p>",
+            "<p><em>Дольчеллата Белладонна</em></p>",
+            "<p><em>350</em></p>",
+            "<p><em>2</em></p>",
+            "<p><em>Зерно, шерсть</em></p>",
+            "<p><em>50a/100b</em></p>",
+            "<p><em>Тилейский конец тоннеля Алименто. Здесь обосновалось малое сообщество гномов</em></p>"
+          ],
+          [
+            "<p><em>Каммаро</em></p>",
+            "<p><em>2</em></p>",
+            "<p><em>Дольчеллата Белладонна</em></p>",
+            "<p><em>0</em></p>",
+            "<p><em>-</em></p>",
+            "<p><em>-</em></p>",
+            "<p><em>-</em></p>",
+            "<p><em>Население исчезло в 2511 году</em></p>"
+          ],
+          [
+            "<p><em>Этобрутти</em></p>",
+            "<p><em>1</em></p>",
+            "<p><em>Дольчеллата Белладонна</em></p>",
+            "<p><em>275</em></p>",
+            "<p><em>1</em></p>",
+            "<p><em>Зерно</em></p>",
+            "<p><em>50b/52c</em></p>",
+            "<p><em>-</em></p>"
+          ],
+          [
+            "<p><em>Миронья</em></p>",
+            "<p><em>1</em></p>",
+            "<p><em>Дольчеллата Белладонна</em></p>",
+            "<p><em>0</em></p>",
+            "<p><em>-</em></p>",
+            "<p><em>-</em></p>",
+            "<p><em>-</em></p>",
+            "<p><em>Население исчезло в 2510 году</em></p>"
+          ],
+          [
+            "<p><em>Пармис</em></p>",
+            "<p><em>2</em></p>",
+            "<p><em>Дольчеллата Белладонна</em></p>",
+            "<p><em>0</em></p>",
+            "<p><em>-</em></p>",
+            "<p><em>-</em></p>",
+            "<p><em>-</em></p>",
+            "<p><em>Население исчезло в 2512 году</em></p>"
+          ],
+          [
+            "<p><em>Равола</em></p>",
+            "<p><em>3</em></p>",
+            "<p><em>Дольчеллата Белладонна</em></p>",
+            "<p><em>9,500</em></p>",
+            "<p><em>3</em></p>",
+            "<p><em>Вино</em></p>",
+            "<p><em>30b/300c</em></p>",
+            "<p><em>Лучшие виноградники Тилеи</em></p>"
+          ],
+          [
+            "<p><em>Тосканья</em></p>",
+            "<p><em>2</em></p>",
+            "<p><em>Дольчеллата Белладонна</em></p>",
+            "<p><em>365</em></p>",
+            "<p><em>1</em></p>",
+            "<p><em>Металл</em></p>",
+            "<p><em>50b/135c</em></p>",
+            "<p><em>Здесь обосновался торговый пост гномов</em></p>"
+          ],
+          [
+            "<p><em>Удольфо</em></p>",
+            "<p><em>1</em></p>",
+            "<p><em>Мельмот Удольфо</em></p>",
+            "<p><em>100</em></p>",
+            "<p><em>2</em></p>",
+            "<p><em>Пропитание</em></p>",
+            "<p><em>–/5a</em></p>",
+            "<p><em>Проклятое поместье</em></p>"
+          ],
+          [
+            "<p><em>Зелуко</em></p>",
+            "<p><em>2</em></p>",
+            "<p><em>Герцог Монтони ди Зелуко</em></p>",
+            "<p><em>500</em></p>",
+            "<p><em>4</em></p>",
+            "<p><em>Бюрократия</em></p>",
+            "<p><em>300b/–</em></p>",
+            "<p><em>Крепость с запутанными катакомбами</em></p>"
+          ],
+          [
+            "<p><em><strong>МОНТЕ КАСТЕЛЛО</strong></em></p>",
+            "<p><em>2</em></p>",
+            "<p><em>Кастелян Лоренцо ди Гальяццо</em></p>",
+            "<p><em>500</em></p>",
+            "<p><em>4</em></p>",
+            "<p><em>Бюрократия</em></p>",
+            "<p><em>100a, 400b/–</em></p>",
+            "<p><em>Крепость, снабжаемая войсками из всех крупных городов</em></p>"
+          ],
+          [
+            "<p><span style=\"font-style:normal\"><strong>ПАВОНА</strong></span></p>",
+            "<p><em>4</em></p>",
+            "<p><em>Вдовствующая княгиня Лукреция Белладонна</em></p>",
+            "<p><em>35,000</em></p>",
+            "<p><em>4</em></p>",
+            "<p><em>Торговля, бюрократия, оливки</em></p>",
+            "<p><em>250a, 700b/200b, 1500c</em></p>",
+            "<p><em>-</em></p>"
+          ],
+          [
+            "<p><em>Буколлья</em></p>",
+            "<p><em>2</em></p>",
+            "<p><em>Лукреция Белладонна</em></p>",
+            "<p><em>467</em></p>",
+            "<p><em>2</em></p>",
+            "<p><em>Вино</em></p>",
+            "<p><em>50a/100b</em></p>",
+            "<p><em>-</em></p>"
+          ],
+          [
+            "<p><em>Ламбруско</em></p>",
+            "<p><em>3</em></p>",
+            "<p><em>Проклятый капитан Эннио Мордини</em></p>",
+            "<p><em>256</em></p>",
+            "<p><em>-</em></p>",
+            "<p><em>-</em></p>",
+            "<p><em>250a/–</em></p>",
+            "<p><em>Укреплённая резиденция мертвецов</em></p>"
+          ],
+          [
+            "<p><em>Органца</em></p>",
+            "<p><em>3</em></p>",
+            "<p><em>Лукреция Белладонна</em></p>",
+            "<p><em>6,500</em></p>",
+            "<p><em>3</em></p>",
+            "<p><em>Вино, шерсть</em></p>",
+            "<p><em>20a, 60b/350c</em></p>",
+            "<p><em>-</em></p>"
+          ],
+          [
+            "<p><em><strong>РЕМАС</strong></em></p>",
+            "<p><em>4</em></p>",
+            "<p><em>Триумвират</em></p>",
+            "<p><em>40,000</em></p>",
+            "<p><em>4</em></p>",
+            "<p><em>Торговля, бюрократия, солёная рыба</em></p>",
+            "<p><em>350a, 750b/350b, 1000c</em></p>",
+            "<p><em>-</em></p>"
+          ],
+          [
+            "<p><em>Алькатани</em></p>",
+            "<p><em>1</em></p>",
+            "<p><em>Триумвират</em></p>",
+            "<p><em>82</em></p>",
+            "<p><em>1</em></p>",
+            "<p><em>Цитрусовые, оливки</em></p>",
+            "<p><em>–/60c</em></p>",
+            "<p><em>Из-за исторической обиды, трантийцам здесь не рады</em></p>"
+          ],
+          [
+            "<p><em>Катрацца</em></p>",
+            "<p><em>3</em></p>",
+            "<p><em>Триумвират</em></p>",
+            "<p><em>14,000</em></p>",
+            "<p><em>3</em></p>",
+            "<p><em>Зерно, олива</em></p>",
+            "<p><em>50b/200c</em></p>",
+            "<p><em>-</em></p>"
+          ],
+          [
+            "<p><em>Чараскура</em></p>",
+            "<p><em>3</em></p>",
+            "<p><em>Триумвират</em></p>",
+            "<p><em>445</em></p>",
+            "<p><em>4</em></p>",
+            "<p><em>Бюрократия</em></p>",
+            "<p><em>300b/–</em></p>",
+            "<p><em>Старая покосившаяся башня, управляемая кастеляномтираном Делектой</em></p>"
+          ],
+          [
+            "<p><em>Мотта Цорелла</em></p>",
+            "<p><em>2</em></p>",
+            "<p><em>Триумвират</em></p>",
+            "<p><em>330</em></p>",
+            "<p><em>2</em></p>",
+            "<p><em>Зерно, шерсть</em></p>",
+            "<p><em>40a/80b</em></p>",
+            "<p><em>-</em></p>"
+          ],
+          [
+            "<p><em>Монте Негро</em></p>",
+            "<p><em>3</em></p>",
+            "<p><em></em></p>",
+            "<p><em>450</em></p>",
+            "<p><em>3</em></p>",
+            "<p><em>Бюрократия</em></p>",
+            "<p><em>40a, 250b/–</em></p>",
+            "<p><em>Учреждение, посвящённое морритскому братству Савана</em></p>"
+          ],
+          [
+            "<p><em>Шинтио</em></p>",
+            "<p><em>2</em></p>",
+            "<p><em>Триумвират</em></p>",
+            "<p><em>350</em></p>",
+            "<p><em>2</em></p>",
+            "<p><em>Зерно, предметы роскоши (сыр)</em></p>",
+            "<p><em>45a/120b</em></p>",
+            "<p><em>-</em></p>"
+          ],
+          [
+            "<p><em>Веннья</em></p>",
+            "<p><em>2</em></p>",
+            "<p><em>Триумвират</em></p>",
+            "<p><em>84</em></p>",
+            "<p><em>1</em></p>",
+            "<p><em>Солёная рыба</em></p>",
+            "<p><em>2b/8c</em></p>",
+            "<p><em>-</em></p>"
+          ],
+          [
+            "<p><em>Цораста</em></p>",
+            "<p><em>3</em></p>",
+            "<p><em>Триумвират</em></p>",
+            "<p><em>6,250</em></p>",
+            "<p><em>3</em></p>",
+            "<p><em>Зерно, солёная рыба, торговля, шерсть</em></p>",
+            "<p><em>35a, 75b/300c</em></p>",
+            "<p><em>Портовый город, знаменитый своими морскими укреплениями</em></p>"
+          ],
+          [
+            "<p><em><strong>САРТОЗА</strong></em></p>",
+            "<p><em>3</em></p>",
+            "<p><em>«Пиратская прицнесса»</em></p>",
+            "<p><em>15,500</em></p>",
+            "<p><em>3</em></p>",
+            "<p><em>Торговля (в некотором роде)</em></p>",
+            "<p><em>550b, 1600c/–</em></p>",
+            "<p><em>Анархичное и беззаконное логово пиратов</em></p>"
+          ],
+          [
+            "<p><em><strong>ТОБАРО</strong></em></p>",
+            "<p><em>4</em></p>",
+            "<p><em>Князь Тибальд Марсарий ди Вела</em></p>",
+            "<p><em>35,000</em></p>",
+            "<p><em>4</em></p>",
+            "<p><em>Зерно, камень, предметы роскоши (серебро, драгоценные камни, розовый мрамор), торговля, солёная рыба</em></p>",
+            "<p><em>350a, 500b/400b, 800c</em></p>",
+            "<p><em>Отрезанный от суши Абаскскими горами и практически недоступный с моря из-за рифа Глупцов</em></p>"
+          ],
+          [
+            "<p><em>Чера-Скуро</em></p>",
+            "<p><em>1</em></p>",
+            "<p><em>Тибальд Марсарий ди Вела</em></p>",
+            "<p><em>75</em></p>",
+            "<p><em>1</em></p>",
+            "<p><em>Солёная рыба</em></p>",
+            "<p><em>10b/75c</em></p>",
+            "<p><em>Бывшее пиратское логово на Островах Сирен, недавно завоёванное Тобаро.</em></p>"
+          ],
+          [
+            "<p><em>Веденца</em></p>",
+            "<p><em>3</em></p>",
+            "<p><em>Совет Слёз</em></p>",
+            "<p><em>10,500</em></p>",
+            "<p><em>3</em></p>",
+            "<p><em>Камень, оливки</em></p>",
+            "<p><em>200b/500c</em></p>",
+            "<p><em>Небольшая республика на границе с Эсталией, недавно освобождённая от эсталийского господства.</em></p>"
+          ],
+          [
+            "<p><em><strong>ТРАНТИО</strong></em></p>",
+            "<p><em>4</em></p>",
+            "<p><em>Торговый князь Этторе Ринальдо</em></p>",
+            "<p><em>27,500</em></p>",
+            "<p><em>4</em></p>",
+            "<p><em>Торговля, бюрократия</em></p>",
+            "<p><em>250a, 400b/300b, 900c</em></p>",
+            "<p><em>-</em></p>"
+          ],
+          [
+            "<p><em>Дучейсо</em></p>",
+            "<p><em>3</em></p>",
+            "<p><em>Князь Френзо Бадольфус</em></p>",
+            "<p><em>12,500</em></p>",
+            "<p><em>3</em></p>",
+            "<p><em>Камень, оливки</em></p>",
+            "<p><em>250b/600c</em></p>",
+            "<p><em>Князь Френзо - одарённый астромант</em></p>"
+          ],
+          [
+            "<p><em>Терраморта</em></p>",
+            "<p><em>1</em></p>",
+            "<p><em>Этторе Ринальдо</em></p>",
+            "<p><em>93</em></p>",
+            "<p><em>1</em></p>",
+            "<p><em>Зерно</em></p>",
+            "<p><em>10b/60c</em></p>",
+            "<p><em>-</em></p>"
+          ],
+          [
+            "<p><em>Торрико</em></p>",
+            "<p><em>2</em></p>",
+            "<p><em>Этторе Ринальдо</em></p>",
+            "<p><em>80</em></p>",
+            "<p><em>2</em></p>",
+            "<p><em>Оливки</em></p>",
+            "<p><em>–/2b, 8c</em></p>",
+            "<p><em>Население восстанавливается после недавних набегов хобгоблиннов</em></p>"
+          ],
+          [
+            "<p><em>Варенна</em></p>",
+            "<p><em>2</em></p>",
+            "<p><em>Этторе Ринальдо</em></p>",
+            "<p><em>390</em></p>",
+            "<p><em>2</em></p>",
+            "<p><em>Зерно, шерсть</em></p>",
+            "<p><em>45a/85b</em></p>",
+            "<p><em>-</em></p>"
+          ],
+          [
+            "<p><em>Вицца</em></p>",
+            "<p><em>1</em></p>",
+            "<p><em>Этторе Ринальдо</em></p>",
+            "<p><em>183</em></p>",
+            "<p><em>1</em></p>",
+            "<p><em>Зерно, шерсть</em></p>",
+            "<p><em>35b/50c</em></p>",
+            "<p><em>-</em></p>"
+          ],
+          [
+            "<p><em><strong>ВЕРЕЦЦО</strong></em></p>",
+            "<p><em>4</em></p>",
+            "<p><em>Грокколо от Жёлтых</em></p>",
+            "<p><em>36,000</em></p>",
+            "<p><em>4</em></p>",
+            "<p><em>Торговля, бюрократия, зерно</em></p>",
+            "<p><em>250a, 550b/400b, 1200c</em></p>",
+            "<p><em>-</em></p>"
+          ],
+          [
+            "<p><em>Чиаббатта</em></p>",
+            "<p><em>2</em></p>",
+            "<p><em>Грокколо от Жёлтых</em></p>",
+            "<p><em>394</em></p>",
+            "<p><em>1</em></p>",
+            "<p><em>Зерно</em></p>",
+            "<p><em>20b/100b</em></p>",
+            "<p><em>-</em></p>"
+          ],
+          [
+            "<p><em>Нонуччи</em></p>",
+            "<p><em>1</em></p>",
+            "<p><em>Грокколо от Жёлтых</em></p>",
+            "<p><em>260</em></p>",
+            "<p><em>1</em></p>",
+            "<p><em>Пропитание</em></p>",
+            "<p><em>30b/–</em></p>",
+            "<p><em>Каторжная колония в Тилейском море</em></p>"
+          ],
+          [
+            "<p><em>Риккотта</em></p>",
+            "<p><em>2</em></p>",
+            "<p><em>Грокколо от Жёлтых</em></p>",
+            "<p><em>410</em></p>",
+            "<p><em>1</em></p>",
+            "<p><em>Зерно</em></p>",
+            "<p><em>15b/100c</em></p>",
+            "<p><em>-</em></p>"
+          ],
+          [
+            "<p><em>Веддия</em></p>",
+            "<p><em>1</em></p>",
+            "<p><em>Грокколо от Жёлтых</em></p>",
+            "<p><em>295</em></p>",
+            "<p><em>1</em></p>",
+            "<p><em>Цитрусовые</em></p>",
+            "<p><em>25b/62c</em></p>",
+            "<p><em>-</em></p>"
+          ]
+        ]
+      },
+      {
+        "index": 2,
+        "sourceTableSha256": "88d9fe26792aa7f611916963411736bb65498bdcae61ceed3b585cea17a1d8d1",
+        "cells": [
+          [
+            "<p><strong>Базовые цены</strong></p>"
+          ],
+          [
+            "<p> </p>",
+            "<p><strong>Цитрусовые</strong></p>",
+            "<p><strong>Оливки</strong></p>",
+            "<p><strong>Солёная рыба</strong></p>",
+            "<p><strong>Камень</strong></p>"
+          ],
+          [
+            "<p><strong>Весна</strong></p>",
+            "<p>3 КР</p>",
+            "<p>3 КР</p>",
+            "<p>.5 КР</p>",
+            "<p>5 КР</p>"
+          ],
+          [
+            "<p><strong>Лето</strong></p>",
+            "<p>1 КР</p>",
+            "<p>2 КР</p>",
+            "<p>.5 КР</p>",
+            "<p>5 КР</p>"
+          ],
+          [
+            "<p><strong>Осень</strong></p>",
+            "<p>.5 КР</p>",
+            "<p>2 КР</p>",
+            "<p>.5 КР</p>",
+            "<p>5 КР</p>"
+          ],
+          [
+            "<p><strong>Зима</strong></p>",
+            "<p>1 КР</p>",
+            "<p>3 КР</p>",
+            "<p>1 КР </p>",
+            "<p>5 КР</p>"
+          ]
+        ]
+      }
+    ],
+    "ny0dXecL9fvMGqS6": [
+      {
+        "index": 0,
+        "sourceTableSha256": "1ff9e9630f766402580f47b94c338ac0b90a84473caf9bb0b835998e907cb634",
+        "cells": [
+          [
+            " ",
+            "Пугливость <em>Черта</em>",
+            "Без черты <em>«Пугливость»</em>"
+          ],
+          [
+            "Выдрессированный (война) <em>Черта</em>",
+            "<em>Атакует врагов по указанию всадника, игнорирует пугливость при громких звуках.</em>",
+            "<em>Атакует врагов по указанию всадника</em>"
+          ],
+          [
+            "<em>No </em>Выдрессированный (война) <em>Черта</em>",
+            "<em>Атакует врагов по решению ведущего и обычно не нападает, пока не атакуют её саму.</em>",
+            "<em>Атакует врагов по решению ведущего</em>"
+          ]
+        ]
+      }
+    ],
+    "NpSObNMKDAwuCeNw": [
+      {
+        "index": 0,
+        "sourceTableSha256": "07b563522e03a6d295d3ad0b00281085ba30e9131a74705667641ac3ad157217",
+        "cells": [
+          [
+            "<strong>УУ</strong>",
+            "<strong>Эффект (суммируется)</strong>"
+          ],
+          [
+            "+1",
+            "Можно выбрать зону попадания."
+          ],
+          [
+            "+2-3",
+            "Для этой атаки оружие получает свойство @UUID[Compendium.wfrp4e-core.journals.sLomXnc8R8518cWN.JournalEntryPage.wdXywmb7FBVipOw8#penetrating]{Пробивающее}. Если оно уже пробивающее, увеличьте урон на 2."
+          ],
+          [
+            "+4-5",
+            "Вы автоматически наносите критическое попадание."
+          ],
+          [
+            "+6",
+            "Для этой атаки оружие получает свойство @UUID[Compendium.wfrp4e-core.journals.sLomXnc8R8518cWN.JournalEntryPage.wdXywmb7FBVipOw8#damaging]{Разящее}. Если оно уже <em>разящее</em>, то получает @UUID[Compendium.wfrp4e-core.journals.sLomXnc8R8518cWN.JournalEntryPage.wdXywmb7FBVipOw8#impact]{Ударное}"
+          ]
+        ]
+      }
+    ],
+    "njjUtJFlaiYB2ZMr": [
+      {
+        "index": 0,
+        "sourceTableSha256": "1daf114495dc0970445055ed87094baa7c83e9bf9d50d0ca4c46f93e516f29d0",
+        "cells": [
+          [
+            "<p><em><strong>Цена в преимуществах</strong></em></p>",
+            "<p><em><strong>Применение преимущества</strong></em></p>",
+            "<p><em><strong>Эффект</strong></em></p>"
+          ],
+          [
+            "<p><em>1 преимущество</em></p>",
+            "<p><em><strong>Натиск</strong>: В схватке с более искусным противником грубая сила иногда помогает там, где другие способы бессильны.</em></p>",
+            "<p><em><strong>Особое действие</strong>: Чтобы сбить противника, пройдите с ним встречную проверку силы (оба участника проверяют характеристику силы). Побеждает набравший больше УУ. Если вы победили, противник получает состояние «Ничком» и +1 преимущество. Если вы проиграли встречную проверку, противник получает +1 преимущество, а ваше действие заканчивается. Победа в этой проверке не даёт обычного преимущества за победу во встречной проверке.</em></p>"
+          ],
+          [
+            "<p><em>1 преимущество</em></p>",
+            "<p><em><strong>Уловка</strong>: Вы пользуетесь мгновением, чтобы бросить грязь в глаза противнику или поджечь его, плеснув горящего масла. Манёвр рискован, и мало кого удастся дважды обмануть одинаково.</em></p>",
+            "<p><em><strong>Особое действие</strong>: Чтобы обмануть противника, пройдите с ним встречную проверку проворства (оба участника проверяют характеристику проворства). Побеждает набравший больше УУ. Если вы победили, получите +1 преимущество. Если ведущий сочтёт обстоятельства подходящими, вы также можете дать противнику на выбор состояние @Condition[Ablaze], @Condition[Blinded] или @Condition[Entangled]. Если вы проиграли встречную проверку, противник получает +1 преимущество, а ваше действие заканчивается. Ведущий может запретить любое из этих состояний, если у вас нет подходящего предмета под рукой или вы уже накладывали это состояние на данного противника. Победа в этой проверке не даёт обычного преимущества за победу во встречной проверке.</em></p>"
+          ],
+          [
+            "<p><em>2 преимущество</em></p>",
+            "<p><em><strong>Дополнительное усилие</strong>: В отчаянных обстоятельствах можно использовать набранный темп, чтобы повысить шансы на успех.</em></p>",
+            "<p><em><strong>Свободное действие</strong>: Получите бонус +10% к любой проверке до её выполнения. Можно потратить дополнительные преимущества, добавляя ещё +10% за каждое. Например, потратьте 3 преимущества ради бонуса +20% или 4 преимущества ради бонуса +30%. Эта проверка никогда не приносит преимуществ выполняющему её персонажу.</em></p>"
+          ],
+          [
+            "<p><em>2 преимущество</em></p>",
+            "<p><em><strong>Выход из-под удара</strong>: Вы пользуетесь кратким затишьем или замешательством, чтобы выйти из схватки.</em></p>",
+            "<p><em><strong>Перемещение</strong>: Можно отойти от противников без штрафа. Это заменяет правила @UUID[Compendium.wfrp4e-core.journals.NS3YGlJQxwTggjRX.JournalEntryPage.bdfiyhEYtKs7irqc#disengaging]{выхода из боя}.</em></p>"
+          ],
+          [
+            "<p><em>4 преимущество</em></p>",
+            "<p><em><strong>Дополнительное действие</strong>: Вы пользуетесь открывшейся возможностью, чтобы совершить нечто выдающееся.</em></p>",
+            "<p><em><strong>Свободное действие</strong>: Выполните дополнительное действие. Оно никогда не приносит преимуществ выполняющему его персонажу. Тратить преимущества на дополнительное действие можно лишь раз за ход.</em></p>"
+          ]
+        ]
+      },
+      {
+        "index": 1,
+        "sourceTableSha256": "97d8822063f31524b66fc08a2724009a79c7bf2ddcccd25267f6e5e23a8ba4cd",
+        "cells": [
+          [
+            "<p><em><strong>Обстоятельства</strong></em></p>",
+            "<p><em><strong>Получаемое преимущество</strong></em></p>"
+          ],
+          [
+            "<p><em><strong>Манёвренность</strong>: Одна сторона имеет преимущество в передвижении — например, сражается верхом или представлена гигантскими пауками на деревьях.</em></p>",
+            "<p><em>2</em></p>"
+          ],
+          [
+            "<p><em><strong>Численное превосходство</strong>: Противников больше, но менее чем вдвое.</em></p>",
+            "<p><em>1</em></p>"
+          ],
+          [
+            "<p><em><strong>Численное превосходство</strong>: Соотношение 2 к 1.</em></p>",
+            "<p><em>2</em></p>"
+          ],
+          [
+            "<p><em><strong>Численное превосходство</strong>: Соотношение 3 к 1.</em></p>",
+            "<p><em>3</em></p>"
+          ],
+          [
+            "<p><em><strong>Внезапность</strong>: Одна сторона провела неожиданную атаку.</em></p>",
+            "<p><em>2</em></p>"
+          ],
+          [
+            "<p><em><strong>Местность</strong>: Лёгкие укрепления или укрытие либо выгодная позиция, например холм.</em></p>",
+            "<p><em>1</em></p>"
+          ],
+          [
+            "<p><em><strong>Местность</strong>: Надёжное укрытие или удержание ключевой позиции, например моста.</em></p>",
+            "<p><em>2</em></p>"
+          ],
+          [
+            "<p><em><strong>Угроза</strong>: У одной стороны есть опасная сила, например варп-огнемёт, огр или тролль.</em></p>",
+            "<p><em>1</em></p>"
+          ],
+          [
+            "<p><em><strong>Угроза</strong>: У одной стороны есть очень опасная сила, способная противостоять нескольким врагам, например органная пушка, мантикора или грифон.</em></p>",
+            "<p><em>3</em></p>"
+          ],
+          [
+            "<p><em><strong>Угроза</strong>: У одной стороны есть чрезвычайно опасная сила, способная справиться с дюжиной слабых врагов, например дракон или великий демон.</em></p>",
+            "<p><em>5</em></p>"
+          ]
+        ]
+      }
+    ],
+    "6xKxqvKM5exJhiAA": [
+      {
+        "index": 0,
+        "sourceTableSha256": "581428f0768441601becdd06da5098755790e2ade185c2262d28ded02a95fdb8",
+        "cells": [
+          [
+            "<p>ББ</p>",
+            "<p>ДБ</p>",
+            "<p>С</p>",
+            "<p>В</p>",
+            "<p>И</p>",
+            "<p>Пр</p>",
+            "<p>Л</p>",
+            "<p>Инт</p>",
+            "<p>СВ</p>",
+            "<p>Х</p>"
+          ],
+          [
+            "<p>♜</p>",
+            "<p> </p>",
+            "<p> </p>",
+            "<p> </p>",
+            "<p>✠</p>",
+            "<p>♟</p>",
+            "<p>✠</p>",
+            "<p>✠</p>",
+            "<p>♛</p>",
+            "<p> </p>"
+          ]
+        ]
+      }
+    ],
+    "B2GyhjJbcXpXPQQ5": [
+      {
+        "index": 0,
+        "sourceTableSha256": "df670703472987dffc6dc2ccd3333cc731fd4cbe9e21d7c9bee2f00f73904122",
+        "cells": [
+          [
+            "<p>ББ</p>",
+            "<p>ДБ</p>",
+            "<p>С</p>",
+            "<p>В</p>",
+            "<p>И</p>",
+            "<p>Пр</p>",
+            "<p>Л</p>",
+            "<p>Инт</p>",
+            "<p>СВ</p>",
+            "<p>Х</p>"
+          ],
+          [
+            "<p>✠</p>",
+            "<p> </p>",
+            "<p>✠</p>",
+            "<p>♜</p>",
+            "<p>♟</p>",
+            "<p> </p>",
+            "<p> </p>",
+            "<p>♛</p>",
+            "<p>✠</p>",
+            "<p> </p>"
+          ]
+        ]
+      }
+    ],
+    "KID8Xu7W7Jvygl9K": [
+      {
+        "index": 0,
+        "sourceTableSha256": "0fe389faeac0c00e60f338a6cf2945620874af02abf98bb266c660d9281eed5e",
+        "cells": [
+          [
+            "<p>ББ</p>",
+            "<p>ДБ</p>",
+            "<p>С</p>",
+            "<p>В</p>",
+            "<p>И</p>",
+            "<p>Пр</p>",
+            "<p>Л</p>",
+            "<p>Инт</p>",
+            "<p>СВ</p>",
+            "<p>Х</p>"
+          ],
+          [
+            "<p> </p>",
+            "<p>✠</p>",
+            "<p> </p>",
+            "<p>♟</p>",
+            "<p>✠</p>",
+            "<p>♛</p>",
+            "<p> </p>",
+            "<p>✠</p>",
+            "<p>♜</p>",
+            "<p> </p>"
+          ]
+        ]
+      }
+    ],
+    "PyuVaepgBmUkbfrz": [
+      {
+        "index": 0,
+        "sourceTableSha256": "2153f5d3d78605e620ec213f981429ad187a0acc8ec1bb117bc4052b6aa2a1a1",
+        "cells": [
+          [
+            "<p>ББ</p>",
+            "<p>ДБ</p>",
+            "<p>С</p>",
+            "<p>В</p>",
+            "<p>И</p>",
+            "<p>Пр</p>",
+            "<p>Л</p>",
+            "<p>Инт</p>",
+            "<p>СВ</p>",
+            "<p>Х</p>"
+          ],
+          [
+            "<p>✠</p>",
+            "<p> </p>",
+            "<p> </p>",
+            "<p>♛</p>",
+            "<p>♜</p>",
+            "<p>✠</p>",
+            "<p> </p>",
+            "<p>♟</p>",
+            "<p> </p>",
+            "<p>✠</p>"
+          ]
+        ]
+      }
+    ],
+    "SrcLPmGXymGFmWjB": [
+      {
+        "index": 0,
+        "sourceTableSha256": "27a72308931def5a89016832c6aab529392ab8b3485f6bec048cf744c5070a81",
+        "cells": [
+          [
+            "<p><strong>Карьера</strong></p>",
+            "<p><strong>Дополнительный бросок</strong></p>"
+          ],
+          [
+            "<p><span style=\"font-family:CaslonAntique\"><strong>КНИГОЧЕИ</strong></span></p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.hVKMI3xwuUpO3P6c]{Инженер}</p>",
+            "<p>01–75: @UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.hVKMI3xwuUpO3P6c]{Инженер}</p><p>76–00: @UUID[.KID8Xu7W7Jvygl9K]{Артиллерист}</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.CmiCNv8YlslFqRqy]{Учёный}</p>",
+            "<p>01–85: @UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.CmiCNv8YlslFqRqy]{Учёный}</p><p>86–00: @UUID[.6xKxqvKM5exJhiAA]{Картограф}</p>"
+          ],
+          [
+            "<p><span style=\"font-family:CaslonAntique\"><strong>СТРАННИКИ</strong></span></p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.FdlybSv02jjXG1qW]{Коробейник}</p>",
+            "<p>01–75: @UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.FdlybSv02jjXG1qW]{Коробейник}</p><p>76–00: @UUID[.PyuVaepgBmUkbfrz]{Маркитант}</p>"
+          ],
+          [
+            "<p><span style=\"font-family:CaslonAntique\"><strong>ВОИНЫ</strong></span></p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.ArFOfnzJkToXBJBF]{Кавалерист}</p>",
+            "<p>01–75: @UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.ArFOfnzJkToXBJBF]{Кавалерист}</p><p>76–00: @UUID[Compendium.wfrp4e-up-in-arms.journals.1BTD0otB4pln0o8j.JournalEntryPage.1i3Y6jOqCTmlbVeo]{Лёгкий всадник}</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.L3YNSsFKnqrqcmTn]{Рыцарь}</p>",
+            "<p>01–55: @UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.L3YNSsFKnqrqcmTn]{Рыцарь}</p><p>56–65: @UUID[Compendium.wfrp4e-up-in-arms.journals.Ub8PlkaAIWPxX2AH.JournalEntryPage.TpwhRuvLbZT8gpQr]{Вольный рыцарь}</p><p>66–70: @UUID[Compendium.wfrp4e-up-in-arms.journals.Ub8PlkaAIWPxX2AH.JournalEntryPage.azFTHnCxn5nb4c7m]{Рыцарь Сияющего Солнца}</p><p>71–85: @UUID[Compendium.wfrp4e-up-in-arms.journals.Ub8PlkaAIWPxX2AH.JournalEntryPage.pVLlBMBG95DVUGGj]{Рыцарь Белого Волка}</p><p>86–00: @UUID[Compendium.wfrp4e-up-in-arms.journals.Ub8PlkaAIWPxX2AH.JournalEntryPage.FmalmVn3AhtabhMN]{Рыцарь Пантеры}</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.1OTZ386bMWJ6wfzX]{Солдат}</p>",
+            "<p>01–40: @UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.1OTZ386bMWJ6wfzX]{Солдат}</p><p>41–50: @UUID[.tczPk698eLFpVOsm]{Лучник}</p><p>51–70: @UUID[.aG6quE0EZ0tLE6Vl]{Алебардист}</p><p>71–85: @UUID[.hCtfLrI7R6mJg6YV]{Аркебузир}</p><p>86–90: @UUID[.B2GyhjJbcXpXPQQ5]{Доппельзольднер}</p><p>91–96: @UUID[Compendium.wfrp4e-up-in-arms.journals.1BTD0otB4pln0o8j.JournalEntryPage.mGMZSWoJnbnRze1h]{Пикенёр}</p><p>97–00: @UUID[Compendium.wfrp4e-up-in-arms.journals.1BTD0otB4pln0o8j.JournalEntryPage.mcdsHRtcQToDaN82]{Специалист по осадам}</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.iYVpqJ6bz8fokdmf]{Жрец-воин}</p>",
+            "<p>01–85: @UUID[Compendium.wfrp4e-core.journals.wczCPcuHT4VQDLpL.JournalEntryPage.iYVpqJ6bz8fokdmf]{Жрец-воин}</p><p>86–00: @UUID[Compendium.wfrp4e-up-in-arms.journals.Xm25vHdfMlXME9Uz.JournalEntryPage.lKjbkmp0AGMYYPp0]{Жрец Мирмидии}</p>"
+          ]
+        ]
+      }
+    ],
+    "aG6quE0EZ0tLE6Vl": [
+      {
+        "index": 0,
+        "sourceTableSha256": "abc14b1e3a87ebdffa4a409f0cb584e86b71c93b5127ad04b58266d830bcf75c",
+        "cells": [
+          [
+            "<p>ББ</p>",
+            "<p>ДБ</p>",
+            "<p>С</p>",
+            "<p>В</p>",
+            "<p>И</p>",
+            "<p>Пр</p>",
+            "<p>Л</p>",
+            "<p>Инт</p>",
+            "<p>СВ</p>",
+            "<p>Х</p>"
+          ],
+          [
+            "<p>✠</p>",
+            "<p> </p>",
+            "<p>♟</p>",
+            "<p>✠</p>",
+            "<p>♜</p>",
+            "<p>✠</p>",
+            "<p> </p>",
+            "<p>♛</p>",
+            "<p> </p>",
+            "<p> </p>"
+          ]
+        ]
+      }
+    ],
+    "hCtfLrI7R6mJg6YV": [
+      {
+        "index": 0,
+        "sourceTableSha256": "5844973b5272778020cf847e2a30934115a6adf04495c90282545097ae95eec3",
+        "cells": [
+          [
+            "<p>ББ</p>",
+            "<p>ДБ</p>",
+            "<p>С</p>",
+            "<p>В</p>",
+            "<p>И</p>",
+            "<p>Пр</p>",
+            "<p>Л</p>",
+            "<p>Инт</p>",
+            "<p>СВ</p>",
+            "<p>Х</p>"
+          ],
+          [
+            "<p> </p>",
+            "<p>✠</p>",
+            "<p> </p>",
+            "<p> </p>",
+            "<p>♟</p>",
+            "<p>✠</p>",
+            "<p>✠</p>",
+            "<p>♜</p>",
+            "<p> <strong>♛</strong></p>",
+            "<p> </p>"
+          ]
+        ]
+      }
+    ],
+    "tczPk698eLFpVOsm": [
+      {
+        "index": 0,
+        "sourceTableSha256": "54de21bc84d32e29aa1d3d442fc4af939dfa37bcdd0ff8d24c5e4d4cd9f24a8f",
+        "cells": [
+          [
+            "<p>ББ</p>",
+            "<p>ДБ</p>",
+            "<p>С</p>",
+            "<p>В</p>",
+            "<p>И</p>",
+            "<p>Пр</p>",
+            "<p>Л</p>",
+            "<p>Инт</p>",
+            "<p>СВ</p>",
+            "<p>Х</p>"
+          ],
+          [
+            "<p> </p>",
+            "<p>✠</p>",
+            "<p>♟</p>",
+            "<p>♜</p>",
+            "<p>✠</p>",
+            "<p>✠</p>",
+            "<p> </p>",
+            "<p><span style=\"font-family:CaslonAntique\"><strong style=\"box-sizing:border-box;user-select:text\">♛</strong></span></p>",
+            "<p> </p>",
+            "<p> </p>"
+          ]
+        ]
+      }
+    ],
+    "FmalmVn3AhtabhMN": [
+      {
+        "index": 0,
+        "sourceTableSha256": "a3f39c0a9887aafbe16317bc680d44065feb3bb6c05751d98710cf447c13fca5",
+        "cells": [
+          [
+            "ББ",
+            "ДБ",
+            "С",
+            "В",
+            "И",
+            "Пр",
+            "Л",
+            "Инт",
+            "СВ",
+            "Х"
+          ],
+          [
+            "✠",
+            " ",
+            "✠",
+            " ",
+            "✠",
+            "♟",
+            " ",
+            " ",
+            "♜",
+            "♛"
+          ]
+        ]
+      }
+    ],
+    "TpwhRuvLbZT8gpQr": [
+      {
+        "index": 0,
+        "sourceTableSha256": "72b0eae85119dc9f6d1fbf4623b6c515fc7b9cb9c19f238cbe7f0316e5942361",
+        "cells": [
+          [
+            "ББ",
+            "ДБ",
+            "С",
+            "В",
+            "И",
+            "Пр",
+            "Л",
+            "Инт",
+            "СВ",
+            "Х"
+          ],
+          [
+            "♟",
+            " ",
+            "✠",
+            " ",
+            "✠",
+            "✠",
+            " ",
+            " ",
+            "♜",
+            "♛"
+          ]
+        ]
+      }
+    ],
+    "azFTHnCxn5nb4c7m": [
+      {
+        "index": 0,
+        "sourceTableSha256": "c3318a5ac3fe511dd71c78c9c36c06c5df3860e6be63d91b743c25b74dbdf08a",
+        "cells": [
+          [
+            "<p>ББ</p>",
+            "<p>ДБ</p>",
+            "<p>С</p>",
+            "<p>В</p>",
+            "<p>И</p>",
+            "<p>Пр</p>",
+            "<p>Л</p>",
+            "<p>Инт</p>",
+            "<p>СВ</p>",
+            "<p>Х</p>"
+          ],
+          [
+            "<p>✠</p>",
+            "<p> </p>",
+            "<p>✠</p>",
+            "<p> </p>",
+            "<p>✠</p>",
+            "<p><span style=\"font-family:CaslonPro\"><strong>♜</strong></span> </p>",
+            "<p> </p>",
+            "<p>♟</p>",
+            "<p> </p>",
+            "<p> <strong>♛</strong></p>"
+          ]
+        ]
+      }
+    ],
+    "pVLlBMBG95DVUGGj": [
+      {
+        "index": 0,
+        "sourceTableSha256": "c953d4dacce11cc76584beb18e0d9893777a99ac57e8371869e8df0863ec91cf",
+        "cells": [
+          [
+            "<p>ББ</p>",
+            "<p>ДБ</p>",
+            "<p>С</p>",
+            "<p>В</p>",
+            "<p>И</p>",
+            "<p>Пр</p>",
+            "<p>Л</p>",
+            "<p>Инт</p>",
+            "<p>СВ</p>",
+            "<p>Х</p>"
+          ],
+          [
+            "<p>✠</p>",
+            "<p> </p>",
+            "<p>✠</p>",
+            "<p>♛</p>",
+            "<p>✠</p>",
+            "<p>♟</p>",
+            "<p> </p>",
+            "<p> </p>",
+            "<p>♜</p>",
+            "<p> </p>"
+          ]
+        ]
+      }
+    ],
+    "yrcsSoOa7qmSQxBG": [
+      {
+        "index": 0,
+        "sourceTableSha256": "01d143764e62f34e3df9f7ac3f61f6bd2ba3a8234e24563026d318b60e6195e4",
+        "cells": [
+          [
+            "<strong>Орден</strong>",
+            "<strong>Приверженность</strong>",
+            "<strong>Особенности</strong>"
+          ],
+          [
+            "Чёрного Медведя",
+            "Светский (Аверланд)",
+            "Неистовые и неугомонные спорщики. Члены ордена обожают турниры, на которых могут продемонстрировать свою воинскую удаль и беспредельную любовь к выпивке."
+          ],
+          [
+            "Чёрного Грифона",
+            "Сигмар",
+            "Несут службу в землях Аверланда, оберегая паломников, что направляются в храм, расположенный в Чёрных горах, где, по легенде, Сигмар отдыхал перед Битвой на перевале Чёрного пламени."
+          ],
+          [
+            "Чёрной Стражи Морра",
+            "Морр",
+            "Рыцари этого ордена выступают в качестве смотрителей кладбищ, мавзолеев и других мест, священных для Морра. Их заковывают в непроницаемые доспехи из обсидианово-чёрного металла, и они дают обет молчания, нарушаемый лишь лязгом стали в бою."
+          ],
+          [
+            "Черной Розы",
+            "Морр (Талабекланд)",
+            "Малочисленный орден, берущий своё начало в эпоху Чёрной Чумы, гордится своей долгой и мрачной историей. В разное время они служили телохранителями графов Штирланда и Талабекланда. Их облачения украшают черепа и символы Морра, бога смерти."
+          ],
+          [
+            "Сияющего Солнца",
+            "Мирмидия",
+            "Наиболее распространенный орден Мирмидии в Империи. Орден Сияющего Солнца отличается тактической смекалкой и изобретательностью на поле боя. Рыцари странствуют по свету, ища достойных испытаний для оттачивания своего мастерства."
+          ],
+          [
+            "Кровавых Кулаков",
+            "Ульрик",
+            "Рыцари Ульрика, не подконтрольные церкви. Кровавый Кулак базируется в Остланде, где сталкивается с враждебностью со стороны преимущественно сигмаритского населения. Эти жестокие воины не гнушаются союза с наёмниками-ограми."
+          ],
+          [
+            "Кровавой Шпоры",
+            "Светский (Виссенланд)",
+            "Прославленные наездники, рыцари Кровавой Шпоры внушают трепет врагам своей стремительной атакой. Измученные, но непобежденные, они одержали верх над ордами Тамурхана в Битве при Нульне в 2511."
+          ],
+          [
+            "Сломанного Меча",
+            "Светский",
+            "Зародившись как союз вольных рыцарей, сплотившихся под знаменами Прецептора Бартоса для борьбы с полчищами зверолюдей, этот орден превыше всего ставит индивидуальность и отвергает любые проявления иерархии. Их капитул расположен в Шоппендорфе."
+          ],
+          [
+            "Ледяного Пламени",
+            "Светский (Император)",
+            "Скрытные и таинственные Рыцари Ледяного Пламени служат лишь Императору, претворяя в жизнь его волю, искореняя всякую угрозу. Карл-Франц, однако, проявлял сдержанность, редко прибегая к их помощи."
+          ],
+          [
+            "Кристального Копья",
+            "Светский (Талабекланд)",
+            "Чтобы как можно скорее восполнить ужасные потери рыцарей после битвы с лордом-чародеем Ветриком, Великий магистр Копперфингер принимает в орден всех, кто вообще хоть как-то способен держаться в седле и махать мечом."
+          ],
+          [
+            "Священного Меча",
+            "Сигмар",
+            "Некогда важный орден, сражавшийся под началом Великого теогониста Курта III против армий графа-вампира Манфреда фон Карштайна, впал в немилость из-за политических интриг. Сегодня их поредевшие ряды ограничиваются безрассудными вылазками на границах Империи."
+          ],
+          [
+            "Карминовые рыцари",
+            "Светский",
+            "Изысканный и состоятельный орден принимает только привилегированных. В алых доспехах, вооруженные двумя мечами, они брезгливо отвергают щит, считая его «уделом черни»."
+          ],
+          [
+            "Вечного Света",
+            "Верена",
+            "Орден рыцарей-учёных, возносящих правосудие речами и сталью. С момента своего создания в эпоху Крестовых походов проклят неудачами."
+          ],
+          [
+            "Пламенного Сердца",
+            "Сигмар",
+            "Ревностные храмовники Сигмара, орден отвечает за защиту верующих и сигмаритского духовенства, включая Великого теогониста. Их цель - найти потерянный гномий клинок Карагул, но причины этих поисков остаются тайной."
+          ],
+          [
+            "Сверкающей Стали",
+            "Светский (Мидденланд)",
+            "Эти рыцари, гордящиеся своим безупречным видом и дисциплиной, считают Рыцарей Белого Волка «непристойными» и являются их соперниками."
+          ],
+          [
+            "Золотого Льва",
+            "Светский",
+            "Прославленные своей верностью Империи, Золотые Львы непоколебимы в битве. Раздавая большую часть богатств, орден всё же сохраняет небольшое число демигрифов, предназначенных лишь для членов Внутреннего круга."
+          ],
+          [
+            "Молота Сигмара",
+            "Сигмар",
+            "Рыцари-фанатики Сигмара, вступающие в бой с кавалерийскими молотами, движимые лишь безудержной верой. В мирное время они, не слезая с коней, несут слово Сигмара, чтобы укрепить веру в простом люде."
+          ],
+          [
+            "Нефритового Грифона",
+            "Сигмар",
+            "Орден храмовников, преследуемый памятью о предателе Аэкольде Хельбрассе, ставшем Чемпионом Тзинча, обрушивает всю свою ярость на Хаос, сокрушая врагов с помощью двуручных мечей."
+          ],
+          [
+            "Рыцари Грифона",
+            "Сигмар",
+            "Основанный Магнусом Благочестивым в Нульне для защиты храмов Сигмара, этот орден славится своей большой конюшней демигрифов."
+          ],
+          [
+            "Рыцари Мореплавателя",
+            "Мананн (Мариенбург)",
+            "Получающий щедрое финансирование от культа Мариенбурга, этот престижный орден храмовников, известный своими наёмническими наклонностями, имеет флот и несколько капитулов в Империи."
+          ],
+          [
+            "Рыцари Стрелы",
+            "Янтарный колледж магии",
+            "Рыцари этого небольшого ордена, чьи ложи разбросаны по Рейквальду, сражаются на демигрифах, предоставленных самим Янтарным орденом."
+          ],
+          [
+            "Рыцари Быка",
+            "Светский (Остланд)",
+            "Известные как «Упрямые Быки», эти рыцари, под предводительством Великого магистра Леопольда фон Раукова, сражаются двуручными мечами и искусно действуют в густых лесах родной провинции."
+          ],
+          [
+            "Рыцари Свитка",
+            "Верена",
+            "Рыцари Свитка оберегают хранилища мудрости и священнослужителей, часто отправляются на поиски утраченных знаний в самые опасные уголки мира. Свои доспехи они покрывают пергаментами, увековечивая важные для них истины."
+          ],
+          [
+            "Рыцари Заходящего Солнца",
+            "Светский",
+            "В предгорьях Серых гор укрыты капитулы этого ордена. Члены ордена питают глубокое недоверие к бретонским рыцарям и эльфам из Атель Лорена."
+          ],
+          [
+            "Рыцари Оленя",
+            "Светский (Талабхайм)",
+            "Глубоко не доверяя другим рыцарским орденам, Рыцари Оленя гордятся тем, что сражаются в плотном строю."
+          ],
+          [
+            "Рыцари Пантеры",
+            "Светский",
+            "Известный и самый могущественный орден во всей Империи, его рыцарей можно встретить на бесчисленных полях сражений и в высших эшелонах общества."
+          ],
+          [
+            "Рыцари Ворона",
+            "Морр",
+            "Официально - Орден Заслуженного Покоя. Вербуют охотников на вампиров. Как эксперты в борьбе с нежитью, они часто совершают набеги в Сильванию из своего капитула в Зигфридхофе."
+          ],
+          [
+            "Северной Звезды",
+            "Светский (Нордланд)",
+            "Защитники Нордланда и избранные Императора, базирующиеся в Зальценмунде и облачённые в полуночно-синие и чёрные доспехи. Подозреваются в двойной лояльности между Нордландом и Альтдорфом."
+          ],
+          [
+            "Северного Креста",
+            "Ульрик",
+            "Рыцари Северного Креста дают обет отказа от благ цивилизации. Из своего капитула, высоко на севере Срединных гор, они ведут суровую жизнь, сражаясь с зверолюдами и зеленокожими нагорья."
+          ],
+          [
+            "Остернахты",
+            "Светский (Остермарк)",
+            "Почётная стража канцлера Остермарка, эти рыцари сочетают в себе политическую проницательность и мастерство оборонительной войны вместе со стойкой суеверностью."
+          ],
+          [
+            "Красные Щиты",
+            "Светский (Талабхайм)",
+            "Красные Щиты, составляющие личную гвардию курфюрста Талабхайма, знамениты своим превосходным владением длинным мечом."
+          ],
+          [
+            "Рейксгвардия",
+            "Светский (Рейкланд)",
+            "Под предводительством Грандмастера Хельборга, этот орден является самым мощным рыцарским формированием в Империи, выступая одновременно в роли гвардии Императора и элитной армии."
+          ],
+          [
+            "Праведного Копья",
+            "Мирмидия",
+            "Существует неисчислимое количество подорденов, названных в честь чудес, связанных с Мирмидией, включая, например, Рыцарей Безжалостного Титана и Рыцарей Звёздного Щита."
+          ],
+          [
+            "Священной Косы",
+            "Светский (Штирланд)",
+            "Внушая страх и презрение в окрестных жителей, эти рыцари, несущие косы, готовы совершать ужасные деяния, дабы сдержать натиск сильванской нежити."
+          ],
+          [
+            "Сияющего Меча",
+            "Светский",
+            "Орден был основан рыцарем-изгнанником, который обнаружил Рунный клык Солланда после многовековой утраты. Его члены утверждают, что ведут свой род от павшего Ордена Южного Меча, защищавшего Солланд со времен Сигмара."
+          ],
+          [
+            "Крови Сигмара",
+            "Сигмар (Талабекланд, Аверланд и Штирланд)",
+            "Члены этого ордена набираются из дворян Талабекланда, Аверланда и Штирланда. Они носят белые копья, отмеченные черным пламенем в память о Битве на Перевале Черного пламени."
+          ],
+          [
+            "Серебряной Горы",
+            "Светский (Хохланд)",
+            "Этот орден посвящен защите Хохланда и тесно связан с семьёй Люденхоф. Каждый рыцарь узрел видение сияющей серебряной вершины в Срединных горах, которая никогда не была найдена."
+          ],
+          [
+            "Сынов Мананна",
+            "Мананн (Империя)",
+            "Они патрулируют побережье Империи, а в пеших боях сражаются с помощью тесаков и баклеров. У ордена плохие отношения с иерархией культа в Мариенбурге, которые считают их прихвостнями Империи."
+          ],
+          [
+            "Меча и Весов",
+            "Верена",
+            "Защитники храмов Верены и высокопоставленных лиц, орден берёт в руки оружие от имени судей или же против тиранов, злоупотребляющих верховенством закона."
+          ],
+          [
+            "Ярости Таала",
+            "Таал (Талабекланд)",
+            "Верхом на могучих демигрифах, они клянутся очистить природу от влияния Хаоса. Рыцари носят алебарды, бесчисленные амулеты и талисманы, чтобы призвать благословение Таала."
+          ],
+          [
+            "Двухвостой Сферы",
+            "Сигмар",
+            "Эти свирепые храмовники обитают в капитуле высоко в Краесветных горах. Владыка Хаоса Архаон когда-то принадлежал к этому ордену, но это тайна, известный лишь немногим."
+          ],
+          [
+            "Мстительного Солнца",
+            "Светский",
+            "Небольшой орден, состоящий из наездников на демигрифах и возникший во времена Вампирских войн. Их капитул расположен в окрестностях Богенхафена."
+          ],
+          [
+            "Белого Волка",
+            "Ульрик",
+            "Храмовники Ульрика, большой и могущественный орден, защищающий храмы и жрецов Ульрика, где бы они ни находились. Они предпочитают сражаться без шлемов с кавалерийскими молотами наперевес."
+          ]
+        ]
+      }
+    ],
+    "lKjbkmp0AGMYYPp0": [
+      {
+        "index": 0,
+        "sourceTableSha256": "5528ab3b15c9c5b2b1e5deb144e3caba44d8e236eacff3c5c782fc386aa6eb6c",
+        "cells": [
+          [
+            "ББ",
+            "ДБ",
+            "С",
+            "В",
+            "И",
+            "Пр",
+            "Л",
+            "Инт",
+            "СВ",
+            "Х"
+          ],
+          [
+            "✠",
+            " ",
+            "♛",
+            " ",
+            "♟",
+            "♜",
+            " ",
+            "✠",
+            " ",
+            "✠"
+          ]
+        ]
+      }
+    ],
+    "tg4VtawXSBfXV8Qh": [
+      {
+        "index": 0,
+        "sourceTableSha256": "66385326a02ab6818709ec99dcf59e2193c71c6844c1b98b16a936860682abb5",
+        "cells": [
+          [
+            "<p><em><strong>Вопрос</strong></em></p>",
+            "<p><em><strong>Тилейцы</strong></em></p>",
+            "<p><em><strong>Эсталийцы</strong></em></p>"
+          ],
+          [
+            "<p><em>Средоточие власти культа</em></p>",
+            "<p><em>Л’Ультима Аквила Изабелла Джованна Лучелли возглавляет культ и должна перенести его центр в Великий храм Ремаса</em></p>",
+            "<p><em>Ла Агила Ультима Изабелла Джованна Лучелли — верховная жрица Архикклезиастиума, главного храма Магритты</em></p>"
+          ],
+          [
+            "<p><em>Достоверность </em>«Беллоны Мирмидии»</p>",
+            "<p><em>Буквально правдивое описание жизни и достижений Мирмидии</em></p>",
+            "<p><em>Сборник фольклора и сказаний, имеющий духовное значение, но не являющийся историческим свидетельством</em></p>"
+          ],
+          [
+            "<p><em>Достоверность </em>«Беллум Стратегия»</p>",
+            "<p><em>Апокрифические измышления, способные вдохновлять верующих, но не содержащие подлинной истины</em></p>",
+            "<p><em>Священное откровение о явлении Мирмидии в Магритте как воплощённой богини</em></p>"
+          ],
+          [
+            "<p><em>Достоверность </em>«Книги войны»</p>",
+            "<p><em>Важный труд для понимания заповедей достойного мирмидианца и рассказ о двенадцати битвах под командованием Мирмидии</em></p>",
+            "<p><em>Важный труд для понимания заповедей достойного мирмидианца и рассказ о двенадцати битвах под командованием полководцев, вдохновлённых принципами Мирмидии</em></p>"
+          ],
+          [
+            "<p><em>Прежде Мирмидия была богиней цивилизации и спутницей Тилоса</em></p>",
+            "<p><em>Обычно считается фактом или как минимум почитаемой легендой</em></p>",
+            "<p><em>Отвергается как тилейский миф</em></p>"
+          ],
+          [
+            "<p><em>Представление о классическом веке Мирмидии…</em></p>",
+            "<p><em>начался в Ремасе под предводительством самой Мирмидии и привёл к завоеванию Эсталии</em></p>",
+            "<p><em>начался в Магритте под предводительством самой Мирмидии либо вдохновлённых ею последователей и привёл к завоеванию Тилеи</em></p>"
+          ],
+          [
+            "<p><em>Пользуются поддержкой…</em></p>",
+            "<p><em>ордена Орла</em></p>",
+            "<p><em>ордена Сияющего Солнца</em></p>"
+          ],
+          [
+            "<p><em>Вера в то, что Мирмидия жила как смертная…</em></p>",
+            "<p><em>чрезвычайно важна и подобает всем истинным мирмидианцам</em></p>",
+            "<p><em>необязательна и менее важна, чем понимание того, что она олицетворяет</em></p>"
+          ]
+        ]
+      }
+    ],
+    "18MpsjgOyUQVV6GN": [
+      {
+        "index": 0,
+        "sourceTableSha256": "2aeed4eda92460a650df469b3155f9b207f817bd3d368f83a50d1c7c3061fba0",
+        "cells": [
+          [
+            "<p><strong>Сооружение</strong></p>",
+            "<p><strong>Вес</strong></p>",
+            "<p><strong>Максимальная нагрузка</strong></p>",
+            "<p><strong>Выносливость</strong></p>",
+            "<p><strong>Здоровье</strong></p>",
+            "<p><strong>Штраф за укрытие</strong></p>"
+          ],
+          [
+            "<p><span style=\"font-family:CaslonAntique\"><strong>ПОВОЗКИ</strong></span></p>"
+          ],
+          [
+            "<p>Повозка</p>",
+            "<p>10</p>",
+            "<p>30</p>",
+            "<p>25</p>",
+            "<p>10</p>",
+            "<p>Обычная (+0)</p>"
+          ],
+          [
+            "<p>Дилижанс/карета</p>",
+            "<p>100</p>",
+            "<p>80</p>",
+            "<p>45</p>",
+            "<p>50</p>",
+            "<p>Непростая (-10)</p>"
+          ],
+          [
+            "<p>Лёгкий фургон</p>",
+            "<p>30</p>",
+            "<p>30</p>",
+            "<p>50</p>",
+            "<p>35</p>",
+            "<p>Непростая (-10)</p>"
+          ],
+          [
+            "<p>Средний фургон</p>",
+            "<p>50</p>",
+            "<p>60</p>",
+            "<p>50</p>",
+            "<p>60</p>",
+            "<p>Трудная (-20)</p>"
+          ],
+          [
+            "<p>Тяжёлый фургон</p>",
+            "<p>75</p>",
+            "<p>80</p>",
+            "<p>50</p>",
+            "<p>95</p>",
+            "<p>Трудная (-20)</p>"
+          ],
+          [
+            "<p><span style=\"font-family:CaslonAntique\"><strong>РЕЧНЫЕ СУДА</strong></span></p>"
+          ],
+          [
+            "<p>Гребная лодка</p>",
+            "<p>25</p>",
+            "<p>60</p>",
+            "<p>35</p>",
+            "<p>10</p>",
+            "<p>Обычная (+0)</p>"
+          ],
+          [
+            "<p>Обычная баржа</p>",
+            "<p>100</p>",
+            "<p>300</p>",
+            "<p>45</p>",
+            "<p>60</p>",
+            "<p>Непростая (-10)</p>"
+          ],
+          [
+            "<p>Патрульное судно</p>",
+            "<p>130</p>",
+            "<p>50</p>",
+            "<p>60</p>",
+            "<p>120</p>",
+            "<p>Трудная (-20)</p>"
+          ],
+          [
+            "<p><span style=\"font-family:CaslonAntique\"><strong>СООРУЖЕНИЯ</strong></span></p>"
+          ],
+          [
+            "<p>Плетень</p>",
+            "<p>—</p>",
+            "<p>—</p>",
+            "<p>25</p>",
+            "<p>10</p>",
+            "<p>Обычная (+0)</p>"
+          ],
+          [
+            "<p>Крепкая деревянная дверь</p>",
+            "<p>5</p>",
+            "<p>—</p>",
+            "<p>50</p>",
+            "<p>10</p>",
+            "<p>—</p>"
+          ],
+          [
+            "<p>Деревянный мантелет</p>",
+            "<p>5</p>",
+            "<p>—</p>",
+            "<p>50</p>",
+            "<p>15</p>",
+            "<p>Непростая (-10)</p>"
+          ],
+          [
+            "<p>Каркасная стена</p>",
+            "<p>—</p>",
+            "<p>30</p>",
+            "<p>40</p>",
+            "<p>20</p>",
+            "<p> </p>"
+          ],
+          [
+            "<p>Земляное укрепление</p>",
+            "<p>—</p>",
+            "<p>60</p>",
+            "<p>50</p>",
+            "<p>30</p>",
+            "<p>Непростая (-10)</p>"
+          ],
+          [
+            "<p>Сухая каменная кладка</p>",
+            "<p>—</p>",
+            "<p>30</p>",
+            "<p>60</p>",
+            "<p>20</p>",
+            "<p>Непростая (-10)</p>"
+          ],
+          [
+            "<p>Частокол</p>",
+            "<p>—</p>",
+            "<p>60</p>",
+            "<p>50</p>",
+            "<p>30</p>",
+            "<p>Трудная (-20)</p>"
+          ],
+          [
+            "<p>Каменная стена</p>",
+            "<p>—</p>",
+            "<p>100</p>",
+            "<p>60</p>",
+            "<p>50</p>",
+            "<p>Трудная (-20)</p>"
+          ],
+          [
+            "<p>Опускная решётка</p>",
+            "<p>—</p>",
+            "<p>—</p>",
+            "<p>70</p>",
+            "<p>20</p>",
+            "<p>—</p>"
+          ],
+          [
+            "<p>Замковая стена</p>",
+            "<p>—</p>",
+            "<p>150</p>",
+            "<p>65</p>",
+            "<p>100</p>",
+            "<p>Очень трудная (-30)</p>"
+          ],
+          [
+            "<p>Стена дворфской крепости</p>",
+            "<p>—</p>",
+            "<p>200</p>",
+            "<p>80</p>",
+            "<p>150</p>",
+            "<p>Очень трудная (-30)</p>"
+          ]
+        ]
+      }
+    ],
+    "Y4IiuJnk1S466SLx": [
+      {
+        "index": 0,
+        "sourceTableSha256": "f18231eaa27df1f40c33f4542c9e41fb75d28a5b601362aee19a0b910294fc5c",
+        "cells": [
+          [
+            "<p><strong>Уровни провала</strong></p>",
+            "<p><strong>Эффект</strong></p>"
+          ],
+          [
+            "<p>0 to –2</p>",
+            "<p>Снаряд не попадает в цель, но поражает сооружение и может повредить его.</p>"
+          ],
+          [
+            "<p>–3 и меньше</p>",
+            "<p>Снаряд не попадает в цель и никак не влияет на сооружение.</p>"
+          ]
+        ]
+      },
+      {
+        "index": 1,
+        "sourceTableSha256": "e01c50483a7cec5553ffc51b7f9fc39e5bd12ddc4d5cf328120d3d63f750ee30",
+        "cells": [
+          [
+            "<p><strong>Оружие</strong></p>",
+            "<p><strong>Цена</strong></p>",
+            "<p><strong>Вес</strong></p>",
+            "<p><strong>Доступность</strong></p>",
+            "<p><strong>Дальность</strong></p>",
+            "<p><strong>Урон</strong></p>"
+          ],
+          [
+            "<p><span style=\"font-family:CaslonAntique\">АРБАЛЕТ</span></p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.jye5iBx4DNdOtqfB]{Баллиста}</p>",
+            "<p>30 КР</p>",
+            "<p>20</p>",
+            "<p>Редкое</p>",
+            "<p>150</p>",
+            "<p>+12</p>"
+          ],
+          [
+            "<p><span style=\"font-family:CaslonAntique\">ПОРОХОВОЕ</span></p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.U1IWLLQeCXVPAo5C]{Пушка (малая)}</p>",
+            "<p>40 КР</p>",
+            "<p>30</p>",
+            "<p>Редкое</p>",
+            "<p>100</p>",
+            "<p>+10</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.8uvnXuEdOZTitbgc]{Пушка (средняя)}</p>",
+            "<p>100 КР</p>",
+            "<p>50</p>",
+            "<p>Экзотическое</p>",
+            "<p>125</p>",
+            "<p>+14</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.amfDBNVcLgd2maYo]{Пушка (большая)}</p>",
+            "<p>250 КР</p>",
+            "<p>75</p>",
+            "<p>Экзотическое</p>",
+            "<p>175</p>",
+            "<p>+16</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.d2LzU8hNCH97njsK]{Мортира}</p>",
+            "<p>50 КР</p>",
+            "<p>50</p>",
+            "<p>Экзотическое</p>",
+            "<p>150</p>",
+            "<p>—</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.0DZId3hIjSAzxo6l]{Фальконет}</p>",
+            "<p>20 ЗК</p>",
+            "<p>5</p>",
+            "<p>Очень редкое</p>",
+            "<p>30</p>",
+            "<p>+14</p>"
+          ],
+          [
+            "<p><span style=\"font-family:CaslonAntique\">КАТАПУЛЬТА</span></p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.BmkeLC0U7pWYTmH0]{Катапульта (малая)}</p>",
+            "<p>20 ЗК</p>",
+            "<p>25</p>",
+            "<p>Редкое</p>",
+            "<p>75</p>",
+            "<p>+10</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.FiWEly2b6xLssXTQ]{Катапульта (средняя)}</p>",
+            "<p>40 КР</p>",
+            "<p>40</p>",
+            "<p>Редкое</p>",
+            "<p>100</p>",
+            "<p>+15</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.YTRf8aiEvED9gwYF]{Катапульта (большая)}</p>",
+            "<p>60 КР</p>",
+            "<p>65</p>",
+            "<p>Редкое</p>",
+            "<p>175</p>",
+            "<p>+18</p>"
+          ],
+          [
+            "<p><span style=\"font-family:CaslonAntique\">ИНЖЕНЕРНОЕ</span></p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.LhKJZ1s73CaHghvt]{Залповое ружье}</p>",
+            "<p>10 КР</p>",
+            "<p>5</p>",
+            "<p>Экзотическое</p>",
+            "<p>50</p>",
+            "<p>+9</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.4QBQvmOTtqeH4gUS]{Залповая пушка 'Адское пламя'}</p>",
+            "<p>500 КР</p>",
+            "<p>85</p>",
+            "<p>Экзотическое</p>",
+            "<p>100</p>",
+            "<p>+10</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.ItimnREThkG9dR4P]{Ракетная батарея 'Адский шторм'}</p>",
+            "<p>500 КР</p>",
+            "<p>75</p>",
+            "<p>Экзотическое</p>",
+            "<p>185</p>",
+            "<p>+12</p>"
+          ]
+        ]
+      },
+      {
+        "index": 2,
+        "sourceTableSha256": "3c230772906ca30a596665b4f57123396a074a8a3b45b8fa09a8362812996973",
+        "cells": [
+          [
+            "<p><strong>Оружие</strong></p>",
+            "<p><strong>Цена</strong></p>",
+            "<p><strong>Вес</strong></p>",
+            "<p><strong>Доступность</strong></p>",
+            "<p><strong>Дальность</strong></p>",
+            "<p><strong>Урон</strong></p>"
+          ],
+          [
+            "<p><span style=\"font-family:CaslonAntique\">БАЛЛИСТА</span></p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.Ymuuf4HyF8t9h13M]{Болт}</p>",
+            "<p>4/–</p>",
+            "<p>0</p>",
+            "<p>Редкое</p>",
+            "<p>Как у оружия</p>",
+            "<p>—</p>"
+          ],
+          [
+            "<p><span style=\"font-family:CaslonAntique\"> </span></p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.HRowgW9PxG7ap7JP]{Ядро и порох}</p>",
+            "<p>8/–</p>",
+            "<p>1</p>",
+            "<p>Редкое</p>",
+            "<p>Как у оружия</p>",
+            "<p>—</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.PinFSQuQvxqaobSf]{Картечь и порох}</p>",
+            "<p>6/6</p>",
+            "<p>0</p>",
+            "<p>Экзотическое</p>",
+            "<p>Четверть дальности оружия</p>",
+            "<p>-2</p>"
+          ],
+          [
+            "<p><span style=\"font-family:CaslonAntique\">КАТАПУЛЬТА</span></p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.MoCFzp8mXWvBOxgL]{Туша животного}</p>",
+            "<p>—</p>",
+            "<p>0</p>",
+            "<p>Обычное</p>",
+            "<p>Половина дальности оружия</p>",
+            "<p>особая</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.MQV1cMMZQZnyzZx2]{Зажигательная бомба}</p>",
+            "<p>1 КР</p>",
+            "<p>0</p>",
+            "<p>Редкое</p>",
+            "<p>Половина дальности оружия</p>",
+            "<p>особая</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.lQQZZ46r7KYujIWs]{Камень}</p>",
+            "<p>8/–</p>",
+            "<p>1</p>",
+            "<p>Обычное</p>",
+            "<p>Как у оружия</p>",
+            "<p>—</p>"
+          ],
+          [
+            "<p><span style=\"font-family:CaslonAntique\">МОРТИРА</span></p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.2hdBYV1uH62i4csv]{Бомба}</p>",
+            "<p>3GC</p>",
+            "<p>0</p>",
+            "<p>Очень редкое</p>",
+            "<p>Как у оружия</p>",
+            "<p>+12</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.MQV1cMMZQZnyzZx2]{Зажигательная бомба}</p>",
+            "<p>1GC</p>",
+            "<p>0</p>",
+            "<p>Редкое</p>",
+            "<p>Половина дальности оружия</p>",
+            "<p>особая</p>"
+          ],
+          [
+            "<p><span style=\"font-family:CaslonAntique\">ВЕРТЛЮЖНОЕ ОРУДИЕ</span></p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.zPLhsJUl4X8UlnT7]{Пули и порох (фальконет)}</p>",
+            "<p>2/2</p>",
+            "<p>0</p>",
+            "<p>Обычное</p>",
+            "<p>Как у оружия</p>",
+            "<p>+1</p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.awdCSBTUTRqaGFM8]{Свинцовая дробь и порох (фальконет)}</p>",
+            "<p>2/2</p>",
+            "<p>0</p>",
+            "<p>Обычное</p>",
+            "<p>Как у оружия</p>",
+            "<p>—</p>"
+          ],
+          [
+            "<p><span style=\"font-family:CaslonAntique\">МНОГОСТВОЛЬНАЯ ПУШКА</span></p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.Bjewc1ehUeeQTnXs]{Пуля и порох}</p>",
+            "<p>3/3</p>",
+            "<p>0</p>",
+            "<p>Обычное</p>",
+            "<p>Как у оружия</p>",
+            "<p>+1</p>"
+          ],
+          [
+            "<p><span style=\"font-family:CaslonAntique\">МНОГОСТВОЛЬНАЯ ПУШКА «АДОСТРЕЛ»</span></p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.HRowgW9PxG7ap7JP]{Ядро и порох}</p>",
+            "<p>8/–</p>",
+            "<p>1</p>",
+            "<p>Редкое</p>",
+            "<p>Как у оружия</p>",
+            "<p>—</p>"
+          ],
+          [
+            "<p><span style=\"font-family:CaslonAntique\">РАКЕТА «ОГНЕННЫЙ ШТОРМ»</span></p>"
+          ],
+          [
+            "<p>@UUID[Compendium.wfrp4e-up-in-arms.items.5qTyjz1aZVqrQlut]{Ракета}</p>",
+            "<p>5GC</p>",
+            "<p>1</p>",
+            "<p>Экзотическое</p>",
+            "<p>Как у оружия</p>",
+            "<p>—</p>"
+          ]
+        ]
+      },
+      {
+        "index": 3,
+        "sourceTableSha256": "b38010cfda3f59a2d3ff739a2e532fe308b5267195f86b4b8e4e09bc2e4bed7f",
+        "cells": [
+          [
+            "<strong>Расчёт</strong>",
+            "<strong>Оружие с расчётом 2</strong>",
+            "<strong>Оружие с расчётом 3</strong>",
+            "<strong>Оружие с расчётом 4</strong>"
+          ],
+          [
+            "4",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "3",
+            "—",
+            "—",
+            "Перезарядка вдвое дольше"
+          ],
+          [
+            "2",
+            "—",
+            "Перезарядка вдвое дольше",
+            "Получает изъян «Неточное»"
+          ],
+          [
+            "1",
+            "Перезарядка вдвое дольше",
+            "Получает изъян «Неточное»",
+            "Получает изъян «Опасное»"
+          ]
+        ]
+      }
+    ],
+    "AG2kTtKhoTWBYeC9": [
+      {
+        "index": 0,
+        "sourceTableSha256": "ecc769e5616931db09da6ad5b2327ec9f83187b6215132bc530766acd42855c0",
+        "cells": [
+          [
+            "<em><strong>Местность, где происходит погоня</strong></em>",
+            "<em><strong>Дистанция для побега</strong></em>"
+          ],
+          [
+            "<em>Оживлённые городские улицы, запутанные канализации, лабиринт из живой изгороди</em>",
+            "<em>3</em>"
+          ],
+          [
+            "<em>Скалистые горы, густой лес, туманное болото</em>",
+            "<em>5</em>"
+          ],
+          [
+            "<em>Сонная деревня, редколесье, трясина</em>",
+            "<em>7</em>"
+          ],
+          [
+            "<em>Поросший кустарником луг, пологие холмы, каменистый пляж</em>",
+            "<em>10</em>"
+          ],
+          [
+            "<em>Однообразная пустыня, травянистая степь, известняковое плато</em>",
+            "<em>13</em>"
+          ]
+        ]
+      },
+      {
+        "index": 1,
+        "sourceTableSha256": "61e6a3be79ed2a8d2a8f94a08f4cc48647b44723e484dd5bdec71f628a6c0b1d",
+        "cells": [
+          [
+            "<em><strong>УУ</strong></em>",
+            "<span style=\"font-style:normal\"><strong>Эффект</strong></span>"
+          ],
+          [
+            "<em>4 и больше</em>",
+            "<em>Персонаж стремительно преодолевает столько ярдов, сколько обычно может пробежать (либо проехать верхом или на транспорте). Разделите это число на 10, округляя вниз до минимума 1. Полученное число +1 — дистанция, пройденная в этом раунде.</em>"
+          ],
+          [
+            "<em>+0 to 3</em>",
+            "<em>Персонаж преодолевает столько ярдов, сколько обычно может пробежать (либо проехать верхом или на транспорте). Для определения пройденной дистанции разделите это число на 10, округляя вниз до минимума 1.</em>"
+          ],
+          [
+            "<em>-2 to -0</em>",
+            "<em>Персонажу преградили путь, приходится преодолевать препятствие или следить, куда он ступает. Он с трудом преодолевает столько ярдов, сколько обычно может пробежать (либо проехать верхом или на транспорте). Разделите это число на 10, округляя вниз до минимума 1. Полученное число -1 — дистанция, пройденная в этом раунде.</em>"
+          ],
+          [
+            "<em>-3 to -4</em>",
+            "<em>Персонаж резко останавливается, чтобы не споткнуться. В этом раунде он не продвигается.</em>"
+          ],
+          [
+            "<em>-5 и меньше</em>",
+            "<em>Персонаж спотыкается, падает с лошади или терпит подобную неудачу. При падении рассчитайте урон по правилам @UUID[Compendium.wfrp4e-core.journals.NS3YGlJQxwTggjRX.JournalEntryPage.bdfiyhEYtKs7irqc#falling]{падения}. Затем персонаж получает состояние «Ничком».</em>"
+          ]
+        ]
+      },
+      {
+        "index": 2,
+        "sourceTableSha256": "f9509ec7db98ea692550c69ccdaa0522e45ec7cdba32550496d51815d89e95bc",
+        "cells": [
+          [
+            "<em><strong>Препятствие</strong></em>",
+            "<span style=\"font-style:normal\"><strong>Обнаружение</strong></span>",
+            "<em><strong>Проверка для преодоления</strong></em>",
+            "<em><strong>Последствия провала</strong></em>"
+          ],
+          [
+            "<em>Большое бревно</em>",
+            "<em>Автоматически</em>",
+            "<em><strong>Доступная (+20) атлетики</strong> проверка</em>",
+            "<em>Участник или его скакун получает состояние @Condition[Prone].</em>"
+          ],
+          [
+            "<em>Стог сена</em>",
+            "<em>Автоматически</em>",
+            "<em><strong>Трудная (-20) лазания</strong> проверка</em>",
+            "<em>Участник вязнет в сене и считается находящимся в состоянии @Condition[Entangled] против противника с силой [[/r 2D10+20]].</em>"
+          ],
+          [
+            "<em>Грязная лужа</em>",
+            "<em><strong>Доступная (+20) наблюдательности</strong> проверка</em>",
+            "<em><strong>Доступная (+20) атлетики</strong> проверка, если обнаружено; <strong>Трудная (-20) атлетики</strong> проверка, если не обнаружено</em>",
+            "<em>Участник обливается грязной водой. Он получает -2 УУ ко всем проверкам на основе харизмы, пока не отмоется.</em>"
+          ],
+          [
+            "<em>Ящики с товарами</em>",
+            "<em>Автоматически</em>",
+            "<em><strong>Обычная (+0)  атлетики </strong>проверка</em>",
+            "<em>Участник или его скакун получает состояние @Condition[Prone]. Разбито [[/r 2D10]] товаров.</em>"
+          ],
+          [
+            "<em>Закрытые ворота</em>",
+            "<em>Автоматически</em>",
+            "<em><strong>Лёгкая (+40) атлетики</strong> проверка, если обнаружено; <strong>Трудная (-20) атлетики</strong> проверка, если не обнаружено</em>",
+            "<em>В этом раунде участник не может двигаться, но может повторить попытку в следующем. При впечатляющем провале он, однако, подвергается @UUID[Compendium.wfrp4e-core.journals.NS3YGlJQxwTggjRX.JournalEntryPage.bdfiyhEYtKs7irqc#falling]{падению}.</em>"
+          ],
+          [
+            "<em>Рытвина</em>",
+            "<em><strong>Обычная (+0) наблюдательности</strong> проверка</em>",
+            "<em><strong>Лёгкая (+40) атлетики</strong> проверка, если обнаружено; <strong>Трудная (-20) атлетики </strong>проверка, если не обнаружено</em>",
+            "<em>Участник получает критическую травму @UUID[Compendium.wfrp4e-core.items.9j0KwH1Je1RiuZX2]{Вывихнутая лодыжка}.</em>"
+          ],
+          [
+            "<em>Зыбучие пески</em>",
+            "<em><strong>Обычная (+0) наблюдательности</strong> проверка</em>",
+            "<em><strong>Лёгкая (+40) атлетики</strong> проверка, если обнаружено; <strong>Трудная (-20) атлетики</strong> проверка, если не обнаружено</em>",
+            "<em>Участник вязнет в зыбучих песках. Он считается находящимся в состоянии @Condition[Entangled] против противника с силой [[/r D10+20]]. Если он не выберется за 1 раунд, то считается находящимся в состоянии @Condition[Entangled] против противника с силой [[/r 2D10+20]]. Это продолжается 6 раундов: сила захвата каждый раунд увеличивается на [[/r 1D10]]. Если через 6 раундов персонаж всё ещё находится в состоянии @Condition[Entangled], он должен пройти <strong>обычную (+0) проверку хладнокровия</strong>, чтобы прекратить дальнейшее барахтанье. При провале он должен пройти проверку на @UUID[Compendium.wfrp4e-core.journals.NS3YGlJQxwTggjRX.JournalEntryPage.WCivInLZrqEtZzF4#drowning-and-suffocation]{утопление и удушье}.</em>"
+          ],
+          [
+            "<em>Проходящее стадо коз</em>",
+            "<em>Автоматически</em>",
+            "<em><strong>Трудная (-20) атлетики</strong> проверка</em>",
+            "<em>Разъярённые козы бодают персонажа: участник получает попадание оружием (рога) +6.</em>"
+          ],
+          [
+            "<em>Ведро рыбьих потрохов</em>",
+            "<em>Автоматически</em>",
+            "<em><strong>Лёгкая (+40) атлетики</strong> проверка</em>",
+            "<em>Споткнувшись о ведро, участник получает состояние @Condition[Prone], но оставляет позади большую скользкую массу разлагающихся рыбьих потрохов.</em>"
+          ],
+          [
+            "<em>Скользкая масса рыбьих потрохов</em>",
+            "<em>Автоматически</em>",
+            "<em><strong>Трудная (-20) атлетики</strong> проверка</em>",
+            "<em>Участник падает на скользких потрохах. Он получает состояние @Condition[Prone] и -2 УУ ко всем проверкам на основе харизмы, пока не отмоется. Если при контакте с потрохами у него были необработанные раны, он должен пройти проверку на @UUID[Compendium.wfrp4e-core.items.kKccDTGzWzSXCBOb]{заражение ран}.</em>"
+          ],
+          [
+            "<em>Прогнившие половицы</em>",
+            "<em><strong>Трудная (-20) наблюдательности</strong> проверка</em>",
+            "<em><strong>Доступная (+20) атлетики</strong> проверка, если обнаружено; очень <strong>Трудная (-30) атлетики</strong> проверка, если не обнаружено</em>",
+            "<em>Участник проваливается сквозь половицы и подвергается @UUID[Compendium.wfrp4e-core.journals.NS3YGlJQxwTggjRX.JournalEntryPage.bdfiyhEYtKs7irqc#falling]{падению}.</em>"
+          ],
+          [
+            "<em>Рабочий на лестнице</em>",
+            "<em>Автоматически</em>",
+            "<em><strong>Лёгкая (+40) атлетики</strong> проверка</em>",
+            "<em>Споткнувшись о лестницу, участник получает состояние @Condition[Prone]. Ведущий должен пройти <strong>трудную (-20) проверку атлетики</strong> за рабочего. При провале рабочий подвергается @UUID[Compendium.wfrp4e-core.journals.NS3YGlJQxwTggjRX.JournalEntryPage.bdfiyhEYtKs7irqc#falling]{падению} с высоты [[/r 1D10]] ярдов.</em>"
+          ],
+          [
+            "<em>Оставленная без присмотра телега</em>",
+            "<em>Автоматически</em>",
+            "<em><strong>Доступная (+20) лазания</strong> проверка</em>",
+            "<em>Участник соскальзывает обратно с телеги. В этом раунде он застрял, но в следующем может снова попытаться преодолеть препятствие.</em>"
+          ],
+          [
+            "<em>Оставленная без присмотра телега с капустой</em>",
+            "<em>Автоматически</em>",
+            "<em><strong>Обычная (+0) лазания</strong> проверка</em>",
+            "<em>Участник соскальзывает обратно с телеги, и вслед за ним сыплется поток кочанов капусты. Он должен пройти <strong>доступную (+20) проверку инициативы</strong>, иначе получает состояние @Condition[Surprised]. Препятствие превращается в два: оставленная без присмотра телега и рассыпанная капуста.</em>"
+          ],
+          [
+            "<em>Рассыпанная капуста</em>",
+            "<em>Автоматически</em>",
+            "<em><strong>Трудная (-20) атлетики</strong> проверка</em>",
+            "<em>Участник спотыкается о капусту. Он подвергается @UUID[Compendium.wfrp4e-core.journals.NS3YGlJQxwTggjRX.JournalEntryPage.bdfiyhEYtKs7irqc#falling]{падению} как с высоты 1 ярд и получает состояние @Condition[Prone].</em>"
+          ]
+        ]
+      },
+      {
+        "index": 3,
+        "sourceTableSha256": "e6557e33a2c7d66a4d148f72c59f70ce7720e998cf077d7f8101a48db8c8ba0e",
+        "cells": [
+          [
+            "<em><strong>Раунды</strong></em>",
+            "<em><strong>Пешком</strong></em>",
+            "<em><strong>Верхом</strong></em>",
+            "<em><strong>Транспорт</strong></em>"
+          ],
+          [
+            "<em>10</em>",
+            "<em><strong>Очень лёгкая (+60) стойкости </strong>проверка</em>",
+            " ",
+            " "
+          ],
+          [
+            "<em>15</em>",
+            "<em><strong>Лёгкая (+40) стойкости </strong>проверка</em>",
+            "<em><strong>Очень лёгкая (+60) стойкости</strong> проверка за скакуна</em>",
+            " "
+          ],
+          [
+            "<em>18</em>",
+            "<em><strong>Доступная (+20)</strong> <strong>стойкости </strong>проверка</em>",
+            " ",
+            "<em><strong>Очень лёгкая (+60) стойкости</strong> проверка за тягловых животных</em>"
+          ],
+          [
+            "<em>20</em>",
+            "<em><strong>Обычная (+0) стойкости </strong>проверка</em>",
+            "<em><strong>Лёгкая (+40) стойкости</strong> проверка за скакуна</em>",
+            " "
+          ],
+          [
+            "<em>21</em>",
+            "<em><strong>Непростая (-10)</strong> <strong>стойкости </strong>проверка</em>",
+            " ",
+            " "
+          ],
+          [
+            "<em>22</em>",
+            "<em><strong>Трудная (-20) стойкости </strong>проверка</em>",
+            "<em><strong>Доступная (+20) стойкости</strong> проверка за скакуна</em>",
+            "<em><strong>Лёгкая (+40) стойкости</strong> проверка за тягловых животных</em>"
+          ],
+          [
+            "<em>23</em>",
+            "<em><strong>Очень трудная (-30) стойкости </strong>проверка</em>",
+            " ",
+            " "
+          ],
+          [
+            "<em>24</em>",
+            "<em><strong>Безнадёжная (-40) стойкости </strong>проверка</em>",
+            "<em><strong>Обычная (+0) стойкости</strong> проверка за скакуна</em>",
+            " "
+          ],
+          [
+            "<em>25</em>",
+            "<em><strong>Невозможная (-50)</strong> <strong>стойкости </strong>проверка</em>",
+            " ",
+            "<em><strong>Доступная (+20) стойкости</strong> проверка за тягловых животных</em>"
+          ],
+          [
+            "<em>26</em>",
+            "<em><strong>Ещё более невозможная (-60) стойкости</strong> проверка</em>",
+            "<em><strong>Непростая (-10) стойкости</strong> проверка за скакуна</em>",
+            " "
+          ]
+        ]
+      },
+      {
+        "index": 4,
+        "sourceTableSha256": "9d38c50deca882f48b54952de91c2d56346300fc0153e66bb961ef168b1fcade",
+        "cells": [
+          [
+            "<em><strong>Способ</strong></em>",
+            "<em><strong>Простые погони</strong></em>",
+            "<em><strong>Усложнённые погони</strong></em>"
+          ],
+          [
+            "<em>Использование преимуществ</em>",
+            "<em>Беглец начинает с отрывом в 1 единицу дистанции за каждое преимущество, потраченное при выходе из боя. Например, если у персонажа было 3 преимущества, когда он решил выйти из боя, его начальный отрыв равен 3.</em>",
+            "<em>Беглец начинает с отрывом в 1 единицу дистанции. Если при выходе из боя он потратил 3 преимущества или больше, отрыв увеличивается до 2.</em>"
+          ],
+          [
+            "<em>Проверка уклонения</em>",
+            "<em>Беглец начинает с отрывом в 1 единицу дистанции.</em>",
+            "<em>Беглец начинает с отрывом в 1 единицу дистанции.</em>"
+          ],
+          [
+            "<em>Бегство</em>",
+            "<em>Если противник воспользуется возможностью свободной атаки, беглец начинает с отрывом 3. Если противник отказывается от свободной атаки, он может сразу броситься в погоню, и беглец начинает с отрывом 1.</em>",
+            "<em>Беглец должен пройти проверку атлетики, описанную в разделе «Проверка и изменение дистанции» правил усложнённой погони. Результат определяет начальную дистанцию. Если противник воспользовался свободной атакой, беглец может добавить +2 УУ к проверке атлетики для определения начальной дистанции.</em>"
+          ]
+        ]
+      }
+    ]
+  },
+  "collection": "wfrp4e-up-in-arms.journals",
+  "sourceVersion": "7.2.0"
+}

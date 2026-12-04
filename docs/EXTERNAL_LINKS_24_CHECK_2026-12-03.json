@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-03",
+  "sourcesInstalled": true,
+  "sourcesActive": [
+    {
+      "id": "wfrp4e-starter-set",
+      "active": true
+    },
+    {
+      "id": "wfrp4e-ua1",
+      "active": true
+    },
+    {
+      "id": "wfrp4e-ua2",
+      "active": true
+    }
+  ],
+  "targetDocumentsVerified": 24,
+  "runtimeUuidResolved": 24,
+  "anchorsVerifiedByFoundry": 5,
+  "playerVisibleTargets": 0,
+  "fullContentClickAcceptancePassed": false,
+  "limitation": "Diagnostic Player has permission 0 on the target documents; NPC sheets do not open and journal windows do not render protected target pages. GM account was not used.",
+  "worldDocumentsWritten": false,
+  "permissionsChanged": false,
+  "serverRestarted": false
+}

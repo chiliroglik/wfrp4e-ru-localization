@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "collection": "wfrp4e-up-in-arms.journals",
+  "targetMigrations": {
+    "JournalEntry.6XSMjwGARF7nUT3F.JournalEntryPage.B4vRzpckfHDxEDRJ": "Compendium.wfrp4e-up-in-arms.journals.6XSMjwGARF7nUT3F.JournalEntryPage.B4vRzpckfHDxEDRJ",
+    "RollTable.jOb65cpRUyokmSj4": "Compendium.wfrp4e-up-in-arms.tables.jOb65cpRUyokmSj4",
+    "JournalEntry.l0NZFxzG4t0GoIFu": "Compendium.wfrp4e-up-in-arms.journals.l0NZFxzG4t0GoIFu",
+    "JournalEntry.wt3pKdkmXuAHrVyl.JournalEntryPage.QD3EDNjFCIcnaoZw": "Compendium.wfrp4e-up-in-arms.journals.wt3pKdkmXuAHrVyl.JournalEntryPage.QD3EDNjFCIcnaoZw",
+    "RollTable.QKgYkElhihBHTTfh": "Compendium.wfrp4e-up-in-arms.tables.QKgYkElhihBHTTfh",
+    "RollTable.v0OxdvLz4iAzwlDR": "Compendium.wfrp4e-up-in-arms.tables.v0OxdvLz4iAzwlDR",
+    "RollTable.Wa9WKuv28FlrQmcw": "Compendium.wfrp4e-up-in-arms.tables.Wa9WKuv28FlrQmcw",
+    "RollTable.yxphiHiwYkLfYpWG": "Compendium.wfrp4e-up-in-arms.tables.yxphiHiwYkLfYpWG",
+    "RollTable.sUSNlR4s6FZVVlTB": "Compendium.wfrp4e-up-in-arms.tables.sUSNlR4s6FZVVlTB",
+    "JournalEntry.6XSMjwGARF7nUT3F.JournalEntryPage.5D9fk3X3DYCHvAwD#demigryph-knights": "Compendium.wfrp4e-up-in-arms.journals.6XSMjwGARF7nUT3F.JournalEntryPage.5D9fk3X3DYCHvAwD#demigryph-knights"
+  },
+  "presentationVersion": 1,
+  "stats": {
+    "inlineLinksRestored": 43,
+    "worldLinksRebound": 10
+  },
+  "pagesWithRelatedLinks": [
+    {
+      "journal": "2EGaOiGaaunZ2RuS",
+      "page": "Wz1NWrP0LP1jINbR",
+      "links": 3
+    },
+    {
+      "journal": "2EGaOiGaaunZ2RuS",
+      "page": "KZRzJtXSU5M2CmqK",
+      "links": 1
+    },
+    {
+      "journal": "2EGaOiGaaunZ2RuS",
+      "page": "a9u3cTRcHxajG9qd",
+      "links": 2
+    },
+    {
+      "journal": "2EGaOiGaaunZ2RuS",
+      "page": "OajTWST0DmOrnXBa",
+      "links": 1
+    },
+    {
+      "journal": "2EGaOiGaaunZ2RuS",
+      "page": "He5f7GR0TCAduanp",
+      "links": 1
+    },
+    {
+      "journal": "54OqmgntOE610jlt",
+      "page": "KmlgmcrPqOBCfmML",
+      "links": 1
+    },
+    {
+      "journal": "54OqmgntOE610jlt",
+      "page": "wLmTWoSvRlrxCTz4",
+      "links": 11
+    },
+    {
+      "journal": "6XSMjwGARF7nUT3F",
+      "page": "cqZqNA50V1AKvpf4",
+      "links": 1
+    },
+    {
+      "journal": "6XSMjwGARF7nUT3F",
+      "page": "ny0dXecL9fvMGqS6",
+      "links": 7
+    },
+    {
+      "journal": "6XSMjwGARF7nUT3F",
+      "page": "B4vRzpckfHDxEDRJ",
+      "links": 8
+    },
+    {
+      "journal": "6XSMjwGARF7nUT3F",
+      "page": "5D9fk3X3DYCHvAwD",
+      "links": 8
+    },
+    {
+      "journal": "JSMqi4MYrqsPBDUL",
+      "page": "NpSObNMKDAwuCeNw",
+      "links": 5
+    },
+    {
+      "journal": "PgIAJWjuYUxR8NRc",
+      "page": "aG6quE0EZ0tLE6Vl",
+      "links": 1
+    },
+    {
+      "journal": "PgIAJWjuYUxR8NRc",
+      "page": "KID8Xu7W7Jvygl9K",
+      "links": 2
+    },
+    {
+      "journal": "Ub8PlkaAIWPxX2AH",
+      "page": "pVLlBMBG95DVUGGj",
+      "links": 2
+    },
+    {
+      "journal": "Ub8PlkaAIWPxX2AH",
+      "page": "5mALmL3oCu1k1zNI",
+      "links": 5
+    },
+    {
+      "journal": "Xm25vHdfMlXME9Uz",
+      "page": "gTYvJGP6WHyTtfXT",
+      "links": 1
+    },
+    {
+      "journal": "l0NZFxzG4t0GoIFu",
+      "page": "18MpsjgOyUQVV6GN",
+      "links": 1
+    },
+    {
+      "journal": "lGlIJ01KS0srLD1X",
+      "page": "AG2kTtKhoTWBYeC9",
+      "links": 3
+    },
+    {
+      "journal": "rLDH4YfupaSdaWBw",
+      "page": "AaLJtEdth2qNj2rt",
+      "links": 8
+    }
+  ],
+  "anchorBindings": [
+    {
+      "journal": "6XSMjwGARF7nUT3F",
+      "page": "5D9fk3X3DYCHvAwD",
+      "anchor": "demigryph-knights",
+      "heading": "Рыцари на демигрифах"
+    }
+  ]
+}

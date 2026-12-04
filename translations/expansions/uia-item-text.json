@@ -1,0 +1,366 @@
+{
+  "collection": "wfrp4e-up-in-arms.items",
+  "sourceVersion": "7.2.0",
+  "entries": {
+    "0DZId3hIjSAzxo6l": {
+      "sourceName": "Swivel Gun",
+      "type": "weapon",
+      "name": "Фальконет",
+      "description": "",
+      "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "nativeRecordSha256": "3ef19ed50ee45c682a30a73382dfd2353b3853bd50ce9e84672d4122f407f73e"
+    },
+    "0Qfj9Swv75b9bCUH": {
+      "sourceName": "Grapple",
+      "type": "ammunition",
+      "name": "Крюк и трос",
+      "description": "<p>Крюк с тросом предложен для абордажа в Имперском флоте и повреждения вражеского такелажа. Это тяжёлый крюк с пыжом, который можно выстрелить только из @UUID[Compendium.wfrp4e-up-in-arms.items.hRXoLcdkE97BBJlL]{ручной мортиры}, и примерно 20 ярдов верёвки. С его помощью можно закрепить верёвку в отдалённой точке или поймать убегающего противника: при успешном попадании цель получает одно состояние @Condition[Entangled]. Тем, кто собирается использовать это приспособление для тайного проникновения, следует помнить, что выстрел очень громок.</p>",
+      "sourceDescriptionSha256": "492c066f991d410c734759d1bbe272991915112c9f7746c6e4dbc1c088929a21",
+      "nativeRecordSha256": "47ec6719dc168c772983648fcfccb409d6ba17e750932cd51d2f721a278c754a"
+    },
+    "0eKbR2wfLKc2UNyS": {
+      "sourceName": "Shieldmaiden's Devotion",
+      "type": "prayer",
+      "name": "Преданность Воительницы",
+      "description": "<p>Твои молитвенные песнопения наполняют сердца верующих бесстрашием самых отважных воительниц Мирмидии. Все последователи Мирмидии в пределах дальности получают +1 уровень таланта @UUID[Compendium.wfrp4e-core.items.8pVzgPkgWpTJvfhG]{«Бесстрашие (враг)»}. Врагом может быть как конкретный противник, так и определённый вид существ.</p>",
+      "sourceDescriptionSha256": "def8c3f4c750c3be694323743ce483a8e7f28abce1b6c396ce0fb403481c41d6",
+      "nativeRecordSha256": "da0d20782b264cb6dfb2527715c987813d4a5fd68fb52aaa6e9e725d06f16cb1"
+    },
+    "0ep8BNMiZGVLTHpr": {
+      "sourceName": "Gunner",
+      "type": "talent",
+      "name": "Стрелковая подготовка",
+      "description": "<p>Ты с отработанной лёгкостью перезаряжаешь пороховое оружие. К любой продолжительной проверке его перезарядки прибавь УУ, равный своему уровню этого таланта. Перезарядка порохового оружия в бою также считается действием @UUID[JournalEntry.JSMqi4MYrqsPBDUL.JournalEntryPage.njjUtJFlaiYB2ZMr#altered-actions-in-combat]{«Оценить обстановку»}. При такой проверке оценки обстановки ты получаешь дополнительно +1 преимущество.</p>",
+      "sourceDescriptionSha256": "603b9c6e1bc8b5a910495ccba27b0b384d8f646646589c4d7e609db104e4bdb8",
+      "nativeRecordSha256": "f1eab900fbb9163a57e92f673490b648ff843b6ff891d310ac739607ac39f99e"
+    },
+    "2elmPYTaMSQ1J4JJ": {
+      "sourceName": "Cloak",
+      "type": "weapon",
+      "name": "Плащ",
+      "description": "<p>Некоторые знатоки фехтования и парирования рекомендуют держать под рукой плащ из плотной ткани. Намотав его на руку, можно отвлекать противника или отводить его удары. Можно даже набросить плащ на противника в надежде, что тот запутается в складках. Однако плащи плохо подходят для опутывающих атак. При проверке того, запутался ли противник в плаще, сила плаща равна 25.</p>",
+      "sourceDescriptionSha256": "9205c335ec5fc21ca62af5c6568ed80d5e23310d8e6ffb4e38d3d400bc5e9c85",
+      "nativeRecordSha256": "1a460d552a232af5945c78362f39f01c570c3befe609822af08ee5ca1b3202f6"
+    },
+    "2hdBYV1uH62i4csv": {
+      "sourceName": "Bomb",
+      "type": "ammunition",
+      "name": "Бомба",
+      "description": "<blockquote class=\"foundry-note\"><p>Этот предмет предназначен для использования как боеприпас для @UUID[JournalEntry.l0NZFxzG4t0GoIFu.JournalEntryPage.Y4IiuJnk1S466SLx#siege-weapons]{осадных орудий}. В качестве метательного оружия используй @UUID[Compendium.wfrp4e-core.items.X8WFQf0HB9yXKjdD]{бомбу}, а в качестве боеприпаса порохового и инженерного оружия — @UUID[Compendium.wfrp4e-up-in-arms.items.A9QGISjhQq3w9uhK]{бомбу}.</p></blockquote>",
+      "sourceDescriptionSha256": "89d689ae925c59fd9585723c73e4724cdf8c6793c709a0c03700ddf804fa1f91",
+      "nativeRecordSha256": "639e7005d67dadd240009a8befaf2ce06fb0d1b9a8b75a02a3d5a96b74609ef5"
+    },
+    "4QBQvmOTtqeH4gUS": {
+      "sourceName": "Helblaster Volley Gun",
+      "type": "weapon",
+      "name": "Залповая пушка 'Адское пламя'",
+      "description": "",
+      "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "nativeRecordSha256": "25cd1083b94b3f1c3de48abafa71683a98b3ff8c165d6f8b9fbd3510646da3eb"
+    },
+    "6zjMJEZOeDC5Z68G": {
+      "sourceName": "On Deadly Ground",
+      "type": "prayer",
+      "name": "Стоять насмерть",
+      "description": "<p>Понимая, что победа невозможна, если войска не удержат строй, ты призываешь Мирмидию изгнать из мыслей союзников любое желание отступить. Пока действует чудо, твои союзники не получают состояния @Condition[Broken]. </p>",
+      "sourceDescriptionSha256": "75f5b683a502ec1ff3830ee7067fb51aaf2fd450ae405afb57c0c04e5e548605",
+      "nativeRecordSha256": "d13d5a9c0cbd7d2d069354b0a247ebf1f76b5c9e006b65cd8188e7c4d721fe3c"
+    },
+    "769B469sqx6FXPfn": {
+      "sourceName": "Rapid Reload",
+      "type": "talent",
+      "name": "Быстрая перезарядка",
+      "description": "<p>Ты с отработанной лёгкостью перезаряжаешь дистанционное оружие. К любой продолжительной проверке его перезарядки прибавь УУ, равный своему уровню быстрой перезарядки. Перезарядка дистанционного оружия в бою также считается действием @UUID[JournalEntry.JSMqi4MYrqsPBDUL.JournalEntryPage.njjUtJFlaiYB2ZMr#altered-actions-in-combat]{«Оценить обстановку»}. При такой проверке оценки обстановки ты получаешь дополнительно +1 преимущество. </p>",
+      "sourceDescriptionSha256": "acd813b1ff00d466aadb79b9e280a606d51f683b8361eb5486172d5563cb8503",
+      "nativeRecordSha256": "a7e1253a61cb9c8b635d87ba09d7179f354ffec6347fc21f841eb1e5b4bb35fd"
+    },
+    "8Zyc8e60wzrC0AAi": {
+      "sourceName": "Scrap and Powder",
+      "type": "ammunition",
+      "name": "Железные обрезки и порох",
+      "description": "<p>Железными обрезками называют старые кровельные гвозди, обломки подков, наконечники стрел и прочие острые куски, которые удаётся подобрать в кучах ржавого железа или шлака. Атаки этим зарядом получают черту существа @UUID[Compendium.wfrp4e-core.items.V0c3qBU1CMm8bmsW]{«Заразный»}.</p>",
+      "sourceDescriptionSha256": "37145cdbf5d91b51e50165805f59a7cf89e14dfe4689909cc33193fa0175eab8",
+      "nativeRecordSha256": "5e82262a3cdfcd40287823d2366a702c98cd2a205cee313f390063f1144f2611"
+    },
+    "8uvnXuEdOZTitbgc": {
+      "sourceName": "Cannon (medium)",
+      "type": "weapon",
+      "name": "Пушка (средняя)",
+      "description": "",
+      "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "nativeRecordSha256": "372e998fbdaac3825a410922258bd544bd53f0562deb5acef2008a64d0d345ab"
+    },
+    "9CAkY3SQjQxRTlNJ": {
+      "sourceName": "Roughrider",
+      "type": "talent",
+      "name": "Выездка",
+      "description": "<p>Ты уверенно держишься в седле даже в самых трудных обстоятельствах и знаешь, как добиться от скакуна наилучшей отдачи в бою. Если у тебя есть навык верховой езды, ты можешь без проверки этого навыка приказать скакуну совершить действие, а не только перемещение.</p><p>Кроме того, при сопротивлении страху и ужасу, вызванным исключительно размерами противника, считай свой размер равным размеру скакуна: настолько уверенно ты чувствуешь себя в седле.</p><p><em><strong>Пример</strong>: Другой всадник на лошади не вызовет страха, а демон или нежить — вызовут.</em></p>",
+      "sourceDescriptionSha256": "7581896fd7cce606023232277742bd3d936f589262a0d22264755d7c24a4cc68",
+      "nativeRecordSha256": "cdea4c1ae4b3d81d4a37dc7624d7c7b24ce6a03c33ec06c7e9b1fb785f418471"
+    },
+    "9iZhTYysrv5QaRAL": {
+      "sourceName": "Dramatic Injury",
+      "type": "critical",
+      "name": "Эффектная рана",
+      "description": "<p>Царапина на щеке. Получи 1 состояние @Condition[Bleeding]. После заживления шрам даёт бонус +1 УУ к подходящим социальным проверкам. Это преимущество можно получить лишь однажды.</p>",
+      "sourceDescriptionSha256": "26e0ef0d914be26b6efbbd56846ccd07e77d3100f0f8ff4a0b7619dde33b27ee",
+      "nativeRecordSha256": "86068176e7c41de5ec3b57faf3f81483f4b8d0d14bd31e123ac7fad222a023f4"
+    },
+    "Af9lywXZb4jSg3Go": {
+      "sourceName": "Pavise",
+      "type": "weapon",
+      "name": "Павеза",
+      "description": "<p>Павеза — большой щит, которым арбалетчики укрываются на поле боя во время перезарядки. Высотой примерно 4 фута, нередко расписанная гербом подразделения, павеза устанавливается на землю как личная стенка. Особенно эффективна линия павез: они обеспечивают хорошее укрытие при обстреле противника и отражении его вылазок, а солдаты сражаются копьями и мечами из-за установленных щитов. </p><p>Павезой можно пользоваться двумя способами.</p><p>Её можно использовать как большой щит. Это неудобно из-за тяжёлой деревянной конструкции, обтянутой кожей. В таком случае она обладает всеми достоинствами @UUID[Compendium.wfrp4e-core.items.CYkA9Ax6BN7eiTvf]{большого щита} (<em>щит 3, защитное, безвредное</em>), а также получает изъяны <em>медленное</em> и <em>утомительное</em> . При таком использовании вес павезы по-прежнему равен 4, а урон составляет лишь +РС+2.</p><p>Основное назначение павезы — переносное укрытие. Чтобы установить её, владельцу нужно потратить 2 действия и выбрать направление. Можно указать сторону света (север, юг, восток или запад), направление относительно тела владельца (слева, справа, спереди или сзади) либо конкретный ориентир (<em>«Ставлю её между собой и замком»</em>).</p><p>Пока владелец находится не дальше 1 ярда за павезой, она защищает его от дистанционных атак с выбранного направления и даёт достоинство <em>щит 5</em> . Если противник вступает с владельцем в ближний бой, павеза защищает только от атак с выбранного направления и лишь в первый ход боя.</p><p><strong>Пример</strong>: <em>Специалист по осадам Браганца подобрался к вражеской крепости с юга. Он устанавливает павезу лицом к крепости. Против атак с севера он получает достоинство щит 5, но не защищён от атак с юга, запада или востока. Если противник выскочит из крепости и атакует Браганцу с разгона, тот сможет воспользоваться достоинством щит 5 в первом раунде ближнего боя. При атаке сбоку или сзади достоинство щит 5 не действует.</em></p>",
+      "sourceDescriptionSha256": "3a3e7ba977e0d9efbe4b4964fa78ae4ac30d720af5380dace0efc99c93974579",
+      "nativeRecordSha256": "68461da3b1e2aa4dfbfa4a560ff4297ddfd20321d7126f39680886cab931e3cd"
+    },
+    "AyhuzfJxwZGIKhsI": {
+      "sourceName": "Ballock Knife",
+      "type": "weapon",
+      "name": "Кинжал-баллок",
+      "description": "<p>Короткое узкое лезвие кинжала-баллока делает его неважным оружием, если только в твоей власти не оказался противник в тяжёлых доспехах.</p><p>* <em>Пронзающее</em> и <em>точное</em> добавляются к достоинствам оружия, если цель находится в состоянии @Condition[Surprised] или @Condition[Prone].</p>",
+      "sourceDescriptionSha256": "3896dc14f062ce4e4ba03a2d4375e9b535e8b0b9bf0e238336becb0aeca64937",
+      "nativeRecordSha256": "1c22fc8bf5dad8ed0783092127b93118dcb58c33c889aa1da24b52d78b3b0fe0"
+    },
+    "BmkeLC0U7pWYTmH0": {
+      "sourceName": "Catapult (small)",
+      "type": "weapon",
+      "name": "Катапульта (малая)",
+      "description": "",
+      "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "nativeRecordSha256": "cb5cd2022f52eeb543741a81696285c9fb7312db9d705f1a1e90ae82ed97ee54"
+    },
+    "FiWEly2b6xLssXTQ": {
+      "sourceName": "Catapult (medium)",
+      "type": "weapon",
+      "name": "Катапульта (средняя)",
+      "description": "",
+      "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "nativeRecordSha256": "140264807dd11aeba56f736581b92aac95cd744af6fb780a236b34bef5da2cf0"
+    },
+    "H0YxLOodgGKBTQck": {
+      "sourceName": "Weighted Net",
+      "type": "weapon",
+      "name": "Утяжеленная сеть",
+      "description": "<p>Утяжелённая сеть громоздка и неудобна, но при своевременном применении способна серьёзно помешать противнику сражаться. При проверке того, запутался ли противник в утяжелённой сети, сила сети равна 55.</p>",
+      "sourceDescriptionSha256": "c13c2b091a3962356b37555cccd31e5926711471080a0548288f39eb30ba1878",
+      "nativeRecordSha256": "7f8295dfbe2349f8d2eae502a2ebefd0548d3fda74d2b30e8de3224cd37988b0"
+    },
+    "ItimnREThkG9dR4P": {
+      "sourceName": "Helstorm Rocket Battery",
+      "type": "weapon",
+      "name": "Ракетная батарея 'Адский шторм'",
+      "description": "",
+      "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "nativeRecordSha256": "02f80be124d4b3b982bfb093f462f2258f0044d9766e67a931be31f9c9f262c0"
+    },
+    "K884HpZT9sZ28nqO": {
+      "sourceName": "Lost Footing",
+      "type": "critical",
+      "name": "Потеря равновесия",
+      "description": "<p>В суматохе ты теряешь равновесие. Пройди <strong>проверку стойкости (+0)</strong> или получи состояние @Condition[Prone].</p>",
+      "sourceDescriptionSha256": "2998a7ed73c02ffb9c972739ebfbbfc8448897f5d27f73c5757ef35ecd8d5650",
+      "nativeRecordSha256": "9e30a44b8d63f428fe3a1eee5b78fed4f1df63bbcc7da624848ef5ffd2b70495"
+    },
+    "KdUFJ81k4xUwzdmL": {
+      "sourceName": "Quick Strike",
+      "type": "prayer",
+      "name": "Молниеносный удар",
+      "description": "<p>Сила Мирмидии обостряет твои рефлексы и позволяет предугадывать движения противника. В начале каждого раунда, пока действует чудо, ты можешь пройти <strong>проверку инициативы (+0)</strong> , чтобы немедленно совершить бесплатную атаку вне обычной очереди ходов. Она выполняется оружием, которое ты держишь в основной руке.</p>",
+      "sourceDescriptionSha256": "cc5ab072310843dc3fd851a6e3958cd08ed4fa9b31999aee6ec6eb4e93de0b49",
+      "nativeRecordSha256": "5ee8f27818c4082a7d3dcbabc99bd3499d495bfb9be825d74e6d0eb88b91fff0"
+    },
+    "KrDAJBXWWh48XxgC": {
+      "sourceName": "Aqshy-Infused Powder",
+      "type": "ammunition",
+      "name": "Зачарованный Акши порох",
+      "description": "<p>Этот порох для очень храбрых или очень глупых изготавливают из песка Нехекхарской пустыни и дополнительно насыщают Акши способом, известным лишь @UUID[Compendium.wfrp4e-wom.journals.wjJ2wq1bzzON74vV.JournalEntryPage.NR69EPiMhbeKPook#the-bright-college]{Яркому ордену} в Альтдорфе. Он взрывается сильнее обычного, но гораздо быстрее изнашивает стволы. При использовании такого пороха любая неудачная проверка с 8 или 9 на кубике десятков (разряд 10) либо единиц считается промахом с осложнениями.</p>",
+      "sourceDescriptionSha256": "6ad7a5f61d8e337821f2e876582848ca9ca84744798cb897f49e9586aace7f3a",
+      "nativeRecordSha256": "70748b73297c9e74851d167ab4e8d2731440347874d45b5b43abbb1a0d8a02de"
+    },
+    "L1MoarOIAlia1Ti4": {
+      "sourceName": "Beat Blade",
+      "type": "talent",
+      "name": "Батман",
+      "description": "<p>Ты умеешь наносить резкие выверенные удары по оружию противника, создавая возможность для атаки или сбивая его удар. До броска проверки ты можешь объявить, что тратишь действие на батман. Пройди проверку рукопашного боя: при успехе запас преимуществ противника теряет –1 преимущество и ещё –1, если ты получил 6 УУ. Это не встречная проверка. Талант бесполезен против безоружного противника или существа, чей размер больше твоего.</p>",
+      "sourceDescriptionSha256": "35b0da169d5d5767ccad41383606a7f802be9dc0d1a079e785da58baa0161ad9",
+      "nativeRecordSha256": "14ed600896968c16704ccdd27b55b2d209d9450d6f7f47cdfb4bef373745d85c"
+    },
+    "LhKJZ1s73CaHghvt": {
+      "sourceName": "Volley Gun",
+      "type": "weapon",
+      "name": "Залповое ружье",
+      "description": "",
+      "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "nativeRecordSha256": "f87856ca576e2664e31c8163cfb7935acd84a8b95f0cefe059d14602fddb550a"
+    },
+    "MQV1cMMZQZnyzZx2": {
+      "sourceName": "Incendiary",
+      "type": "ammunition",
+      "name": "Зажигательная бомба",
+      "description": "<blockquote class=\"foundry-note\"><p>Этот предмет предназначен для использования как боеприпас для @UUID[JournalEntry.l0NZFxzG4t0GoIFu.JournalEntryPage.Y4IiuJnk1S466SLx#siege-weapons]{осадных орудий}. В качестве метательного оружия используй @UUID[Compendium.wfrp4e-core.items.vI0oorwbZdlszudf]{зажигательную бомбу}, а в качестве боеприпаса порохового и инженерного оружия — @UUID[Compendium.wfrp4e-core.items.vI0oorwbZdlszudf]{зажигательную бомбу}.</p><p>Для использования с @UUID[Compendium.wfrp4e-up-in-arms.items.d2LzU8hNCH97njsK]{мортирами} смени тип боеприпаса на <strong>«Пороховое и инженерное»</strong></p></blockquote>",
+      "sourceDescriptionSha256": "f717146e36506d610fe12fba88a25d418b0d340aff681e79ebc9a640efcf1ded",
+      "nativeRecordSha256": "225a190356290dfab87ca0924cb1d91ecb7af4f9557f6dde14a71680626497ad"
+    },
+    "MoCFzp8mXWvBOxgL": {
+      "sourceName": "Animal Carcass",
+      "type": "ammunition",
+      "name": "Туша животного",
+      "description": "<p>Туша животного наносит урон +4 всем в области достоинства взрыв 3. Кроме того, каждая цель в пределах взрыва 20 должна пройти <strong>очень лёгкую проверку стойкости (+60)</strong> или получить @UUID[Compendium.wfrp4e-core.items.kKccDTGzWzSXCBOb]{нагноение}.</p>",
+      "sourceDescriptionSha256": "5138921634e5c44c7d2c50e19a24bfd6daa78b33fe27f8dd2d881df35cca5d59",
+      "nativeRecordSha256": "5d3826d20261012100b420f6b92b71a9826a4e0a0c59b065407c31c354b20404"
+    },
+    "QolNfSUkezLoAcky": {
+      "sourceName": "Reversal",
+      "type": "talent",
+      "name": "Рокировка",
+      "description": "<p>Ты привык к отчаянным схваткам и умеешь обратить в свою пользу даже самые тяжёлые обстоятельства. Если ты побеждаешь во <strong>встречной проверке рукопашного боя</strong> , то вместо получения +1 преимущества можешь забрать 1 преимущество из вражеского запаса и добавить его в свой. В таком случае ты не наносишь урона, даже если сейчас твой ход в раунде.</p>",
+      "sourceDescriptionSha256": "6b8ff6a225a176eecc778d4f0c0547b59dc39b4906f2e404e6cf344dbee79486",
+      "nativeRecordSha256": "db37b99c037dddd1174bd2f45b8f45f4da738da4c26b812a61232e37a4078beb"
+    },
+    "TLx7hxFsMrlI5cUs": {
+      "sourceName": "Squire",
+      "type": "career",
+      "name": "Оруженосец",
+      "description": "<p>@UUID[Compendium.wfrp4e-up-in-arms.journals.Ub8PlkaAIWPxX2AH.JournalEntryPage.TpwhRuvLbZT8gpQr]{Вольный рыцарь}</p>",
+      "sourceDescriptionSha256": "d1cfc313e0eb71fba46616ebece39f7c71dc80150d0bb7a615f51213ca82ac53",
+      "nativeRecordSha256": "678a5888cab39077a2945b99af21570918c0438b380057730a2bd21607066fe0"
+    },
+    "TizGrV1DZgCr6zJE": {
+      "sourceName": "Sabre",
+      "type": "weapon",
+      "name": "Сабля",
+      "description": "<p>Сабля похожа на скимитар, но немного длиннее и прямее. Ею можно сражаться пешим, используя рукопашный бой (основное), однако её достоинство <em>режущее (1A)</em> становится достоинством <em>режущее (2A)</em>. Умелые фехтовальщики тоже найдут ей применение: при использовании рукопашного боя (фехтовальное) сабля сохраняет достоинство <em>режущее (1A)</em> .</p>",
+      "sourceDescriptionSha256": "f97d166b14a3ea1c9d5d12c135eba13209a83e0acc6889cce824e5847e8f961e",
+      "nativeRecordSha256": "669f1bbe6b8dee17ec329be1fcdf46d0c49e7e99b66207bbffb3d977685ae82c"
+    },
+    "U1IWLLQeCXVPAo5C": {
+      "sourceName": "Cannon (small)",
+      "type": "weapon",
+      "name": "Пушка (малая)",
+      "description": "",
+      "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "nativeRecordSha256": "cabc8416caab783bc23716364d894ccf5bd7fdf90b8015b3a7950989ca683489"
+    },
+    "UBqjWR96AHSKilMP": {
+      "sourceName": "Gun Halberd",
+      "type": "weapon",
+      "name": "Ружье-алебарда",
+      "description": "<p>Это оружие устроено по тому же принципу, что и @UUID[Compendium.wfrp4e-up-in-arms.items.Item.umOvfObukES6LRvT]{ружьё-топор}: оно служит и алебардой, и ружьём, ствол которого встроен в древко. Если использовать его как алебарду, пока оно заряжено, любой критический промах вызовет выстрел в того, кому не повезло стоять прямо позади владельца.</p>",
+      "sourceDescriptionSha256": "33a8ff846f5d01592a99f9e37dc890097aeb837919272479250940657bab5f57",
+      "nativeRecordSha256": "98f60766810dba20eae6d05459c3b62dd438d40353063552eca919bc6da31117"
+    },
+    "VkvYRSrcObPz0D7z": {
+      "sourceName": "In Good Order",
+      "type": "prayer",
+      "name": "Организованные порядки",
+      "description": "<p>Понимая безнадёжность положения, ты молишься, чтобы отступление твоих войск не обернулось разгромом. Пока действует чудо, союзники могут выйти из ближнего боя, не позволяя врагам получить преимущество или совершить свободные атаки (см. @UUID[Compendium.wfrp4e-core.journals.NS3YGlJQxwTggjRX.JournalEntryPage.bdfiyhEYtKs7irqc#fleeing]{«Бегство»}).</p>",
+      "sourceDescriptionSha256": "39d3db72cc68bf8b8c1d80cc2e0f05c9e33e04e0d2cda8b600ede0c698eb6547",
+      "nativeRecordSha256": "d025bbbdab8deac7b7556d06ae8f54d6aa0d49f77e8bebe5bdbbe06524fbddf2"
+    },
+    "YTRf8aiEvED9gwYF": {
+      "sourceName": "Catapult (large)",
+      "type": "weapon",
+      "name": "Катапульта (большая)",
+      "description": "",
+      "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "nativeRecordSha256": "d1060ed2f1a33d1aa35d5879ae7bcc243f983d285f26fa37bedd2aa6f8b5cf54"
+    },
+    "amfDBNVcLgd2maYo": {
+      "sourceName": "Cannon (large)",
+      "type": "weapon",
+      "name": "Пушка (большая)",
+      "description": "",
+      "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "nativeRecordSha256": "777f0c494200917ad2d0a599abf36f2f876179e4b019c52b06d9fae9356f73a9"
+    },
+    "d2LzU8hNCH97njsK": {
+      "sourceName": "Mortar",
+      "type": "weapon",
+      "name": "Мортира",
+      "description": "",
+      "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "nativeRecordSha256": "2fa38cb7bca76c0d054a20bd09368d9a7bb21bbad6a687d53b3105941b13879f"
+    },
+    "efk3W6z1CMAA8NrB": {
+      "sourceName": "Lance",
+      "type": "weapon",
+      "name": "Кавалерийское копье",
+      "description": "<p>Кавалерийское копьё напоминает обычное, но имеет массивную рукоять, позволяющую упереть его в руку и грудь рыцаря при атаке с разгона. Укороченное кавалерийское копьё устроено так же, но оно короче и легче.</p><p>* Кавалерийское и укороченное кавалерийское копья считаются @UUID[Compendium.wfrp4e-up-in-arms.items.okPRj8ixa55d9ETF]{импровизированным оружием}, если используются в раунде, в котором ты не атаковал с разгона.</p>",
+      "sourceDescriptionSha256": "ea34d919b5b1fb82d0a6015848e9a0261a8dcab43dc139788a2b229edd51539a",
+      "nativeRecordSha256": "c5cba224094674d89ac98ad80148a59ce1dc35d34b7b2324eb8a979df7d63a9b"
+    },
+    "eh02s8MmaSLPDAMY": {
+      "sourceName": "Fuse",
+      "type": "trapping",
+      "name": "Запал",
+      "description": "<p>Запал похож на тлеющий фитиль, но горит гораздо быстрее и позволяет подорвать порох на расстоянии. Он продаётся в ярдах и сгорает со скоростью примерно дюйм в секунду. Запал обычного качества с вероятностью около 5% подводит на каждых десяти ярдах. Некачественный запал нужно проверять каждые пять ярдов.</p><p>* Цена указана за ярд.</p>",
+      "sourceDescriptionSha256": "50b56f4c302348200e0b8208d6b43a4e88fbfefd1373a4d680531d9b35649e58",
+      "nativeRecordSha256": "37f3a68f565e03381e7441dd4199c025853eaa83e0c6121b9e8c35bc1ffd21c9"
+    },
+    "gdCHAYJjNXcjdxsX": {
+      "sourceName": "Sealskin",
+      "type": "trapping",
+      "name": "Тюленья шкура",
+      "description": "<p>Тулуп из тюленьей шкуры защищает от самой ненастной погоды. Рыбаки Моря Когтей считают его незаменимым. Чем дальше от моря, тем реже такие тулупы шьют из настоящей тюленьей шкуры, но меховые подделки того же покроя справляются почти столь же хорошо. Обычно к тулупу прилагаются рукавицы: они прекрасно согревают руки, но не позволяют совершать действия, требующие ловкости пальцев. Хорошая тюленья шкура может дать бонусы к сопротивлению @UUID[Compendium.wfrp4e-core.journals.NS3YGlJQxwTggjRX.JournalEntryPage.WCivInLZrqEtZzF4#exposure]{воздействию холода}.</p>",
+      "sourceDescriptionSha256": "df867deca0545d08c9546e36fa02d9bba9d993b4c14b13d5addcde32d6626b10",
+      "nativeRecordSha256": "027d76311d402f70129bafe332b1a2e5440b996f9d19d8172959392bbff11422"
+    },
+    "jye5iBx4DNdOtqfB": {
+      "sourceName": "Ballista",
+      "type": "weapon",
+      "name": "Баллиста",
+      "description": "",
+      "sourceDescriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "nativeRecordSha256": "70d2ec6d4bca814f2818f013f3092f9a13f7d603fe2ea26394125ffbe722ab0d"
+    },
+    "kkE4Yt01G38yFGwA": {
+      "sourceName": "Jarred Arm",
+      "type": "critical",
+      "name": "Онемение руки",
+      "description": "<p>Удар сильно сотрясает твою руку. Вырони всё, что держал в ней: рука становится бесполезной на [[/r 1d10]] − рейтинг выносливости раундов (минимум 1). На это время считай кисть потерянной (см. @UUID[Compendium.wfrp4e-core.journals.NS3YGlJQxwTggjRX.JournalEntryPage.WCivInLZrqEtZzF4#amputated-parts]{«Утраченные части тела»}).</p>",
+      "sourceDescriptionSha256": "48dd9749fa992dc7fae84f3dd9d732f1c3803fe80d9eda99fb3d3bddb2eb1104",
+      "nativeRecordSha256": "c4ef4e7b0f5c04f255cb00248b1cb03df68e7f608f4cb2fd7e5169ed6e9928f4"
+    },
+    "lN4K2kCeInZf6wIL": {
+      "sourceName": "Large Bullet and Powder",
+      "type": "ammunition",
+      "name": "Крупнокалиберная пуля и порох",
+      "description": "<p>По сути это небольшое пушечное ядро. Такие пули заряжают в крупнокалиберное оружие, например @UUID[Compendium.wfrp4e-up-in-arms.items.HblRPlASKOI73aOE]{аркебузу} или @UUID[Compendium.wfrp4e-up-in-arms.items.hRXoLcdkE97BBJlL]{ручную мортиру}. Стрелок и все стоящие в пределах 2 ярдов от него должны пройти <strong>проверку стойкости (+0)</strong> или получить состояние @Condition[Deafened].</p>",
+      "sourceDescriptionSha256": "3d6e6a56d131b77324384770014049b6ec7214004b7fba178a53e11759a35769",
+      "nativeRecordSha256": "d69ea96e4993ecf6d6427f82c51c6efce4f1e05a8d8fd7a99cd272282a4d9885"
+    },
+    "nW5qFb9xhneMwxsF": {
+      "sourceName": "Command the Legion",
+      "type": "prayer",
+      "name": "Командование легионом",
+      "description": "<p>Мирмидия разносит твои приказы по полю боя. Ты можешь отдать приказ любому союзнику в пределах видимости. Приказ должен касаться достижения цели вооружённой борьбы или осуществляемого плана. Все вызванные этим проверки лидерства получают бонус +10.</p>",
+      "sourceDescriptionSha256": "bc9e0372c680bc3ac7b166b2cf51436765031d33bb12420ac97660275fac0a5e",
+      "nativeRecordSha256": "afab641948992a5b3b3098222a80d3663197635c3b6eb50c6631e3cf45f204fe"
+    },
+    "uHClSevjSROgA0iL": {
+      "sourceName": "Winded",
+      "type": "critical",
+      "name": "Сбитое дыхание",
+      "description": "<p>Получи состояние @Condition[Stunned]. Пройди <strong>обычную проверку стойкости (+20)</strong> или получи состояние @Condition[Prone]. Пока ты восстанавливаешь дыхание, твоя скорость перемещения уменьшается вдвое на [[/r 1d10]] раундов.</p>",
+      "sourceDescriptionSha256": "d81174f47c878f825246fdb614c3876a234d45b6a26b738dc4d57e9ddaf3eeb2",
+      "nativeRecordSha256": "48a6eac1b98f76b6b696bd2d0c44ddc0fc7c13d0f583febdf969a9501c7e733e"
+    },
+    "M15Fg1Wdl047rD8L": {
+      "sourceName": "Rattling Blow",
+      "name": "Ошеломляющий удар",
+      "type": "critical",
+      "description": "<p>От удара перед глазами мелькают пятна и вспышки света. Получите 1 состояние @Condition[Stunned].</p>",
+      "sourceDescriptionSha256": "eb47ed301c371b74c0ce29826a55c4a73dbd63689cf9131dbc050b77fb99940b",
+      "nativeRecordSha256": "7f8e84920147d2e75c770d43a96b5ae8aed4a1f27a682505010e8a050ae214f4"
+    },
+    "twLaBj2HdhL5cC4v": {
+      "sourceName": "Trained (Shock Cavalry)",
+      "name": "Дрессированный (Ударная конница)",
+      "type": "trait",
+      "description": "<p>Эта черта обозначает животных, обученных с помощью навыка дрессировки. Известные животному приёмы указаны в скобках. Можно придумывать собственные приёмы дрессировки.</p><p><strong>Ударная конница: </strong>Эту черту может получить только животное, у которого уже есть черта @UUID[Compendium.wfrp4e-core.items.V0naR1YbYCl0KIxp]{Выдрессированный (война)}. Большинство скакунов, даже приученных к тяготам войны, не станут атаковать плотный строй хорошо вооружённых врагов. Скакуны с этой чертой специально обучены игнорировать опасность и врываться прямо в скопление противников.</p><p>При атаке с разгона всадники таких скакунов могут двигаться сквозь существ меньшего размера, чтобы достичь цели. Каждое существо, через которое проходит скакун, должно пройти <strong>обычную (+0) проверку уклонения</strong> или получить урон, равный 4 + рейтинг силы скакуна.</p><p>Каждое существо, получившее такой урон, сокращает оставшееся перемещение скакуна на 2 ярда. Существа того же или большего размера останавливают его. В любом случае после завершения атаки с разгона каждое враждебное существо в пределах ближнего боя, как обычно, считается @UUID[Compendium.wfrp4e-core.journals.NS3YGlJQxwTggjRX.JournalEntryPage.wmA76Q2zJJ9HrkvA#engaged]{связанным боем}; атака разрешается так, будто одно из них было целью.</p><p>Существа меньшего размера, через которых проходит скакун, могут отказаться от возможности уклониться и вместо этого выполнить одну атаку удерживаемым оружием по скакуну или всаднику, если ещё не действовали в этом раунде. Если атака не убивает и не выводит скакуна из строя, атака с разгона продолжается.</p>",
+      "sourceDescriptionSha256": "881b8b9d192daf5f05d78b138254cb3d175b3675cd2b1eba3cd5c3f2f14209e1",
+      "nativeRecordSha256": "af433b81e7092f90f76f38be97af2182dc91e8fe7e547fa6975a31c335047765"
+    }
+  }
+}

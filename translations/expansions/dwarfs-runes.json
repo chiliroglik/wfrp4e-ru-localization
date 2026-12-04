@@ -1,0 +1,415 @@
+{
+  "status": "assembled-runtime-unverified",
+  "module": "wfrp4e-dwarfs",
+  "sourceVersion": "7.2.0",
+  "entries": {
+    "05pOwP11CqdkxgFr": {
+      "sourceName": "Rune of Speed",
+      "name": "Руна скорости",
+      "sourceDescriptionSha256": "a3d9ff46dcbaf62277e771fb87374575c716a6ec3ac8fb838a19324179e7bcac",
+      "description": "<p>Пока вы держите это оружие в бою, вы получаете +10 к Инициативе за каждую Руну скорости.</p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#weapon-runes]{Руны оружия}</p>"
+    },
+    "1gm7oHRUbY9GlrXe": {
+      "sourceName": "Rune of Sanctuary",
+      "name": "Руна убежища",
+      "sourceDescriptionSha256": "9c5db063a53d169104503305bd9833396e1dd8252d47a574d4fce6a92c28e162",
+      "description": "<p>Любое заклинание, нацеленное на вас или союзников в пределах числа ярдов, равного вашей Силе воли, получает -1 УУ за каждую Руну убежища.</p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#protection-runes]{Защитные руны}</p>"
+    },
+    "1tuMaMzn9ZZLSq3p": {
+      "sourceName": "Rune of Far Sight",
+      "name": "Руна дальнего зрения",
+      "sourceDescriptionSha256": "b8ec5fbcb446fd3d79c479380ff859374f5710e3f9484141245cc4043af9f7e7",
+      "description": "<p>Если прижать талисман к глазу, он увеличивает изображение и позволяет отчётливо видеть происходящее на расстоянии до мили. </p><p>Две Руны дальнего зрения увеличивают дальность зрения до двух миль. </p><p>Три Руны дальнего зрения увеличивают дальность зрения до четырёх миль.</p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#runic-talismans]{Руны-талисманы}</p>"
+    },
+    "3At8dWiE5AjHWAyJ": {
+      "sourceName": "Master Rune of Skalf Blackhammer",
+      "name": "Мастер-руна Скальфа Чёрного Молота",
+      "sourceDescriptionSha256": "0553361e7da12421977a08d01c48d75ca5baab11e9db0faf9f4174ec03c3e166",
+      "description": "<p>Любая успешная атака этим оружием считается критическим попаданием.</p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#weapon-runes]{Руны оружия}</p>"
+    },
+    "3HgTI01PUyEKn6GM": {
+      "sourceName": "Master Rune of Grimnir",
+      "name": "Мастер-руна Гримнира",
+      "sourceDescriptionSha256": "d60f96d0425d2c15c86c81448c10201b5c7c4d638d9f3b793b97f391cef60780",
+      "description": "<p>Вы можете переворачивать результаты проверок дистанционных атак врагов, направленных на союзников под действием руны.</p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#protection-runes]{Защитные руны}</p>"
+    },
+    "5LQ36EwLMCA8m036": {
+      "sourceName": "Rune of the Stalwart",
+      "name": "Руна стойкого",
+      "sourceDescriptionSha256": "0be03fa39525c27618c8d17206ddf82646f41282e3f585648a6d933454887ca7",
+      "description": "<p>Гномы в расчёте этого орудия начинают бой с 1 преимуществом за каждую Руну стойкого.</p><p>Персонаж теряет это дополнительное преимущество, если покидает расчёт или вступает в ближний бой.</p><p></p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#engineering-runes]{Инженерные руны}</p>"
+    },
+    "6HJb26ddZAh4UDYc": {
+      "sourceName": "Rune of Restoration",
+      "name": "Руна восстановления",
+      "sourceDescriptionSha256": "84b18543b8f7febb827ea3af9c7bdf26a530423c7af009c3663c35c04243af20",
+      "description": "<p>Хорошо выспавшись с этим талисманом, носитель восстанавливает здоровье в размере своего рейтинга Выносливости за каждую Руну восстановления.</p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#runic-talismans]{Руны-талисманы}</p>"
+    },
+    "6VGmO6qw5OfUuzUL": {
+      "sourceName": "Rune of Courage",
+      "name": "Руна отваги",
+      "sourceDescriptionSha256": "e65d318ce53ed8d205699ff493448949cb4feba9d0a8d02497b9b7cb36630e51",
+      "description": "<p>Союзники под действием руны получают +10 к @UUID[Compendium.wfrp4e-core.journals.JournalEntry.NS3YGlJQxwTggjRX.JournalEntryPage.5w5YLPNd6AaU4f85#psychology-test]{проверкам психики} за каждую Руну отваги.</p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#protection-runes]{Защитные руны}</p>"
+    },
+    "6qAEy9stdEEUVM0Y": {
+      "sourceName": "Rune of Fortitude",
+      "name": "Руна стойкости",
+      "sourceDescriptionSha256": "b3b6373ae059b54bce67ef16a9ca3b35c010692e7c04cdba77ffd0d6d2492dbb",
+      "description": "<p>Пока вы носите эту броню, ваша Выносливость увеличивается на +10 за каждую Руну стойкости.</p><p>Слухи о том, что броня с Руной стойкости со временем обретает разум, остаются лишь домыслами.</p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#armour-runes]{Руны брони}</p>"
+    },
+    "7DrEyqkdtDOosPtP": {
+      "sourceName": "Master Rune of Grungni",
+      "name": "Мастер-руна Грунгни",
+      "sourceDescriptionSha256": "b29130180d7f5ca27e243069fae9e042225608290c0b53d7d93715d9eda3e6bc",
+      "description": "<p>Вы можете переворачивать результаты любых проверок сотворения заклинаний врагов, направленных на союзников под действием руны.</p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#protection-runes]{Защитные руны}</p>"
+    },
+    "7ZZKsBl85pnKF4F8": {
+      "sourceName": "Rune of Spellbreaking",
+      "name": "Руна разрушения чар",
+      "sourceDescriptionSha256": "1bdd3cd7c6f777f79f700368dea4f49d6b075ba3e8b5ab6f94b4588bbc44c9cc",
+      "description": "<p>Нося этот талисман, вы можете попытаться рассеять любое заклинание, нацеленное на вас или на видимую точку в пределах числа ярдов, равного вашей Силе воли.</p><p>Вы противостоите проверке сотворения встречной проверкой Ковки рун.</p><ul><li><p>Если вы выигрываете встречную проверку, входящее заклинание рассеивается;</p></li><li><p>если проигрываете, заклинание использует УУ встречной проверки, чтобы определить успешность сотворения по обычным правилам.</p></li></ul><p>Каждую Руну разрушения чар можно активировать один раз за бой.</p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#runic-talismans]{Руны-талисманы}</p>"
+    },
+    "8F3qLVn9HU607J0G": {
+      "sourceName": "Rune of Battle",
+      "name": "Руна битвы",
+      "sourceDescriptionSha256": "3fcbd5425f81e85b5e21663f208a91001929cc2a66084d69ea38158a184bf00e",
+      "description": "<p>Союзники под действием руны начинают бой с 1 преимуществом за каждую Руну битвы.</p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#protection-runes]{Защитные руны}</p>"
+    },
+    "9qPm6erkh2GAuadB": {
+      "sourceName": "Rune of Shielding",
+      "name": "Руна защиты",
+      "sourceDescriptionSha256": "d7350579ec2d7a9c57950dbcf4b6ebaf4bb1c7333b5a4ab7dae66bade32cd3ff",
+      "description": "<p>Пока вы носите эту броню, урон входящих дистанционных атак и заклинаний уменьшается на 2 за каждую Руну защиты. Если урон снижается до 0 или ниже, вы не теряете здоровья.</p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#armour-runes]{Руны брони}</p>"
+    },
+    "DH7vbjwwY6vRjd7t": {
+      "sourceName": "Rune of Might",
+      "name": "Руна могущества",
+      "sourceDescriptionSha256": "9dca71a3c429dc3d7a8c67b9262407c706499b0a6fca242adff3b59a3194d624",
+      "description": "<p>При атаке цели большего размера, чем вы, оружие наносит +3 урона за каждую Руну могущества.</p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#weapon-runes]{Руны оружия}</p>"
+    },
+    "DPwcLHeOq0VatKPw": {
+      "sourceName": "Rune of Purification",
+      "name": "Руна очищения",
+      "sourceDescriptionSha256": "b03b8ab0ae90a753c1a085c8cdffb051d1f3686736b681ffeab3a3fbfc7afc30",
+      "description": "<p>Союзники под действием руны получают +20 за каждую Руну очищения к проверкам сопротивления токсинам в воздухе и воде.</p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#protection-runes]{Защитные руны}</p>"
+    },
+    "Esar0t1MP8UMr6UE": {
+      "sourceName": "Rune of Fury",
+      "name": "Руна ярости",
+      "sourceDescriptionSha256": "04370bea40669c1f91a3629619602f979ea49674426cab2254fdb3300462deb5",
+      "description": "<p>Используя это оружие, вы получаете 1 уровень таланта @UUID[Compendium.wfrp4e-core.items.Item.URwIDtInCsxOoGqM]{Двойная атака} за каждую Руну ярости; это может превышать обычный максимум уровня таланта.</p><p>Для применения <em>Двойной атаки</em> оружие с Руной ярости можно считать двумя отдельными видами оружия, по одному в каждой руке. Это позволяет атаковать две цели, даже если у вас нет второго оружия.</p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#weapon-runes]{Руны оружия}</p>"
+    },
+    "Ex8ikCDSxk25BMQX": {
+      "sourceName": "Rune of Slowness",
+      "name": "Руна медлительности",
+      "sourceDescriptionSha256": "d7dface86ceb28e354131ecc84f93f257158e3c2e3c98db819c45c77a9ea97d0",
+      "description": "<p>Враги, пытающиеся вступить в бой с союзником под действием руны, сокращают расстояние бега на 4 ярда за каждую Руну медлительности, но не ниже расстояния своей ходьбы.</p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#protection-runes]{Защитные руны}</p>"
+    },
+    "FA0kQOP4VhVrXmlk": {
+      "sourceName": "Rune of Cutting",
+      "name": "Руна рассечения",
+      "sourceDescriptionSha256": "d2ea24c4251f248f5d8f2b0f5878b68decbe59727bab39f403a2ec4ee0a14e76",
+      "description": "<p>При успешных попаданиях этим оружием вы можете игнорировать 2 КБ за каждую Руну рассечения.</p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#weapon-runes]{Руны оружия}</p>"
+    },
+    "GCZuW5n7l0WsjAV4": {
+      "sourceName": "Master Rune of Industry",
+      "name": "Мастер-руна усердия",
+      "sourceDescriptionSha256": "b9589a42b610eb555518d77ee10c762ae8fbf4e72a31675283e48b8369633e86",
+      "description": "<p>Пока вы носите этот талисман, вы можете выполнить дополнительную затею между приключениями.</p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#runic-talismans]{Руны-талисманы}</p>"
+    },
+    "J8p8YYEyOSCipIPt": {
+      "sourceName": "Rune of Clear Sight",
+      "name": "Руна ясного зрения",
+      "sourceDescriptionSha256": "dce2e0ddf3da9c3175520f5cf656cbc41c3fd88cc279ee5b274e78158c941f44",
+      "description": "<p>Прижав талисман к глазу, вы игнорируете штрафы от тумана, дымки, дыма и других немагических испарений, ухудшающих видимость.</p><p>Две Руны ясного зрения позволяют видеть и сквозь магические испарения.</p><p>Три Руны ясного зрения позволяют отчётливо видеть даже в полной темноте.</p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#runic-talismans]{Руны-талисманы}</p>"
+    },
+    "JfmNih20DWQofmGH": {
+      "sourceName": "Rune of Verminkill",
+      "name": "Руна крысобоя",
+      "sourceDescriptionSha256": "da0f2a659523553e1d69c299ee204fd27e0c28227f221078ed234deb0d55b27e",
+      "description": "<p>Грызуны, скавены и крысиные чудовища вроде крысоогров теряют 2 пункта здоровья за каждую Руну крысобоя, игнорируя рейтинг Выносливости и класс брони, когда входят в область действия рунического предмета или начинают в ней свой ход.</p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#protection-runes]{Защитные руны}</p>"
+    },
+    "KhlfjLqvaFFBP3Wu": {
+      "sourceName": "Rune of Forging",
+      "name": "Руна ковки",
+      "sourceDescriptionSha256": "250bfdaeff077bf7a2392433b729043d69a3d4be0cbf2fdac787dd98d27920cb",
+      "description": "<p>При критическом промахе и/или взрывной осечке этого оружия расчёт может активировать руну, чтобы отменить последствия. Каждую Руну ковки можно активировать один раз за приключение.</p><p></p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#engineering-runes]{Инженерные руны}</p>"
+    },
+    "L5XPqww4xc6llp1y": {
+      "sourceName": "Rune of Force",
+      "name": "Руна мощи",
+      "sourceDescriptionSha256": "a41cc0e69e6d889ab61b6381b52fc2c3b733bbf830b347d5572c3bfcf650aed9",
+      "description": "<p>Пока вы носите эту броню, успешная атака ближнего боя в ходе рывка наносит дополнительный урон за каждую Руну удара в размере КБ вашей наиболее защищённой зоны.</p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#armour-runes]{Руны брони}</p>"
+    },
+    "LgbF9mqQ7XtN6ZiR": {
+      "sourceName": "Rune of Striking",
+      "name": "Руна удара",
+      "sourceDescriptionSha256": "5ef72d6722f33310949315c67c172381ca249f2fbaa97f090d50db46742959c7",
+      "description": "<p>Атакуя этим оружием, вы получаете +10 к навыку Рукопашного боя за каждую Руну удара. Специализация навыка должна соответствовать типу оружия, на котором начертана руна.</p><p>Бонус относится только к ударам этим оружием: если во второй руке вы держите похожее оружие, атаки им этого бонуса не получают.</p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#weapon-runes]{Руны оружия}</p>"
+    },
+    "MBLASMn39gcJuU4x": {
+      "sourceName": "Master Rune of Haste",
+      "name": "Мастер-руна стремительности",
+      "sourceDescriptionSha256": "42f75dbdf4c7821b20f123dc28da3f9442b4ab6fd30929d1b5a548c8acb56823",
+      "description": "<p>Оружие получает достоинство @UUID[Compendium.wfrp4e-core.journals.JournalEntry.sLomXnc8R8518cWN.JournalEntryPage.wdXywmb7FBVipOw8#fast]{Быстрое}, но проверки защиты от него с помощью Рукопашного боя получают штраф -30 вместо -10.</p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#weapon-runes]{Руны оружия}</p>"
+    },
+    "McRBa9HGHCyArRM6": {
+      "sourceName": "Master Rune of Stromni Redbeard",
+      "name": "Мастер-руна Стромни Рыжебородого",
+      "sourceDescriptionSha256": "0d5eb2b4f2d2063a2adb13427d1220ba2946acbe301fbb190bb8949b08441dbc",
+      "description": "<p>Союзники под действием руны начинают бой с 1 преимуществом. </p><p>Дальность действия этой руны удваивается до 12 ярдов, или до 24 ярдов, если она выкована на боевом знамени.</p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#protection-runes]{Защитные руны}</p>"
+    },
+    "NF9nSTV4jIuJKaSX": {
+      "sourceName": "Master Rune of Valaya",
+      "name": "Мастер-руна Валайи",
+      "sourceDescriptionSha256": "157e3c79f41ae91391fdc337c742055bc97f0a1b46b4f06ba382cb5fb6000495",
+      "description": "<p>Союзники под действием руны получают бонус +1 к @UUID[Compendium.wfrp4e-core.items.Item.eowbsW6oHGSNJmxV]{Сопротивлению магии}.</p><p>Ограничение дальности @UUID[Compendium.wfrp4e-dwarfs.items.Item.7ZZKsBl85pnKF4F8]{Руны разрушения чар} снимается: союзники под действием руны могут противостоять любому заклинанию, направленному на цель в пределах их видимости. Кроме того, этот талант можно использовать для рассеивания длительных заклинаний, а не только входящих.</p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#protection-runes]{Защитные руны}</p>"
+    },
+    "NVHINMVTsRbTYtfO": {
+      "sourceName": "Master Rune of Passage",
+      "name": "Мастер-руна прохода",
+      "sourceDescriptionSha256": "35837a7710c06d79f44547c8ec56957dda09f2fec86f58c2f3e855193f5c63eb",
+      "description": "<p>Нося этот талисман и перемещаясь не быстрее шага, </p><ul><li><p>вы можете проходить сквозь твёрдые неподвижные объекты — деревья, скалы и металлические клетки. </p></li><li><p>Вы не можете проходить сквозь животных или нежить. </p></li><li><p>Вы не можете заканчивать перемещение внутри твёрдого объекта.</p></li></ul><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#runic-talismans]{Руны-талисманы}</p>"
+    },
+    "On1iUfoCsMJwtR2R": {
+      "sourceName": "Master Rune of Steel",
+      "name": "Мастер-руна стали",
+      "sourceDescriptionSha256": "6a5bd561c2ef578eb0ff57e00697b6bbb609d7fcea004b6830b26365c9a3c7a0",
+      "description": "<p>Пока вы носите эту броню, при каждом отдельном случае нанесения урона вы можете потерять не более 10 пунктов здоровья.</p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#armour-runes]{Руны брони}</p>"
+    },
+    "QbfKrlWVShzTMF2L": {
+      "sourceName": "Rune of Cleaving",
+      "name": "Руна раскалывания",
+      "sourceDescriptionSha256": "3c5387f41df9eee15bf98cf19e44761210fcaaa43eef10ccd9d8fe6e5dd56b8f",
+      "description": "<p>Оружие наносит +1 урона за каждую Руну раскалывания.</p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#weapon-runes]{Руны оружия}</p>"
+    },
+    "R4ytAZ6bmgo2m43Z": {
+      "sourceName": "Grudge Rune",
+      "name": "Руна обиды",
+      "sourceDescriptionSha256": "81421c49d784bd5dd65b3026d907cf22c434e85494cbea672f20045d02b5b647",
+      "description": "<p>Назначьте врага, к которому вы питаете @UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.X9EaU484Z5FrafT2.JournalEntryPage.2Hr11VfTPbCDgSBa#blood-grudge]{кровавую обиду}.</p><p>За каждую Руну обиды оружие получает +10 к попаданию и +1 к урону при атаках этой цели.</p><p>Если к концу приключения назначенный враг убит, вы можете выбрать другую цель, к которой питаете кровавую обиду.</p><p></p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#weapon-runes]{Руны оружия}</p>"
+    },
+    "Sy0MP0FkhzZs56zp": {
+      "sourceName": "Master Rune of Breaking",
+      "name": "Мастер-руна разрушения",
+      "sourceDescriptionSha256": "c5c70284dff19e75d8aa36593be75e3f342031256a01719c4f746ebff5e76708",
+      "description": "<p>Если это оружие успешно атакует врага, защищавшегося Рукопашным боем, или с его помощью выполнена успешная проверка Рукопашного боя для защиты от входящей атаки, любое магическое оружие, которое противник использовал при своей проверке Рукопашного боя, уничтожается.</p><p></p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#weapon-runes]{Руны оружия}</p>"
+    },
+    "TMJ41I8Uv75KJAf8": {
+      "sourceName": "Master Rune of Adamant",
+      "name": "Мастер-руна несокрушимости",
+      "sourceDescriptionSha256": "8b7b60e2a189ec6a6662781b015227fee56f5c2ad502a5ef0be263021bd53f2b",
+      "description": "<p>Получив травму в этой броне, вы можете перевернуть результат броска по таблице травм.</p><p></p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#armour-runes]{Руны брони}</p>"
+    },
+    "U7LAgShy42UGqkaO": {
+      "sourceName": "Rune of Resistance",
+      "name": "Руна сопротивления",
+      "sourceDescriptionSha256": "b36f56af995bb5833063d7e1d4cddd53b57715001bcf70a80c9cdb10f7552393",
+      "description": "<p>Пока вы носите эту броню, вы получаете +10 за каждую Руну сопротивления к проверкам защиты от входящей атаки ближнего боя.</p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#armour-runes]{Руны брони}</p>"
+    },
+    "UjydDj7L24J1qPpE": {
+      "sourceName": "Rune of Penetrating",
+      "name": "Руна пробивания",
+      "sourceDescriptionSha256": "a3a76f109d7609bc2124dcd39e88674a83a721793329c01106c0d5e5cc76d3d4",
+      "description": "<p>Оружие наносит +2 урона за каждую Руну пробивания.</p><p></p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#engineering-runes]{Инженерные руны}</p>"
+    },
+    "az1o0gKeywRSrZCV": {
+      "sourceName": "Master Rune of Alaric the Mad",
+      "name": "Мастер-руна Аларика Безумного",
+      "sourceDescriptionSha256": "56c4bb6bcc5d6d57650a65dc3704d0feae1f616b3307a17294212f51178d684f",
+      "description": "<p>Атаки этим оружием игнорируют КБ цели, достоинства её брони и любые другие преимущества, предоставляемые этой бронёй.</p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#weapon-runes]{Руны оружия}</p>"
+    },
+    "b34U1I3Ll3IDqXJ4": {
+      "sourceName": "Rune of Seeking",
+      "name": "Руна поиска",
+      "sourceDescriptionSha256": "6cea9a231e4dd3856b9c32a8f8c3b8f4c679fed6fb1dd7a9f03558b70a9c28fe",
+      "description": "<p>Атакуя этим оружием летающего врага, вы получаете +20 к попаданию за каждую Руну поиска.</p><p></p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#engineering-runes]{Инженерные руны}</p>"
+    },
+    "bG1CIbQ8O9XOcHPy": {
+      "sourceName": "Master Rune of Skewering",
+      "name": "Мастер-руна пронзания",
+      "sourceDescriptionSha256": "ef0e6dc510ce3aba58f846727d3f00af968e5b30c4f43225a75f72e45d0f05ee",
+      "description": "<p>Совершая дистанционную атаку этим оружием, вы можете активировать руну и считать, что выпало 01. </p><ul><li><p>Если атака успешна, она также считается критическим попаданием и может поразить выбранную вами зону. </p></li><li><p>Руну можно активировать один раз за приключение; решение нужно принять до броска.</p></li></ul><p></p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#engineering-runes]{Инженерные руны}</p>"
+    },
+    "bpcC8coNwrQNidCr": {
+      "sourceName": "Master Rune of the Slayer",
+      "name": "Мастер-руна Убийцы",
+      "sourceDescriptionSha256": "4c7d3a4d7818fca87a1ac7974b0740c9aca647cae17dff0b2e24441ab82b719f",
+      "description": "<p>Выберите определённый вид врагов: демоны, нежить, драконы, гоблины, эльфы и так далее.</p><p>Атакуя такого врага этим оружием, вы можете</p><ul><li><p>переворачивать результаты любых проверок атаки и</p></li><li><p>переворачивать результаты любых бросков по таблице травм для этой цели.</p></li></ul><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#weapon-runes]{Руны оружия}</p>"
+    },
+    "eIxKAVpjSgP0DObz": {
+      "sourceName": "Master Rune of Spite",
+      "name": "Мастер-руна злопамятства",
+      "sourceDescriptionSha256": "b896954e7adc21fa688ce787a85a0cf0ace06395a8fd78f8017ba0eaeabeb67b",
+      "description": "<p>Когда вы получаете урон от атаки ближнего боя, атакующий немедленно получает [[/r 2d10 # Master Rune of Spite Damage]]{2d10} урона в случайную зону, уменьшенного рейтингом Выносливости и классом брони по обычным правилам.</p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#runic-talismans]{Руны-талисманы}</p>"
+    },
+    "fXHagaWllDmnNr05": {
+      "sourceName": "Rune of Reloading",
+      "name": "Руна перезарядки",
+      "sourceDescriptionSha256": "ef306972ff2d164986e57785acda9462515a39a6e96b80808ff777d99db2ddd5",
+      "description": "<p>Оружие снижает значение изъяна <em>Перезарядка</em> на 2 за каждую Руну перезарядки.</p><ul><li><p>Если значение снижается до 0 или ниже, оружие теряет изъян @UUID[Compendium.wfrp4e-core.journals.JournalEntry.sLomXnc8R8518cWN.JournalEntryPage.wdXywmb7FBVipOw8#reload-(rating)]{Перезарядка}.</p></li><li><p>У оружия с достоинством @UUID[Compendium.wfrp4e-up-in-arms.journals.JournalEntry.l0NZFxzG4t0GoIFu.JournalEntryPage.Y4IiuJnk1S466SLx#salvo]{Залп} значение <em>Перезарядки</em> нельзя снизить ниже 1.</p></li></ul><p></p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#engineering-runes]{Инженерные руны}</p>"
+    },
+    "fhOuB6imrqat9X8P": {
+      "sourceName": "Rune of Luck",
+      "name": "Руна удачи",
+      "sourceDescriptionSha256": "8e9c740993635dfdd9eff9f44414a0cf439c145f0889447a40afa307b62685d0",
+      "description": "<p>Пока вы носите этот талисман, вы получаете 1 пункт Удачи за каждую Руну удачи; это может превышать ваш обычный максимум Удачи.</p><p>Эти пункты теряются при снятии талисмана, до минимума в 0 Удачи, и не могут быть восстановлены до следующей игровой встречи.</p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#runic-talismans]{Руны-талисманы}</p>"
+    },
+    "iS9wgwmIR3wWCexA": {
+      "sourceName": "Master Rune of Kingship",
+      "name": "Мастер-руна королевской власти",
+      "sourceDescriptionSha256": "8165937bb31971480374b8a6782dd8d022ac67959985862114f7460a2bfb4758",
+      "description": "<p>Нося этот талисман, вы можете переворачивать результаты любых проверок Обаяния, Запугивания и Лидерства, нацеленных на гнома или группу, состоящую преимущественно из гномов.</p><p>Говорят, носитель талисмана обретает мудрость предыдущего владельца.</p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#runic-talismans]{Руны-талисманы}</p>"
+    },
+    "j0tExmMqqJ50cPi7": {
+      "sourceName": "Rune of the Furnace",
+      "name": "Руна горна",
+      "sourceDescriptionSha256": "69fe9ee1fdd565ad5565e4c711383be9c579629223fca06bfa17a5869ee7a47c",
+      "description": "<p>Пока вы носите этот талисман, вы</p><ul><li><p>не можете получить состояние @Condition[Ablaze]{Горение}, </p></li><li><p>невосприимчивы к воздействию жары и </p></li><li><p>снижаете весь входящий урон от огня и пламенных атак на 4 за каждую Руну горна.</p></li></ul><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#runic-talismans]{Руны-талисманы}</p>"
+    },
+    "jBkKMZZ5LumNy1H0": {
+      "sourceName": "Master Rune of Expel Chaos",
+      "name": "Мастер-руна изгнания Хаоса",
+      "sourceDescriptionSha256": "e64ae8baa1db19fe945d960e46e527c57263b86af686c198efaa2d3f13a3ecac",
+      "description": "<p>Союзники под действием руны могут переворачивать результаты</p><ul><li><p>любых проверок сопротивления оскверняющим воздействиям,</p></li><li><p>проверок предотвращения мутаций от Скверны и</p></li><li><p>бросков по таблицам телесной и душевной порчи.</p></li></ul><p>Кроме того, если союзник под действием руны сражается с демоном с чертой @UUID[Compendium.wfrp4e-core.items.Item.D0ImWEIMSDgElsnl]{Нестабильность}, при расчёте потери здоровья из-за <em>Нестабильности</em> он считается имеющим +2 преимущества.</p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#protection-runes]{Защитные руны}</p>"
+    },
+    "jOiG039lIhSFWiHt": {
+      "sourceName": "Rune of Fire",
+      "name": "Руна огня",
+      "sourceDescriptionSha256": "dd002f63721a25149f47d2e65dd97db290948a30de708a689f25ad97e468bbc6",
+      "description": "<p>Стоит обнажить оружие, как его клинок вспыхивает пламенем,</p><ul><li><p>освещая пространство в пределах 20 ярдов и</p></li><li><p>накладывая 1 состояние @Condition[Ablaze]{Горение} на врагов, которым оно наносит урон.</p></li></ul><p>Оружием с двумя или тремя Рунами огня можно совершать дистанционные атаки по характеристике Дистанционного боя с дальностью, равной рейтингу Силы воли владельца, и достоинством Взрыв 4.</p><ul><li><p>Эта атака не наносит урона, но накладывает 1 состояние @Condition[Ablaze]{Горение} за каждую Руну огня.</p></li></ul><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#weapon-runes]{Руны оружия}</p>"
+    },
+    "kW1K6qJcYPnNwJef": {
+      "sourceName": "Rune of Accuracy",
+      "name": "Руна точности",
+      "sourceDescriptionSha256": "54f8f4609bafbd435cb1b5b03ea7b34b1ffa7102cb0afa3e5a4aef7f503da7a8",
+      "description": "<p>Атакуя этим оружием, вы получаете +10 к попаданию за каждую Руну точности.</p><p></p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#engineering-runes]{Инженерные руны}</p>"
+    },
+    "kkHVmPUqV2J5hVtS": {
+      "sourceName": "Rune of Spelleating",
+      "name": "Руна поглощения чар",
+      "sourceDescriptionSha256": "cda9bf79b8e165238036f15524cae352e8cfc57d9a8de74eb723b217c9d07599",
+      "description": "<p>Если, нося этот талисман, вы успешно рассеиваете заклинание Руной разрушения чар, заклинатель не может повторно попытаться сотворить его в течение числа раундов, равного вашему рейтингу Силы воли.</p><p>Две Руны поглощения чар увеличивают срок действия до числа часов, равного вашему рейтингу Силы воли.</p><p>Три Руны поглощения чар увеличивают срок действия до числа недель, равного вашему рейтингу Силы воли.</p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#runic-talismans]{Руны-талисманы}</p>"
+    },
+    "l41Yx2MLbRnsHAtJ": {
+      "sourceName": "Rune of Burning",
+      "name": "Руна горения",
+      "sourceDescriptionSha256": "29610ec6ccc6f16ea8699b831eba72fa9cc0bc98eced12ddf77246c98c46aea2",
+      "description": "<p>Цель, поражённая этим оружием, получает 1 состояние @Condition[Ablaze]{Горение} за каждую Руну горения.</p><p></p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#engineering-runes]{Инженерные руны}</p>"
+    },
+    "l5UoP4Y2leQzBYqf": {
+      "sourceName": "Master Rune of Disguise",
+      "name": "Мастер-руна маскировки",
+      "sourceDescriptionSha256": "3557e77dc678ccab7a6aa61a6fbcd17e8bb327f2a301c58d740829873f279b49",
+      "description": "<p>Орудие невидимо для всех врагов до первого выстрела, после чего становится видимым до конца боя. Расчёт остаётся видимым по обычным правилам, а перемещение машины по-прежнему создаёт шум.</p><p></p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#engineering-runes]{Инженерные руны}</p>"
+    },
+    "lDAGGLph1DjhJ4re": {
+      "sourceName": "Rune of Stone",
+      "name": "Руна камня",
+      "sourceDescriptionSha256": "352278755236063d1dfa2b8cfb88e3d6dfd6dfc1959bc424552f4f0fb58866bc",
+      "description": "<p>Броня получает +1 КБ за каждую Руну камня.</p><p>Комплекты с одной или несколькими Рунами камня и без других рун не подчиняются @UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.X0CHChc4xFajWAlg#rule-of-pride]{Правилу Гордыни}: они продолжают работать, даже если одинаковые комплекты рунической брони окажутся в пределах 100 ярдов.</p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#armour-runes]{Руны брони}</p>"
+    },
+    "m3GYMXy6Jeg8oB1s": {
+      "sourceName": "Master Rune of Gromril",
+      "name": "Мастер-руна громрила",
+      "sourceDescriptionSha256": "76a04b9a056e6c0a7a5c6e0d3b71f1b11bd06f77e963f3e0e9caf92dc37df08d",
+      "description": "<p>Броня</p><ul><li><p>теряет изъян Уязвимые места,</p></li><li><p>не может быть повреждена ничем, кроме @UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.X0CHChc4xFajWAlg#flawed-creations]{Рунического изъяна}, и</p></li><li><p>никогда не снижает КБ из-за талантов или эффектов вроде достоинства @UUID[Compendium.wfrp4e-core.journals.JournalEntry.sLomXnc8R8518cWN.JournalEntryPage.wdXywmb7FBVipOw8#penetrating]{Пробивающее}.</p></li></ul><p>Эффекты, игнорирующие броню и непосредственно отнимающие здоровье, по-прежнему действуют.</p><p></p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#armour-runes]{Руны брони}</p>"
+    },
+    "n4OxUVbvYeY8QjaP": {
+      "sourceName": "Rune of Retribution",
+      "name": "Руна возмездия",
+      "sourceDescriptionSha256": "edce4cc63749666952d8f3de2e90655ce1a4e38a336b89afbfeae7ee05bf5eb4",
+      "description": "<p>Любые травмы, нанесённые этим оружием, могут добавлять +20 к броскам по таблице травм за каждую Руну возмездия.</p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#weapon-runes]{Руны оружия}</p>"
+    },
+    "ncc6nGV97KN4bmkI": {
+      "sourceName": "Rune of the Valiant",
+      "name": "Руна доблестного",
+      "sourceDescriptionSha256": "e9d4e133408b1900c1c8f86945539f60a0a3d077e272be09ee96947fc34fb698",
+      "description": "<p>Гномы получают +10 к Силе воли за каждую Руну доблестного, пока входят в расчёт этого орудия.</p><p></p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#engineering-runes]{Инженерные руны}</p>"
+    },
+    "o0NOrXCbPFepO44z": {
+      "sourceName": "Rune of Locking",
+      "name": "Руна запирания",
+      "sourceDescriptionSha256": "4a4b94fb2f32c252fb2b6b4955011ab84d861fda43802d2b4103b018f46e456b",
+      "description": "<p>Замки в области действия рунического предмета невозможно взломать или открыть силой; их можно отпереть только магией или подходящим ключом.</p><p>Две Руны запирания защищают также от магического воздействия.</p><p>Три Руны запирания защищают и от подходящего ключа: замок по своему желанию может открыть только создатель или его ближайший живой потомок.</p><p>Замок всё ещё можно обойти, разбив сундук или дверь, которые он защищает.</p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#protection-runes]{Защитные руны}</p>"
+    },
+    "ovrs298Z8b8hYXDx": {
+      "sourceName": "Master Rune of Balance",
+      "name": "Мастер-руна равновесия",
+      "sourceDescriptionSha256": "5e9ad759e655321d3d54b6ead389a782a4b7b458f51abc2cafd20698642e31b0",
+      "description": "<p>Если противник в пределах видимости сотворяет заклинание, пока вы носите этот талисман, вы можете перевернуть либо результат его проверки сотворения, либо результат своей встречной проверки Ковки рун, если находитесь достаточно близко для применения @UUID[Compendium.wfrp4e-dwarfs.items.Item.7ZZKsBl85pnKF4F8]{Руны разрушения чар}.</p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#runic-talismans]{Руны-талисманы}</p>"
+    },
+    "pSibqgx3Cht8mXnX": {
+      "sourceName": "Rune of Warding",
+      "name": "Руна оберега",
+      "sourceDescriptionSha256": "260f9d90a03719e7f95599399375e2e86558d51a6a38e5966a8b91ae15560114",
+      "description": "<p>Нося этот талисман, вы можете накладывать штраф -10 за каждую Руну оберега на проверки атак или сотворения заклинаний, направленных на вас.</p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#runic-talismans]{Руны-талисманы}</p>"
+    },
+    "rfsWMGK8VUygoX4k": {
+      "sourceName": "Rune of Daunting",
+      "name": "Руна устрашения",
+      "sourceDescriptionSha256": "ceab4fdbe60d1af8b792f4877ff9ea389d70d57d9da94ec49ad8f5350555ad81",
+      "description": "<p>Пока это оружие обнажено, вы получаете черту существа @UUID[Compendium.wfrp4e-core.items.Item.pTorrE0l3VybAbtn]{Страх}.</p><ul><li><p>Уровень Страха равен числу Рун устрашения.</p></li><li><p>Если у вас уже есть уровень Страха, увеличьте его на +1 за каждую Руну устрашения.</p></li></ul><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#weapon-runes]{Руны оружия}</p>"
+    },
+    "sunUVSTxpe7jEwRH": {
+      "sourceName": "Master Rune of Defence",
+      "name": "Мастер-руна обороны",
+      "sourceDescriptionSha256": "fc12d057e11e456998dd76a56ac66d843c379c3df8326f37f9eea9541ca9ba74",
+      "description": "<p>Расчёт орудия всегда считается находящимся за прочным укрытием, накладывающим модификатор -30 на дистанционные атаки против него.</p><p></p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#engineering-runes]{Инженерные руны}</p>"
+    },
+    "tvFI2UT5iPuKXTBg": {
+      "sourceName": "Master Rune of Flight",
+      "name": "Мастер-руна полёта",
+      "sourceDescriptionSha256": "3c0973899766b2a04445831cf5c1703df9a702afe24731cef9be03204c971129",
+      "description": "<p>Оружие можно использовать как метательное с дальностью в рейтинг Силы ×3. При дистанционной атаке оно получает достоинство @UUID[Compendium.wfrp4e-core.journals.JournalEntry.sLomXnc8R8518cWN.JournalEntryPage.wdXywmb7FBVipOw8#accurate]{Точное} и возвращается в вашу руку после нанесения урона.</p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#weapon-runes]{Руны оружия}</p>"
+    },
+    "u2sJri8P73bum7mJ": {
+      "sourceName": "Rune of Truth",
+      "name": "Руна истины",
+      "sourceDescriptionSha256": "66a4ddac86279ad3d93ca99abad913c92fb86b43f844caa72dfe2abc5d82df5f",
+      "description": "<p>Талисман ярко светится при соприкосновении с поддельным, фальшивым или намеренно обесцененным предметом.</p><p>Две Руны разоблачения выявляют также магические иллюзии и копии.</p><p>Три Руны разоблачения раскрывают носителю точный способ обмана.</p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#runic-talismans]{Руны-талисманы}</p>"
+    },
+    "wDL3AsVxVoyzHonP": {
+      "sourceName": "Rune of Discovery",
+      "name": "Руна открытия",
+      "sourceDescriptionSha256": "e11ac0ee7124f94b48baa59e13b8cfc8984286c314f7f50926e54b2fb021d8bc",
+      "description": "<p>За каждую Руну открытия на предмете создатель выбирает определённый металл или драгоценный камень: например золото, алмаз, громрил, железную руду, обсинит, итильмар или светокамень. Рунический предмет ярко светится, если указанный материал оказывается в области его действия.</p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#protection-runes]{Защитные руны}</p>"
+    },
+    "yFe5dTz8o0RRXwBm": {
+      "sourceName": "Rune of Iron",
+      "name": "Руна железа",
+      "sourceDescriptionSha256": "6237a34c3c3756efd102900598ccaac47627458339ec9f01dc6e58547b213c79",
+      "description": "<p>Пока вы носите эту броню, вы получаете +2 пункта здоровья за каждую Руну железа.</p><p>При снятии брони эти пункты теряются, что может вызвать травму у тяжелораненого персонажа.</p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#armour-runes]{Руны брони}</p>"
+    },
+    "yUchWlT4uMGNDqKU": {
+      "sourceName": "Master Rune of Immolation",
+      "name": "Мастер-руна самосожжения",
+      "sourceDescriptionSha256": "0a854a8b27fa35e50d854b909b15aad964f5964d6239b3b4f7dcecacd5ccf24d",
+      "description": "<p>Любой гном из расчёта может активировать руну свободным действием, запуская самоуничтожение машины. </p><ul><li><p>Все существа в пределах 6 ярдов получают 15 урона в случайную зону; урон уменьшается рейтингом Выносливости и классом брони. </p></li><li><p>Выжившие получают состояние @Condition[Ablaze]{Горение}. </p></li><li><p>Само орудие уничтожается.</p></li></ul><p></p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#engineering-runes]{Инженерные руны}</p>"
+    },
+    "VjjjPfuvtrKbrNwY": {
+      "sourceName": "Rune of Retribution",
+      "name": "Руна возмездия",
+      "sourceDescriptionSha256": "7be0c224cb27dba4e23979729ebef98d966d260b0a4771343b912509787efb86",
+      "description": "<p>Если существо оскверняет останки в области действия рунического предмета, например обирает мёртвых или сотворяет некромантическое заклинание, оно немедленно получает 1 состояние @Condition[Ablaze]{Горение} за каждую Руну возмездия.</p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#protection-runes]{Защитные руны}</p>"
+    },
+    "WSDtNe2GcnLu3QpK": {
+      "sourceName": "Rune of Enemy Detection",
+      "name": "Руна обнаружения врага",
+      "sourceDescriptionSha256": "9eba81d31f3274100bbcb61c599c36bcc2f8e6aaa4d4ef1684c402713cda0213",
+      "description": "<p>Для каждой руны опишите вид существ: это может быть общий тип, например скавены или явные поклонники Хаоса, либо более точное описание, например одноглазые рыжеволосые женщины. Когда существо, явно соответствующее описанию, входит в область действия, руна вспыхивает ярко-багровым светом.</p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#protection-runes]{Защитные руны}</p>"
+    },
+    "e5pzmpVsOzjiDN3c": {
+      "sourceName": "Rune of Alarm",
+      "name": "Руна тревоги",
+      "sourceDescriptionSha256": "ed2240101cc48ab4f009e5b5762aba7d694344b370dfd80596a41a34b2b82b2e",
+      "description": "<p>Рунический предмет издаёт громкий резкий звук, если существо Маленького или большего размера входит в область его действия.</p><p>Две Руны тревоги могут вместо этого выкрикнуть заранее записанную фразу.</p><p>Три Руны тревоги могут вместо этого передать заранее записанное телепатическое сообщение создателю или его ближайшему живому потомку на любое расстояние.</p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#protection-runes]{Защитные руны}</p>"
+    },
+    "e7SjH2cXVpCa90Gc": {
+      "sourceName": "Master Rune of Snorri Spangelhelm",
+      "name": "Мастер-руна Снорри Блестящего Шлема",
+      "sourceDescriptionSha256": "5561b5475e950c220d7ec6acad719de4f1e3f130b4fbed9eadd912612b87470b",
+      "description": "<p>Любые проваленные проверки Рукопашного боя с этим оружием считаются успешными с 0 УУ. Атака этим оружием всё ещё может провалиться, если цель получит больше УУ во встречной проверке.</p><hr><p>@UUID[Compendium.wfrp4e-dwarfs.journals.JournalEntry.5JH6XpITwd4rczzQ.JournalEntryPage.1maR83H0MqSqLIAG#weapon-runes]{Руны оружия}</p>"
+    }
+  }
+}

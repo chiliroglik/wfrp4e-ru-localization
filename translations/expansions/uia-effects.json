@@ -1,0 +1,1476 @@
+{
+  "sourceVersion": "7.2.0",
+  "entries": {
+    "!items.effects!0Qfj9Swv75b9bCUH.RGz3VPreRUumHve8": {
+      "sourceName": "Grapple",
+      "name": "Крюк и трос",
+      "nativeRecordSha256": "901da16106bb5766e52a6a90e33e81b57b6b115b56e210e5867bccf4921fe8f9",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Entangled",
+          "label": "Опутывание",
+          "trigger": "applyDamage",
+          "scriptSha256": "7a749aa1cdf69da3eaede638914bc2a7f9b8d1e5102b4622fae401be71b5305a",
+          "trimmedScriptSha256": "7a749aa1cdf69da3eaede638914bc2a7f9b8d1e5102b4622fae401be71b5305a"
+        }
+      ]
+    },
+    "!items.effects!0eKbR2wfLKc2UNyS.ujYO1v8OnUyJ1c5S": {
+      "sourceName": "Shieldmaiden's Devotion",
+      "name": "Преданность Воительницы",
+      "nativeRecordSha256": "4f9a6f15fe802895480ab0603ac38573cb751dc4a7fd7b9b8aa1f123dffb2472",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Shieldmaiden's Devotion",
+          "label": "Преданность Воительницы",
+          "trigger": "addItems",
+          "scriptSha256": "adc8d6c2807cd64f0a52924085e1efbd2d188fd8548dc9293d950b84d021eb31",
+          "trimmedScriptSha256": "adc8d6c2807cd64f0a52924085e1efbd2d188fd8548dc9293d950b84d021eb31"
+        }
+      ]
+    },
+    "!items.effects!0ep8BNMiZGVLTHpr.PJUMX039BpjHTzDL": {
+      "sourceName": "Gunner",
+      "name": "Стрелковая подготовка",
+      "nativeRecordSha256": "b6d41a36a59d828ec601596a8bbd1790813816aecc316b0f18c4e4d784551528",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Gunner",
+          "label": "Стрелковая подготовка",
+          "trigger": "dialog",
+          "scriptSha256": "4a56febf2a83faac855a1617fac3d4aa4983cde259a09676a65a974f7d192ce1",
+          "trimmedScriptSha256": "4a56febf2a83faac855a1617fac3d4aa4983cde259a09676a65a974f7d192ce1"
+        }
+      ]
+    },
+    "!items.effects!2hJ2a5YjbwZWWYrd.sH1cOo2TIMqeJwSS": {
+      "sourceName": "Diamond in the Rough",
+      "name": "Самородок",
+      "nativeRecordSha256": "530ffbeca1f20ea86287f7fe34567cbe7cc8c9a7999db79aa690ff040240b5b7",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Add Talents",
+          "label": "Добавить таланты",
+          "trigger": "addItems",
+          "scriptSha256": "6f91c144e149f1dfdad935736e23f76adc2f6e8c1a5d3f4492d1658a84c0c895",
+          "trimmedScriptSha256": "6f91c144e149f1dfdad935736e23f76adc2f6e8c1a5d3f4492d1658a84c0c895"
+        }
+      ]
+    },
+    "!items.effects!5ywbKOuJ7dRkuac0.CgpSSi9zsbCfPjVw": {
+      "sourceName": "Shattered Skull",
+      "name": "Расколотый череп",
+      "nativeRecordSha256": "539a1c44fc6815e497109739cda9efc6cbe7c6929190887ac2b8e2578aff19db",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Shattered Skull",
+          "label": "Расколотый череп",
+          "trigger": "immediate",
+          "scriptSha256": "1045e2c2acf56cd66197e4098261aa73a03f3dea2c36008475775928c05358da",
+          "trimmedScriptSha256": "1045e2c2acf56cd66197e4098261aa73a03f3dea2c36008475775928c05358da"
+        }
+      ]
+    },
+    "!items.effects!6zjMJEZOeDC5Z68G.dUaKZS3rO57Z0jww": {
+      "sourceName": "On Deadly Ground",
+      "name": "Стоять насмерть",
+      "nativeRecordSha256": "da78539d6accbd4c9aa514c354536c8db47d851a7263da11aa9e9e443f59c0b2",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "On Deadly Ground",
+          "label": "Стоять насмерть",
+          "trigger": "update",
+          "scriptSha256": "3f58a7f29de980f2761f2dba9dc237000a9937ec70c02cec3d986f8ccdd140c4",
+          "trimmedScriptSha256": "3f58a7f29de980f2761f2dba9dc237000a9937ec70c02cec3d986f8ccdd140c4"
+        }
+      ]
+    },
+    "!items.effects!769B469sqx6FXPfn.ZkErOxDxU4UAEIPx": {
+      "sourceName": "Rapid Reload",
+      "name": "Быстрая перезарядка",
+      "nativeRecordSha256": "46ee3f367f63f9be0c544a78caa7b5d7b7c512603e98db1ffbfb0b9c2b46e675",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Rapid Reload",
+          "label": "Быстрая перезарядка",
+          "trigger": "dialog",
+          "scriptSha256": "e61d1e0e745eaf8be3c10b346a99ff8b153601dcc945d5f1a9b597115c83c5cb",
+          "trimmedScriptSha256": "e61d1e0e745eaf8be3c10b346a99ff8b153601dcc945d5f1a9b597115c83c5cb"
+        }
+      ]
+    },
+    "!items.effects!7G8beOBs6V4E3PXJ.ntcAxD3Wg7QRXBGl": {
+      "sourceName": "Dismay Foe",
+      "name": "Вражий страх",
+      "nativeRecordSha256": "33017db55084a716291f4740d5850fd98c33faf599591d5f1d389ba020887bf2",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Dismay Foe",
+          "label": "Вражий страх",
+          "trigger": "rollPrayerTest",
+          "scriptSha256": "04fbcba2ebe0d93ab76bbca2b3b2ab5baa830fee0d1f856b8cd88c6f42e3b3ba",
+          "trimmedScriptSha256": "04fbcba2ebe0d93ab76bbca2b3b2ab5baa830fee0d1f856b8cd88c6f42e3b3ba"
+        }
+      ]
+    },
+    "!items.effects!8Zyc8e60wzrC0AAi.125yGTxKoatZgLxT": {
+      "sourceName": "Infected",
+      "name": "Заразный",
+      "nativeRecordSha256": "971bc79ac8272563e6634459a2c7d83715ea6cb55d2b5951c91d43f4881a6c77",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Infected",
+          "label": "Заразный",
+          "trigger": "applyDamage",
+          "scriptSha256": "3320e8c3725f35d5889a550bab5b424f3b86db998129a856566989009bd2dbf1",
+          "trimmedScriptSha256": "3320e8c3725f35d5889a550bab5b424f3b86db998129a856566989009bd2dbf1"
+        }
+      ]
+    },
+    "!items.effects!9CAkY3SQjQxRTlNJ.lMl2BdGl8swiY9aZ": {
+      "sourceName": "Roughrider",
+      "name": "Выездка",
+      "nativeRecordSha256": "72f81a031906c416123b596852a56c2e4b2fc5feb01657ef6c2cd22f9996321c",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "@item.system.tests.value",
+          "label": "@item.system.tests.value",
+          "trigger": "dialog",
+          "scriptSha256": "801446fa40df121d5c7599c729fccb72bffe51c6c6e86d900cfcf3b0a991093a",
+          "trimmedScriptSha256": "801446fa40df121d5c7599c729fccb72bffe51c6c6e86d900cfcf3b0a991093a"
+        }
+      ]
+    },
+    "!items.effects!9iZhTYysrv5QaRAL.TPyAKE9d05Y7HuxL": {
+      "sourceName": "Bleeding",
+      "name": "Истекает кровью",
+      "nativeRecordSha256": "59100b5deac233ea02794e342a42e5fcac48f189769703c93e1e1bb02ac52f92",
+      "scripts": []
+    },
+    "!items.effects!9iZhTYysrv5QaRAL.lTsRrd6n16wDzOeZ": {
+      "sourceName": "Dramatic Injury",
+      "name": "Эффектная рана",
+      "nativeRecordSha256": "8c37ff3b7c53f138d4d8c7ad9a9a01caa056cfa436f370ea2277232b4ce2c2ef",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Impressive Scar",
+          "label": "Внушительный шрам",
+          "trigger": "dialog",
+          "scriptSha256": "7a813ee9b976998f0767cecd3ecfccd68fa75f9264ec43f5ba22af9440820d9f",
+          "trimmedScriptSha256": "7a813ee9b976998f0767cecd3ecfccd68fa75f9264ec43f5ba22af9440820d9f"
+        }
+      ]
+    },
+    "!items.effects!AyhuzfJxwZGIKhsI.Cc3h8E4NlaceWOtg": {
+      "sourceName": "Ballock Knife",
+      "name": "Кинжал-баллок",
+      "nativeRecordSha256": "cae378a24c02a36127bb1c17f222a50d629535bcb79ba9044904b6d6d628bb75",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Add Precise & Impale",
+          "label": "Добавить «Точное» и «Пронзающее»",
+          "trigger": "dialog",
+          "scriptSha256": "7a813ee9b976998f0767cecd3ecfccd68fa75f9264ec43f5ba22af9440820d9f",
+          "trimmedScriptSha256": "7a813ee9b976998f0767cecd3ecfccd68fa75f9264ec43f5ba22af9440820d9f"
+        },
+        {
+          "index": 1,
+          "sourceLabel": "Ballock Knife - Impale",
+          "label": "Кинжал-баллок — пронзающее",
+          "trigger": "preApplyDamage",
+          "scriptSha256": "6ce38e704cb8e28ea43f00cedfef272c200bf266c92ba383a06b926e03fb7e78",
+          "trimmedScriptSha256": "6ce38e704cb8e28ea43f00cedfef272c200bf266c92ba383a06b926e03fb7e78"
+        }
+      ]
+    },
+    "!items.effects!IT3s7rmQFGNzIfYq.QCd5CC7QksTB4DwF": {
+      "sourceName": "Shieldsman",
+      "name": "Щитоносец",
+      "nativeRecordSha256": "5217d43527f7a216d7e788b17c3916fe4bd491af50075d645561813ff74a9008",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "@item.system.tests.value",
+          "label": "@item.system.tests.value",
+          "trigger": "dialog",
+          "scriptSha256": "801446fa40df121d5c7599c729fccb72bffe51c6c6e86d900cfcf3b0a991093a",
+          "trimmedScriptSha256": "801446fa40df121d5c7599c729fccb72bffe51c6c6e86d900cfcf3b0a991093a"
+        }
+      ]
+    },
+    "!items.effects!J9MK0AIaTbvd5oF6.zkJFANrVuv4kJLqc": {
+      "sourceName": "Drilled",
+      "name": "Строевая подготовка",
+      "nativeRecordSha256": "c902c44111b1372f66eff0f4b7a19d91aa469e9939b1084c4873d7ccc2797a66",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "@item.system.tests.value",
+          "label": "@item.system.tests.value",
+          "trigger": "dialog",
+          "scriptSha256": "801446fa40df121d5c7599c729fccb72bffe51c6c6e86d900cfcf3b0a991093a",
+          "trimmedScriptSha256": "801446fa40df121d5c7599c729fccb72bffe51c6c6e86d900cfcf3b0a991093a"
+        }
+      ]
+    },
+    "!items.effects!K884HpZT9sZ28nqO.UEnlvAwvGq0076To": {
+      "sourceName": "Lost Footing",
+      "name": "Потеря равновесия",
+      "nativeRecordSha256": "bd51e8ee261d9e37d0e9d2f43ff2e79657b1f4abbab9a4be90d38bb285b546ef",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Lost Footing",
+          "label": "Потеря равновесия",
+          "trigger": "immediate",
+          "scriptSha256": "abb574c236d497c92d8b4d2c594441d2164e005679a8bbfc012a522f0dfe2042",
+          "trimmedScriptSha256": "abb574c236d497c92d8b4d2c594441d2164e005679a8bbfc012a522f0dfe2042"
+        }
+      ]
+    },
+    "!items.effects!KdUFJ81k4xUwzdmL.GDyvyDcne096hSLc": {
+      "sourceName": "Quick Strike",
+      "name": "Молниеносный удар",
+      "nativeRecordSha256": "0a38f8672fcbdf28faca452c4322cf8c529845c5401dd7cceab6b6639cc2e172",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Quick Strike",
+          "label": "Молниеносный удар",
+          "trigger": "endRound",
+          "scriptSha256": "66cd1a9726b8b600d07d7b23e4e67755cdcbecac2843770c0308599f2ed34761",
+          "trimmedScriptSha256": "66cd1a9726b8b600d07d7b23e4e67755cdcbecac2843770c0308599f2ed34761"
+        }
+      ]
+    },
+    "!items.effects!KrDAJBXWWh48XxgC.GVZgTCaBX7ynM1yD": {
+      "sourceName": "Aqshy-Infused Powder",
+      "name": "Зачарованный Акши порох",
+      "nativeRecordSha256": "ab45cda51c87711db069b1d66ab96e3c2b4ba0362df84a7f745b189850cda1cf",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Aqshy-Infused Powder",
+          "label": "Зачарованный Акши порох",
+          "trigger": "rollWeaponTest",
+          "scriptSha256": "e4eb861a57439f809039dea5ea44d3050d37cd9d0aa2776385ed9f53856b5372",
+          "trimmedScriptSha256": "e4eb861a57439f809039dea5ea44d3050d37cd9d0aa2776385ed9f53856b5372"
+        }
+      ]
+    },
+    "!items.effects!L1MoarOIAlia1Ti4.69iI6SkD3mTx57yq": {
+      "sourceName": "Beat Blade",
+      "name": "Батман",
+      "nativeRecordSha256": "08a78654b45e03942c707e52ecd507edf3f200d79176e7f17814469dfe835c72",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "@item.system.tests.value",
+          "label": "@item.system.tests.value",
+          "trigger": "dialog",
+          "scriptSha256": "801446fa40df121d5c7599c729fccb72bffe51c6c6e86d900cfcf3b0a991093a",
+          "trimmedScriptSha256": "801446fa40df121d5c7599c729fccb72bffe51c6c6e86d900cfcf3b0a991093a"
+        }
+      ]
+    },
+    "!items.effects!M15Fg1Wdl047rD8L.VJ0bwQJne0HNmtph": {
+      "sourceName": "Stunned",
+      "name": "Оглушение",
+      "nativeRecordSha256": "1b1dc54356e8bb1b4100df8623d38c1fcdc70923d9126538a73000ed65c63bc7",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Stunned",
+          "label": "Оглушение",
+          "trigger": "dialog",
+          "scriptSha256": "149892fe225e4de7f0350a9720a1dbfaeba28b04b3462e00865e307bdf8df571",
+          "trimmedScriptSha256": "149892fe225e4de7f0350a9720a1dbfaeba28b04b3462e00865e307bdf8df571"
+        }
+      ]
+    },
+    "!items.effects!MQV1cMMZQZnyzZx2.vMJ7eb3bxl2hx0A2": {
+      "sourceName": "Incendiary",
+      "name": "Зажигательная бомба",
+      "nativeRecordSha256": "214c618a0847a8ffbc7afcc2bd3672ef0f7a4cb95fd32c79487ec4ce26b5315b",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Incendiary",
+          "label": "Зажигательная бомба",
+          "trigger": "applyDamage",
+          "scriptSha256": "5da403c0b580e8ce4e0497e74bad6047b71f81b0578b2ade3c98eb40adb5c600",
+          "trimmedScriptSha256": "5da403c0b580e8ce4e0497e74bad6047b71f81b0578b2ade3c98eb40adb5c600"
+        }
+      ]
+    },
+    "!items.effects!MoCFzp8mXWvBOxgL.NJ2frHrkWhZiUpmn": {
+      "sourceName": "Animal Carcass",
+      "name": "Туша животного",
+      "nativeRecordSha256": "ae0784be177734f489d7484bdeb03ad89f28c2a6a63abd9a9114fb560f8dbe75",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Animal Carcass",
+          "label": "Туша животного",
+          "trigger": "immediate",
+          "scriptSha256": "19d867947dae23d6365719c2b63018a0a56041d9921969555bee76fecc8a6914",
+          "trimmedScriptSha256": "19d867947dae23d6365719c2b63018a0a56041d9921969555bee76fecc8a6914"
+        }
+      ]
+    },
+    "!items.effects!MoiYSfJRPHu7SZCQ.57CSOJmTpVlHluIx": {
+      "sourceName": "Distract",
+      "name": "Отвлекающий манёвр",
+      "nativeRecordSha256": "bab8876ecd723b766beb8e50cd7efefc595c77162575ee0820a790e374971804",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "@item.system.tests.value",
+          "label": "@item.system.tests.value",
+          "trigger": "dialog",
+          "scriptSha256": "801446fa40df121d5c7599c729fccb72bffe51c6c6e86d900cfcf3b0a991093a",
+          "trimmedScriptSha256": "801446fa40df121d5c7599c729fccb72bffe51c6c6e86d900cfcf3b0a991093a"
+        }
+      ]
+    },
+    "!items.effects!QolNfSUkezLoAcky.0dJPOu2AdizqpgRT": {
+      "sourceName": "Reversal",
+      "name": "Рокировка",
+      "nativeRecordSha256": "ec020133330c76599ad456c3edba3ad081d2c988b3023c8f48f08590f5669683",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "@item.system.tests.value",
+          "label": "@item.system.tests.value",
+          "trigger": "dialog",
+          "scriptSha256": "801446fa40df121d5c7599c729fccb72bffe51c6c6e86d900cfcf3b0a991093a",
+          "trimmedScriptSha256": "801446fa40df121d5c7599c729fccb72bffe51c6c6e86d900cfcf3b0a991093a"
+        }
+      ]
+    },
+    "!items.effects!TizGrV1DZgCr6zJE.Y2OxzZtT7NM33e8j": {
+      "sourceName": "Sabre",
+      "name": "Сабля",
+      "nativeRecordSha256": "ef629674e3963f0fecbb1b86c01c4ecbcce356387d27acad7113ce86116a8945",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Sabre",
+          "label": "Сабля",
+          "trigger": "prepareOwned",
+          "scriptSha256": "4c6f5939f9cf6814d4eec09b64fb995186d9d0c52ee8e2df73b38b8405846d03",
+          "trimmedScriptSha256": "4c6f5939f9cf6814d4eec09b64fb995186d9d0c52ee8e2df73b38b8405846d03"
+        }
+      ]
+    },
+    "!items.effects!WVAWy4XCobfFdSeR.d09DkKVUs6n1H6vs": {
+      "sourceName": "Paper Cartridge",
+      "name": "Бумажный патрон",
+      "nativeRecordSha256": "d085610267d52ad99441bdcdfbc9d83adbcd0c36f36dfa10e8c936ce96afc279",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Paper Cartridge",
+          "label": "Бумажный патрон",
+          "trigger": "dialog",
+          "scriptSha256": "90c954d3e1faf1f5c94538d8599a1baa413558dcc9c553db6406542ed90170d7",
+          "trimmedScriptSha256": "90c954d3e1faf1f5c94538d8599a1baa413558dcc9c553db6406542ed90170d7"
+        }
+      ]
+    },
+    "!items.effects!X9gMKwTIqt78pRwU.gIHqYDGXSfhdoDR0": {
+      "sourceName": "Crew Commander",
+      "name": "Командир расчёта",
+      "nativeRecordSha256": "0b7fbe4d51977338630886996b6cf69368c77dfcfd4bd47f5fad4d6bec282107",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "@item.system.tests.value",
+          "label": "@item.system.tests.value",
+          "trigger": "dialog",
+          "scriptSha256": "801446fa40df121d5c7599c729fccb72bffe51c6c6e86d900cfcf3b0a991093a",
+          "trimmedScriptSha256": "801446fa40df121d5c7599c729fccb72bffe51c6c6e86d900cfcf3b0a991093a"
+        }
+      ]
+    },
+    "!items.effects!g58kYoamjqm9WIJq.GX5PQ5CRXmhq71j2": {
+      "sourceName": "Jolted Wrist",
+      "name": "Ушиб запястья",
+      "nativeRecordSha256": "a89e6fee4c9e99407441bd8bb39794ab7428231e171f14e9be7f877b524b08ac",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Jolted Wrist",
+          "label": "Ушиб запястья",
+          "trigger": "immediate",
+          "scriptSha256": "ec6480580fd611015a3a08be6422250f179a143e44a2f1632be49ae860167004",
+          "trimmedScriptSha256": "ec6480580fd611015a3a08be6422250f179a143e44a2f1632be49ae860167004"
+        }
+      ]
+    },
+    "!items.effects!gCRiirLG9h9yxKzp.RJHyRHw8MMBEE6jR": {
+      "sourceName": "Incendiary",
+      "name": "Зажигательная бомба",
+      "nativeRecordSha256": "01125a7ce3f9b48d0fa4cc9378194ec172244081a9d7d524224a79fdb123f829",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Incendiary",
+          "label": "Зажигательная бомба",
+          "trigger": "applyDamage",
+          "scriptSha256": "88676c21c4cc08f00fc9805de66817e0e1ee0c548c373c1c9bafb0556bd73b75",
+          "trimmedScriptSha256": "88676c21c4cc08f00fc9805de66817e0e1ee0c548c373c1c9bafb0556bd73b75"
+        }
+      ]
+    },
+    "!items.effects!gjtcCTmRPxTL4oAL.GB6h9KotqpcouOmE": {
+      "sourceName": "Hireling",
+      "name": "Спутник",
+      "nativeRecordSha256": "01b0a8ecd412b17cb9410373a3124fd02b4185d9f7e79c6528b8acbb2ba46b82",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Hireling",
+          "label": "Спутник",
+          "trigger": "immediate",
+          "scriptSha256": "eb4b881e21d4cd4072accbb9f59aee7ed08445e4f1c7d6960b42af3176cd3065",
+          "trimmedScriptSha256": "eb4b881e21d4cd4072accbb9f59aee7ed08445e4f1c7d6960b42af3176cd3065"
+        }
+      ]
+    },
+    "!items.effects!h3yuJDWnixliXeBG.zmc6KvzyFibDJxF3": {
+      "sourceName": "Infirm",
+      "name": "Немощный",
+      "nativeRecordSha256": "91129e8fcf16971097c854050ece85bb5087dd6e424460fe485d0ce5a2177d14",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Skills",
+          "label": "Навыки",
+          "trigger": "prePrepareItem",
+          "scriptSha256": "d100a08a17254f0965d81a2c705b1761080233c0615242b56dc88ffce5df52b7",
+          "trimmedScriptSha256": "d100a08a17254f0965d81a2c705b1761080233c0615242b56dc88ffce5df52b7"
+        }
+      ]
+    },
+    "!items.effects!jrFIFLhyOYwcyMUl.k9ncPws5OvRMicEA": {
+      "sourceName": "Flee!",
+      "name": "Поспешное бегство",
+      "nativeRecordSha256": "ddb7c96153e05bf28944a98921e5ebdf55031565c555ed709d4675c8d5a1b83e",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "@item.system.tests.value",
+          "label": "@item.system.tests.value",
+          "trigger": "dialog",
+          "scriptSha256": "801446fa40df121d5c7599c729fccb72bffe51c6c6e86d900cfcf3b0a991093a",
+          "trimmedScriptSha256": "801446fa40df121d5c7599c729fccb72bffe51c6c6e86d900cfcf3b0a991093a"
+        }
+      ]
+    },
+    "!items.effects!kkE4Yt01G38yFGwA.dx2Rcp03P3wA89Uu": {
+      "sourceName": "Jarred Arm",
+      "name": "Онемение руки",
+      "nativeRecordSha256": "1696eb742e2322c46f489b46f5699173ff5a7fb4a1ec6e2758e3d288a6e0cb43",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Jarred Arm",
+          "label": "Онемение руки",
+          "trigger": "immediate",
+          "scriptSha256": "f8806a64e1eed9c399cffcf43632c0f835578995d0c920bdaf69d44d45b44e5d",
+          "trimmedScriptSha256": "f8806a64e1eed9c399cffcf43632c0f835578995d0c920bdaf69d44d45b44e5d"
+        },
+        {
+          "index": 1,
+          "sourceLabel": "Prevent Arm Use",
+          "label": "Запретить использование руки",
+          "trigger": "dialog",
+          "scriptSha256": "2236dd83d5c86f2a4b1f7f73e89d6049cb43722e67556610629897f309e522b6",
+          "trimmedScriptSha256": "2236dd83d5c86f2a4b1f7f73e89d6049cb43722e67556610629897f309e522b6"
+        }
+      ]
+    },
+    "!items.effects!l6iiqW4XQ7C7rdPa.Xal5ZuQ3qEEAP7P3": {
+      "sourceName": "Stubbed Toe",
+      "name": "Ушиб пальца",
+      "nativeRecordSha256": "44b92784bb2e341aa708ea223cbf9c3a8f093b6cc4934191786ead868ab56555",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Stubbed Toe",
+          "label": "Ушиб пальца",
+          "trigger": "dialog",
+          "scriptSha256": "802099fd30c2376f779cf06f563924ca370d27eec1694ff16ebc85fa04dbf741",
+          "trimmedScriptSha256": "802099fd30c2376f779cf06f563924ca370d27eec1694ff16ebc85fa04dbf741"
+        },
+        {
+          "index": 1,
+          "sourceLabel": "Immediate",
+          "label": "Немедленно",
+          "trigger": "immediate",
+          "scriptSha256": "331113d8ea9a1988c8a6ea4255e4a875642d5accc9c229beb3331e50c9720f67",
+          "trimmedScriptSha256": "331113d8ea9a1988c8a6ea4255e4a875642d5accc9c229beb3331e50c9720f67"
+        }
+      ]
+    },
+    "!items.effects!mqw3beNHRdw7qih5.W0sFO6ZOrugqsItA": {
+      "sourceName": "Bastard Sword",
+      "name": "Меч-бастард",
+      "nativeRecordSha256": "d03493bbe9d88fca48cfe9c249adc79c30fb428d5db21efd05922e9ec47c7304",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Bastard Sword",
+          "label": "Меч-бастард",
+          "trigger": "prepareOwned",
+          "scriptSha256": "191692c822f10a9be5dd30e86a4b4509b7d378f4bdf69ebf4fc2298ffe696579",
+          "trimmedScriptSha256": "191692c822f10a9be5dd30e86a4b4509b7d378f4bdf69ebf4fc2298ffe696579"
+        },
+        {
+          "index": 1,
+          "sourceLabel": "Toggle Two–handed",
+          "label": "Переключить двуручный хват",
+          "trigger": "manual",
+          "scriptSha256": "82a0a16fe2d9434c185d07e7fc85625c61622dc7aa2be4befcf5d1eac975a401",
+          "trimmedScriptSha256": "82a0a16fe2d9434c185d07e7fc85625c61622dc7aa2be4befcf5d1eac975a401"
+        }
+      ]
+    },
+    "!items.effects!s0mBvaAbe6PLUPZb.x6dWJVzr9P48jqcb": {
+      "sourceName": "Pepperbox",
+      "name": "Многоствольный пистолет 'Перечница'",
+      "nativeRecordSha256": "e45bf12e96745ad4176755757a09571507c9a3709ec47098accb5b63ae454236",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Pepperbox",
+          "label": "Многоствольный пистолет 'Перечница'",
+          "trigger": "prepareOwned",
+          "scriptSha256": "bda367190953d6b07c34ed529a794b99ab6e8642ce75e7db5c15d9d620735cc1",
+          "trimmedScriptSha256": "bda367190953d6b07c34ed529a794b99ab6e8642ce75e7db5c15d9d620735cc1"
+        }
+      ]
+    },
+    "!items.effects!twLaBj2HdhL5cC4v.WdtIL33ZjyPasXh4": {
+      "sourceName": "Trample",
+      "name": "Затаптывание",
+      "nativeRecordSha256": "3a3c898d4792fd6cf2ab7841ebb56d26e970b5b56e7039a4f342d61870823145",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Trample",
+          "label": "Затаптывание",
+          "trigger": "immediate",
+          "scriptSha256": "0b879aa8cd89943f09ee86abb0f8b52136686f2ebbb6f9c092443c0f6b22d073",
+          "trimmedScriptSha256": "0b879aa8cd89943f09ee86abb0f8b52136686f2ebbb6f9c092443c0f6b22d073"
+        }
+      ]
+    },
+    "!items.effects!uHClSevjSROgA0iL.5r5Q7yjXn9xQ2zKf": {
+      "sourceName": "Winded",
+      "name": "Сбитое дыхание",
+      "nativeRecordSha256": "8efe898e5760e1e78e8f5a1162811221e55d06f99e6b79e4e7cf652c53ff9ed6",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Winded",
+          "label": "Сбитое дыхание",
+          "trigger": "immediate",
+          "scriptSha256": "6c9a2ee5f8476e80b026178e17df7b767335f52cbe728e22ee6c54b687e8167f",
+          "trimmedScriptSha256": "6c9a2ee5f8476e80b026178e17df7b767335f52cbe728e22ee6c54b687e8167f"
+        },
+        {
+          "index": 1,
+          "sourceLabel": "Movement Halved",
+          "label": "Скорость уменьшена вдвое",
+          "trigger": "prePrepareData",
+          "scriptSha256": "5da8ec8cfb6663e1492c8359f3a0f13a3bf159c7c5e994ce89c725519627c9b1",
+          "trimmedScriptSha256": "5da8ec8cfb6663e1492c8359f3a0f13a3bf159c7c5e994ce89c725519627c9b1"
+        },
+        {
+          "index": 2,
+          "sourceLabel": "Duration",
+          "label": "Длительность",
+          "trigger": "immediate",
+          "scriptSha256": "dfa92dd393a479b1e7381fbda0f5a7b4223594d9117e50e30eb30a1bb57bd59d",
+          "trimmedScriptSha256": "dfa92dd393a479b1e7381fbda0f5a7b4223594d9117e50e30eb30a1bb57bd59d"
+        }
+      ]
+    },
+    "!items.effects!uHClSevjSROgA0iL.mdShjyZTYVUjkzKP": {
+      "sourceName": "Stunned",
+      "name": "Оглушение",
+      "nativeRecordSha256": "8cf7ab14195d562a7ff0c61f5504f2f73576b3b305e558ef00dfe83ca4bedc6f",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Stunned",
+          "label": "Оглушение",
+          "trigger": "dialog",
+          "scriptSha256": "5a64d6f92c96ed322e279a0d6599b3c40be2c80836e4a10d187313332b9ad463",
+          "trimmedScriptSha256": "5a64d6f92c96ed322e279a0d6599b3c40be2c80836e4a10d187313332b9ad463"
+        }
+      ]
+    },
+    "!items.effects!zBLAGOs47AWb20a8.gDZa5NxwsbYZioF9": {
+      "sourceName": "Skill of Combat",
+      "name": "Мастерство битвы",
+      "nativeRecordSha256": "bddc8d88f6b0659b3c584b57bba5f6a364d627f1150aabd813d0ab294dc5593a",
+      "scripts": []
+    },
+    "!actors.effects!IjNH91erF0qBOfoM.JmLR5XdET6YixYdG": {
+      "sourceName": "Encumbrance 1",
+      "name": "Нагрузка 1",
+      "nativeRecordSha256": "1836157ec4650d66ed8cee7fd82ede2f6f3cd60ec16c3c407cf19d18591875ba",
+      "scripts": []
+    },
+    "!actors.items.effects!2cuFdwtSf05YqAAB.JCKCY5OPuPi4dq7u.sx7NGIdCYniQHaHi": {
+      "sourceName": "Savvy",
+      "name": "Смекалка",
+      "nativeRecordSha256": "9823f7af93035f3a50ef3de588d0b180b8808091e30bd179aaf41697aadf1c47",
+      "scripts": []
+    },
+    "!actors.items.effects!2cuFdwtSf05YqAAB.enVEAua3Rjf7oRsd.mWdS1RuCkVWboiAn": {
+      "sourceName": "Rover",
+      "name": "Скиталец",
+      "nativeRecordSha256": "58e229c44c1d219a2f2d00bfecd9bb5a04946c518b184184235eba4c7169e7f5",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "@item.system.tests.value",
+          "label": "@item.system.tests.value",
+          "trigger": "dialog",
+          "scriptSha256": "801446fa40df121d5c7599c729fccb72bffe51c6c6e86d900cfcf3b0a991093a",
+          "trimmedScriptSha256": "801446fa40df121d5c7599c729fccb72bffe51c6c6e86d900cfcf3b0a991093a"
+        }
+      ]
+    },
+    "!actors.items.effects!2cuFdwtSf05YqAAB.lVtjfj07nuWpSzXP.poKTTuuT7Y1OJl79": {
+      "sourceName": "Nose for Trouble",
+      "name": "Чутьё на неприятности",
+      "nativeRecordSha256": "61d77853ea4fbff7d322549e294f771254ee9807a9a106b70292f6f7845e0af0",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "@item.system.tests.value",
+          "label": "@item.system.tests.value",
+          "trigger": "dialog",
+          "scriptSha256": "801446fa40df121d5c7599c729fccb72bffe51c6c6e86d900cfcf3b0a991093a",
+          "trimmedScriptSha256": "801446fa40df121d5c7599c729fccb72bffe51c6c6e86d900cfcf3b0a991093a"
+        }
+      ]
+    },
+    "!actors.items.effects!2cuFdwtSf05YqAAB.oEX7YWAk6hIcNbw6.Zz5EI68iOab1vbmQ": {
+      "sourceName": "Lightning Reflexes",
+      "name": "Молниеносная реакция",
+      "nativeRecordSha256": "10b80a2e6e5650abbe4a2f68e3a33492dd7efcfe0c6ce582455bf9fe09487d30",
+      "scripts": []
+    },
+    "!actors.items.effects!2cuFdwtSf05YqAAB.omKHKlkrf32OTfr6.0i7pSJH6v8y1nukI": {
+      "sourceName": "Orientation",
+      "name": "Чувство направления",
+      "nativeRecordSha256": "58acfb6d27b36cb86cf60e1cc819919481d2c75620c0da659b865af5f0fd98fc",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "@item.system.tests.value",
+          "label": "@item.system.tests.value",
+          "trigger": "dialog",
+          "scriptSha256": "801446fa40df121d5c7599c729fccb72bffe51c6c6e86d900cfcf3b0a991093a",
+          "trimmedScriptSha256": "801446fa40df121d5c7599c729fccb72bffe51c6c6e86d900cfcf3b0a991093a"
+        }
+      ]
+    },
+    "!actors.items.effects!2cuFdwtSf05YqAAB.qaVnkvB8wDTI5kqT.brTadWGpAAr78Pwx": {
+      "sourceName": "Sharp",
+      "name": "Проницательность",
+      "nativeRecordSha256": "cc8b415b313d96c3b763f09519e648e13da730ab5a79b20413811ad88f64ffcc",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Sharp",
+          "label": "Проницательность",
+          "trigger": null,
+          "scriptSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "trimmedScriptSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    "!actors.items.effects!DeVqxMfNjki7ytr8.1IqjWoXnaOFwXByO.K7C1LFtqdLQ5bhFS": {
+      "sourceName": "Healing Draught",
+      "name": "Целебное снадобье",
+      "nativeRecordSha256": "f1f9f9db63b5914c27ea6c3b0445a029fb47c6e58b70be9afb6373ea95e410f8",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Healing Draught",
+          "label": "Целебное снадобье",
+          "trigger": "immediate",
+          "scriptSha256": "9c4a90b67eb59befc6317c7066b7eee29f0a13c6362239078b665675ed3a58e6",
+          "trimmedScriptSha256": "9c4a90b67eb59befc6317c7066b7eee29f0a13c6362239078b665675ed3a58e6"
+        }
+      ]
+    },
+    "!actors.items.effects!DeVqxMfNjki7ytr8.1IqjWoXnaOFwXByO.KQao0JiA57ipslnJ": {
+      "sourceName": "Apply Healing Draught",
+      "name": "Применить целебное снадобье",
+      "nativeRecordSha256": "f44f0bc334a300d0cc5010c1568ab38ca8092b78b2b1fba0699dc3221dbfc600",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "@effect.name",
+          "label": "@effect.name",
+          "trigger": "manual",
+          "scriptSha256": "ea4c7cc8afa0acbed608bfd213c8c84a8f293d46eaf773a9a26eb0012cc28831",
+          "trimmedScriptSha256": "ea4c7cc8afa0acbed608bfd213c8c84a8f293d46eaf773a9a26eb0012cc28831"
+        }
+      ]
+    },
+    "!actors.items.effects!DeVqxMfNjki7ytr8.ArRdljjmZdlGOt7q.hQX3nuG3TIAkSP8Q": {
+      "sourceName": "Field Dressing",
+      "name": "Полевая перевязка",
+      "nativeRecordSha256": "8c830074df8fb06cc8db6c839c899a2b896277746546d5e13d34a77204b9aa58",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "@item.system.tests.value",
+          "label": "@item.system.tests.value",
+          "trigger": "dialog",
+          "scriptSha256": "801446fa40df121d5c7599c729fccb72bffe51c6c6e86d900cfcf3b0a991093a",
+          "trimmedScriptSha256": "801446fa40df121d5c7599c729fccb72bffe51c6c6e86d900cfcf3b0a991093a"
+        },
+        {
+          "index": 1,
+          "sourceLabel": "Use @item.name",
+          "label": "Использовать @item.name",
+          "trigger": "dialog",
+          "scriptSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "trimmedScriptSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "index": 2,
+          "sourceLabel": "Field Dressing",
+          "label": "Полевая перевязка",
+          "trigger": "rollTest",
+          "scriptSha256": "0bf5b936e0646b607b8085bd2f3ad41867ed0de48692b5d8304c3077e9e03485",
+          "trimmedScriptSha256": "0bf5b936e0646b607b8085bd2f3ad41867ed0de48692b5d8304c3077e9e03485"
+        }
+      ]
+    },
+    "!actors.items.effects!DeVqxMfNjki7ytr8.nnzVpWAqeaih9P7A.sx7NGIdCYniQHaHi": {
+      "sourceName": "Savvy",
+      "name": "Смекалка",
+      "nativeRecordSha256": "9823f7af93035f3a50ef3de588d0b180b8808091e30bd179aaf41697aadf1c47",
+      "scripts": []
+    },
+    "!actors.items.effects!DeVqxMfNjki7ytr8.pwRLVOLi8O0mycTL.NuWH0kTIUeX4VGDj": {
+      "sourceName": "Surgery",
+      "name": "Хирург",
+      "nativeRecordSha256": "d73a3f5609737d2f4d1097bef6ed43c6303854a9bc74e75919934812dde7f694",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "@item.system.tests.value",
+          "label": "@item.system.tests.value",
+          "trigger": "dialog",
+          "scriptSha256": "801446fa40df121d5c7599c729fccb72bffe51c6c6e86d900cfcf3b0a991093a",
+          "trimmedScriptSha256": "801446fa40df121d5c7599c729fccb72bffe51c6c6e86d900cfcf3b0a991093a"
+        }
+      ]
+    },
+    "!actors.items.effects!DeVqxMfNjki7ytr8.wNDlpnPxX3rc0VC0.FQv1UAIrdvtf9Tlc": {
+      "sourceName": "Resistance (Disease)",
+      "name": "Устойчивость (болезни)",
+      "nativeRecordSha256": "e0eee3dd04154f121acaf224303e3ce5e9042d9c780b064fd73a08bd5e008978",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "@item.system.tests.value",
+          "label": "@item.system.tests.value",
+          "trigger": "dialog",
+          "scriptSha256": "801446fa40df121d5c7599c729fccb72bffe51c6c6e86d900cfcf3b0a991093a",
+          "trimmedScriptSha256": "801446fa40df121d5c7599c729fccb72bffe51c6c6e86d900cfcf3b0a991093a"
+        },
+        {
+          "index": 1,
+          "sourceLabel": "Choose Resistance",
+          "label": "Выбрать устойчивость",
+          "trigger": "immediate",
+          "scriptSha256": "691d757083903f1c151ecf85085697435fcffa0a5e2abf403a5d61dd67d736c9",
+          "trimmedScriptSha256": "691d757083903f1c151ecf85085697435fcffa0a5e2abf403a5d61dd67d736c9"
+        }
+      ]
+    },
+    "!actors.items.effects!DeVqxMfNjki7ytr8.wtRgOO5IvpWB90Zj.sw50MQUjOHfyl4lO": {
+      "sourceName": "Suave",
+      "name": "Учтивость",
+      "nativeRecordSha256": "4e39827a99fd92dd224f0e3f6476e5f726b83ebeb9bd42f6ade8b1ad75fe8fea",
+      "scripts": []
+    },
+    "!actors.items.effects!DeVqxMfNjki7ytr8.yokR4v9nLJXBKLge.qDQQGKj2DcGr3GdS": {
+      "sourceName": "Heal",
+      "name": "Лечение",
+      "nativeRecordSha256": "19768955aa7795af1fe554b637fe1547e1f913e7c10f2d76881f13c1a590780b",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Heal Wounds",
+          "label": "Восстановить здоровье",
+          "trigger": "dialog",
+          "scriptSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "trimmedScriptSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "index": 1,
+          "sourceLabel": "Heal",
+          "label": "Лечение",
+          "trigger": "rollTest",
+          "scriptSha256": "cb6469ed8343dd96130b0b977eefa9d0234c4f53b9b614dc5abea450196f6920",
+          "trimmedScriptSha256": "cb6469ed8343dd96130b0b977eefa9d0234c4f53b9b614dc5abea450196f6920"
+        },
+        {
+          "index": 2,
+          "sourceLabel": "Staunch Bleeding Conditions",
+          "label": "Остановить кровотечение",
+          "trigger": "dialog",
+          "scriptSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "trimmedScriptSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "index": 3,
+          "sourceLabel": "Staunch",
+          "label": "Остановить кровь",
+          "trigger": "rollTest",
+          "scriptSha256": "1e0848ac9ac344cf5c2fd4761b65b8f35f553a5ca0d515a3a5dc4e11f7b1727a",
+          "trimmedScriptSha256": "1e0848ac9ac344cf5c2fd4761b65b8f35f553a5ca0d515a3a5dc4e11f7b1727a"
+        }
+      ]
+    },
+    "!actors.items.effects!IjNH91erF0qBOfoM.5na5D4j9lNDJNuxm.brTadWGpAAr78Pwx": {
+      "sourceName": "Sharp",
+      "name": "Проницательность",
+      "nativeRecordSha256": "cc8b415b313d96c3b763f09519e648e13da730ab5a79b20413811ad88f64ffcc",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Sharp",
+          "label": "Проницательность",
+          "trigger": null,
+          "scriptSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "trimmedScriptSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    "!actors.items.effects!IjNH91erF0qBOfoM.6RilOatPrbzjn2od.FdTH1qADIVHbmuMn": {
+      "sourceName": "Drilled",
+      "name": "Строевая подготовка",
+      "nativeRecordSha256": "9ef7ef979a57f832f6c99ecb6414ccd35da66a318ecca5e4f54b5a24bc3b5cc5",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "@item.system.tests.value",
+          "label": "@item.system.tests.value",
+          "trigger": "dialog",
+          "scriptSha256": "801446fa40df121d5c7599c729fccb72bffe51c6c6e86d900cfcf3b0a991093a",
+          "trimmedScriptSha256": "801446fa40df121d5c7599c729fccb72bffe51c6c6e86d900cfcf3b0a991093a"
+        }
+      ]
+    },
+    "!actors.items.effects!IjNH91erF0qBOfoM.BRRtjqn2dVahuHCC.yjOMm9SFJOK8QBvQ": {
+      "sourceName": "Warrior Born",
+      "name": "Прирождённый воин",
+      "nativeRecordSha256": "b0d2398c5ef06bce2fc4c7c5c3601862147a5ffe232a9e4e965805192229c988",
+      "scripts": []
+    },
+    "!actors.items.effects!IjNH91erF0qBOfoM.HV47H762fZhZvSAm.o9nh6cysRfyobzdc": {
+      "sourceName": "Marksman",
+      "name": "Меткость",
+      "nativeRecordSha256": "8a2a15935d308d10b85cb5887e136ac8065b3ee0880f2741cec503f86066e87b",
+      "scripts": []
+    },
+    "!actors.items.effects!IjNH91erF0qBOfoM.KHuRw6KdXmpMl17x.YLns5DNubGbr27Lh": {
+      "sourceName": "Plate Open Helm",
+      "name": "Открытый шлем",
+      "nativeRecordSha256": "e6455bd736336d032cd1ffbd73891dc53837c7f1e1428ea5621609dfdd70c7ac",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Plate Open Helm",
+          "label": "Открытый шлем",
+          "trigger": "dialog",
+          "scriptSha256": "802099fd30c2376f779cf06f563924ca370d27eec1694ff16ebc85fa04dbf741",
+          "trimmedScriptSha256": "802099fd30c2376f779cf06f563924ca370d27eec1694ff16ebc85fa04dbf741"
+        }
+      ]
+    },
+    "!actors.items.effects!IjNH91erF0qBOfoM.LFOLotzlrpKxOusn.sw50MQUjOHfyl4lO": {
+      "sourceName": "Suave",
+      "name": "Учтивость",
+      "nativeRecordSha256": "4e39827a99fd92dd224f0e3f6476e5f726b83ebeb9bd42f6ade8b1ad75fe8fea",
+      "scripts": []
+    },
+    "!actors.items.effects!IjNH91erF0qBOfoM.QeAaxtJDFSdvp2st.4dEzF6K4pP539zRF": {
+      "sourceName": "Very Strong",
+      "name": "Силач",
+      "nativeRecordSha256": "27806f7adea971792467519d14cfd410b9c4e7be22cf633f74385c59a3272a3e",
+      "scripts": []
+    },
+    "!actors.items.effects!OaODR2wDFVLfY5np.3JgIzGtxZcu29QBZ.QTmmZBqgkJMBn9KT": {
+      "sourceName": "Coolheaded",
+      "name": "Самообладание",
+      "nativeRecordSha256": "4fcf1832b8e80d4c43e9d25b9d1af2940df7cb6d7e05e78b8ab919eeac88ed01",
+      "scripts": []
+    },
+    "!actors.items.effects!OaODR2wDFVLfY5np.Ta2ZHya69QTIWQev.tHz0XFfncXs5y5fO": {
+      "sourceName": "Blather",
+      "name": "Трёп",
+      "nativeRecordSha256": "cd4b20853e874d37bde97f80c79f9a1f87f3fbc9afb827b7d23f297a4fdb25bf",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "@item.system.tests.value",
+          "label": "@item.system.tests.value",
+          "trigger": "dialog",
+          "scriptSha256": "801446fa40df121d5c7599c729fccb72bffe51c6c6e86d900cfcf3b0a991093a",
+          "trimmedScriptSha256": "801446fa40df121d5c7599c729fccb72bffe51c6c6e86d900cfcf3b0a991093a"
+        }
+      ]
+    },
+    "!actors.items.effects!OaODR2wDFVLfY5np.lMobXiLJyVL4FD7h.sw50MQUjOHfyl4lO": {
+      "sourceName": "Suave",
+      "name": "Учтивость",
+      "nativeRecordSha256": "4e39827a99fd92dd224f0e3f6476e5f726b83ebeb9bd42f6ade8b1ad75fe8fea",
+      "scripts": []
+    },
+    "!actors.items.effects!OaODR2wDFVLfY5np.r1UHhku8ehzMeRa5.sx7NGIdCYniQHaHi": {
+      "sourceName": "Savvy",
+      "name": "Смекалка",
+      "nativeRecordSha256": "9823f7af93035f3a50ef3de588d0b180b8808091e30bd179aaf41697aadf1c47",
+      "scripts": []
+    },
+    "!actors.items.effects!SvY5jKrtcsmLJqPy.7vMiX7ne72ybRLDy.bSNlAHOT09D6Bx16": {
+      "sourceName": "Stride",
+      "name": "Широкий шаг",
+      "nativeRecordSha256": "14f7c5b14dc8fa39963e20ddf324f1abd4c0c0a293414245d36d8797339f49d9",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Stride",
+          "label": "Широкий шаг",
+          "trigger": "prepareData",
+          "scriptSha256": "3cb93a91171d3f5ed5e9802c0d645f65af40de32ca416eedb9e16e9fdfe8f1a1",
+          "trimmedScriptSha256": "3cb93a91171d3f5ed5e9802c0d645f65af40de32ca416eedb9e16e9fdfe8f1a1"
+        }
+      ]
+    },
+    "!actors.items.effects!SvY5jKrtcsmLJqPy.AXnj7XjPQFpzoxQj.JqX5XmH4ZXiST9ML": {
+      "sourceName": "Bite",
+      "name": "Укус",
+      "nativeRecordSha256": "2498ef5d57e889e715a62b66105c579216e637350d508c7b6124e893d5eefa78",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Bite (Free Attack)",
+          "label": "Укус (свободная атака)",
+          "trigger": "manual",
+          "scriptSha256": "0624c099a3feb794bab3e71355142dfaef5cfb498fd35f3906f0afda88d1cc9f",
+          "trimmedScriptSha256": "0624c099a3feb794bab3e71355142dfaef5cfb498fd35f3906f0afda88d1cc9f"
+        }
+      ]
+    },
+    "!actors.items.effects!SvY5jKrtcsmLJqPy.FpTBkO3AS6GtGZ5N.CAcGBn8sq62mVUxJ": {
+      "sourceName": "Armour",
+      "name": "Броня",
+      "nativeRecordSha256": "9a82039f0bb9ac66cafaeed20dc911b82d61283d8727ad9d58f697f8de287788",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Armour",
+          "label": "Броня",
+          "trigger": "APCalc",
+          "scriptSha256": "b80c221826a633a4fa6a23b04b91e83767e1217b21652773ca69f58cfe939aec",
+          "trimmedScriptSha256": "b80c221826a633a4fa6a23b04b91e83767e1217b21652773ca69f58cfe939aec"
+        }
+      ]
+    },
+    "!actors.items.effects!SvY5jKrtcsmLJqPy.IiaaV4GjzXRJzhTJ.JMSrxnNcqyguP1pz": {
+      "sourceName": "Size",
+      "name": "Размер",
+      "nativeRecordSha256": "daa98c2717a2e04ae3543543ab47986f5ec8bc233c0763273784ecc1ed0488c4",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Size",
+          "label": "Размер",
+          "trigger": "immediate",
+          "scriptSha256": "ce860b57047d3b6a511a6589a5d8d418d626c6ea6ba4513db29b7c0b90264ab9",
+          "trimmedScriptSha256": "ce860b57047d3b6a511a6589a5d8d418d626c6ea6ba4513db29b7c0b90264ab9"
+        }
+      ]
+    },
+    "!actors.items.effects!SvY5jKrtcsmLJqPy.dItjwv5zpgTyOygv.ra1EGVf9mHjb4JrR": {
+      "sourceName": "Trained (Broken, Mount, Shock Cavalry, War)",
+      "name": "Выдрессированный (объезжен, верховая езда, ударная конница, война)",
+      "nativeRecordSha256": "4d78cc3581d5bf6acafc9550a4903a7f6b276810de17abf1c282227937f1dcf8",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Trained",
+          "label": "Дрессированный",
+          "trigger": "immediate",
+          "scriptSha256": "b1732f4cdc2e295799af68d118153ea61d612218461d0d2d527d828167ef921e",
+          "trimmedScriptSha256": "b1732f4cdc2e295799af68d118153ea61d612218461d0d2d527d828167ef921e"
+        },
+        {
+          "index": 1,
+          "sourceLabel": "Trained (Entertain)",
+          "label": "Дрессировка (артистизм)",
+          "trigger": "dialog",
+          "scriptSha256": "000efe78ad0337ea7a603c0990cb2f31d6ea87555345614a11b37bfba711b4ab",
+          "trimmedScriptSha256": "000efe78ad0337ea7a603c0990cb2f31d6ea87555345614a11b37bfba711b4ab"
+        }
+      ]
+    },
+    "!actors.items.effects!SvY5jKrtcsmLJqPy.rD3dIZzZn4vts3KK.CAcGBn8sq62mVUxJ": {
+      "sourceName": "Armour",
+      "name": "Броня",
+      "nativeRecordSha256": "9a82039f0bb9ac66cafaeed20dc911b82d61283d8727ad9d58f697f8de287788",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Armour",
+          "label": "Броня",
+          "trigger": "APCalc",
+          "scriptSha256": "b80c221826a633a4fa6a23b04b91e83767e1217b21652773ca69f58cfe939aec",
+          "trimmedScriptSha256": "b80c221826a633a4fa6a23b04b91e83767e1217b21652773ca69f58cfe939aec"
+        }
+      ]
+    },
+    "!actors.items.effects!VhdI2DUAbHadGBcN.2FRxkw3jaLK0KzYD.sw50MQUjOHfyl4lO": {
+      "sourceName": "Suave",
+      "name": "Учтивость",
+      "nativeRecordSha256": "4e39827a99fd92dd224f0e3f6476e5f726b83ebeb9bd42f6ade8b1ad75fe8fea",
+      "scripts": []
+    },
+    "!actors.items.effects!VhdI2DUAbHadGBcN.J3JOzqTqUfmfYAB6.FnzmigBiIVz4Vikd": {
+      "sourceName": "Tenacious",
+      "name": "Упрямство",
+      "nativeRecordSha256": "fa77b400edc511eddb0eac5083f5f95e28dcd6e2870eeaa9fc54de8ff341de8f",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "@item.system.tests.value",
+          "label": "@item.system.tests.value",
+          "trigger": "dialog",
+          "scriptSha256": "801446fa40df121d5c7599c729fccb72bffe51c6c6e86d900cfcf3b0a991093a",
+          "trimmedScriptSha256": "801446fa40df121d5c7599c729fccb72bffe51c6c6e86d900cfcf3b0a991093a"
+        }
+      ]
+    },
+    "!actors.items.effects!VhdI2DUAbHadGBcN.Kik1yZbnWAYJFtXs.J5IUFXDMXgCJSPXW": {
+      "sourceName": "Strong Back",
+      "name": "Сильная спина",
+      "nativeRecordSha256": "b6ac39f3ed8340a82d19156e5cf646660889f8cf7576b34d72d7988a344d6a6c",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Strong Back",
+          "label": "Сильная спина",
+          "trigger": "computeEncumbrance",
+          "scriptSha256": "c75736a511ecf508ebdd24fc80ab9966aa70c5c3181d355f1313de5b874079f1",
+          "trimmedScriptSha256": "c75736a511ecf508ebdd24fc80ab9966aa70c5c3181d355f1313de5b874079f1"
+        },
+        {
+          "index": 1,
+          "sourceLabel": "Opposed Strength Test",
+          "label": "Встречная проверка силы",
+          "trigger": "dialog",
+          "scriptSha256": "7a813ee9b976998f0767cecd3ecfccd68fa75f9264ec43f5ba22af9440820d9f",
+          "trimmedScriptSha256": "7a813ee9b976998f0767cecd3ecfccd68fa75f9264ec43f5ba22af9440820d9f"
+        },
+        {
+          "index": 2,
+          "sourceLabel": "@item.system.tests.value",
+          "label": "@item.system.tests.value",
+          "trigger": "dialog",
+          "scriptSha256": "801446fa40df121d5c7599c729fccb72bffe51c6c6e86d900cfcf3b0a991093a",
+          "trimmedScriptSha256": "801446fa40df121d5c7599c729fccb72bffe51c6c6e86d900cfcf3b0a991093a"
+        }
+      ]
+    },
+    "!actors.items.effects!VhdI2DUAbHadGBcN.U3ZfH5srlWmTV9u8.vntOVrHSurqI8lbG": {
+      "sourceName": "Very Resilient",
+      "name": "Закалка",
+      "nativeRecordSha256": "1430dd9064ade13a73bba46f45deecab67c219173c9184a8ec5f29a090ac56af",
+      "scripts": []
+    },
+    "!actors.items.effects!VhdI2DUAbHadGBcN.a6ilgCf8kmUonNhM.4dEzF6K4pP539zRF": {
+      "sourceName": "Very Strong",
+      "name": "Силач",
+      "nativeRecordSha256": "27806f7adea971792467519d14cfd410b9c4e7be22cf633f74385c59a3272a3e",
+      "scripts": []
+    },
+    "!actors.items.effects!VhdI2DUAbHadGBcN.udBu4UfaJkyjVV95.JGnq108l9XA1xAWM": {
+      "sourceName": "Sturdy",
+      "name": "Бугай",
+      "nativeRecordSha256": "22ef2161bf6b64908206638eb4550420efeb5f43eeea782222ada5260801a47a",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Sturdy",
+          "label": "Бугай",
+          "trigger": "computeEncumbrance",
+          "scriptSha256": "8ac09970ee160c305f8efcdc1315526ddeb1f84e5391757565b2c83dc2206617",
+          "trimmedScriptSha256": "8ac09970ee160c305f8efcdc1315526ddeb1f84e5391757565b2c83dc2206617"
+        },
+        {
+          "index": 1,
+          "sourceLabel": "@item.system.tests.value",
+          "label": "@item.system.tests.value",
+          "trigger": "dialog",
+          "scriptSha256": "7a813ee9b976998f0767cecd3ecfccd68fa75f9264ec43f5ba22af9440820d9f",
+          "trimmedScriptSha256": "7a813ee9b976998f0767cecd3ecfccd68fa75f9264ec43f5ba22af9440820d9f"
+        }
+      ]
+    },
+    "!actors.items.effects!Wj9adJV0oXhajOns.5aBqtEX9YnqhVqe7.bSNlAHOT09D6Bx16": {
+      "sourceName": "Stride",
+      "name": "Широкий шаг",
+      "nativeRecordSha256": "72d038ce86eb18fb4cb690e8b45587a390783f7fb3e2922a4480f210d381977b",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Stride",
+          "label": "Широкий шаг",
+          "trigger": "prepareData",
+          "scriptSha256": "3cb93a91171d3f5ed5e9802c0d645f65af40de32ca416eedb9e16e9fdfe8f1a1",
+          "trimmedScriptSha256": "3cb93a91171d3f5ed5e9802c0d645f65af40de32ca416eedb9e16e9fdfe8f1a1"
+        }
+      ]
+    },
+    "!actors.items.effects!Wj9adJV0oXhajOns.8YCML0MH5YXWHa7h.ra1EGVf9mHjb4JrR": {
+      "sourceName": "Trained (War)",
+      "name": "Выдрессированный (война)",
+      "nativeRecordSha256": "3eb0635ca306dd3b90be95967786517467861a559f14fea9d8e675c66d275ba8",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Trained",
+          "label": "Дрессированный",
+          "trigger": "immediate",
+          "scriptSha256": "b1732f4cdc2e295799af68d118153ea61d612218461d0d2d527d828167ef921e",
+          "trimmedScriptSha256": "b1732f4cdc2e295799af68d118153ea61d612218461d0d2d527d828167ef921e"
+        },
+        {
+          "index": 1,
+          "sourceLabel": "Trained (Entertain)",
+          "label": "Дрессировка (артистизм)",
+          "trigger": "dialog",
+          "scriptSha256": "000efe78ad0337ea7a603c0990cb2f31d6ea87555345614a11b37bfba711b4ab",
+          "trimmedScriptSha256": "000efe78ad0337ea7a603c0990cb2f31d6ea87555345614a11b37bfba711b4ab"
+        }
+      ]
+    },
+    "!actors.items.effects!Wj9adJV0oXhajOns.9hyk8R5lQ7nx2aL3.TsZOr4vxvvQ8UlCy": {
+      "sourceName": "Clever",
+      "name": "Острый ум",
+      "nativeRecordSha256": "bf312f208565dd2714155bc676f54492468ec15aaa1ec9961aa1ab889e350576",
+      "scripts": []
+    },
+    "!actors.items.effects!Wj9adJV0oXhajOns.POE4no8eUL5jOrRK.ra1EGVf9mHjb4JrR": {
+      "sourceName": "Trained (Broken)",
+      "name": "Выдрессированный (объезжен)",
+      "nativeRecordSha256": "25c480e367bc583e1005fc249e38ab63146745c8db41688d1883a97f30d8ebbf",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Trained",
+          "label": "Дрессированный",
+          "trigger": "immediate",
+          "scriptSha256": "b1732f4cdc2e295799af68d118153ea61d612218461d0d2d527d828167ef921e",
+          "trimmedScriptSha256": "b1732f4cdc2e295799af68d118153ea61d612218461d0d2d527d828167ef921e"
+        },
+        {
+          "index": 1,
+          "sourceLabel": "Trained (Entertain)",
+          "label": "Дрессировка (артистизм)",
+          "trigger": "dialog",
+          "scriptSha256": "000efe78ad0337ea7a603c0990cb2f31d6ea87555345614a11b37bfba711b4ab",
+          "trimmedScriptSha256": "000efe78ad0337ea7a603c0990cb2f31d6ea87555345614a11b37bfba711b4ab"
+        }
+      ]
+    },
+    "!actors.items.effects!Wj9adJV0oXhajOns.QdgEi8a6TxkIY55d.ra1EGVf9mHjb4JrR": {
+      "sourceName": "Trample",
+      "name": "Затаптывание",
+      "nativeRecordSha256": "902e84d566de2ea310200313d630aa66cad57f664be70cdca402f3b33447b4c8",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Trample",
+          "label": "Затаптывание",
+          "trigger": "immediate",
+          "scriptSha256": "0b879aa8cd89943f09ee86abb0f8b52136686f2ebbb6f9c092443c0f6b22d073",
+          "trimmedScriptSha256": "0b879aa8cd89943f09ee86abb0f8b52136686f2ebbb6f9c092443c0f6b22d073"
+        }
+      ]
+    },
+    "!actors.items.effects!Wj9adJV0oXhajOns.ch3YLVIU23ZqEG6L.ra1EGVf9mHjb4JrR": {
+      "sourceName": "Trained (Mount)",
+      "name": "Выдрессированный (верховая езда)",
+      "nativeRecordSha256": "7c4efd7baa861df6e05a734369bfba3e65bf8e71f7f7f6cca49e60d514d480b3",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Trained",
+          "label": "Дрессированный",
+          "trigger": "immediate",
+          "scriptSha256": "b1732f4cdc2e295799af68d118153ea61d612218461d0d2d527d828167ef921e",
+          "trimmedScriptSha256": "b1732f4cdc2e295799af68d118153ea61d612218461d0d2d527d828167ef921e"
+        },
+        {
+          "index": 1,
+          "sourceLabel": "Trained (Entertain)",
+          "label": "Дрессировка (артистизм)",
+          "trigger": "dialog",
+          "scriptSha256": "000efe78ad0337ea7a603c0990cb2f31d6ea87555345614a11b37bfba711b4ab",
+          "trimmedScriptSha256": "000efe78ad0337ea7a603c0990cb2f31d6ea87555345614a11b37bfba711b4ab"
+        }
+      ]
+    },
+    "!actors.items.effects!Wj9adJV0oXhajOns.e4u538eJtB4VvhPI.ZoDIzpVDZ0uTDCqD": {
+      "sourceName": "Elite",
+      "name": "Опытный боец",
+      "nativeRecordSha256": "0359157569a050d4cdfb88226544869e08bfc7d8e01029be8ad3b01c9a634d7b",
+      "scripts": []
+    },
+    "!actors.items.effects!Wj9adJV0oXhajOns.gsAbGPqYN63fVoH4.5RbsPoPp8aQ6b8ub": {
+      "sourceName": "Champion",
+      "name": "Воитель",
+      "nativeRecordSha256": "01c9935a3d8d6e7d6e682fa7b8cac5e9abbba1c0d6cbdf193155288e81d33bd3",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Champion",
+          "label": "Воитель",
+          "trigger": "opposedDefender",
+          "scriptSha256": "44ecfd6fb0a377c6381aee419ce2a3d6c6af334e7c085bfcc3d64c9c64d74952",
+          "trimmedScriptSha256": "44ecfd6fb0a377c6381aee419ce2a3d6c6af334e7c085bfcc3d64c9c64d74952"
+        }
+      ]
+    },
+    "!actors.items.effects!Wj9adJV0oXhajOns.ikufAx3KSdfGqArn.e8uN9FKxvz2EQjaZ": {
+      "sourceName": "Rear",
+      "name": "Сокрушительная поступь",
+      "nativeRecordSha256": "d5f7cc37c029f9fabf5f3917583ea3efe5876f6aca6af89d4b991e692303f9e0",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Rear",
+          "label": "Сокрушительная поступь",
+          "trigger": "manual",
+          "scriptSha256": "99520f1de2c881ebb15538a54ff31a0dbc675a01b327b736718958acf713ea9b",
+          "trimmedScriptSha256": "99520f1de2c881ebb15538a54ff31a0dbc675a01b327b736718958acf713ea9b"
+        }
+      ]
+    },
+    "!actors.items.effects!Wj9adJV0oXhajOns.irPH4y2zhmFTjXbL.X8KrugiMugs70khd": {
+      "sourceName": "Tough",
+      "name": "Закалённый",
+      "nativeRecordSha256": "cce66ad3ca7123e1626b264178714b9a6c015e9dbd8050e1237454248645a567",
+      "scripts": []
+    },
+    "!actors.items.effects!Wj9adJV0oXhajOns.t92sSOfYZmj44jEg.JMSrxnNcqyguP1pz": {
+      "sourceName": "Size",
+      "name": "Размер",
+      "nativeRecordSha256": "5ee349e97724ea9ab9b2e27ae42d39f2fc5fc2b1dfbc4f2e784101788b8371aa",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Size",
+          "label": "Размер",
+          "trigger": "immediate",
+          "scriptSha256": "ce860b57047d3b6a511a6589a5d8d418d626c6ea6ba4513db29b7c0b90264ab9",
+          "trimmedScriptSha256": "ce860b57047d3b6a511a6589a5d8d418d626c6ea6ba4513db29b7c0b90264ab9"
+        }
+      ]
+    },
+    "!actors.items.effects!Wj9adJV0oXhajOns.tyb0VoeTQ23WJld6.yrUvulIfrQfAJmkB": {
+      "sourceName": "Hardy",
+      "name": "Здоровяк",
+      "nativeRecordSha256": "04c174f04131678255c558dadce5eb09f0388b593d815eaa5d91473639631b0f",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Hardy",
+          "label": "Здоровяк",
+          "trigger": "preWoundCalc",
+          "scriptSha256": "cf2db0466236595006c3e530a7a8d39deb1cd6a20c0a5b56c25542bbc8c04814",
+          "trimmedScriptSha256": "cf2db0466236595006c3e530a7a8d39deb1cd6a20c0a5b56c25542bbc8c04814"
+        }
+      ]
+    },
+    "!actors.items.effects!Zmri0YUwubVPY2qu.2X44ASc7fChKjs9d.LKDNluFVNLBNUH4N": {
+      "sourceName": "Bookish",
+      "name": "Книжный червь",
+      "nativeRecordSha256": "3b8c882967684ba8d19021c302ed8a5e23c00360adbe54f1c8b1462713783d09",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Bookish",
+          "label": "Книжный червь",
+          "trigger": "preRollTest",
+          "scriptSha256": "52162227399384872bb984f220bf4c2454b7ac94ee236a0b4ada87146ee1500f",
+          "trimmedScriptSha256": "52162227399384872bb984f220bf4c2454b7ac94ee236a0b4ada87146ee1500f"
+        },
+        {
+          "index": 1,
+          "sourceLabel": "@item.system.tests.value",
+          "label": "@item.system.tests.value",
+          "trigger": "dialog",
+          "scriptSha256": "801446fa40df121d5c7599c729fccb72bffe51c6c6e86d900cfcf3b0a991093a",
+          "trimmedScriptSha256": "801446fa40df121d5c7599c729fccb72bffe51c6c6e86d900cfcf3b0a991093a"
+        }
+      ]
+    },
+    "!actors.items.effects!Zmri0YUwubVPY2qu.JNoGzKRcQJWliV4L.a9AbHM6HPQlQvkqg": {
+      "sourceName": "Artistic",
+      "name": "Искусник",
+      "nativeRecordSha256": "45db167294b078e48f6cc01ccfe6c53c5c69d0744c1df535d53e0384e1a98dad",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "@item.system.tests.value",
+          "label": "@item.system.tests.value",
+          "trigger": "dialog",
+          "scriptSha256": "801446fa40df121d5c7599c729fccb72bffe51c6c6e86d900cfcf3b0a991093a",
+          "trimmedScriptSha256": "801446fa40df121d5c7599c729fccb72bffe51c6c6e86d900cfcf3b0a991093a"
+        }
+      ]
+    },
+    "!actors.items.effects!Zmri0YUwubVPY2qu.PibX0c0nURCxQacG.sw50MQUjOHfyl4lO": {
+      "sourceName": "Suave",
+      "name": "Учтивость",
+      "nativeRecordSha256": "4e39827a99fd92dd224f0e3f6476e5f726b83ebeb9bd42f6ade8b1ad75fe8fea",
+      "scripts": []
+    },
+    "!actors.items.effects!Zmri0YUwubVPY2qu.hfz2iSH5HDhrtGkO.rdiV37QZ38bf5z2P": {
+      "sourceName": "Carouser",
+      "name": "Заядлый кутила",
+      "nativeRecordSha256": "c415af66c062f14c8defec7235f43b2f10af2a27027028a4ec2372aa64952ca3",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Carouser",
+          "label": "Заядлый кутила",
+          "trigger": "preRollTest",
+          "scriptSha256": "54deee18b8cdab4ee0d1e334efed44fe8cc8feb1cc4c42d1420080ac97c7fbf1",
+          "trimmedScriptSha256": "54deee18b8cdab4ee0d1e334efed44fe8cc8feb1cc4c42d1420080ac97c7fbf1"
+        },
+        {
+          "index": 1,
+          "sourceLabel": "@item.system.tests.value",
+          "label": "@item.system.tests.value",
+          "trigger": "dialog",
+          "scriptSha256": "801446fa40df121d5c7599c729fccb72bffe51c6c6e86d900cfcf3b0a991093a",
+          "trimmedScriptSha256": "801446fa40df121d5c7599c729fccb72bffe51c6c6e86d900cfcf3b0a991093a"
+        }
+      ]
+    },
+    "!actors.items.effects!Zmri0YUwubVPY2qu.l7TKOxbuIUYuGcjQ.sx7NGIdCYniQHaHi": {
+      "sourceName": "Savvy",
+      "name": "Смекалка",
+      "nativeRecordSha256": "9823f7af93035f3a50ef3de588d0b180b8808091e30bd179aaf41697aadf1c47",
+      "scripts": []
+    },
+    "!actors.items.effects!v0yZmihHC6CQG1Xa.5aBqtEX9YnqhVqe7.bSNlAHOT09D6Bx16": {
+      "sourceName": "Stride",
+      "name": "Широкий шаг",
+      "nativeRecordSha256": "72d038ce86eb18fb4cb690e8b45587a390783f7fb3e2922a4480f210d381977b",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Stride",
+          "label": "Широкий шаг",
+          "trigger": "prepareData",
+          "scriptSha256": "3cb93a91171d3f5ed5e9802c0d645f65af40de32ca416eedb9e16e9fdfe8f1a1",
+          "trimmedScriptSha256": "3cb93a91171d3f5ed5e9802c0d645f65af40de32ca416eedb9e16e9fdfe8f1a1"
+        }
+      ]
+    },
+    "!actors.items.effects!v0yZmihHC6CQG1Xa.8dA7jNyZnPmqT0ZR.ra1EGVf9mHjb4JrR": {
+      "sourceName": "Trained (Mount)",
+      "name": "Выдрессированный (верховая езда)",
+      "nativeRecordSha256": "7c4efd7baa861df6e05a734369bfba3e65bf8e71f7f7f6cca49e60d514d480b3",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Trained",
+          "label": "Дрессированный",
+          "trigger": "immediate",
+          "scriptSha256": "b1732f4cdc2e295799af68d118153ea61d612218461d0d2d527d828167ef921e",
+          "trimmedScriptSha256": "b1732f4cdc2e295799af68d118153ea61d612218461d0d2d527d828167ef921e"
+        },
+        {
+          "index": 1,
+          "sourceLabel": "Trained (Entertain)",
+          "label": "Дрессировка (артистизм)",
+          "trigger": "dialog",
+          "scriptSha256": "000efe78ad0337ea7a603c0990cb2f31d6ea87555345614a11b37bfba711b4ab",
+          "trimmedScriptSha256": "000efe78ad0337ea7a603c0990cb2f31d6ea87555345614a11b37bfba711b4ab"
+        }
+      ]
+    },
+    "!actors.items.effects!v0yZmihHC6CQG1Xa.UYfGOe9WZWAUr8BG.ra1EGVf9mHjb4JrR": {
+      "sourceName": "Trained (Broken)",
+      "name": "Выдрессированный (объезжен)",
+      "nativeRecordSha256": "afdd2416030403650aee1b1a33f1a6c28cad10a160f49cc06f8c885b2d4f2f12",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Trained",
+          "label": "Дрессированный",
+          "trigger": "immediate",
+          "scriptSha256": "b1732f4cdc2e295799af68d118153ea61d612218461d0d2d527d828167ef921e",
+          "trimmedScriptSha256": "b1732f4cdc2e295799af68d118153ea61d612218461d0d2d527d828167ef921e"
+        },
+        {
+          "index": 1,
+          "sourceLabel": "Trained (Entertain)",
+          "label": "Дрессировка (артистизм)",
+          "trigger": "dialog",
+          "scriptSha256": "000efe78ad0337ea7a603c0990cb2f31d6ea87555345614a11b37bfba711b4ab",
+          "trimmedScriptSha256": "000efe78ad0337ea7a603c0990cb2f31d6ea87555345614a11b37bfba711b4ab"
+        }
+      ]
+    },
+    "!actors.items.effects!v0yZmihHC6CQG1Xa.t92sSOfYZmj44jEg.JMSrxnNcqyguP1pz": {
+      "sourceName": "Size",
+      "name": "Размер",
+      "nativeRecordSha256": "5ee349e97724ea9ab9b2e27ae42d39f2fc5fc2b1dfbc4f2e784101788b8371aa",
+      "scripts": [
+        {
+          "index": 0,
+          "sourceLabel": "Size",
+          "label": "Размер",
+          "trigger": "immediate",
+          "scriptSha256": "ce860b57047d3b6a511a6589a5d8d418d626c6ea6ba4513db29b7c0b90264ab9",
+          "trimmedScriptSha256": "ce860b57047d3b6a511a6589a5d8d418d626c6ea6ba4513db29b7c0b90264ab9"
+        }
+      ]
+    }
+  }
+}

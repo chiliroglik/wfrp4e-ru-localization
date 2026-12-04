@@ -3262,6 +3262,2046 @@
           "folder": null
         }
       }
+    },
+    "wfrp4e-up-in-arms.items": {
+      "documentName": "Item",
+      "folders": {
+        "7rBeqEQWvYkLtN6J": {
+          "sourceName": "Talents",
+          "name": "Таланты",
+          "parent": null,
+          "sourceNames": []
+        },
+        "8X6xmccMY9jvbFAh": {
+          "sourceName": "Trappings",
+          "name": "Имущество",
+          "parent": null,
+          "sourceNames": []
+        },
+        "LNF6YFUzGwV5qhoL": {
+          "sourceName": "Criticals",
+          "name": "Критические травмы",
+          "parent": null,
+          "sourceNames": []
+        },
+        "RFCJ1pCspg0uKAp9": {
+          "sourceName": "Careers",
+          "name": "Карьеры",
+          "parent": null,
+          "sourceNames": []
+        },
+        "VCNpkcswFk2piTgu": {
+          "sourceName": "Traits",
+          "name": "Черты",
+          "parent": null,
+          "sourceNames": []
+        },
+        "fwWcFTLsmqVGPM7B": {
+          "sourceName": "Prayers",
+          "name": "Молитвы",
+          "parent": null,
+          "sourceNames": []
+        },
+        "o8W3vHYG6Tv7SgNp": {
+          "sourceName": "Weapons",
+          "name": "Оружие",
+          "parent": "8X6xmccMY9jvbFAh",
+          "sourceNames": []
+        },
+        "uonS7Zbj6DL0rYJ1": {
+          "sourceName": "Ammunition",
+          "name": "Боеприпасы",
+          "parent": "8X6xmccMY9jvbFAh",
+          "sourceNames": []
+        }
+      },
+      "documents": {
+        "0DZId3hIjSAzxo6l": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "0Qfj9Swv75b9bCUH": {
+          "folder": "uonS7Zbj6DL0rYJ1"
+        },
+        "0eKbR2wfLKc2UNyS": {
+          "folder": "fwWcFTLsmqVGPM7B"
+        },
+        "0ep8BNMiZGVLTHpr": {
+          "folder": "7rBeqEQWvYkLtN6J"
+        },
+        "0qCZUJSuLyReber6": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "0urTZ2ggGZzXx4zD": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "21Y4fnXtMdIQ0zNg": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "25ADcz6sayrk2264": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "29BZiQUmNboB1Ebn": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "2elmPYTaMSQ1J4JJ": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "2hJ2a5YjbwZWWYrd": {
+          "folder": "VCNpkcswFk2piTgu"
+        },
+        "2hdBYV1uH62i4csv": {
+          "folder": "uonS7Zbj6DL0rYJ1"
+        },
+        "3pnK66EDBJXs5hai": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "4Cd7Dknee2WjReOo": {
+          "folder": "VCNpkcswFk2piTgu"
+        },
+        "4K8ai0xrndckUr0e": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "4QBQvmOTtqeH4gUS": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "4s01nHFKVKTEZd3B": {
+          "folder": "VCNpkcswFk2piTgu"
+        },
+        "5qTyjz1aZVqrQlut": {
+          "folder": "uonS7Zbj6DL0rYJ1"
+        },
+        "5vIukO3mtUXaLy7G": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "5ywbKOuJ7dRkuac0": {
+          "folder": "LNF6YFUzGwV5qhoL"
+        },
+        "6QqNTTDzdkqYRttW": {
+          "folder": "8X6xmccMY9jvbFAh"
+        },
+        "6SogQian0pqK2DIV": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "6snqiJEmmAXtE6lW": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "6zjMJEZOeDC5Z68G": {
+          "folder": "fwWcFTLsmqVGPM7B"
+        },
+        "70w0XqGKEernlb6f": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "769B469sqx6FXPfn": {
+          "folder": "7rBeqEQWvYkLtN6J"
+        },
+        "7G8beOBs6V4E3PXJ": {
+          "folder": "fwWcFTLsmqVGPM7B"
+        },
+        "7N3TrPYcO9cNNgsd": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "7QrsbofccMOE1YsF": {
+          "folder": "VCNpkcswFk2piTgu"
+        },
+        "7dlIuK5XNRdi8IFU": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "7fUGyC5jt2u20mjs": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "8BFuW6timifRDI3u": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "8Zyc8e60wzrC0AAi": {
+          "folder": "uonS7Zbj6DL0rYJ1"
+        },
+        "8lK53VidqWiIpseW": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "8tZewzwHYmAYMfxG": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "8uvnXuEdOZTitbgc": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "9AzTzNF9yVMsGcpC": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "9CAkY3SQjQxRTlNJ": {
+          "folder": "7rBeqEQWvYkLtN6J"
+        },
+        "9chPZw59vJ4dKjaC": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "9iZhTYysrv5QaRAL": {
+          "folder": "LNF6YFUzGwV5qhoL"
+        },
+        "9rAN3doTsoqG0Vih": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "A9QGISjhQq3w9uhK": {
+          "folder": "uonS7Zbj6DL0rYJ1"
+        },
+        "AMxngrqWtoeUGVt4": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "AVq36qlbbEupids8": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "AcL9KS6PCEl3NRyV": {
+          "folder": "uonS7Zbj6DL0rYJ1"
+        },
+        "Af9lywXZb4jSg3Go": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "AyhuzfJxwZGIKhsI": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "BJDcsaKX4rNkOetn": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "BWMij7uxEbvyrA4z": {
+          "folder": "uonS7Zbj6DL0rYJ1"
+        },
+        "Bjewc1ehUeeQTnXs": {
+          "folder": "uonS7Zbj6DL0rYJ1"
+        },
+        "BmkeLC0U7pWYTmH0": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "BnZHzyuGLyPqrA4K": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "CO138OlIIzhkoori": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "CaKGc16UUiVO9NJY": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "DQtxITVRh2pd8hxp": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "Dk3jOsooVXua0GSi": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "EDYwxeZKY90zq2Nx": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "EgwOsWGCr4zFCqlU": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "EhIolRLkPSsRoRLl": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "EkSz6Ky4ycv2SSi7": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "FXHBR7QAnqqTWl2f": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "FaPOAjXnBXWLjQBl": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "FiWEly2b6xLssXTQ": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "GGIp6i3pbvnkp9VW": {
+          "folder": "8X6xmccMY9jvbFAh"
+        },
+        "H0YxLOodgGKBTQck": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "H4cGoQW1d6dvWrB6": {
+          "folder": "uonS7Zbj6DL0rYJ1"
+        },
+        "HRowgW9PxG7ap7JP": {
+          "folder": "uonS7Zbj6DL0rYJ1"
+        },
+        "HYJSv2QxaS3c3Jvb": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "HblRPlASKOI73aOE": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "HxOhYpAxqdcyoSje": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "IAbJcyuWfEzJbhF8": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "IT3s7rmQFGNzIfYq": {
+          "folder": "7rBeqEQWvYkLtN6J"
+        },
+        "Isir3duZW3XqMtyU": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "ItimnREThkG9dR4P": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "J9MK0AIaTbvd5oF6": {
+          "folder": "7rBeqEQWvYkLtN6J"
+        },
+        "K884HpZT9sZ28nqO": {
+          "folder": "LNF6YFUzGwV5qhoL"
+        },
+        "KctE2XqiliGL054j": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "KdUFJ81k4xUwzdmL": {
+          "folder": "fwWcFTLsmqVGPM7B"
+        },
+        "KrDAJBXWWh48XxgC": {
+          "folder": "uonS7Zbj6DL0rYJ1"
+        },
+        "L1MoarOIAlia1Ti4": {
+          "folder": "7rBeqEQWvYkLtN6J"
+        },
+        "LhKJZ1s73CaHghvt": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "M15Fg1Wdl047rD8L": {
+          "folder": "LNF6YFUzGwV5qhoL"
+        },
+        "MQV1cMMZQZnyzZx2": {
+          "folder": "uonS7Zbj6DL0rYJ1"
+        },
+        "MZtveReSuCj0eEDA": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "MoCFzp8mXWvBOxgL": {
+          "folder": "uonS7Zbj6DL0rYJ1"
+        },
+        "MoiYSfJRPHu7SZCQ": {
+          "folder": "7rBeqEQWvYkLtN6J"
+        },
+        "Neriv2FSubZWLTTq": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "Ox4yptGb9pIxBxk5": {
+          "folder": "8X6xmccMY9jvbFAh"
+        },
+        "PFUozVSLLO2MLjA1": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "PinFSQuQvxqaobSf": {
+          "folder": "uonS7Zbj6DL0rYJ1"
+        },
+        "Qi8gXIjgUSsNLf1Z": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "QolNfSUkezLoAcky": {
+          "folder": "7rBeqEQWvYkLtN6J"
+        },
+        "R8L5ZeyfYdK2G3qy": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "RKjHcjn71lPT06Rj": {
+          "folder": "8X6xmccMY9jvbFAh"
+        },
+        "RWJrupj9seau0w31": {
+          "folder": "7rBeqEQWvYkLtN6J"
+        },
+        "SJa0gHlkDLXGA1Kz": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "SQakHYxBYiPbHi3i": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "SgjJMBgc85aswvhm": {
+          "folder": "7rBeqEQWvYkLtN6J"
+        },
+        "T2V8bJAbtwYlvOPT": {
+          "folder": "uonS7Zbj6DL0rYJ1"
+        },
+        "TBb0fPkva4EPBn9W": {
+          "folder": "fwWcFTLsmqVGPM7B"
+        },
+        "TFBXbxzcvuPcPCY7": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "TLx7hxFsMrlI5cUs": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "TMpP9Zppd14MNPwe": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "TepA5f5OV0ZxlPza": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "TizGrV1DZgCr6zJE": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "TkIHEyN4Ndet5JX1": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "U1IWLLQeCXVPAo5C": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "UBqjWR96AHSKilMP": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "UlL4mHSgBW3nYh2a": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "VDXhEK2KWgCGt2SV": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "VkvYRSrcObPz0D7z": {
+          "folder": "fwWcFTLsmqVGPM7B"
+        },
+        "VlzGxkiCI1q4aa5c": {
+          "folder": "uonS7Zbj6DL0rYJ1"
+        },
+        "VolhFfiQ1sDycqNt": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "Vy8VtrIWbvJrHzg0": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "WDftUsNxdABIhk4O": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "WEaLo54C3fOeRomT": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "WVAWy4XCobfFdSeR": {
+          "folder": "uonS7Zbj6DL0rYJ1"
+        },
+        "X9gMKwTIqt78pRwU": {
+          "folder": "7rBeqEQWvYkLtN6J"
+        },
+        "XOR3LT02nGwRw8Cc": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "XvvHQ8amxyhTaORs": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "YKEauvsS7QRvDKFQ": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "YRcG9dzmzLvdEKPc": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "YTRf8aiEvED9gwYF": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "YlF95ajdNcoPH0EB": {
+          "folder": "8X6xmccMY9jvbFAh"
+        },
+        "Ymuuf4HyF8t9h13M": {
+          "folder": "uonS7Zbj6DL0rYJ1"
+        },
+        "Ysoz4nQcEe9Vckv6": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "aJ9ZQtevOQaMyWDO": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "aR4Yg3dEL5FdEW0q": {
+          "folder": "uonS7Zbj6DL0rYJ1"
+        },
+        "aWJRA4gUyJLviOcb": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "ab5Ol9OFI1bgHmbV": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "amfDBNVcLgd2maYo": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "awdCSBTUTRqaGFM8": {
+          "folder": "uonS7Zbj6DL0rYJ1"
+        },
+        "d2LzU8hNCH97njsK": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "deWTeeNXk6B75Ko2": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "eDTA7JOUB5XTiRbI": {
+          "folder": "8X6xmccMY9jvbFAh"
+        },
+        "efk3W6z1CMAA8NrB": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "eh02s8MmaSLPDAMY": {
+          "folder": "8X6xmccMY9jvbFAh"
+        },
+        "erQvZYGF2HQB2QEB": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "erSqxXirN1npr834": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "erX8o1o0IcXHTX2r": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "fIrReaJPxcCObh05": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "fSGA02E0zcCfA6C7": {
+          "folder": "8X6xmccMY9jvbFAh"
+        },
+        "fUkza08rg5nl8XET": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "g58kYoamjqm9WIJq": {
+          "folder": "LNF6YFUzGwV5qhoL"
+        },
+        "gCRiirLG9h9yxKzp": {
+          "folder": "uonS7Zbj6DL0rYJ1"
+        },
+        "gCnCMl8nQVDdgsFj": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "gdCHAYJjNXcjdxsX": {
+          "folder": "8X6xmccMY9jvbFAh"
+        },
+        "gjtcCTmRPxTL4oAL": {
+          "folder": "VCNpkcswFk2piTgu"
+        },
+        "h3yuJDWnixliXeBG": {
+          "folder": "VCNpkcswFk2piTgu"
+        },
+        "hRXoLcdkE97BBJlL": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "hRuxOzVGn2czCxHg": {
+          "folder": "8X6xmccMY9jvbFAh"
+        },
+        "ivuGhpoG9e9fN3Ks": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "jAy9klfNkrQuL1Ru": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "jVXLYH6RexF1SUnP": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "jg9aBz9Jme3W5Mfi": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "jrFIFLhyOYwcyMUl": {
+          "folder": "7rBeqEQWvYkLtN6J"
+        },
+        "juO2goU5t5n0i7Xb": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "jxTsO0vrf53pCxCb": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "jye5iBx4DNdOtqfB": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "kIxfFhzCZIBsn2Y7": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "kWVF7ciQmvzs9LxV": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "kkE4Yt01G38yFGwA": {
+          "folder": "LNF6YFUzGwV5qhoL"
+        },
+        "klWLo0BI8V7lUkrd": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "l6iiqW4XQ7C7rdPa": {
+          "folder": "LNF6YFUzGwV5qhoL"
+        },
+        "lFmeSv4eJBnoODzG": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "lN4K2kCeInZf6wIL": {
+          "folder": "uonS7Zbj6DL0rYJ1"
+        },
+        "lQQZZ46r7KYujIWs": {
+          "folder": "uonS7Zbj6DL0rYJ1"
+        },
+        "lRhNbgNbAQiPkO4w": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "lvE2Z9UrcqBPSCYC": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "mTCkJbatTseLJ0QL": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "mY6RyN2rn7h6uaeB": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "miQuUfezjlRKNRyp": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "mqw3beNHRdw7qih5": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "n5Bd11UJlw3h4TUN": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "nGlyGodgPB9Pkbmf": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "nW5qFb9xhneMwxsF": {
+          "folder": "fwWcFTLsmqVGPM7B"
+        },
+        "oagaHJdFVzKVuhyx": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "okPRj8ixa55d9ETF": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "orISaVdapDMJsCJI": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "oxYPBR9zZdyBSAQL": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "pGDlyeqgEQpmyXgo": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "pu2OkOWm15zEqWzz": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "roA3bgpj0F8pWsL6": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "s0mBvaAbe6PLUPZb": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "sABssWnXtXiBn3kS": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "sGnHloIvMJwcmfSJ": {
+          "folder": "8X6xmccMY9jvbFAh"
+        },
+        "sVIALrzjX22wUef9": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "scVTPVyDDbli4WZL": {
+          "folder": "VCNpkcswFk2piTgu"
+        },
+        "tJub0gWg0ra3KmCU": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "tRj53wr26l4JCtjB": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "twLaBj2HdhL5cC4v": {
+          "folder": "VCNpkcswFk2piTgu"
+        },
+        "uHClSevjSROgA0iL": {
+          "folder": "LNF6YFUzGwV5qhoL"
+        },
+        "uflB9xOi4e9rlbdc": {
+          "folder": "fwWcFTLsmqVGPM7B"
+        },
+        "umOvfObukES6LRvT": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "vdRsYrOg7AEUOY1B": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "vwvprQOKH9Rtti4b": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "wZlAownYMsDtEDEj": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "xQ9JREArZkDHi5g0": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "xvMebzMBlcfjWGEa": {
+          "folder": "uonS7Zbj6DL0rYJ1"
+        },
+        "xzX2um8gc1xonixU": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "y5J2E2PKlgJVqzV0": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "yD8HN0IqfpNPwHaS": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "yeEUFcS607PPA1Y0": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        },
+        "yqQHzGAY57NjGDTd": {
+          "folder": "8X6xmccMY9jvbFAh"
+        },
+        "zBLAGOs47AWb20a8": {
+          "folder": "fwWcFTLsmqVGPM7B"
+        },
+        "zPLhsJUl4X8UlnT7": {
+          "folder": "uonS7Zbj6DL0rYJ1"
+        },
+        "zaHNTPP1nVT8EEYL": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "zcn4bYbkz5N4PZJv": {
+          "folder": "o8W3vHYG6Tv7SgNp"
+        },
+        "zykgcP6A9NUsu0dx": {
+          "folder": "RFCJ1pCspg0uKAp9"
+        }
+      }
+    },
+    "wfrp4e-up-in-arms.tables": {
+      "documentName": "RollTable",
+      "folders": {
+        "IQmBeG9CO09ouMen": {
+          "sourceName": "Criticals",
+          "name": "Критические травмы",
+          "parent": null,
+          "sourceNames": []
+        },
+        "lPwrIEntpaTbP448": {
+          "sourceName": "Hireling",
+          "name": "Наёмники",
+          "parent": null,
+          "sourceNames": []
+        },
+        "vvElJLX5kpGyiNip": {
+          "sourceName": "Job",
+          "name": "Работа",
+          "parent": null,
+          "sourceNames": []
+        }
+      },
+      "documents": {
+        "8c2yHMHzGNE7ly8Q": {
+          "folder": "IQmBeG9CO09ouMen"
+        },
+        "JPS2HmX63aYQQyBB": {
+          "folder": "IQmBeG9CO09ouMen"
+        },
+        "QKgYkElhihBHTTfh": {
+          "folder": "IQmBeG9CO09ouMen"
+        },
+        "REVy7IfaFjMXv45K": {
+          "folder": null
+        },
+        "SSfxDDBlUvBjmmvB": {
+          "folder": "vvElJLX5kpGyiNip"
+        },
+        "SURXldLLnQ8Fg9Ko": {
+          "folder": "vvElJLX5kpGyiNip"
+        },
+        "U5d5cHQ5gCRHkJXL": {
+          "folder": "IQmBeG9CO09ouMen"
+        },
+        "Wa9WKuv28FlrQmcw": {
+          "folder": "lPwrIEntpaTbP448"
+        },
+        "jOb65cpRUyokmSj4": {
+          "folder": null
+        },
+        "jUFAj5Ce88f7IGey": {
+          "folder": "vvElJLX5kpGyiNip"
+        },
+        "qNLaEddW9poR1fMy": {
+          "folder": "IQmBeG9CO09ouMen"
+        },
+        "sUSNlR4s6FZVVlTB": {
+          "folder": "lPwrIEntpaTbP448"
+        },
+        "v0OxdvLz4iAzwlDR": {
+          "folder": "lPwrIEntpaTbP448"
+        },
+        "yxphiHiwYkLfYpWG": {
+          "folder": "lPwrIEntpaTbP448"
+        }
+      }
+    },
+    "wfrp4e-dwarfs.actors": {
+      "documentName": "Actor",
+      "folders": {
+        "HCKIzMymFloYqUuc": {
+          "sourceName": "Steamcraft",
+          "name": "Паровые машины",
+          "parent": "y22ZJh99sfpIXjip",
+          "sourceNames": []
+        },
+        "HEw3Pb3nZ2r8fZUC": {
+          "sourceName": "Dwarf-Focussed Campaigns",
+          "name": "Кампании о гномах",
+          "parent": null,
+          "sourceNames": []
+        },
+        "MjTiSjerRuKo3Xp2": {
+          "sourceName": "Skycraft",
+          "name": "Воздушные суда",
+          "parent": "y22ZJh99sfpIXjip",
+          "sourceNames": []
+        },
+        "aoJsyHuqQRTigvfp": {
+          "sourceName": "Watercraft",
+          "name": "Водные суда",
+          "parent": "y22ZJh99sfpIXjip",
+          "sourceNames": []
+        },
+        "o21kCTC3qVtLRCm2": {
+          "sourceName": "Skaven in the Grey Mountains",
+          "name": "Скавены в Серых горах",
+          "parent": null,
+          "sourceNames": []
+        },
+        "tlesfYlnXdYhGgn1": {
+          "sourceName": "Lords of Stone and Steel",
+          "name": "Владыки камня и стали",
+          "parent": null,
+          "sourceNames": []
+        },
+        "y22ZJh99sfpIXjip": {
+          "sourceName": "Dwarf Players Guide",
+          "name": "Гномы: руководство игрока",
+          "parent": null,
+          "sourceNames": []
+        }
+      },
+      "documents": {
+        "2mNFiU7b97xoMU7l": {
+          "folder": "MjTiSjerRuKo3Xp2"
+        },
+        "4diD1tQDrvGTqBrz": {
+          "folder": "tlesfYlnXdYhGgn1"
+        },
+        "876p1V4YrvyTDSdf": {
+          "folder": "aoJsyHuqQRTigvfp"
+        },
+        "BNXuPiQHB7hnfaoM": {
+          "folder": "tlesfYlnXdYhGgn1"
+        },
+        "G9SOQVwMbtkYvZaN": {
+          "folder": "o21kCTC3qVtLRCm2"
+        },
+        "GOWJGKcZCaqYUsXf": {
+          "folder": "tlesfYlnXdYhGgn1"
+        },
+        "GehWQYPD6R9YDKOO": {
+          "folder": "HCKIzMymFloYqUuc"
+        },
+        "Jsj4Io0hp0Qp7R5u": {
+          "folder": "HEw3Pb3nZ2r8fZUC"
+        },
+        "Lpf71KarfWHErTLH": {
+          "folder": "o21kCTC3qVtLRCm2"
+        },
+        "NoEyipqMm7I9rezt": {
+          "folder": "aoJsyHuqQRTigvfp"
+        },
+        "OyE5DasUN1qQpCPU": {
+          "folder": "o21kCTC3qVtLRCm2"
+        },
+        "QSJdXLVtxEaYKW42": {
+          "folder": "tlesfYlnXdYhGgn1"
+        },
+        "RorKlApAarIGShk9": {
+          "folder": "MjTiSjerRuKo3Xp2"
+        },
+        "U6VMoeZOxFpFiUoQ": {
+          "folder": "HEw3Pb3nZ2r8fZUC"
+        },
+        "VTc1Q4RfBdDcvOL9": {
+          "folder": "tlesfYlnXdYhGgn1"
+        },
+        "WRUSTtvIua6BPEFf": {
+          "folder": "HEw3Pb3nZ2r8fZUC"
+        },
+        "YBap2SdTac1i6dpX": {
+          "folder": "aoJsyHuqQRTigvfp"
+        },
+        "ZXbw58B3qRbPQeFV": {
+          "folder": "MjTiSjerRuKo3Xp2"
+        },
+        "clP5J4O8uPliZabR": {
+          "folder": "tlesfYlnXdYhGgn1"
+        },
+        "cv3J5LOjkhxKYJLA": {
+          "folder": "aoJsyHuqQRTigvfp"
+        },
+        "d6lhHEhIWeluk4Dt": {
+          "folder": "HCKIzMymFloYqUuc"
+        },
+        "gKX4ACCnmuuNdA4y": {
+          "folder": "aoJsyHuqQRTigvfp"
+        },
+        "gj6xdlbMIfdK0oFc": {
+          "folder": "tlesfYlnXdYhGgn1"
+        },
+        "h45L9Y9OJjWc7vui": {
+          "folder": "tlesfYlnXdYhGgn1"
+        },
+        "iFyte9f4nhynwMgL": {
+          "folder": "HEw3Pb3nZ2r8fZUC"
+        },
+        "iXP4uWVMVu242ogJ": {
+          "folder": "HEw3Pb3nZ2r8fZUC"
+        },
+        "ljxJAmjKO7CIV2Gv": {
+          "folder": "MjTiSjerRuKo3Xp2"
+        },
+        "lp0EbwOB7oPPyOzj": {
+          "folder": "tlesfYlnXdYhGgn1"
+        },
+        "o3LzCTJSTIQIWyJX": {
+          "folder": "o21kCTC3qVtLRCm2"
+        },
+        "r3yPPM2qiJtZMI2o": {
+          "folder": "aoJsyHuqQRTigvfp"
+        },
+        "rO10krnUhBt0LUw4": {
+          "folder": "tlesfYlnXdYhGgn1"
+        },
+        "s2m84hhPw0zJGW8K": {
+          "folder": "MjTiSjerRuKo3Xp2"
+        },
+        "swGrfF8DqkT8Vr8L": {
+          "folder": "MjTiSjerRuKo3Xp2"
+        },
+        "u3Hf0mkQA0NRaxuj": {
+          "folder": "HEw3Pb3nZ2r8fZUC"
+        },
+        "uxjCgfxUXOCmTVav": {
+          "folder": "tlesfYlnXdYhGgn1"
+        },
+        "v5UbUNA2BfDGGENw": {
+          "folder": "o21kCTC3qVtLRCm2"
+        },
+        "v8jZZYrrWsVy3NqU": {
+          "folder": "aoJsyHuqQRTigvfp"
+        },
+        "yRfCkYGhZXwK6YDY": {
+          "folder": "tlesfYlnXdYhGgn1"
+        }
+      }
+    },
+    "wfrp4e-dwarfs.items": {
+      "documentName": "Item",
+      "folders": {
+        "0qrAhWCTcqW0U5JQ": {
+          "sourceName": "Engineering Runes",
+          "name": "Инженерные руны",
+          "parent": "8eXRTwJxcDexCNyg",
+          "sourceNames": []
+        },
+        "7gS8Diftm6TpjY5t": {
+          "sourceName": "Dwarf Engineer",
+          "name": "Гном-инженер",
+          "parent": "LoDj2pZu2HqCntjV",
+          "sourceNames": []
+        },
+        "8eXRTwJxcDexCNyg": {
+          "sourceName": "Runes",
+          "name": "Руны",
+          "parent": null,
+          "sourceNames": []
+        },
+        "A4hzTmlXBdw0rqeA": {
+          "sourceName": "Weapon Runes",
+          "name": "Руны оружия",
+          "parent": "8eXRTwJxcDexCNyg",
+          "sourceNames": []
+        },
+        "BAV8ceckN1UukMBl": {
+          "sourceName": "Dwarf Lawyer",
+          "name": "Гном-законник",
+          "parent": "LoDj2pZu2HqCntjV",
+          "sourceNames": []
+        },
+        "CafFatgg1qGkGdmE": {
+          "sourceName": "Dwarf Slayer",
+          "name": "Гном-убийца чудовищ",
+          "parent": "LoDj2pZu2HqCntjV",
+          "sourceNames": []
+        },
+        "EEbSjSd8T0Ifs3Ep": {
+          "sourceName": "Melee Weapons",
+          "name": "Оружие ближнего боя",
+          "parent": "tkjtfI085uSCSLDq",
+          "sourceNames": []
+        },
+        "FRvdeXCSbBkwOR6P": {
+          "sourceName": "Armour Runes",
+          "name": "Руны брони",
+          "parent": "8eXRTwJxcDexCNyg",
+          "sourceNames": []
+        },
+        "FWFmFZyh1aJuMfh1": {
+          "sourceName": "Hearth Priest",
+          "name": "Жрец Очага",
+          "parent": "WLqjuUShlt0tg0GN",
+          "sourceNames": []
+        },
+        "JuBK5ev7DoV4dXTK": {
+          "sourceName": "Forge Priest",
+          "name": "Жрец Кузни",
+          "parent": "WLqjuUShlt0tg0GN",
+          "sourceNames": []
+        },
+        "KeYAF7VAvTHeO292": {
+          "sourceName": "Protection Runes",
+          "name": "Защитные руны",
+          "parent": "8eXRTwJxcDexCNyg",
+          "sourceNames": []
+        },
+        "LoDj2pZu2HqCntjV": {
+          "sourceName": "Career Updates",
+          "name": "Изменения карьер",
+          "parent": "dn0BjzOixNGRvNp9",
+          "sourceNames": []
+        },
+        "MVQTQvXB0QUWSiaD": {
+          "sourceName": "Siege Weapons",
+          "name": "Осадные орудия",
+          "parent": "kcfom0qII8YJgmkj",
+          "sourceNames": []
+        },
+        "MXlrC31HftQjcHp1": {
+          "sourceName": "Ancestral Heirlooms",
+          "name": "Родовые реликвии",
+          "parent": "tkjtfI085uSCSLDq",
+          "sourceNames": []
+        },
+        "N8n8tIFVPDJ5GanN": {
+          "sourceName": "Lighting",
+          "name": "Освещение",
+          "parent": "tkjtfI085uSCSLDq",
+          "sourceNames": []
+        },
+        "OLtZip6EAhUd3WY2": {
+          "sourceName": "Runic Talismans",
+          "name": "Руны-талисманы",
+          "parent": "8eXRTwJxcDexCNyg",
+          "sourceNames": []
+        },
+        "Odg0tyglmJk5twEA": {
+          "sourceName": "Lords of Stone and Steel",
+          "name": "Владыки камня и стали",
+          "parent": null,
+          "sourceNames": []
+        },
+        "Trn1tXCJDZh6f1DD": {
+          "sourceName": "Dwarf Miner",
+          "name": "Гном-рудокоп",
+          "parent": "LoDj2pZu2HqCntjV",
+          "sourceNames": []
+        },
+        "U9XXjfwkHUMQuyWm": {
+          "sourceName": "Runesmith",
+          "name": "Рунный кователь",
+          "parent": "WLqjuUShlt0tg0GN",
+          "sourceNames": []
+        },
+        "WLqjuUShlt0tg0GN": {
+          "sourceName": "Dwarf Careers",
+          "name": "Гномьи карьеры",
+          "parent": "dn0BjzOixNGRvNp9",
+          "sourceNames": []
+        },
+        "XtO16CEXcuXXPcWR": {
+          "sourceName": "Runescribe",
+          "name": "Рунотёс",
+          "parent": "WLqjuUShlt0tg0GN",
+          "sourceNames": []
+        },
+        "dn0BjzOixNGRvNp9": {
+          "sourceName": "Careers",
+          "name": "Карьеры",
+          "parent": null,
+          "sourceNames": []
+        },
+        "eXcP31TYmqzEaVfG": {
+          "sourceName": "Ranged Weapons",
+          "name": "Дистанционное оружие",
+          "parent": "tkjtfI085uSCSLDq",
+          "sourceNames": []
+        },
+        "ehSX10FOhERhQduB": {
+          "sourceName": "Hammerer",
+          "name": "Молотобоец",
+          "parent": "WLqjuUShlt0tg0GN",
+          "sourceNames": []
+        },
+        "fizcBKdALlgNnklG": {
+          "sourceName": "Skills",
+          "name": "Навыки",
+          "parent": "dn0BjzOixNGRvNp9",
+          "sourceNames": []
+        },
+        "jEEO82Jvu9FhQwa7": {
+          "sourceName": "Doom Priest",
+          "name": "Жрец Рока",
+          "parent": "WLqjuUShlt0tg0GN",
+          "sourceNames": []
+        },
+        "jePEOE0qTzsQzDej": {
+          "sourceName": "Installed Weapons",
+          "name": "Установленное вооружение",
+          "parent": "kcfom0qII8YJgmkj",
+          "sourceNames": []
+        },
+        "k7Fld4dn6Daq6R3u": {
+          "sourceName": "Thane",
+          "name": "Тан",
+          "parent": "WLqjuUShlt0tg0GN",
+          "sourceNames": []
+        },
+        "kcfom0qII8YJgmkj": {
+          "sourceName": "Artillery",
+          "name": "Артиллерия",
+          "parent": "tkjtfI085uSCSLDq",
+          "sourceNames": []
+        },
+        "l7LfXG5xjrYmVUsh": {
+          "sourceName": "Dwarf Messenger",
+          "name": "Гном-посыльный",
+          "parent": "LoDj2pZu2HqCntjV",
+          "sourceNames": []
+        },
+        "nXTriVThlfQvYoW5": {
+          "sourceName": "Brewer",
+          "name": "Пивовар",
+          "parent": "WLqjuUShlt0tg0GN",
+          "sourceNames": []
+        },
+        "nYG8lpkhLKByyl2k": {
+          "sourceName": "Karak Ranger",
+          "name": "Егерь карака",
+          "parent": "WLqjuUShlt0tg0GN",
+          "sourceNames": []
+        },
+        "ndnVOenUUeC58BMB": {
+          "sourceName": "Armour",
+          "name": "Броня",
+          "parent": "tkjtfI085uSCSLDq",
+          "sourceNames": []
+        },
+        "ntC4adH1lbJwe9v4": {
+          "sourceName": "Tools and Materials",
+          "name": "Инструменты и материалы",
+          "parent": "tkjtfI085uSCSLDq",
+          "sourceNames": []
+        },
+        "s7vfZNcyHGi0hNz8": {
+          "sourceName": "Dwarf Soldier",
+          "name": "Гном-солдат",
+          "parent": "LoDj2pZu2HqCntjV",
+          "sourceNames": []
+        },
+        "terVQGvFEcAB6ePP": {
+          "sourceName": "Ironbreaker",
+          "name": "Железолом",
+          "parent": "WLqjuUShlt0tg0GN",
+          "sourceNames": []
+        },
+        "tkjtfI085uSCSLDq": {
+          "sourceName": "Steel and Fire",
+          "name": "Сталь и огонь",
+          "parent": null,
+          "sourceNames": []
+        },
+        "tluTULRx5Fd418tH": {
+          "sourceName": "Talents",
+          "name": "Таланты",
+          "parent": "dn0BjzOixNGRvNp9",
+          "sourceNames": []
+        },
+        "uFhavgNhQliEVaaN": {
+          "sourceName": "Dwarf Artisan",
+          "name": "Гном-ремесленник",
+          "parent": "LoDj2pZu2HqCntjV",
+          "sourceNames": []
+        }
+      },
+      "documents": {
+        "05pOwP11CqdkxgFr": {
+          "folder": "A4hzTmlXBdw0rqeA"
+        },
+        "0DN7Tse8NOVtJYCj": {
+          "folder": "dn0BjzOixNGRvNp9"
+        },
+        "0Mb8vjTBIj8sM8TB": {
+          "folder": "nYG8lpkhLKByyl2k"
+        },
+        "0QA5Rs4scR22V2F6": {
+          "folder": "tluTULRx5Fd418tH"
+        },
+        "0VjOjuel7YLSPZtK": {
+          "folder": "nXTriVThlfQvYoW5"
+        },
+        "0a0Z3QtvcsoYYqiU": {
+          "folder": "MVQTQvXB0QUWSiaD"
+        },
+        "0aMHxSwv90z7x9QQ": {
+          "folder": "uFhavgNhQliEVaaN"
+        },
+        "15PJyMHFR97mlQlm": {
+          "folder": "eXcP31TYmqzEaVfG"
+        },
+        "1WvebaZVwfqZsw2B": {
+          "folder": "ndnVOenUUeC58BMB"
+        },
+        "1gm7oHRUbY9GlrXe": {
+          "folder": "KeYAF7VAvTHeO292"
+        },
+        "1tuMaMzn9ZZLSq3p": {
+          "folder": "OLtZip6EAhUd3WY2"
+        },
+        "1vEIFNv3CkGVbq6V": {
+          "folder": "tluTULRx5Fd418tH"
+        },
+        "30Igzfaa48RwZa0s": {
+          "folder": "jEEO82Jvu9FhQwa7"
+        },
+        "34DkV1kMPZ1nvUPZ": {
+          "folder": null
+        },
+        "3At8dWiE5AjHWAyJ": {
+          "folder": "A4hzTmlXBdw0rqeA"
+        },
+        "3HgTI01PUyEKn6GM": {
+          "folder": "KeYAF7VAvTHeO292"
+        },
+        "4G7GBJm4JQ6osfJs": {
+          "folder": "tluTULRx5Fd418tH"
+        },
+        "4SFSXeXMWSzSgmJk": {
+          "folder": "ntC4adH1lbJwe9v4"
+        },
+        "5LQ36EwLMCA8m036": {
+          "folder": "0qrAhWCTcqW0U5JQ"
+        },
+        "5Oss42ItrQjGToEv": {
+          "folder": "jEEO82Jvu9FhQwa7"
+        },
+        "5RS4dmtb4SYoKZ0E": {
+          "folder": "eXcP31TYmqzEaVfG"
+        },
+        "6HJb26ddZAh4UDYc": {
+          "folder": "OLtZip6EAhUd3WY2"
+        },
+        "6VGmO6qw5OfUuzUL": {
+          "folder": "KeYAF7VAvTHeO292"
+        },
+        "6qAEy9stdEEUVM0Y": {
+          "folder": "FRvdeXCSbBkwOR6P"
+        },
+        "6qPDQ5u6XcKIM8qp": {
+          "folder": "EEbSjSd8T0Ifs3Ep"
+        },
+        "71oOpmM0ignTOHg6": {
+          "folder": "ndnVOenUUeC58BMB"
+        },
+        "7DrEyqkdtDOosPtP": {
+          "folder": "KeYAF7VAvTHeO292"
+        },
+        "7XA6UXtotqb3mjbW": {
+          "folder": "MVQTQvXB0QUWSiaD"
+        },
+        "7ZZKsBl85pnKF4F8": {
+          "folder": "OLtZip6EAhUd3WY2"
+        },
+        "7h9L4p50azHlUoDH": {
+          "folder": "EEbSjSd8T0Ifs3Ep"
+        },
+        "87szhAMbVgJ1Q3Th": {
+          "folder": "EEbSjSd8T0Ifs3Ep"
+        },
+        "8F3qLVn9HU607J0G": {
+          "folder": "KeYAF7VAvTHeO292"
+        },
+        "8US82tSA79TeANeN": {
+          "folder": "eXcP31TYmqzEaVfG"
+        },
+        "8lybzOkmyJ0qzFEb": {
+          "folder": "BAV8ceckN1UukMBl"
+        },
+        "8mLhILaSLbGY76KQ": {
+          "folder": "jePEOE0qTzsQzDej"
+        },
+        "8u70bpoqOQrAXrXg": {
+          "folder": "MVQTQvXB0QUWSiaD"
+        },
+        "8wCg3QQHrJIIl6tV": {
+          "folder": "eXcP31TYmqzEaVfG"
+        },
+        "9DaeMgvC0C1NTuGL": {
+          "folder": "ntC4adH1lbJwe9v4"
+        },
+        "9L9I5bHLJabDPfUk": {
+          "folder": "7gS8Diftm6TpjY5t"
+        },
+        "9kxMveu6xf58QF87": {
+          "folder": "nYG8lpkhLKByyl2k"
+        },
+        "9nltX1RnFc9JBOMP": {
+          "folder": "FWFmFZyh1aJuMfh1"
+        },
+        "9qPm6erkh2GAuadB": {
+          "folder": "FRvdeXCSbBkwOR6P"
+        },
+        "A4AHJtsWvRc7IbxS": {
+          "folder": "JuBK5ev7DoV4dXTK"
+        },
+        "A83Kixobd70VKBnl": {
+          "folder": "tluTULRx5Fd418tH"
+        },
+        "ALfoy80HaKJvPfj6": {
+          "folder": "fizcBKdALlgNnklG"
+        },
+        "Ars0LeKylvhYRnyy": {
+          "folder": "ehSX10FOhERhQduB"
+        },
+        "CAu7MJq2gRjDiwOV": {
+          "folder": null
+        },
+        "D3hlQSDCe7irzYID": {
+          "folder": "nXTriVThlfQvYoW5"
+        },
+        "DH7vbjwwY6vRjd7t": {
+          "folder": "A4hzTmlXBdw0rqeA"
+        },
+        "DPwcLHeOq0VatKPw": {
+          "folder": "KeYAF7VAvTHeO292"
+        },
+        "DQaPn5HmLL5EVdWT": {
+          "folder": "terVQGvFEcAB6ePP"
+        },
+        "Dh8qy6svw2eSjSbA": {
+          "folder": "eXcP31TYmqzEaVfG"
+        },
+        "Esar0t1MP8UMr6UE": {
+          "folder": "A4hzTmlXBdw0rqeA"
+        },
+        "Ex8ikCDSxk25BMQX": {
+          "folder": "KeYAF7VAvTHeO292"
+        },
+        "F8ApbvGxY2SqQcQC": {
+          "folder": "Odg0tyglmJk5twEA"
+        },
+        "FA0kQOP4VhVrXmlk": {
+          "folder": "A4hzTmlXBdw0rqeA"
+        },
+        "FAXygJrbSrHr1xr4": {
+          "folder": "tluTULRx5Fd418tH"
+        },
+        "FE1KWljjRto8W73O": {
+          "folder": "eXcP31TYmqzEaVfG"
+        },
+        "G8zFtJhsPAQ20H7K": {
+          "folder": "tluTULRx5Fd418tH"
+        },
+        "GCZuW5n7l0WsjAV4": {
+          "folder": "OLtZip6EAhUd3WY2"
+        },
+        "GI8r9LegLhNb4SnQ": {
+          "folder": "FWFmFZyh1aJuMfh1"
+        },
+        "GVHuPg8B8RjTeZy6": {
+          "folder": "tluTULRx5Fd418tH"
+        },
+        "GZilFUX28X9HCTQQ": {
+          "folder": "ntC4adH1lbJwe9v4"
+        },
+        "Gc4ZvUxPfpslQsAR": {
+          "folder": "MVQTQvXB0QUWSiaD"
+        },
+        "Gdwskr2QCzMCEeV4": {
+          "folder": "tluTULRx5Fd418tH"
+        },
+        "GeqJRUiguqpiHCo2": {
+          "folder": "EEbSjSd8T0Ifs3Ep"
+        },
+        "GsGiR5KrUojeCAfX": {
+          "folder": "tluTULRx5Fd418tH"
+        },
+        "H72iqfLBxLtgNhIf": {
+          "folder": "jePEOE0qTzsQzDej"
+        },
+        "H8NJDzh2Pl6YFjsG": {
+          "folder": "tluTULRx5Fd418tH"
+        },
+        "HXIyeyCITVdkQ25k": {
+          "folder": "s7vfZNcyHGi0hNz8"
+        },
+        "IJzMt8xbrJtBxABY": {
+          "folder": "JuBK5ev7DoV4dXTK"
+        },
+        "INCP6ylM92LLt8Sd": {
+          "folder": "tluTULRx5Fd418tH"
+        },
+        "J8p8YYEyOSCipIPt": {
+          "folder": "OLtZip6EAhUd3WY2"
+        },
+        "JPpC1b4vqHmAzImU": {
+          "folder": "eXcP31TYmqzEaVfG"
+        },
+        "JfmNih20DWQofmGH": {
+          "folder": "KeYAF7VAvTHeO292"
+        },
+        "JrIr6CSJxwHM1ib4": {
+          "folder": "ndnVOenUUeC58BMB"
+        },
+        "JvkzJukqh0si0nvI": {
+          "folder": "k7Fld4dn6Daq6R3u"
+        },
+        "KITb62vZUXgpxPHa": {
+          "folder": "tluTULRx5Fd418tH"
+        },
+        "KTZV6gEmLkJ25tmh": {
+          "folder": "Odg0tyglmJk5twEA"
+        },
+        "KTkIhVBYei2TEiNj": {
+          "folder": "ehSX10FOhERhQduB"
+        },
+        "Kgnm8WzVy1UrfH0W": {
+          "folder": "MVQTQvXB0QUWSiaD"
+        },
+        "KhlfjLqvaFFBP3Wu": {
+          "folder": "0qrAhWCTcqW0U5JQ"
+        },
+        "KjR4PhH0hD4p07sX": {
+          "folder": "U9XXjfwkHUMQuyWm"
+        },
+        "KjoZCb6rZPAsECm6": {
+          "folder": "ntC4adH1lbJwe9v4"
+        },
+        "L5XPqww4xc6llp1y": {
+          "folder": "FRvdeXCSbBkwOR6P"
+        },
+        "Lc2m1nurffdxhziF": {
+          "folder": "N8n8tIFVPDJ5GanN"
+        },
+        "Ld1CDQpkmlvN7xtE": {
+          "folder": "jePEOE0qTzsQzDej"
+        },
+        "LgbF9mqQ7XtN6ZiR": {
+          "folder": "A4hzTmlXBdw0rqeA"
+        },
+        "LvKacTMWlTypaNTK": {
+          "folder": "JuBK5ev7DoV4dXTK"
+        },
+        "MBLASMn39gcJuU4x": {
+          "folder": "A4hzTmlXBdw0rqeA"
+        },
+        "MGmMnDKww0n8Kdnh": {
+          "folder": "CafFatgg1qGkGdmE"
+        },
+        "MY5B75DjYDJucqq4": {
+          "folder": "XtO16CEXcuXXPcWR"
+        },
+        "McRBa9HGHCyArRM6": {
+          "folder": "KeYAF7VAvTHeO292"
+        },
+        "MwrR72MDY2rsuywh": {
+          "folder": "CafFatgg1qGkGdmE"
+        },
+        "N6O4GySdJTe8T3Lw": {
+          "folder": "MVQTQvXB0QUWSiaD"
+        },
+        "NF9nSTV4jIuJKaSX": {
+          "folder": "KeYAF7VAvTHeO292"
+        },
+        "NVHINMVTsRbTYtfO": {
+          "folder": "OLtZip6EAhUd3WY2"
+        },
+        "Nlw38KHDZxQHgFxJ": {
+          "folder": "Odg0tyglmJk5twEA"
+        },
+        "O7mSWACOsvF4pnT9": {
+          "folder": "Odg0tyglmJk5twEA"
+        },
+        "OC2HfW9TDRuEnI3D": {
+          "folder": "XtO16CEXcuXXPcWR"
+        },
+        "On1iUfoCsMJwtR2R": {
+          "folder": "FRvdeXCSbBkwOR6P"
+        },
+        "P0GJ6aqxtTDKOu2M": {
+          "folder": "tluTULRx5Fd418tH"
+        },
+        "P7wUXnxLABwHHRAg": {
+          "folder": "fizcBKdALlgNnklG"
+        },
+        "PmCZ3cAKwf0DVNhc": {
+          "folder": "nYG8lpkhLKByyl2k"
+        },
+        "QXib012MTJjJtYMZ": {
+          "folder": "eXcP31TYmqzEaVfG"
+        },
+        "QbfKrlWVShzTMF2L": {
+          "folder": "A4hzTmlXBdw0rqeA"
+        },
+        "QmijaHD0VMq5qJvK": {
+          "folder": "7gS8Diftm6TpjY5t"
+        },
+        "Qsk05wprfSAl55Bo": {
+          "folder": "BAV8ceckN1UukMBl"
+        },
+        "R1d9ISqi9c4sxlpU": {
+          "folder": "jePEOE0qTzsQzDej"
+        },
+        "R4AW9Z8ysRm2kb0H": {
+          "folder": "tkjtfI085uSCSLDq"
+        },
+        "R4ytAZ6bmgo2m43Z": {
+          "folder": "A4hzTmlXBdw0rqeA"
+        },
+        "RjeALCrsOHPkwf09": {
+          "folder": "fizcBKdALlgNnklG"
+        },
+        "RmWsvJUdUmMt0Ieq": {
+          "folder": "eXcP31TYmqzEaVfG"
+        },
+        "RoxG2PszqgLyvxWH": {
+          "folder": "Trn1tXCJDZh6f1DD"
+        },
+        "SOPkzsrz9Hmtypwt": {
+          "folder": "s7vfZNcyHGi0hNz8"
+        },
+        "SvUCVzPaAEFerBKX": {
+          "folder": "ndnVOenUUeC58BMB"
+        },
+        "Sy0MP0FkhzZs56zp": {
+          "folder": "A4hzTmlXBdw0rqeA"
+        },
+        "T5rJ0gTrdJNHmKhN": {
+          "folder": "MVQTQvXB0QUWSiaD"
+        },
+        "TBwWuY7XaPzfAr2m": {
+          "folder": "ndnVOenUUeC58BMB"
+        },
+        "TMJ41I8Uv75KJAf8": {
+          "folder": "FRvdeXCSbBkwOR6P"
+        },
+        "U7LAgShy42UGqkaO": {
+          "folder": "FRvdeXCSbBkwOR6P"
+        },
+        "UjydDj7L24J1qPpE": {
+          "folder": "0qrAhWCTcqW0U5JQ"
+        },
+        "UwpPNG8gO7lrTmpz": {
+          "folder": "tluTULRx5Fd418tH"
+        },
+        "V7KUhV4Az1wod2Q2": {
+          "folder": "jePEOE0qTzsQzDej"
+        },
+        "VT1V1dp5k4L300Gz": {
+          "folder": "FWFmFZyh1aJuMfh1"
+        },
+        "VjjjPfuvtrKbrNwY": {
+          "folder": "KeYAF7VAvTHeO292"
+        },
+        "WSDtNe2GcnLu3QpK": {
+          "folder": "KeYAF7VAvTHeO292"
+        },
+        "Wm0IPQfgkSUa2EMn": {
+          "folder": "EEbSjSd8T0Ifs3Ep"
+        },
+        "Y1xbqA8GCABTFkWn": {
+          "folder": "terVQGvFEcAB6ePP"
+        },
+        "Y5MDTBs1vHjuelEt": {
+          "folder": "tluTULRx5Fd418tH"
+        },
+        "YKmI0arQPsxptzoI": {
+          "folder": "jEEO82Jvu9FhQwa7"
+        },
+        "YY23h2Sp5gPyBthI": {
+          "folder": "N8n8tIFVPDJ5GanN"
+        },
+        "YbGCjbxbht4X8Zeo": {
+          "folder": "EEbSjSd8T0Ifs3Ep"
+        },
+        "YxJqXl9UyO2NvdCH": {
+          "folder": "MVQTQvXB0QUWSiaD"
+        },
+        "Zq5q05g26D9b0aNg": {
+          "folder": "Trn1tXCJDZh6f1DD"
+        },
+        "aFUp4GaxEHcOVBYk": {
+          "folder": "jePEOE0qTzsQzDej"
+        },
+        "acYCupSL1sRX90Ov": {
+          "folder": "ehSX10FOhERhQduB"
+        },
+        "agztiBSokA63ryWT": {
+          "folder": "MVQTQvXB0QUWSiaD"
+        },
+        "asbv8SDdPq7PsUAI": {
+          "folder": "U9XXjfwkHUMQuyWm"
+        },
+        "az1o0gKeywRSrZCV": {
+          "folder": "A4hzTmlXBdw0rqeA"
+        },
+        "b2q0fSiiPEnfMyDB": {
+          "folder": "k7Fld4dn6Daq6R3u"
+        },
+        "b34U1I3Ll3IDqXJ4": {
+          "folder": "0qrAhWCTcqW0U5JQ"
+        },
+        "bFz9Rr5d8WvwsmJr": {
+          "folder": "MVQTQvXB0QUWSiaD"
+        },
+        "bG1CIbQ8O9XOcHPy": {
+          "folder": "0qrAhWCTcqW0U5JQ"
+        },
+        "bpcC8coNwrQNidCr": {
+          "folder": "A4hzTmlXBdw0rqeA"
+        },
+        "bt7wl6AZQxGCiHsq": {
+          "folder": "ehSX10FOhERhQduB"
+        },
+        "bvJL31FelbHIkEkp": {
+          "folder": "eXcP31TYmqzEaVfG"
+        },
+        "cFEedDuCMpzerP8k": {
+          "folder": "nXTriVThlfQvYoW5"
+        },
+        "cKOs5fHkxvUzmI6j": {
+          "folder": "nXTriVThlfQvYoW5"
+        },
+        "cXAlFWWqtdC1WB4y": {
+          "folder": "EEbSjSd8T0Ifs3Ep"
+        },
+        "caMleWH6L6u2cAzx": {
+          "folder": "nYG8lpkhLKByyl2k"
+        },
+        "ckoqlr2z51qOEIXO": {
+          "folder": "FWFmFZyh1aJuMfh1"
+        },
+        "cn9bF4FMiTQ4jsKc": {
+          "folder": "7gS8Diftm6TpjY5t"
+        },
+        "cz3NQaIRM2OlfadY": {
+          "folder": "MXlrC31HftQjcHp1"
+        },
+        "dG6HvIslOx8HZF9w": {
+          "folder": "EEbSjSd8T0Ifs3Ep"
+        },
+        "dxn0JtxbWLAMcV99": {
+          "folder": "EEbSjSd8T0Ifs3Ep"
+        },
+        "e5pzmpVsOzjiDN3c": {
+          "folder": "KeYAF7VAvTHeO292"
+        },
+        "e7SjH2cXVpCa90Gc": {
+          "folder": "A4hzTmlXBdw0rqeA"
+        },
+        "eIxKAVpjSgP0DObz": {
+          "folder": "OLtZip6EAhUd3WY2"
+        },
+        "f6uoMB35YN2VpAGJ": {
+          "folder": "XtO16CEXcuXXPcWR"
+        },
+        "f7AI29ksD87aFXfh": {
+          "folder": "EEbSjSd8T0Ifs3Ep"
+        },
+        "fV8miTSQhdkW98M7": {
+          "folder": "jePEOE0qTzsQzDej"
+        },
+        "fXHagaWllDmnNr05": {
+          "folder": "0qrAhWCTcqW0U5JQ"
+        },
+        "fboIynCMdyOxuscD": {
+          "folder": "jEEO82Jvu9FhQwa7"
+        },
+        "fhOuB6imrqat9X8P": {
+          "folder": "OLtZip6EAhUd3WY2"
+        },
+        "fsi3bb6wz2SC8PxC": {
+          "folder": null
+        },
+        "g9Mvvthh1Ae6wxWk": {
+          "folder": "ntC4adH1lbJwe9v4"
+        },
+        "gHHPINbpRhdF1VS3": {
+          "folder": "N8n8tIFVPDJ5GanN"
+        },
+        "hC99puARaFcUXtON": {
+          "folder": "EEbSjSd8T0Ifs3Ep"
+        },
+        "hObVaP15uJgCIGPc": {
+          "folder": "l7LfXG5xjrYmVUsh"
+        },
+        "i7hkljpXeZvfYZog": {
+          "folder": "JuBK5ev7DoV4dXTK"
+        },
+        "iC47XnNEuojR9ZkS": {
+          "folder": "MXlrC31HftQjcHp1"
+        },
+        "iS9wgwmIR3wWCexA": {
+          "folder": "OLtZip6EAhUd3WY2"
+        },
+        "ioCOIqIdFLuOZ7v6": {
+          "folder": "tluTULRx5Fd418tH"
+        },
+        "j0tExmMqqJ50cPi7": {
+          "folder": "OLtZip6EAhUd3WY2"
+        },
+        "jBkKMZZ5LumNy1H0": {
+          "folder": "KeYAF7VAvTHeO292"
+        },
+        "jOCH3kkCgg2QIfs6": {
+          "folder": "jePEOE0qTzsQzDej"
+        },
+        "jOiG039lIhSFWiHt": {
+          "folder": "A4hzTmlXBdw0rqeA"
+        },
+        "jenmTNJJL6K0pCpJ": {
+          "folder": "eXcP31TYmqzEaVfG"
+        },
+        "jnwORgLxteS832Ao": {
+          "folder": "U9XXjfwkHUMQuyWm"
+        },
+        "kMcKNyNZzd0ZW7PK": {
+          "folder": "s7vfZNcyHGi0hNz8"
+        },
+        "kW1K6qJcYPnNwJef": {
+          "folder": "0qrAhWCTcqW0U5JQ"
+        },
+        "kkHVmPUqV2J5hVtS": {
+          "folder": "OLtZip6EAhUd3WY2"
+        },
+        "l41Yx2MLbRnsHAtJ": {
+          "folder": "0qrAhWCTcqW0U5JQ"
+        },
+        "l5UoP4Y2leQzBYqf": {
+          "folder": "0qrAhWCTcqW0U5JQ"
+        },
+        "lDAGGLph1DjhJ4re": {
+          "folder": "FRvdeXCSbBkwOR6P"
+        },
+        "lKJbBWKCNAxrclxP": {
+          "folder": "tluTULRx5Fd418tH"
+        },
+        "m3GYMXy6Jeg8oB1s": {
+          "folder": "FRvdeXCSbBkwOR6P"
+        },
+        "m4MYupw8kgHZguPY": {
+          "folder": "eXcP31TYmqzEaVfG"
+        },
+        "mZ6mWHsgeLH9Eh2f": {
+          "folder": "ndnVOenUUeC58BMB"
+        },
+        "n4OxUVbvYeY8QjaP": {
+          "folder": "A4hzTmlXBdw0rqeA"
+        },
+        "nHRoopUKHpGlesfl": {
+          "folder": "XtO16CEXcuXXPcWR"
+        },
+        "ncc6nGV97KN4bmkI": {
+          "folder": "0qrAhWCTcqW0U5JQ"
+        },
+        "nkWQLmHGLOqOYhP9": {
+          "folder": "ndnVOenUUeC58BMB"
+        },
+        "o0NOrXCbPFepO44z": {
+          "folder": "KeYAF7VAvTHeO292"
+        },
+        "okpp8YMG0XeKaK4k": {
+          "folder": "U9XXjfwkHUMQuyWm"
+        },
+        "ovrs298Z8b8hYXDx": {
+          "folder": "OLtZip6EAhUd3WY2"
+        },
+        "pICtPdTrsDvjJVXW": {
+          "folder": "EEbSjSd8T0Ifs3Ep"
+        },
+        "pPeh9mn9TOzZwsqR": {
+          "folder": "k7Fld4dn6Daq6R3u"
+        },
+        "pSibqgx3Cht8mXnX": {
+          "folder": "OLtZip6EAhUd3WY2"
+        },
+        "qN7tCGzakSinHB8s": {
+          "folder": "ntC4adH1lbJwe9v4"
+        },
+        "qz9C25ayCYrpKVEf": {
+          "folder": "EEbSjSd8T0Ifs3Ep"
+        },
+        "rfsWMGK8VUygoX4k": {
+          "folder": "A4hzTmlXBdw0rqeA"
+        },
+        "s05TUd1dp0442v8T": {
+          "folder": "k7Fld4dn6Daq6R3u"
+        },
+        "sF0xpg5CyjzMBdb2": {
+          "folder": "MXlrC31HftQjcHp1"
+        },
+        "sU3VXKXpk94yi4Cl": {
+          "folder": "eXcP31TYmqzEaVfG"
+        },
+        "sunUVSTxpe7jEwRH": {
+          "folder": "0qrAhWCTcqW0U5JQ"
+        },
+        "ta1OtLlYRfsKfOh5": {
+          "folder": null
+        },
+        "trUuAQJQ1SJAWQ6M": {
+          "folder": "Odg0tyglmJk5twEA"
+        },
+        "tvFI2UT5iPuKXTBg": {
+          "folder": "A4hzTmlXBdw0rqeA"
+        },
+        "u2sJri8P73bum7mJ": {
+          "folder": "OLtZip6EAhUd3WY2"
+        },
+        "u9rzqmvGj2Pc8L7p": {
+          "folder": "jePEOE0qTzsQzDej"
+        },
+        "uMdGrtl9onBDJ51R": {
+          "folder": "CafFatgg1qGkGdmE"
+        },
+        "vl7bcjePytujdfwg": {
+          "folder": "tluTULRx5Fd418tH"
+        },
+        "w4OGQIfUvzixVN3K": {
+          "folder": "terVQGvFEcAB6ePP"
+        },
+        "wDL3AsVxVoyzHonP": {
+          "folder": "KeYAF7VAvTHeO292"
+        },
+        "wPOeDKYX76kTO0cT": {
+          "folder": "MVQTQvXB0QUWSiaD"
+        },
+        "wWIQgBz1VprXLy13": {
+          "folder": "Odg0tyglmJk5twEA"
+        },
+        "wtY0a3AX6G7fEadm": {
+          "folder": "jePEOE0qTzsQzDej"
+        },
+        "xdZvXq8hLeByTdlc": {
+          "folder": "eXcP31TYmqzEaVfG"
+        },
+        "xh790cpdggf4FvqH": {
+          "folder": "tluTULRx5Fd418tH"
+        },
+        "xvJV7SiuIkD72wyZ": {
+          "folder": "tluTULRx5Fd418tH"
+        },
+        "yFe5dTz8o0RRXwBm": {
+          "folder": "FRvdeXCSbBkwOR6P"
+        },
+        "yUchWlT4uMGNDqKU": {
+          "folder": "0qrAhWCTcqW0U5JQ"
+        },
+        "zodNCJBKVZuxS6VX": {
+          "folder": "terVQGvFEcAB6ePP"
+        }
+      }
+    },
+    "wfrp4e-dwarfs.journals": {
+      "documentName": "JournalEntry",
+      "folders": {
+        "e4HVjZSpUruioKdD": {
+          "sourceName": "Lords of Stone and Steel",
+          "name": "Владыки камня и стали",
+          "parent": null,
+          "sourceNames": []
+        },
+        "lA7omvudD7PCaHJ4": {
+          "sourceName": "Dwarf Players Guide",
+          "name": "Гномы: руководство игрока",
+          "parent": null,
+          "sourceNames": []
+        }
+      },
+      "documents": {
+        "5JH6XpITwd4rczzQ": {
+          "folder": "lA7omvudD7PCaHJ4"
+        },
+        "CwdNF1WtjgkaDnkd": {
+          "folder": "e4HVjZSpUruioKdD"
+        },
+        "GXEMd5SV3d5TNx5h": {
+          "folder": "e4HVjZSpUruioKdD"
+        },
+        "IldFepr9ROKB7i1H": {
+          "folder": "lA7omvudD7PCaHJ4"
+        },
+        "TIBTC2eAzMRwtQH0": {
+          "folder": "lA7omvudD7PCaHJ4"
+        },
+        "UkIU8sCEdw5FxjQv": {
+          "folder": "e4HVjZSpUruioKdD"
+        },
+        "WTaIe2hU9Twx1Z3Y": {
+          "folder": "e4HVjZSpUruioKdD"
+        },
+        "X9EaU484Z5FrafT2": {
+          "folder": "lA7omvudD7PCaHJ4"
+        },
+        "l8Dfc2VoBsDPXHE3": {
+          "folder": "e4HVjZSpUruioKdD"
+        },
+        "pyLjl6GJot2iGvd0": {
+          "folder": "lA7omvudD7PCaHJ4"
+        },
+        "sOWwTqRz7RIvFgVi": {
+          "folder": "e4HVjZSpUruioKdD"
+        },
+        "wFX0favgNCHBtMtB": {
+          "folder": "lA7omvudD7PCaHJ4"
+        }
+      }
+    },
+    "wfrp4e-dwarfs.tables": {
+      "documentName": "RollTable",
+      "folders": {
+        "EAlX0Q6Dsw4NWvGC": {
+          "sourceName": "Dwarf Players Guide",
+          "name": "Гномы: руководство игрока",
+          "parent": null,
+          "sourceNames": []
+        },
+        "FGyOPmcAwetY5hec": {
+          "sourceName": "Careers",
+          "name": "Карьеры",
+          "parent": "EAlX0Q6Dsw4NWvGC",
+          "sourceNames": []
+        },
+        "QUmIIZci3bU8Ojwu": {
+          "sourceName": "Steel and Fire",
+          "name": "Сталь и огонь",
+          "parent": "EAlX0Q6Dsw4NWvGC",
+          "sourceNames": []
+        },
+        "S8UvwRIRmqeNzfTt": {
+          "sourceName": "Underground Tunnel Conditions",
+          "name": "Условия подземных туннелей",
+          "parent": "qLQ6t5s75WXzZtLp",
+          "sourceNames": []
+        },
+        "p8lDoTtuzuKrfFdt": {
+          "sourceName": "Risk of Instability",
+          "name": "Риск обрушения",
+          "parent": "qLQ6t5s75WXzZtLp",
+          "sourceNames": []
+        },
+        "psvOdDnrSjHzsmNT": {
+          "sourceName": "Lords of Stone and Steel",
+          "name": "Владыки камня и стали",
+          "parent": null,
+          "sourceNames": []
+        },
+        "qLQ6t5s75WXzZtLp": {
+          "sourceName": "Adventuring Underground",
+          "name": "Приключения под землёй",
+          "parent": "psvOdDnrSjHzsmNT",
+          "sourceNames": []
+        },
+        "yRaHTaHSxec6sI4z": {
+          "sourceName": "Children of Grungni",
+          "name": "Дети Грунгни",
+          "parent": "EAlX0Q6Dsw4NWvGC",
+          "sourceNames": []
+        }
+      },
+      "documents": {
+        "0JSjQlFtoZA6hxwe": {
+          "folder": "p8lDoTtuzuKrfFdt"
+        },
+        "1i55D4iajt4vquK6": {
+          "folder": "yRaHTaHSxec6sI4z"
+        },
+        "4UgGUFxZUVRySKs6": {
+          "folder": "yRaHTaHSxec6sI4z"
+        },
+        "5ao6c8Q2JBl1m68t": {
+          "folder": "yRaHTaHSxec6sI4z"
+        },
+        "76RdWjJ0CFc5dGU0": {
+          "folder": "FGyOPmcAwetY5hec"
+        },
+        "9viCl1nFlgb0puvU": {
+          "folder": "S8UvwRIRmqeNzfTt"
+        },
+        "AIrWheoXaYLqXHvB": {
+          "folder": "QUmIIZci3bU8Ojwu"
+        },
+        "B8yRJ7uyuQHFJqxW": {
+          "folder": "psvOdDnrSjHzsmNT"
+        },
+        "CJK44qgUQi2nmL8X": {
+          "folder": "FGyOPmcAwetY5hec"
+        },
+        "CmBHgw9gyS8fMOBU": {
+          "folder": "S8UvwRIRmqeNzfTt"
+        },
+        "DjleFlmssC3cdJTB": {
+          "folder": "p8lDoTtuzuKrfFdt"
+        },
+        "Dlmd2LXLhOWf4bnw": {
+          "folder": "FGyOPmcAwetY5hec"
+        },
+        "EPOJhJPs1Cm6wcac": {
+          "folder": "EAlX0Q6Dsw4NWvGC"
+        },
+        "ElSMPFd1Vd46OYOr": {
+          "folder": "p8lDoTtuzuKrfFdt"
+        },
+        "HIsZilrg9nAcjeyB": {
+          "folder": "FGyOPmcAwetY5hec"
+        },
+        "HKiLrjDTop0XM9Nv": {
+          "folder": "qLQ6t5s75WXzZtLp"
+        },
+        "Hntt7DBP4MoI5Zy1": {
+          "folder": "p8lDoTtuzuKrfFdt"
+        },
+        "I7arAOyBTlooJUNe": {
+          "folder": "S8UvwRIRmqeNzfTt"
+        },
+        "IgcKU3EU591iK31S": {
+          "folder": "psvOdDnrSjHzsmNT"
+        },
+        "KiVDkP9TzihZjosU": {
+          "folder": "FGyOPmcAwetY5hec"
+        },
+        "OUCjOkdzjzlIdzab": {
+          "folder": "FGyOPmcAwetY5hec"
+        },
+        "TAOd6CiugMJCIus4": {
+          "folder": "p8lDoTtuzuKrfFdt"
+        },
+        "VLn5KbKv23xnUFQG": {
+          "folder": "p8lDoTtuzuKrfFdt"
+        },
+        "WBj9nYCLluLsYae7": {
+          "folder": "p8lDoTtuzuKrfFdt"
+        },
+        "cT8Vv7Yk5kxrzXfI": {
+          "folder": "FGyOPmcAwetY5hec"
+        },
+        "e5hk8PAcyWViuJWg": {
+          "folder": "FGyOPmcAwetY5hec"
+        },
+        "gQ2OMvES92DVjnzh": {
+          "folder": "FGyOPmcAwetY5hec"
+        },
+        "hfV8Lhbmc5r5RM2F": {
+          "folder": "psvOdDnrSjHzsmNT"
+        },
+        "rM9alaurNjFyafQP": {
+          "folder": "QUmIIZci3bU8Ojwu"
+        },
+        "rOSEwYMXYzUI35yi": {
+          "folder": "FGyOPmcAwetY5hec"
+        },
+        "uAuhcFaKeClAYnN0": {
+          "folder": "yRaHTaHSxec6sI4z"
+        },
+        "wJ3c9WW6fpkBMnzZ": {
+          "folder": "FGyOPmcAwetY5hec"
+        },
+        "yHFDSGcJgzfa8zRU": {
+          "folder": "yRaHTaHSxec6sI4z"
+        },
+        "yQ2OMs6KTiz8De62": {
+          "folder": "yRaHTaHSxec6sI4z"
+        }
+      }
     }
   },
   "nativeVersion": "7.2.0"
